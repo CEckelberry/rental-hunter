@@ -1,0 +1,167 @@
+import copy
+import os
+
+import pytest
+
+from rental_hunter import filters, scoring
+from rental_hunter.config import load_config
+from rental_hunter.enrich import osm
+from rental_hunter.models import Listing
+from rental_hunter.normalize import make_key, match_city, split_unit
+from rental_hunter.sources import craigslist, email_alerts
+from rental_hunter.store import Store
+
+CFG = load_config()
+
+
+def test_keys_dedupe_across_site_formats():
+    a = make_key("123 Oak Court", "", "Palo Alto")
+    b = make_key("123 oak ct.", "", "palo alto")
+    assert a == b
+    assert make_key("Main St near downtown", "", "Palo Alto") is None
+    assert split_unit("55 Elm Ave Unit 4") == ("55 Elm Ave", "4")
+    assert split_unit("55 Elm Ave #B") == ("55 Elm Ave", "B")
+    assert make_key("55 Elm Ave #4", "", "Sunnyvale") != make_key("55 Elm Ave #5", "", "Sunnyvale")
+
+
+def test_store_merges_sources_and_tracks_price(tmp_path):
+    s = Store(str(tmp_path / "l.json"))
+    l1, st1 = s.upsert({"address": "123 Oak Court", "city": "Palo Alto", "price": 6900, "url": "https://z/1"}, "zillow")
+    l2, st2 = s.upsert({"address": "123 Oak Ct", "city": "Palo Alto", "price": 6900, "sqft": 1450,
+                        "url": "https://r/1", "photos": ["https://p/1.jpg"]}, "redfin")
+    assert st1 == "new" and st2 == "updated" and l1 is l2
+    assert l1.sqft == 1450 and set(l1.urls) == {"zillow", "redfin"}
+    _, st3 = s.upsert({"address": "123 Oak Ct", "city": "Palo Alto", "price": 6750}, "redfin")
+    assert st3 == "updated" and l1.price == 6750 and len(l1.price_history) == 2
+    s.save()
+    assert Store(str(tmp_path / "l.json")).listings[l1.key].price == 6750
+
+
+def test_hard_filters():
+    base = dict(key="k", price=6500, beds=3, baths=2, sqft=1400, property_type="single_family", pets="dogs_ok")
+    assert filters.hard_filter(Listing(**base), CFG) == ""
+    assert "no dogs" in filters.hard_filter(Listing(**{**base, "pets": "cats_only"}), CFG)
+    assert "sq ft" in filters.hard_filter(Listing(**{**base, "sqft": 1100}), CFG)
+    assert "rent" in filters.hard_filter(Listing(**{**base, "price": 7600}), CFG)
+    assert filters.hard_filter(Listing(**{**base, "price": 7200}), CFG) == ""          # soft zone
+    assert "apartment" in filters.hard_filter(Listing(**{**base, "property_type": "apartment"}), CFG)
+    assert "no dogs" in filters.hard_filter(Listing(**{**base, "pets": "unknown", "description": "Lovely home. Sorry, no pets."}), CFG)
+    assert "no office" in filters.hard_filter(Listing(**{**base, "beds": 2}), CFG)
+    two_office = Listing(**{**base, "beds": 2, "description": "2 bedrooms plus a home office"})
+    assert filters.hard_filter(two_office, CFG) == ""
+    assert scoring.combine(two_office, CFG)[1]["bedroom_penalty"] == -8.0
+    unknown = Listing(**{**base, "sqft": None, "pets": "unknown"})
+    assert filters.hard_filter(unknown, CFG) == ""
+    assert "sq ft not listed" in filters.soft_flags(unknown)
+
+
+def test_city_matching():
+    assert match_city("palo alto", "", None, CFG) == ("Palo Alto", "")
+    assert match_city("", "94087", None, CFG)[0] == "Sunnyvale"
+    assert match_city("San Jose", "95125", None, CFG)[0] is None
+    assert match_city("Santa Clara", "95051", -121.99, CFG)[0] == "Santa Clara"
+    assert match_city("Santa Clara", "95054", -121.95, CFG)[0] is None
+
+
+def _way(i, name, cls, nodes, coords):
+    return {"type": "way", "id": i, "tags": {"name": name, "highway": cls}, "nodes": nodes,
+            "geometry": [{"lat": a, "lon": b} for a, b in coords]}
+
+
+def test_dead_end_detection():
+    # Cul-de-sac "Oak Ct" (nodes 1-2-3) meets "Main St" at node 1; node 3 is a dead end.
+    lat, lon = 37.4000, -122.1000
+    ct = _way(10, "Oak Ct", "residential", [1, 2, 3], [(37.4, -122.1010), (37.4, -122.1005), (37.4, -122.1000)])
+    main = _way(20, "Main St", "residential", [1, 9], [(37.4, -122.1010), (37.401, -122.1010)])
+    assert osm.dead_end_ends([ct], [main], lat, lon) == 1
+    # Through street: both ends connect.
+    cross = _way(30, "Elm St", "residential", [3, 8], [(37.4, -122.1000), (37.401, -122.1000)])
+    assert osm.dead_end_ends([ct], [main, cross], lat, lon) == 0
+    # Split into two same-name ways: the joint must not count as an end.
+    ct_a = _way(11, "Oak Ct", "residential", [1, 2], [(37.4, -122.1010), (37.4, -122.1005)])
+    ct_b = _way(12, "Oak Ct", "residential", [2, 3], [(37.4, -122.1005), (37.4, -122.1000)])
+    assert osm.dead_end_ends([ct_a, ct_b], [main], lat, lon) == 1
+    # A dead end 1 km away does not make this a cul-de-sac.
+    assert osm.dead_end_ends([ct], [main], 37.41, -122.1000) == 0
+
+
+def test_distance_math():
+    d = osm.dist_to_way(37.4, -122.1, [{"lat": 37.4, "lon": -122.11}, {"lat": 37.41, "lon": -122.11}])
+    assert 870 < d < 900  # ~0.01 deg lon at 37.4N
+
+
+def test_street_facts_with_mocked_overpass(monkeypatch):
+    lat, lon = 37.4000, -122.1000
+    fw_lon = -122.1000 - 1609.344 * 1.0 / (111320 * 0.7944)  # ~1 mile west
+    first = {"elements": [
+        {"type": "way", "id": 1, "tags": {"highway": "motorway", "ref": "US 101"},
+         "geometry": [{"lat": 37.39, "lon": fw_lon}, {"lat": 37.41, "lon": fw_lon}]},
+        _way(10, "Oak Ct", "residential", [1, 2, 3], [(37.4, -122.1010), (37.4, -122.1005), (37.4, -122.1000)]),
+        {"type": "node", "id": 3, "tags": {"highway": "turning_circle"}},
+    ]}
+    monkeypatch.setattr(osm, "overpass", lambda q: first)
+    f = osm.street_facts(lat, lon)
+    assert f["street_name"] == "Oak Ct" and f["cul_de_sac"] is True
+    assert 0.95 < f["freeway_miles"] < 1.05 and f["freeway_name"] == "US 101"
+
+
+def test_scores_rank_dream_home_above_freeway_condo():
+    dream = Listing(key="a", price=6500, beds=3, baths=2, sqft=1650, property_type="single_family", pets="dogs_ok",
+                    geo={"freeway_miles": 1.1, "street_class": "residential", "cul_de_sac": True, "arterial_meters": 600, "rail_meters": 900},
+                    walk={"walk": 78}, ai={"kitchen": 9, "overall_quality": 9, "yard": 8, "dog_friendliness": 9})
+    meh = Listing(key="b", price=7250, beds=2, baths=1, description="2br + den", sqft=1210, property_type="condo", pets="unknown",
+                  geo={"freeway_miles": 0.2, "street_class": "secondary", "arterial_meters": 40, "rail_meters": 120},
+                  walk={"walk": 40}, ai={"kitchen": 4, "overall_quality": 5, "yard": 2, "dog_friendliness": 4})
+    s1, b1 = scoring.combine(dream, CFG)
+    s2, _ = scoring.combine(meh, CFG)
+    assert 88 <= s1 <= 100 and s2 < 35 and s1 > s2
+    assert set(b1) == set(CFG["weights"])
+    assert scoring.s_price(7000, CFG) == pytest.approx(0.55) and scoring.s_price(7300, CFG) == 0
+
+
+def test_email_html_keeps_links_and_photos():
+    html = """<html><head><style>.x{}</style></head><body>
+      <img src="https://zillow.com/logo.png"><img src="https://t.co/p.gif" width="1" height="1">
+      <a href="https://click.zillow.com/abc"><img src="https://photos.zillowstatic.com/fp/1.jpg"></a>
+      <p>$6,800/mo · 3 bds · 2 ba · 1,520 sqft</p><a href="https://click.zillow.com/abc">742 Evergreen Ct, Sunnyvale, CA 94087</a>
+      <a href="https://zillow.com/unsubscribe">Unsubscribe</a></body></html>"""
+    t = email_alerts.html_to_compact_text(html)
+    assert "photos.zillowstatic.com/fp/1.jpg" in t and "<https://click.zillow.com/abc>" in t
+    assert "logo.png" not in t and "p.gif" not in t and "zillow.com/unsubscribe" not in t
+    assert email_alerts.source_for('"Zillow" <instant-updates@mail.zillow.com>') == "zillow"
+    assert email_alerts.source_for("Redfin <listings@redfin.com>") == "redfin"
+
+
+def test_extract_listings_uses_tool(monkeypatch):
+    seen = {}
+
+    def fake(model, system, content, tool, max_tokens):
+        seen["model"], seen["tool"] = model, tool["name"]
+        return {"is_listing_alert": True, "listings": [
+            {"address": "742 Evergreen Ct", "city": "Sunnyvale", "price": 6800, "url": "https://click.zillow.com/abc",
+             "photo_url": "https://photos.zillowstatic.com/fp/1.jpg", "beds": 3, "baths": 2, "sqft": 1520}]}
+    monkeypatch.setattr(email_alerts.llm, "call_tool", fake)
+    out = email_alerts.extract_listings("New listing", "Zillow", "<p>hi</p>", "claude-haiku-5-5")
+    assert seen == {"model": "claude-haiku-5-5", "tool": "record_listings"}
+    assert out[0]["photos"] == ["https://photos.zillowstatic.com/fp/1.jpg"]
+
+
+def test_craigslist_parsing():
+    t = craigslist.parse_title("$6,450 3br - 1480ft2 - Charming house near Castro (mountain view)")
+    assert t == {"price": 6450, "beds": 3.0, "sqft": 1480, "city": "mountain view"}
+    html = """<div id="map" data-latitude="37.3921" data-longitude="-122.0790" data-accuracy="10"></div>
+      <div class="mapaddress">215 Bush St</div>
+      <div class="attr"><span class="valu">3BR / 2Ba</span></div><span>house</span><span>dogs are OK - wooof</span>
+      <span>available jan 15</span>
+      <section id="postingbody"><div class="print-qrcode-container">QR Code Link to This Post</div>
+      Remodeled kitchen, fenced backyard.</section>
+      <a href="https://images.craigslist.org/00a0a_abc_600x450.jpg"></a>"""
+    d = craigslist.parse_detail(html)
+    assert d["lat"] == 37.3921 and d["address"] == "215 Bush St" and d["pets"] == "dogs_ok"
+    assert d["property_type"] == "single_family" and d["baths"] == 2.0 and d["available_date"] == "jan 15"
+    assert "Remodeled kitchen" in d["description"] and d["photos"]
+    assert "pets_dog=1" in craigslist.feed_url(CFG, "pen") and "max_price=7300" in craigslist.feed_url(CFG, "pen")
+
+
+def test_config_weights_sum_to_100():
+    assert sum(CFG["weights"].values()) == 100

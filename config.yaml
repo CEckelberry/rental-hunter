@@ -1,0 +1,96 @@
+# Rental Hunter config: Cole + Mia + Willy, Silicon Valley, move-in ~Feb 1 2027.
+# Everything tunable lives here. Secrets (API keys, passwords, emails) live in GitHub Actions secrets.
+
+search:
+  move_in_target: "2027-02-01"
+  max_rent: 7000            # target ceiling
+  max_rent_hard: 7300       # listings above this are dropped; 7000-7300 get a price penalty
+  min_sqft: 1200            # HARD: listings that state < 1200 sq ft are dropped (unknown sq ft is kept + flagged)
+  min_beds_hard: 2          # 2 bd is kept only if the listing mentions an office/den, then -8 pts
+  ideal_beds: 3
+  ideal_baths: 2
+  dogs_required: true       # HARD: "no dogs" / "cats only" is dropped (unstated policy is kept + flagged)
+  exclude_apartment_complexes: true
+  allowed_types: [single_family, townhouse, condo, duplex]
+
+  # City matching: listing city name OR ZIP code must match.
+  cities:
+    Redwood City: ["94061", "94062", "94063", "94065"]
+    Menlo Park: ["94025"]
+    Atherton: ["94027"]
+    Palo Alto: ["94301", "94303", "94304", "94306"]
+    Mountain View: ["94040", "94041", "94043"]
+    Sunnyvale: ["94085", "94086", "94087", "94089"]
+    Cupertino: ["95014"]
+    Los Altos: ["94022", "94024"]
+    Santa Clara: ["95050", "95051"]
+  # "Western parts of Santa Clara": keep only Santa Clara listings west of this longitude
+  # (-121.968 is roughly San Tomas Expressway; use -121.996 for west of Lawrence Expwy only).
+  city_max_longitude:
+    Santa Clara: -121.968
+
+location:
+  freeway_ideal_miles: 0.75   # full points at or beyond this distance from a freeway
+  freeway_zero_miles: 0.25    # zero location points at or inside this distance
+  rail_ideal_meters: 500      # Caltrain horn/noise: full points beyond this
+  rail_zero_meters: 150
+
+walkscore:
+  zero_at: 35
+  full_at: 85
+
+# Weights must sum to 100. Objective parts are computed in code; Claude rates the subjective ones.
+weights:
+  quiet_location: 20   # freeway distance, street class, cul-de-sac, rail noise (code)
+  kitchen: 12          # Claude, from description + photos
+  overall_quality: 12  # Claude
+  home_type: 10        # SFH > duplex > townhouse > condo (code)
+  yard: 10             # Claude
+  walkability: 10      # Walk Score API (code)
+  price: 10            # (code)
+  dog_friendliness: 6  # explicit dogs OK, fenced yard, size limits (Claude)
+  layout: 6            # beds/baths vs 3/2 (code)
+  size: 4              # sq ft (code)
+
+sources:
+  email_alerts:
+    enabled: true
+    imap_host: imap.gmail.com
+    mailbox: INBOX
+    max_emails_per_run: 60
+  craigslist:
+    enabled: true
+    site: sfbay
+    subareas: [pen, sby]      # peninsula + south bay
+    housing_types: [6, 9, 2, 4]  # house, townhouse, condo, duplex
+    fetch_detail_pages: true  # one polite GET per NEW post for map location + full text; backs off on any block
+  rentcast:
+    enabled: true
+    runs_per_day: 1           # free tier is 50 req/month; one wide-radius call per day fits
+    latitude: 37.4200
+    longitude: -122.1100
+    radius_miles: 11
+  detail_pages:
+    # Optional: fetch the listing page itself to get description/photos when the alert email is thin.
+    # Off by default for the big portals; if a site blocks the request we skip it, we never work around it.
+    redfin: false
+    zillow: false
+    realtor: false
+    hotpads: false
+    apartments: false
+    trulia: false
+    zumper: false
+
+scoring:
+  extract_model: claude-haiku-5-5     # parsing alert emails into listings
+  score_model: claude-sonnet-5-5      # rating kitchen/quality/yard/dog-friendliness from text + photos
+  max_photos: 4
+  rescore_on_price_change: true
+
+digest:
+  enabled: true
+  min_score: 70
+  hot_score: 85            # flagged with a fire emoji in the subject
+  subject_prefix: "[Rental Hunter]"
+
+stale_after_days: 5        # API-sourced listings not seen for this long are marked "maybe gone"

@@ -1,0 +1,75 @@
+name: rental-hunt
+
+on:
+  schedule:
+    # GitHub cron is UTC. Pacific is UTC-8 until Mar 8 2027, so these land at ~7:10am, 12:40pm, 6:20pm PT.
+    - cron: "10 15 * * *"
+    - cron: "40 20 * * *"
+    - cron: "20 2 * * *"
+  workflow_dispatch:
+    inputs:
+      no_digest:
+        description: "Skip the email digest this run"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rental-hunt
+  cancel-in-progress: false
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Hunt
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          WALKSCORE_API_KEY: ${{ secrets.WALKSCORE_API_KEY }}
+          RENTCAST_API_KEY: ${{ secrets.RENTCAST_API_KEY }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: |
+          if [ "${{ inputs.no_digest }}" = "true" ]; then
+            python -m rental_hunter run --no-digest
+          else
+            python -m rental_hunter run
+          fi
+
+      - name: Save state
+        run: |
+          git config user.name "rental-hunter-bot"
+          git config user.email "rental-hunter-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "hunt: $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: hunt
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
