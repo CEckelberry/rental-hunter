@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_run": "2026-11-29T23:33:02+00:00",
+  "last_run": "2026-11-29T23:38:53+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
+   "raw": 38,
+   "new": 10,
    "updated": 0
   },
-  "active": 4
+  "active": 2
  },
  "listings": [
   {
@@ -35,7 +35,7 @@
    "lat": 37.315952694113,
    "lon": -122.027693384424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -144,7 +144,8 @@
    "available_date": "",
    "description": "3D TOURS $5,640 \u00b7 4 Beds | 3 Baths 3581 Wolf Pl #1654, Santa Clara. Call (844) 326-4325 ext. 1435",
    "photos": [
-    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/730965542/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/pstKNUhUAwxquQFwDtSAzQ~~/AAPDZhA~/gD1sv993XPkNaenNRbieESyp4m_C-JakGKUr-0jj7FyV-gx6yRwjBCEuo5X7iz5K0e5aewa0qeice5Bygj1GxDLLpVA26UNQuFcKLIZQhUwyNCquSJP-kqiilLgVAFmYIp14XNeSLvl6TS5mA0XnUPdBHED_USUs5KjRAGNQvpHQjJl_2slMJWw6eQ-Pob6LcQ65qNGZ0xa-LcU1j7Hq-6C5e_wB0-RV6OeczfB04wgFvPsiirGCWUiKSl8gCaY2hb_w0ULTU8KGLBwztRDasK_XWGpr-4JKhRUZKs8noxOe5JdocgTQXulztWOcJ5MDR2kvYsjJAUk3REOtCLNhOmkOP--wpfeKJllLffQooBGio8VzX4lgcVCxkSD8VGPZ"
@@ -155,7 +156,7 @@
    "lat": 37.350928605133,
    "lon": -121.995499602126,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -263,7 +264,8 @@
    "available_date": "",
    "description": "$5,640 \u00b7 3 Beds | 2 Baths 108 Bryant St #1653, Mountain View. Call (844) 334-1832 ext. 3756",
    "photos": [
-    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/yGyv7WMJhaX9qRenII_wvQ~~/AAPDZhA~/h4-cCwYGJ6mZuy1l8NXh3Lu3osGDvaslBwudguyi4iYCfm53jXgszpPttqrgYiZC03IoN4pj3iM4V5FwVdvbeJJmmyT0j0ssaP2J6KOmWuHmWzYgNN0pLRhmCV8c4movSasjrK4GhgdtJ_FgkCAAnQt1hdmwt6vWpITjoBVPHcSzxoaSMkogJsa0FvvCLoo3DHfQzIayhS9L-MmNMXGYnHWgVZtcO6jiam_nV1Kf_MwkGfVZuU-M7kWa9jsZb6qCFwuXQaTCDfyGWoVwT7knyLZeV-yPtijxnroMDTsyxZ1ZWptA78wNnIogBllTIR5744SRilYQvqPoZgjg_M4iBkjV3bpXn6PJw2o9glZCXAaSIfbyhB6oDV-hScDZR_2ffuHIpZAW-XxiwmOAKDZX-Q~~"
@@ -274,7 +276,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -381,7 +383,7 @@
    "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "***Must See: Elegant, big, luxurious house in Cupertino/MontaVista***",
+   "description": "$6,499 - 3br - 1640ft 2 - ***Must See: Elegant, big, luxurious house in Cupertino/MontaVista*** (cupertino)",
    "photos": [
     "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
    ],
@@ -394,7 +396,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -488,7 +490,7 @@
    "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "beautiful&3-bedroom, 2-bathroom&",
+   "description": "$3,542 - 3br - 1340ft 2 - beautiful&3-bedroom, 2-bathroom& (Santa Clara, CA)",
    "photos": [
     "https://images.craigslist.org/00k0k_2xsOtlzN4rm_0bB07X_300x300.jpg"
    ],
@@ -501,7 +503,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -583,7 +585,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Mountain View Paradise",
+   "description": "$3,700 - 3br - Mountain View Paradise (Mountain View)",
    "photos": [
     "https://images.craigslist.org/00t0t_fY44NSGxavn_0CI0pM_300x300.jpg"
    ],
@@ -596,7 +598,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -676,7 +678,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Beautiful Fully Renovated Home \u00e2 Central AC \u00e2 Hayward",
+   "description": "$4,995 - 4br - 1524ft 2 - Beautiful Fully Renovated Home \u00e2 Central AC \u00e2 Hayward (hayward / castro valley)",
    "photos": [
     "https://images.craigslist.org/00909_leLtFnUur5d_0kk0ap_300x300.jpg"
    ],
@@ -689,7 +691,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -721,7 +723,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Bright Days, Cozy Nights: Your Perfect Home Base!",
+   "description": "$3,156 - 2br - 1004ft 2 - Bright Days, Cozy Nights: Your Perfect Home Base! (Fremont)",
    "photos": [
     "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
    ],
@@ -734,7 +736,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -766,7 +768,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Cabin among the pines",
+   "description": "$2,500 - 2br - 1000ft 2 - Cabin among the pines (coastside/pescadero)",
    "photos": [
     "https://images.craigslist.org/00I0I_fIZg2yf5fsD_0t20CI_300x300.jpg"
    ],
@@ -779,7 +781,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -811,7 +813,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "FOR RENT",
+   "description": "$2,750 - 2br - 1068ft 2 - FOR RENT (san jose south)",
    "photos": [
     "https://images.craigslist.org/00k0k_34wvaudRT6O_0co09i_300x300.jpg"
    ],
@@ -824,7 +826,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -856,7 +858,7 @@
    "property_type": "townhouse",
    "pets": "unknown",
    "available_date": "",
-   "description": "Beautiful Townhome in Northgate Community",
+   "description": "$3600.00 - 2br - 1315ft 2 - Beautiful Townhome in Northgate Community",
    "photos": [
     "https://images.craigslist.org/00I0I_3xMY2spwYNB_0cU09G_300x300.jpg"
    ],
@@ -869,7 +871,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -901,7 +903,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "Available now",
-   "description": "Available now",
+   "description": "$3,250 - 2br - 940ft 2 - Available now (Redwood City)",
    "photos": [
     "https://images.craigslist.org/00U0U_6IdnKNy4AZC_0co09i_300x300.jpg"
    ],
@@ -914,7 +916,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -946,7 +948,7 @@
    "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "Nice and lovely 2 bed and 1 bath home with private yard and garage for rent",
+   "description": "$1,320 - 2br - Nice and lovely 2 bed and 1 bath home with private yard and garage for rent (San Jose)",
    "photos": [
     "https://images.craigslist.org/00L0L_jI9mB8hlE7k_0CI0t2_300x300.jpg"
    ],
@@ -959,7 +961,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -991,7 +993,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Beautiful 4br, 2.5ba home near doantown Fremont",
+   "description": "$4800.00 - 4br - 1923ft 2 - Beautiful 4br, 2.5ba home near doantown Fremont",
    "photos": [
     "https://images.craigslist.org/00O0O_c2cX4XvhpaP_0oM0gw_300x300.jpg"
    ],
@@ -1004,7 +1006,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1036,7 +1038,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Dream Bigger, Live Better: Move in Today!",
+   "description": "$3,156 - 2br - 1004ft 2 - Dream Bigger, Live Better: Move in Today! (Fremont)",
    "photos": [
     "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
    ],
@@ -1049,7 +1051,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1081,7 +1083,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Beautifully Remodeled Saratoga Home on Nearly One Acre",
+   "description": "$5,500 - 3br - 1646ft 2 - Beautifully Remodeled Saratoga Home on Nearly One Acre (saratoga)",
    "photos": [
     "https://images.craigslist.org/00V0V_g2H8l0Iwd5S_0CI0pO_300x300.jpg"
    ],
@@ -1094,7 +1096,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1126,7 +1128,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "2* beds \u2022 2 Baths ba \u2022house*",
+   "description": "$3,213 - 2br - 1100ft 2 - 2* beds \u00e2\u00a2 2 Baths ba \u00e2\u00a2house* (San Mateo, CA)",
    "photos": [
     "https://images.craigslist.org/01414_hs4o8p0KdxB_0bC07I_300x300.jpg"
    ],
@@ -1139,7 +1141,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1171,7 +1173,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "2+bd \u20222.5 ba home@@",
+   "description": "$2,687 - 2br - 1481ft 2 - 2+bd \u00e2\u00a22.5 ba home@@ (Fremont, CA)",
    "photos": [
     "https://images.craigslist.org/00R0R_d2vRZHkkKBw_0hA0bF_300x300.jpg"
    ],
@@ -1184,7 +1186,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1216,7 +1218,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "2 bd \u2022 2 ba \u2022home*",
+   "description": "$3,213 - 2br - 1100ft 2 - 2 bd \u00e2\u00a2 2 ba \u00e2\u00a2home* (San Mateo, CA)",
    "photos": [
     "https://images.craigslist.org/00Q0Q_ldts5k3YkRA_0bC07C_300x300.jpg"
    ],
@@ -1229,7 +1231,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1261,7 +1263,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Find your rhythm. Our 2 BR, 2.5 BA is a game-changer.",
+   "description": "$3,156 - 2br - 1004ft 2 - Find your rhythm. Our 2 BR, 2.5 BA is a game-changer. (Fremont)",
    "photos": [
     "https://images.craigslist.org/00M0M_gfAH8mREtci_0iO0cC_300x300.jpg"
    ],
@@ -1274,7 +1276,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1306,7 +1308,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "In the heart of the action! 2 bed, 2.5 bath. Don't miss out!",
+   "description": "$3,156 - 2br - 1004ft 2 - In the heart of the action! 2 bed, 2.5 bath. Don't miss out! (Fremont)",
    "photos": [
     "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
    ],
@@ -1319,7 +1321,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1351,7 +1353,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Travelling by bus? We're near the line! 2 br / 2.5 ba!",
+   "description": "$3,156 - 2br - 1004ft 2 - Travelling by bus? We're near the line! 2 br / 2.5 ba! (Fremont)",
    "photos": [
     "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
    ],
@@ -1364,7 +1366,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1396,7 +1398,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Santa Clara most spacious 2-bedroom home",
+   "description": "$2,800 - 2br - Santa Clara most spacious 2-bedroom home (Santa Clara)",
    "photos": [],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/santa-clara-santa-clara-most-spacious/5vtXRve8WX7yjsiMK2o2f1"
@@ -1407,7 +1409,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1452,7 +1454,7 @@
    "lat": 37.309923402063,
    "lon": -121.967971926146,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1499,7 +1501,7 @@
    "lat": 37.355082721284,
    "lon": -121.966299701424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1535,7 +1537,8 @@
    "available_date": "",
    "description": "3D TOURS $2,910 \u00b7 2 Beds | 2 Baths 10065 Judy Ave #1570, Cupertino. Call (844) 326-6607 ext. 7735",
    "photos": [
-    "https://img.zumpercdn.com/760600148/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/760600148/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/icvshbTYArUzrso0AzWlhQ~~/AAPDZhA~/Wqt7GMw51w79Hj_-3yxuePmpL_cHGnxztIokbPvOyogt5aMFA5M9mZBgJuLWDYPxeQ5xNpo-wDAEt6qHJDNOowHhvrhz9S82GPRly7icZFHRaelWn5osqWaYE93AQw2CQ9mYGWAwVSHrUzQT3rngEmVO8eY2XYVLK2cb6VAVZVp9ox1SvY-nonoWATAgGZRPw94F7y0I1T2BjZtaTWd53VOYNrR-tBO1sZsT4RrzBmKbMBggvlIwuyprLCAdk5NkzFqE_H9OLDEfNPfp2H-QPT_1-bqRrqfAZNAML1IMTTP5SSpA1JL6mw5btCm9PJnhAxPAvN2Nq9czFiYHyDqMVYpxlTBItQ1JUimf8XUoOB-v-gwEvwCE4FQVB0Fh4VWcWUYPxRvm5L-koPAnQvyBZA~~"
@@ -1546,7 +1549,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1580,7 +1583,8 @@
    "available_date": "",
    "description": "3D TOURS $4,370 \u00b7 2 Beds | 2 Baths 716 Astor Ct #1589, Mountain View. Call (844) 326-6875 ext. 5105",
    "photos": [
-    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/760600148/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/Ln6Lg4y0HBfN99Uz8Exa9w~~/AAPDZhA~/ReyHSKsb_Q3hpQpw15sIkA2KbukSYl1ed1P8JrcHwE7_r2e1OcE9zjHB32uFOtSgGVvrHEJP88-W6cWbOkETiOeGucLH1qUSkIv6Y-rsPEZNDxKQz_ObO1BQAtOackUgDa7J4H-TjsRQVsBVF0Nt0__0QxIdj3fOMu3gZHc3TTeYfJm64706WKdM9tT-j_bja2bwRg_GECr_BgsZQEEfEac8JK2Ic1mr4PBwv-I6NZ1-5IyZ3Wj1WoU0q6nSOlg16gPp-o8u3vRIWaa0PQ3XBgV2rJb3-c-M91F67UyobQJy_LXUB3NontCk9ij-R-_QZw6wcTcv83fVcsoBG0kMpA4cfnuynBrNR-MKJd2ASo7EgUmD9OhV0UDBiYKLJLfH"
@@ -1591,7 +1595,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1670,7 +1674,8 @@
    "available_date": "",
    "description": "$1,395 \u00b7 2 Beds | 2 Baths 280 Easy St",
    "photos": [
-    "https://img.zumpercdn.com/938548760/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/938548760/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/929662586/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/KvfwmoNsrLoaZLXlGL877g~~/AAPDZhA~/wa6ffL5Si803Tr32U1pNsg_8JegO2H_Y54OMQJe23ur-jDrIfXwHazUJKW5a6wqj3n3nuEpgkK966RDiZTikVQMVCE7HMf1EjVsdhNfsidstTD90tgLlfQMfdzruK3YwV09Iijk-cv6px44vX1SPhLztNG_9oE4DK9nS41MWqaw_FTPIzwQwXJJAR91N5KGInxDkCcEXzpyojg-YLI7KkOmWlHWFBnmwD1tgDT1v7qtkAaHSWdtr5QRDhHXA4bVlBom71OkGzUufme7MnP-bh6KjkZkhDHNPXvIlnDzhVHpPm-8uR-tRasCctnRLGKLjQVkC74O7AGp638QrwOTb4wtxpbUaKxgXE3XHSN-9dum2bp-tbqd_RoQBADp91-PM8RsdD9SajUoWNlgfJ9StVi6chw1CSvw7atjp8hog8tQ~"
@@ -1681,7 +1686,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -1734,6 +1739,440 @@
    ],
    "status": "filtered",
    "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3725 terstena pl|144|",
+   "address": "3725 Terstena Place",
+   "unit": "144",
+   "city": "",
+   "zip": "",
+   "price": 1880,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/RWm8nTM2zkHmgD_utxUu6A~~/AAPDZhA~/_Az0Lnq7v3f3vxFI538OVWBVB7srBRdkI1VGxgmYmZpsDhI43HUdl2AQCvnID_NS4RgjQyoMWYCO2kqY8lHlbgZ7u37BHHul1UrRn98bjT2DFPoXGCbyydWAxv5El7vhdDTnJX1teaHsVtsQZVSWRZpmpqw52QlaVQbo7fcC1Pu3Hu9h2TSz9SuCMxvUk2XYA2VjBCh1l43zKcxT5k8Nv8_fX2Sw3osUdi7Zh7yOdGzwmkagWPqCBdL9AQbzlGeK_tyawnagSRDGHcX2YGFyUyEemEzY6P80w5LTfs5cwvTnMAC6OGxE-TE53RTJVOLtlXMsN0kWTHNTUhCfIrFEZBcUZnR3R-KyNlPst48Iua5PWa0lPXfO7Pl2AxoeVGpt7a6WRZPiipF7JEyTk76SEA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1880,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4691 albany cir|126|",
+   "address": "4691 Albany Circle",
+   "unit": "126",
+   "city": "",
+   "zip": "",
+   "price": 1850,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938548760/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/GLIlm1yL9VkebuJR2IYZ3A~~/AAPDZhA~/uFmyaEIxKzubZ-1vfXt0lABAX7Bsl_ahojjHvGf4Ju5v2gLqwSu-pP_DqFdhAjW-rvvaMSHvy9KFT2RhffCL4ZFHFaBn840d_L_y8L65vrZMihOKWhH4ZACLvGpVVxJnxxg6Z914UGZzZuyYbF_nFOUmlHLS1oCOkpBbetF3pbUx_C4O-UxO2Nj8AtpFuw10yFQAXs98XsY9ZaOUHoTKBWn1gyx7C-wXnzDlhzJZF1uw2DuuYXXzKB7fz6DeMXs1sDcbVn1g3t4MwvNKeJyBR4QkRzzvA8948jhxTuLWfI2EOvGPRWbXHRvYMstcA2suxe9X2q9Mu5TiJ8zktywfbfngEg-fzFBczIN5uOKkBw1WVeLHXjLFITPZyFg3J60a2VM5gANl5Bj6kG0eeM7rxZKanv7esxeWCKS39LCMkiY~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1850,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "66 newell rd|s-18|east palo alto",
+   "address": "66 Newell Rd",
+   "unit": "S-18",
+   "city": "East Palo Alto",
+   "zip": "94303",
+   "price": 3295,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,295/mo 2 beds 66 Newell Rd #S-18 East Palo Alto, CA 94303",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/66-newell-rd-east-palo-alto-ca-94303-smn35j/s-18/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3295,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "765 san antonio rd|37|palo alto",
+   "address": "765 San Antonio Rd",
+   "unit": "37",
+   "city": "Palo Alto",
+   "zip": "94303",
+   "price": 4695,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,695/mo 2 beds 765 San Antonio Rd #37 Palo Alto, CA 94303",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/765-san-antonio-rd-palo-alto-ca-94303-245j41g/37/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4695,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "900 n california ave|a|palo alto",
+   "address": "900 N California Ave",
+   "unit": "A",
+   "city": "Palo Alto",
+   "zip": "94303",
+   "price": 6500,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$6,500/mo Total price 2 beds 900 N California Ave #A Palo Alto, CA 94303",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/900-n-california-ave-palo-alto-ca-94303-1n36usf/a/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 6500,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1466 san antonio ave|a|menlo park",
+   "address": "1466 San Antonio Ave",
+   "unit": "A",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 3395,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,395/mo 2 beds 1466 San Antonio Ave #A Menlo Park, CA 94025",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/1466-san-antonio-ave-menlo-park-ca-94025-snt6rs/a/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3395,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "hotpads:https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+   "address": "2110-2120 W Middlefield Rd",
+   "unit": "2125",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 3995,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,995/mo 2 beds 2110-2120 W Middlefield Rd #2125 Mountain View, CA 94043",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3995,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "747 layne ct|2-id1861|palo alto",
+   "address": "747 Layne Ct",
+   "unit": "2-ID1861",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 4190,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,190/mo 2 beds 747 Layne Ct #2-ID1861 Palo Alto, CA 94306",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/747-layne-ct-palo-alto-ca-94306-1m7jd38/2-id1861/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4190,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "14 forest glen st||mountain view",
+   "address": "14 Forest Glen St",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4870,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,870/mo 2 beds 14 Forest Glen St Mountain View, CA 94043",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/14-forest-glen-st-mountain-view-ca-94043-txwa2y/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4870,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "743 roble ave|2-id1497|menlo park",
+   "address": "743 Roble Ave",
+   "unit": "2-ID1497",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 5570,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$5,570/mo 2 beds 743 Roble Ave #2-ID1497 Menlo Park, CA 94025",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/743-roble-ave-menlo-park-ca-94025-ttv4s7/2-id1497/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-11-29T23:38:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5570,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
