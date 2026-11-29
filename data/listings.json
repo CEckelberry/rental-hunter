@@ -1,136 +1,14 @@
 {
  "meta": {
-  "last_run": "2026-11-29T23:25:18+00:00",
+  "last_run": "2026-11-29T23:33:02+00:00",
   "last_counts": {
-   "raw": 30,
-   "new": 30,
+   "raw": 0,
+   "new": 0,
    "updated": 0
   },
-  "active": 6
+  "active": 4
  },
  "listings": [
-  {
-   "key": "3581 wolf pl|1654|santa clara",
-   "address": "3581 Wolf Pl",
-   "unit": "#1654",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 5640,
-   "beds": 4,
-   "baths": 3,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "3D TOURS $5,640 \u00b7 4 Beds | 3 Baths 3581 Wolf Pl #1654, Santa Clara. Call (844) 326-4325 ext. 1435",
-   "photos": [
-    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/pstKNUhUAwxquQFwDtSAzQ~~/AAPDZhA~/gD1sv993XPkNaenNRbieESyp4m_C-JakGKUr-0jj7FyV-gx6yRwjBCEuo5X7iz5K0e5aewa0qeice5Bygj1GxDLLpVA26UNQuFcKLIZQhUwyNCquSJP-kqiilLgVAFmYIp14XNeSLvl6TS5mA0XnUPdBHED_USUs5KjRAGNQvpHQjJl_2slMJWw6eQ-Pob6LcQ65qNGZ0xa-LcU1j7Hq-6C5e_wB0-RV6OeczfB04wgFvPsiirGCWUiKSl8gCaY2hb_w0ULTU8KGLBwztRDasK_XWGpr-4JKhRUZKs8noxOe5JdocgTQXulztWOcJ5MDR2kvYsjJAUk3REOtCLNhOmkOP--wpfeKJllLffQooBGio8VzX4lgcVCxkSD8VGPZ"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "lat": 37.350928605133,
-   "lon": -121.995499602126,
-   "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 5640,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "ai": {},
-   "score": 64.1,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 5.0,
-    "walkability": 5.0,
-    "price": 9.6,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 2.0
-   },
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "108 bryant st|1653|mountain view",
-   "address": "108 Bryant St",
-   "unit": "#1653",
-   "city": "Mountain View",
-   "zip": "94041",
-   "price": 5640,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$5,640 \u00b7 3 Beds | 2 Baths 108 Bryant St #1653, Mountain View. Call (844) 334-1832 ext. 3756",
-   "photos": [
-    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/yGyv7WMJhaX9qRenII_wvQ~~/AAPDZhA~/h4-cCwYGJ6mZuy1l8NXh3Lu3osGDvaslBwudguyi4iYCfm53jXgszpPttqrgYiZC03IoN4pj3iM4V5FwVdvbeJJmmyT0j0ssaP2J6KOmWuHmWzYgNN0pLRhmCV8c4movSasjrK4GhgdtJ_FgkCAAnQt1hdmwt6vWpITjoBVPHcSzxoaSMkogJsa0FvvCLoo3DHfQzIayhS9L-MmNMXGYnHWgVZtcO6jiam_nV1Kf_MwkGfVZuU-M7kWa9jsZb6qCFwuXQaTCDfyGWoVwT7knyLZeV-yPtijxnroMDTsyxZ1ZWptA78wNnIogBllTIR5744SRilYQvqPoZgjg_M4iBkjV3bpXn6PJw2o9glZCXAaSIfbyhB6oDV-hScDZR_2ffuHIpZAW-XxiwmOAKDZX-Q~~"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "lat": 37.395391955007,
-   "lon": -122.079398327201,
-   "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 5640,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "ai": {},
-   "score": 64.1,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 5.0,
-    "walkability": 5.0,
-    "price": 9.6,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 2.0
-   },
-   "scored_price": null,
-   "notified": false
-  },
   {
    "key": "20234 pacifica dr||cupertino",
    "address": "20234 Pacifica Dr",
@@ -141,7 +19,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
    "description": "$5,895 \u00b7 3 Beds | 2 Baths 20234 Pacifica Dr, Cupertino",
@@ -172,11 +50,189 @@
     "pet policy not stated, ask about Willy"
    ],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 0.88,
+    "freeway_name": "CA 85",
+    "arterial_meters": 400,
+    "arterial_name": "South De Anza Boulevard",
+    "rail_meters": 800,
+    "street_name": "Pacifica Drive",
+    "street_class": "tertiary",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
    },
    "walk": {},
-   "ai": {},
-   "score": 63.3,
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No interior photos or kitchen description in the listing, so no evidence on the kitchen. Neutral score.",
+    "overall_quality": 6,
+    "quality_notes": "Only an exterior photo of a single-story ranch-style home with a tile roof, board-and-batten siding, attached garage, and well-kept landscaping and lawn. The exterior looks maintained, but interior condition, finishes, and layout are unknown.",
+    "yard": 6,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A single-story corner-lot house in Cupertino that appears to be a detached single-family home with a lawn, garage, and mature landscaping. It could suit Cole, Mia, and Willy on layout and price, but almost nothing is confirmed about the interior, pets, or square footage.",
+    "pros": [
+     "Appears to be a detached single-family ranch home with an attached garage",
+     "3 bed / 2 bath at $5,895 is well under the $7,000 budget",
+     "Visible green front and side lawn areas, so some outdoor space is likely",
+     "Quiet-ish street: Pacifica Dr is a 2-lane, 25 mph tertiary road",
+     "Well-maintained exterior and landscaping",
+     "About 400 m from De Anza Blvd and 800 m from rail, which helps with errands and transit"
+    ],
+    "cons": [
+     "Square footage is not listed, so the 1200+ sq ft requirement is unverified",
+     "Pet policy is not stated",
+     "No interior photos, so kitchen and finish quality are unknown",
+     "Not a cul-de-sac, and it sits on a corner lot with more exposure to passing traffic",
+     "CA 85 is only about 0.88 miles away, so some freeway noise is possible",
+     "Corner-lot yard may be open or not fully fenced, which matters for a dog; fencing is unconfirmed",
+     "Availability date is not given, so the early February timing is unconfirmed",
+     "Listing text is just a headline with no description"
+    ],
+    "red_flags": [
+     "Pet policy is unknown, so dogs may not be allowed and any weight limit for a ~50 lb dog is unknown",
+     "Listing has almost no detail (no sqft, description, availability, or interior photos), so it is hard to verify",
+     "Price is plausible for a 3/2 house in Cupertino, so no strong scam signal, but the listing appears only on Zumper and should be verified"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight, breed, or pet deposit or rent restriction for a ~50 lb mixed breed?",
+     "What is the square footage?",
+     "Is the yard fully fenced and private, and who maintains it?",
+     "Can you share interior photos or a video tour of the kitchen and bathrooms?",
+     "When is it available, and what is the lease term?",
+     "Is it a single-family house, and is the garage included?",
+     "How much traffic or noise is there from De Anza Blvd and CA 85?",
+     "What are the deposit, application, and utilities terms?",
+     "Can we tour in person before paying any fees?"
+    ]
+   },
+   "score": 69.2,
+   "breakdown": {
+    "quiet_location": 15.8,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 8.8,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": 5895,
+   "notified": false
+  },
+  {
+   "key": "3581 wolf pl|1654|santa clara",
+   "address": "3581 Wolf Pl",
+   "unit": "#1654",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5640,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS $5,640 \u00b7 4 Beds | 3 Baths 3581 Wolf Pl #1654, Santa Clara. Call (844) 326-4325 ext. 1435",
+   "photos": [
+    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/pstKNUhUAwxquQFwDtSAzQ~~/AAPDZhA~/gD1sv993XPkNaenNRbieESyp4m_C-JakGKUr-0jj7FyV-gx6yRwjBCEuo5X7iz5K0e5aewa0qeice5Bygj1GxDLLpVA26UNQuFcKLIZQhUwyNCquSJP-kqiilLgVAFmYIp14XNeSLvl6TS5mA0XnUPdBHED_USUs5KjRAGNQvpHQjJl_2slMJWw6eQ-Pob6LcQ65qNGZ0xa-LcU1j7Hq-6C5e_wB0-RV6OeczfB04wgFvPsiirGCWUiKSl8gCaY2hb_w0ULTU8KGLBwztRDasK_XWGpr-4JKhRUZKs8noxOe5JdocgTQXulztWOcJ5MDR2kvYsjJAUk3REOtCLNhOmkOP--wpfeKJllLffQooBGio8VzX4lgcVCxkSD8VGPZ"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.350928605133,
+   "lon": -121.995499602126,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5640,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 65,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Wolf Place",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "Only a partial glimpse through a pass-through: light wood cabinets, white fridge and microwave look like older builder-grade finishes. Not enough to judge counters, storage or size, so kept near neutral.",
+    "overall_quality": 6,
+    "quality_notes": "The living room photo shows a bright, tall-ceilinged space with staircase and French doors, and it is furnished and clean. It looks like a furnished corporate/short-term unit (\"ACTUAL HOME, 1-12+ months\" badge), and the carpet and builder-grade look are average. Only one photo, so condition elsewhere is unknown.",
+    "yard": 3,
+    "yard_type": "balcony",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": true,
+    "evidence": "photos_and_text",
+    "summary": "This is a furnished 4bd/3ba unit at what looks like a multi-unit complex (unit #1654) on Wolf Place in Santa Clara, apparently run by a corporate/furnished-housing operator. It could suit people wanting a flexible-term furnished stay, but it doesn't match Cole and Mia's wish for a house or townhome with a yard on a quiet street.",
+    "pros": [
+     "4 beds and 3 baths, more space than the 3bd/2ba target",
+     "$5,640 is under the $7,000 budget",
+     "Bright, high-ceiling living room with French doors",
+     "Residential street class with no cul-de-sac needed to be quiet if set back",
+     "Rail is 800 m away so train noise is likely modest"
+    ],
+    "cons": [
+     "Unit number #1654 strongly suggests a large apartment complex, which they want to avoid",
+     "Lawrence Expressway is only 65 m away, so traffic noise is likely",
+     "Not on a cul-de-sac",
+     "No yard visible; at most a small balcony via the French doors",
+     "Square footage not listed",
+     "Pet policy not stated; large apartment communities often have breed/weight limits",
+     "Furnished corporate-housing style may include extra fees and a premium over a standard lease",
+     "Photo shows older builder-grade kitchen and carpet"
+    ],
+    "red_flags": [
+     "Unit number #1654 and the listing style point to an apartment complex or corporate furnished rental, not a house or townhome",
+     "Listing gives no pet policy; a 50 lb dog could hit a weight limit or pet restrictions",
+     "Lawrence Expressway is 65 m away, a busy road that conflicts with the quiet-street requirement",
+     "No availability date or sqft; the listing is just a phone number and price, so there is little detail to verify",
+     "Badge says 1-12+ months, so this may be a furnished short-term operator with different pricing and fees than a standard lease"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is this a standalone townhome or a unit in an apartment complex, and who is the operator/owner?",
+     "Are dogs allowed, and are there weight, breed, deposit or monthly pet rent limits for a ~50 lb mixed breed?",
+     "What is the square footage and layout, and is the unit offered unfurnished?",
+     "Is there a private yard, patio or balcony, and what does it face?",
+     "How loud is Lawrence Expressway from inside the unit and the outdoor space?",
+     "What is the all-in monthly cost including furnishing, utilities, parking and fees?",
+     "What lease terms and move-in date are available for early February?",
+     "Can we tour in person before paying any deposit or application fee?"
+    ]
+   },
+   "score": 64.1,
    "breakdown": {
     "quiet_location": 16.5,
     "kitchen": 6.0,
@@ -184,12 +240,237 @@
     "home_type": 5.0,
     "yard": 5.0,
     "walkability": 5.0,
-    "price": 8.8,
+    "price": 9.6,
     "dog_friendliness": 3.0,
     "layout": 6.0,
     "size": 2.0
    },
-   "scored_price": null,
+   "scored_price": 5640,
+   "notified": false
+  },
+  {
+   "key": "108 bryant st|1653|mountain view",
+   "address": "108 Bryant St",
+   "unit": "#1653",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 5640,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$5,640 \u00b7 3 Beds | 2 Baths 108 Bryant St #1653, Mountain View. Call (844) 334-1832 ext. 3756",
+   "photos": [
+    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/yGyv7WMJhaX9qRenII_wvQ~~/AAPDZhA~/h4-cCwYGJ6mZuy1l8NXh3Lu3osGDvaslBwudguyi4iYCfm53jXgszpPttqrgYiZC03IoN4pj3iM4V5FwVdvbeJJmmyT0j0ssaP2J6KOmWuHmWzYgNN0pLRhmCV8c4movSasjrK4GhgdtJ_FgkCAAnQt1hdmwt6vWpITjoBVPHcSzxoaSMkogJsa0FvvCLoo3DHfQzIayhS9L-MmNMXGYnHWgVZtcO6jiam_nV1Kf_MwkGfVZuU-M7kWa9jsZb6qCFwuXQaTCDfyGWoVwT7knyLZeV-yPtijxnroMDTsyxZ1ZWptA78wNnIogBllTIR5744SRilYQvqPoZgjg_M4iBkjV3bpXn6PJw2o9glZCXAaSIfbyhB6oDV-hScDZR_2ffuHIpZAW-XxiwmOAKDZX-Q~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.395391955007,
+   "lon": -122.079398327201,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5640,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.58,
+    "freeway_name": "CA 85",
+    "arterial_meters": 74,
+    "arterial_name": "Central Expressway",
+    "rail_meters": 38,
+    "street_name": "Bryant Street",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "The one photo shows a recently updated kitchen: white shaker upper cabinets, blue-gray lowers, marble-look quartz counters and backsplash, stainless fridge, range and microwave, and new light flooring. In-unit stacked washer/dryer is right beside it. Size and storage are not clear from one angle, so I held back from rating it higher.",
+    "overall_quality": 6,
+    "quality_notes": "The one photo suggests a renovated unit with recessed lighting, new flooring and clean finishes. There are no photos of the living areas, bedrooms, bathrooms or exterior, and no square footage is given, so layout, light and overall condition are unverified.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "summary": "This is a renovated-looking 3bd/2ba unit at 108 Bryant St #1653 in Mountain View, listed at $5,640. The unit number suggests a large apartment complex, and there is no pet policy, no yard evidence and no square footage, so it probably doesn't fit Cole and Mia's no-apartment-complex, yard-and-dog needs.",
+    "pros": [
+     "Updated kitchen with stainless appliances and quartz-look counters",
+     "In-unit washer/dryer",
+     "3 bed / 2 bath within the $7,000 budget",
+     "Bryant Street is residential with a 25 mph limit",
+     "Mountain View location suits tech commutes"
+    ],
+    "cons": [
+     "Unit number #1653 strongly suggests a large apartment complex, which Cole and Mia want to avoid",
+     "No yard or outdoor space shown or mentioned",
+     "Pet policy not stated, and large-complex pet rules often include weight or breed limits",
+     "Square footage not listed, so the 1200+ sq ft requirement can't be confirmed",
+     "Rail line about 38 m away and Central Expressway about 74 m away, so noise is likely",
+     "CA 85 is about 0.6 miles away",
+     "Not a cul-de-sac",
+     "Only one photo and almost no description",
+     "Availability date not given, so early February can't be confirmed"
+    ],
+    "red_flags": [
+     "Listing text is only a price, bed/bath count and a toll-free number with an extension, with no description or details",
+     "Only one photo is available, and it shows just the kitchen",
+     "Pet policy unknown, so a dog weight limit is possible for Willy at about 50 lb",
+     "Rail track about 38 m away and expressway about 74 m away conflict with the quiet-street requirement",
+     "The ##1653 unit format and toll-free call-center number suggest an aggregator or management-company listing, so confirm the unit actually exists and is available"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is this an apartment complex or a standalone townhome/condo, and is the unit actually available in early February?",
+     "Are dogs allowed, and are there weight, breed, deposit or monthly pet rent limits for a ~50 lb mixed-breed dog?",
+     "What is the square footage?",
+     "Is there any private yard, patio or balcony?",
+     "How loud are the nearby rail line and Central Expressway inside the unit, and which way do the windows face?",
+     "What are the lease term, deposit and fees, and can we tour in person before paying anything?",
+     "Is parking included, and what are the utilities and laundry arrangements?",
+     "Who is the actual owner or management company?"
+    ]
+   },
+   "score": 64.1,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 9.6,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": 5640,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 6499,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1640,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "***Must See: Elegant, big, luxurious house in Cupertino/MontaVista***",
+   "photos": [
+    "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 6499,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo of the front entry: tidy hedges, mature tree, double white doors, brick accents. It looks like a mid-century ranch and is maintained outside. The listing calls it 'elegant' and 'luxurious' but gives no interior evidence, so this is likely marketing fluff. Neutral 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3-bedroom, 1640 sq ft house in Cupertino's Monta Vista area, listed at $6,499 with almost no detail beyond one front-entry photo. It could suit Cole and Mia on size, price and location, but the pet policy, bath count, yard and interior are all unknown.",
+    "pros": [
+     "1640 sq ft and 3 bedrooms meet the size and bedroom requirements",
+     "$6,499 is under the $7,000 budget",
+     "Monta Vista, Cupertino is a residential area, likely on quiet streets, with good walkability potential",
+     "Appears to be a detached single-family home, not an apartment complex",
+     "Front exterior looks tidy with mature landscaping"
+    ],
+    "cons": [
+     "Pet policy not stated, and dogs are a must for Willy",
+     "Bath count not listed (they need 2)",
+     "No kitchen or interior photos",
+     "Yard not mentioned or shown",
+     "Street type and proximity to busy roads unknown (Monta Vista borders Stevens Creek Blvd and De Anza Blvd)",
+     "No availability date, so early February timing is unconfirmed",
+     "Very sparse description full of vague superlatives"
+    ],
+    "red_flags": [
+     "Listing is extremely thin: one exterior photo, a one-line description of hype words, and no street address",
+     "Pet policy unknown, so possible dog restrictions or weight limits",
+     "Craigslist-only listing: verify the owner, never send a deposit before a viewing",
+     "Price of $6,499 for 1640 sq ft is plausible for Cupertino, so not a too-good-to-be-true price"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed? Any breed or weight limit for a ~50 lb dog, and what are the pet deposit or rent?",
+     "How many bathrooms does the house have?",
+     "Is there a fenced backyard, and how large is it?",
+     "What is the exact address and is the street quiet, or near a busy road like Stevens Creek or De Anza?",
+     "When is it available, and what is the lease term?",
+     "Can you share interior photos, especially the kitchen, or arrange an in-person viewing?",
+     "What is the security deposit, and who owns or manages the property?",
+     "Which utilities are included, and is there a garage or laundry?"
+    ]
+   },
+   "score": 51.4,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 6499,
    "notified": false
   },
   {
@@ -202,7 +483,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1340,
-   "property_type": "unknown",
+   "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
    "description": "beautiful&3-bedroom, 2-bathroom&",
@@ -233,21 +514,70 @@
    ],
    "geo": {},
    "walk": {},
-   "ai": {},
-   "score": 58.4,
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description. Only an exterior photo and a two-line blurb, so there is no evidence either way; neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "Exterior photo shows a tidy single-story ranch with a well-kept front lawn, a modern glass-panel garage door, a wide driveway and a mature tree. That suggests decent upkeep, but there is no interior evidence on condition, finishes, light or layout.",
+    "yard": 6,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba, 1340 sq ft single-story house in Santa Clara that looks like a typical suburban ranch from the exterior photo. It fits Cole and Mia's size and budget criteria on paper, but the listing has almost no detail, so pets, yard and interior quality are unverified.",
+    "pros": [
+     "3bd/2ba and 1340 sq ft meet the size requirements",
+     "Appears to be a detached single-family home, not an apartment complex",
+     "Front lawn is visible, and a fenced side or back yard is likely but unconfirmed (wood fence visible at right)",
+     "Well-kept exterior with a newer-looking garage door",
+     "Garage and wide driveway provide parking",
+     "Santa Clara location is convenient to Silicon Valley employers"
+    ],
+    "cons": [
+     "Pet policy not stated, which is critical for a ~50 lb dog",
+     "No interior or kitchen photos or details",
+     "Exact address, street type and noise level unknown, so it can't be checked against freeways or busy roads",
+     "No availability date, so early February timing is unconfirmed",
+     "Walkability unknown",
+     "Description is minimal and generic"
+    ],
+    "red_flags": [
+     "Rent of $3,542 is far below typical Santa Clara market rent for a 3bd/2ba 1340 sq ft house, likely well under $5,000-$6,000. This is a classic scam pricing signal.",
+     "Listing was found on Craigslist, a common venue for rental scams",
+     "Address is only 'Santa Clara', with no street or number",
+     "Generic, vague description with a single exterior photo",
+     "Pet policy and availability date missing",
+     "Never send a deposit or wire money before an in-person viewing and verifying the owner or property manager against county records"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the full address, and can we tour in person before any payment?",
+     "Are dogs allowed, and are there breed or weight limits for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
+     "Is the back or side yard fenced and private, and is it for our exclusive use?",
+     "Can you share photos of the kitchen, bathrooms and interior, and describe any appliance updates?",
+     "What is the lease start date, and is early February available?",
+     "Who owns the property, and are you the owner or a property manager (license number)?",
+     "Is the street a through street or a cul-de-sac, and how close is it to freeways or major roads?",
+     "What utilities are included, and what are the deposit and lease terms?"
+    ]
+   },
+   "score": 35.0,
    "breakdown": {
     "quiet_location": 10.0,
     "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 5.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 6.0,
     "walkability": 5.0,
     "price": 10.0,
     "dog_friendliness": 3.0,
     "layout": 6.0,
-    "size": 2.4
+    "size": 2.4,
+    "scam_penalty": -30.6
    },
-   "scored_price": null,
+   "scored_price": 3542,
    "notified": false
   },
   {
@@ -292,79 +622,67 @@
    ],
    "geo": {},
    "walk": {},
-   "ai": {},
-   "score": 58.0,
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral score.",
+    "overall_quality": 6,
+    "quality_notes": "The only photo is a bathroom that looks recently renovated: frameless-style black-framed glass shower, quartz or marble vanity, wood cabinetry, new fixtures, a skylight and good light. One room can't speak for the whole unit, so the score is modest.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A vague Craigslist listing for a 3-bedroom in Mountain View at $3,700 with one photo of a nicely updated bathroom, and no address, square footage, pet policy or property type. It could suit Cole and Mia only if it turns out to be a real, legitimately listed home, which can't be confirmed from this listing.",
+    "pros": [
+     "Bathroom looks updated, bright and well finished",
+     "Stated rent of $3,700 is well under the $7,000 budget",
+     "3 bedrooms listed in Mountain View, a good location for tech commuters"
+    ],
+    "cons": [
+     "No address, cross streets or neighborhood, so street quiet and walkability can't be judged",
+     "No square footage, bath count, property type or availability date",
+     "No pet policy stated and no yard info",
+     "No kitchen photos or details",
+     "Description is just 'Mountain View Paradise' with no real content"
+    ],
+    "red_flags": [
+     "Price is far below market: 3-bedroom homes in Mountain View typically rent for roughly $5,500-8,000+, so $3,700 is suspiciously low",
+     "Extremely sparse, generic listing text with no address, sqft or bath count",
+     "Posted on Craigslist, a common venue for rental scams",
+     "A single photo, possibly stock or copied from another listing; reverse image search it",
+     "Could be a room rental, a shared unit or a mislabeled listing rather than a whole 3bd home",
+     "Do not send any deposit or wire money before an in-person tour and verifying the owner"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before any payment?",
+     "Is this the entire 3bd home, or a room or shared unit?",
+     "What is the property type (single-family, townhome, condo, apartment)?",
+     "What are the square footage and bath count?",
+     "Are dogs allowed, and are there weight or breed limits for a ~50 lb dog and pet deposit or rent?",
+     "Is there a yard, and is it fenced?",
+     "Can you share photos of the kitchen, living areas and exterior?",
+     "What is the lease term, move-in date and deposit?",
+     "Can you verify ownership or property manager credentials?"
+    ]
+   },
+   "score": 35.0,
    "breakdown": {
     "quiet_location": 10.0,
     "kitchen": 6.0,
-    "overall_quality": 6.0,
+    "overall_quality": 7.2,
     "home_type": 5.0,
     "yard": 5.0,
     "walkability": 5.0,
     "price": 10.0,
     "dog_friendliness": 3.0,
     "layout": 6.0,
-    "size": 2.0
+    "size": 2.0,
+    "scam_penalty": -24.2
    },
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 6499,
-   "beds": 3,
-   "baths": null,
-   "sqft": 1640,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "***Must See: Elegant, big, luxurious house in Cupertino/MontaVista***",
-   "photos": [
-    "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:22:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 6499,
-     "source": "craigslist"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {},
-   "walk": {},
-   "ai": {},
-   "score": 57.0,
-   "breakdown": {
-    "quiet_location": 10.0,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 5.0,
-    "walkability": 5.0,
-    "price": 7.0,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 4.0
-   },
-   "scored_price": null,
+   "scored_price": 3700,
    "notified": false
   },
   {
