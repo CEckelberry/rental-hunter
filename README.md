@@ -33,13 +33,21 @@ Three times a day a GitHub Action pulls new listings, merges duplicates across s
 - [ ] 5. Pages set to GitHub Actions, first workflow run is green
 - [ ] 6. First digest email received by both of you
 
-### 1. Repo
+### 1. Repo (one command with your gh CLI)
 ```bash
-cd rental-hunter
-git init && git add . && git commit -m "rental hunter"
-gh repo create rental-hunter --private --source . --push
+cd ~/Downloads && unzip -oq rental-hunter.zip && cd rental-hunter
+./scripts/bootstrap.sh            # add --private if you have GitHub Pro
 ```
-GitHub Pages on a **private** repo needs GitHub Pro. On the free plan, make the repo public: no secrets live in it, only public listing data and your scores. The dashboard has `noindex` set.
+The script uses your logged-in `gh` to:
+- create `CEckelberry/rental-hunter` and push
+- turn on GitHub Pages (source: GitHub Actions)
+- set the `DASHBOARD_URL` variable
+- ask for each secret one by one (hidden input; press Enter to skip any you don't have yet)
+- start the first workflow run and stream its logs
+
+It's safe to re-run later, e.g. once you have the Gmail app password, to fill in the secrets you skipped.
+
+GitHub Pages on a **private** repo needs GitHub Pro. On the free plan, keep it public: no secrets live in it, only public listing data and your scores. The dashboard has `noindex` set.
 
 ### 2. A dedicated Gmail for alerts
 1. Create something like `cole.mia.rentals@gmail.com`.
@@ -182,11 +190,10 @@ Same thing as a list that becomes clickable inside a GitHub Issue:
 | `GMAIL_APP_PASSWORD` | step 2 | |
 | `DIGEST_TO` | `cole@…, mia@…` (comma-separated) | |
 
-Add them under **Settings → Secrets and variables → Actions → Secrets**. Then add a **variable** `DASHBOARD_URL` = `https://<you>.github.io/rental-hunter/` so the digest links to it.
+`./scripts/bootstrap.sh` asks for these and sets `DASHBOARD_URL` for you. To do it by hand instead, use **Settings → Secrets and variables → Actions**.
 
 ### 5. Turn it on
-1. **Settings → Pages → Source: GitHub Actions.**
-2. **Actions → rental-hunt → Run workflow.** The first run processes the backlog of alert emails.
+1. Pages and the first run are handled by `bootstrap.sh`. By hand: **Settings → Pages → Source: GitHub Actions**, then **Actions → rental-hunt → Run workflow**. The first run processes the backlog of alert emails.
 3. Optional, locally: export the same env vars and run `python -m rental_hunter check`. It tests Claude, Gmail, Craigslist, the geo stack and Walk Score one by one.
 
 It then runs on its own at about 7:10am, 12:40pm and 6:20pm Pacific.
