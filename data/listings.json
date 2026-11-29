@@ -113,7 +113,7 @@
      "Can we tour in person before paying any fees?"
     ]
    },
-   "score": 69.2,
+   "score": 69.8,
    "breakdown": {
     "quiet_location": 15.8,
     "kitchen": 6.0,
@@ -122,7 +122,7 @@
     "yard": 6.0,
     "walkability": 5.0,
     "price": 8.8,
-    "dog_friendliness": 2.4,
+    "dog_friendliness": 3.0,
     "layout": 6.0,
     "size": 2.0
    },
@@ -405,7 +405,9 @@
    "status": "active",
    "filter_reason": "",
    "flags": [
-    "pet policy not stated, ask about Willy"
+    "pet policy not stated, ask about Willy",
+    "bath count not listed",
+    "no street address, quiet-street check skipped"
    ],
    "geo": {},
    "walk": {},
@@ -456,17 +458,17 @@
      "Which utilities are included, and is there a garage or laundry?"
     ]
    },
-   "score": 51.4,
+   "score": 47.5,
    "breakdown": {
-    "quiet_location": 10.0,
+    "quiet_location": 7.0,
     "kitchen": 6.0,
     "overall_quality": 6.0,
     "home_type": 10.0,
     "yard": 5.0,
     "walkability": 5.0,
     "price": 7.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
+    "dog_friendliness": 3.0,
+    "layout": 4.5,
     "size": 4.0,
     "scam_penalty": -10.0
    },
@@ -507,8 +509,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
    "flags": [
     "pet policy not stated, ask about Willy"
    ],
@@ -563,20 +565,8 @@
      "What utilities are included, and what are the deposit and lease terms?"
     ]
    },
-   "score": 35.0,
-   "breakdown": {
-    "quiet_location": 10.0,
-    "kitchen": 6.0,
-    "overall_quality": 7.2,
-    "home_type": 10.0,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 2.4,
-    "scam_penalty": -30.6
-   },
+   "score": null,
+   "breakdown": {},
    "scored_price": 3542,
    "notified": false
   },
@@ -614,8 +604,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
    "flags": [
     "sq ft not listed",
     "pet policy not stated, ask about Willy"
@@ -668,20 +658,8 @@
      "Can you verify ownership or property manager credentials?"
     ]
    },
-   "score": 35.0,
-   "breakdown": {
-    "quiet_location": 10.0,
-    "kitchen": 6.0,
-    "overall_quality": 7.2,
-    "home_type": 5.0,
-    "yard": 5.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 2.0,
-    "scam_penalty": -24.2
-   },
+   "score": null,
+   "breakdown": {},
    "scored_price": 3700,
    "notified": false
   },

@@ -5,7 +5,7 @@ import json
 import os
 from datetime import datetime, timezone
 
-from .models import Listing
+from .models import Listing, clean_unit
 from .normalize import make_key, split_unit, clean_city
 
 
@@ -40,7 +40,7 @@ class Store:
     def upsert(self, raw: dict, source: str) -> tuple[Listing, str]:
         """Merge a raw listing dict from any source. Returns (listing, 'new'|'updated'|'seen')."""
         address, unit = split_unit(raw.get("address", ""))
-        unit = raw.get("unit") or unit
+        unit = clean_unit(raw.get("unit") or unit)
         city = clean_city(raw.get("city", ""))
         key = make_key(address, unit, city, raw.get("zip", ""))
         if not key:

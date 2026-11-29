@@ -17,6 +17,8 @@ def build(store: Store, cfg: dict, docs_dir: str) -> str:
     os.makedirs(docs_dir, exist_ok=True)
     rows = []
     for l in store.listings.values():
+        if l.filter_reason.startswith("likely scam"):
+            continue   # high scam risk: never shown, not even under "show filtered"
         d = {k: getattr(l, k) for k in PUBLIC_FIELDS}
         d["display_address"] = l.display_address
         d["primary_url"] = l.primary_url()

@@ -214,11 +214,11 @@ It then runs on its own at about 7:10am, 12:40pm and 6:20pm Pacific.
 | Dog-friendliness | 6 | Claude: explicit dogs OK, weight limits, fenced yard |
 | Beds / baths | 6 | 3bd/2ba full |
 | Size | 4 | 1,200 → 1.6 pts, 1,600+ → full |
-| Penalties | | 2bd+office −8 · scam risk "high" caps the score at 35, "medium" −10 |
+| Penalties | | 2bd+office −8 · scam risk "medium" −10 |
 
-**Dropped outright:** no dogs / cats only, stated sq ft under 1,200, rent over $7,300, apartment complexes, plain 2-beds without an office/den, anything outside the nine cities. Santa Clara only counts west of San Tomas Expressway (`city_max_longitude` in config).
+**Dropped outright:** Claude rates scam risk "high" (dropped before scoring and never shown on the dashboard), no dogs / cats only, stated sq ft under 1,200, rent over $7,300, apartment complexes, plain 2-beds without an office/den, anything outside the nine cities. Santa Clara only counts west of San Tomas Expressway (`city_max_longitude` in config).
 
-**Kept but flagged:** sq ft not listed, pet policy not stated, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top.
+**Kept but flagged:** sq ft not listed, pet policy not stated, bath count not listed, no street address, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top. The code enforces this for dog-friendliness when no pet policy is stated, scores unknown baths on a 3-bed at 4.5/6, and gives listings with no street address (common on Craigslist) 7/20 for quiet location, since the street can't be checked.
 
 Every card has a "Why 82?" breakdown, Claude's summary, pros and cons, red flags, and questions to ask the landlord.
 

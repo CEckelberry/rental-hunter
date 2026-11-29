@@ -20,6 +20,8 @@ DATA = os.path.join(ROOT, "data", "listings.json")
 DOCS = os.path.join(ROOT, "docs")
 
 
+SCAM_REASON = "likely scam (Claude: high risk)"
+
 def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
     # Optional page fetch when an alert email was thin (off by default for the big portals).
     if len(l.description) < 200:
@@ -77,8 +79,11 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
         if l.ai.get("is_apartment_complex") and cfg["search"].get("exclude_apartment_complexes"):
             l.property_type = "apartment"
         reason = filters.hard_filter(l, cfg)
+        if not reason and l.ai.get("scam_risk") == "high":
+            reason = SCAM_REASON   # dropped before scoring; kept in data only so it isn't re-rated
         if reason:
             l.status, l.filter_reason = "filtered", reason
+            l.score, l.breakdown = None, {}
             return
 
     l.status, l.filter_reason = "active", ""

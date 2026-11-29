@@ -19,7 +19,8 @@ def test_full_pipeline_offline(tmp_path):
 
     assert by["77 Mock St"].status == "filtered" and "dogs" in by["77 Mock St"].filter_reason
     assert by["5 Demo Way"].city == "Palo Alto" and by["5 Demo Way"].ai["red_flags"]
-    assert by["5 Demo Way"].score <= 35 and by["5 Demo Way"].breakdown["scam_penalty"] < 0
+    assert by["5 Demo Way"].status == "filtered" and by["5 Demo Way"].filter_reason.startswith("likely scam")
+    assert by["5 Demo Way"].score is None
     active = sorted((l for l in store.listings.values() if l.status == "active"), key=lambda l: -l.score)
     assert active[0].address == "101 Sample Ct" and active[0].score >= 85
     assert all(0 <= l.score <= 100 for l in active)
@@ -29,7 +30,8 @@ def test_full_pipeline_offline(tmp_path):
     page = (out / "index.html").read_text()
     assert "/*__DATA__*/null" not in page and "101 Sample Ct" in page
     data = json.loads((out / "listings.json").read_text())
-    assert len(data["listings"]) == 6
+    assert len(data["listings"]) == 5   # the high-scam-risk demo listing is never published
+    assert "5 Demo Way" not in page
 
     subject, body = digest.render([l for l in active if l.score >= 70], load_config(), "https://x.github.io/rental-hunter/")
     assert "🔥" in subject and "101 Sample Ct" in subject and "Open the dashboard" in body

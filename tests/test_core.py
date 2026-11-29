@@ -1,4 +1,5 @@
 import copy
+import json
 import os
 
 import pytest
@@ -165,3 +166,32 @@ def test_craigslist_parsing():
 
 def test_config_weights_sum_to_100():
     assert sum(CFG["weights"].values()) == 100
+
+
+def test_thin_listing_gets_no_free_points():
+    thin = Listing(key="t", price=6000, beds=3, baths=None, property_type="single_family", pets="unknown",
+                   ai={"kitchen": 5, "overall_quality": 5, "yard": 5, "dog_friendliness": 3, "pets_policy": "unknown"})
+    _, b = scoring.combine(thin, CFG)
+    assert b["quiet_location"] == pytest.approx(0.35 * CFG["weights"]["quiet_location"], abs=0.1)
+    assert b["layout"] == pytest.approx(0.75 * CFG["weights"]["layout"], abs=0.1)
+    assert b["dog_friendliness"] == pytest.approx(0.5 * CFG["weights"]["dog_friendliness"], abs=0.1)
+    assert "scam_penalty" not in b
+
+
+def test_high_scam_risk_is_dropped_before_scoring_and_hidden(tmp_path, monkeypatch):
+    from rental_hunter import main, dashboard
+    from rental_hunter.store import Store
+    monkeypatch.setattr(main.scoring, "ai_rate", lambda l, cfg: {"scam_risk": "high", "pets_policy": "unknown",
+                                                                  "property_type": "single_family"})
+    l = Listing(key="s", city="Santa Clara", zip="95051", price=3500, beds=3, baths=2, score=35.0)
+    main.enrich_and_score(l, CFG)
+    assert l.status == "filtered" and l.filter_reason.startswith("likely scam") and l.score is None
+    store = Store(str(tmp_path / "l.json"))
+    store.listings[l.key] = l
+    dashboard.build(store, CFG, str(tmp_path / "docs"))
+    assert json.load(open(tmp_path / "docs" / "listings.json"))["listings"] == []
+
+
+def test_unit_hash_not_doubled():
+    assert Listing(key="u", address="3581 Wolf Pl", unit="#1654", city="Santa Clara").display_address == "3581 Wolf Pl #1654, Santa Clara"
+    assert Listing(key="v", address="3725 Terstena Pl", unit="Unit 144", city="Santa Clara").display_address == "3725 Terstena Pl #144, Santa Clara"

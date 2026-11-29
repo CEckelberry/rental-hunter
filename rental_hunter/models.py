@@ -1,8 +1,14 @@
 """Listing data model. One Listing = one physical home, possibly seen on several sites."""
 from __future__ import annotations
 
+import re
 from dataclasses import asdict, dataclass, field
 from typing import Any
+
+
+def clean_unit(unit: str | None) -> str:
+    """'#1654', 'Unit 144', 'Apt. 3' -> '1654', '144', '3'."""
+    return re.sub(r"^\s*(#|unit\b|apt\.?|apartment\b|suite\b|ste\b)\s*#?\s*", "", unit or "", flags=re.I).strip()
 
 
 @dataclass
@@ -53,7 +59,8 @@ class Listing:
 
     @property
     def display_address(self) -> str:
-        unit = f" #{self.unit}" if self.unit else ""
+        u = clean_unit(self.unit)
+        unit = f" #{u}" if u else ""
         city = f", {self.city}" if self.city else ""
         return f"{self.address}{unit}{city}".strip(", ")
 

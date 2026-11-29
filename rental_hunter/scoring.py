@@ -40,8 +40,9 @@ def s_home_type(t: str) -> float:
 def s_layout(beds, baths, desc: str) -> float:
     if beds is None:
         return 0.5
-    baths = baths if baths is not None else 2
     if beds >= 3:
+        if baths is None:
+            return 0.75   # unknown baths: between 2 ba (1.0) and 1.5 ba (0.7)
         return 1.0 if baths >= 2 else (0.7 if baths >= 1.5 else 0.45)
     if beds >= 2 and re.search(r"\b(office|den|bonus room|flex room)\b", desc or "", re.I):
         return 0.4
@@ -65,7 +66,9 @@ STREET = {"living_street": 1.0, "residential": 0.85, "unclassified": 0.7, "terti
 
 def s_quiet(geo: dict, cfg: dict) -> float:
     if not geo:
-        return 0.5
+        # No street address, so the street was never checked: score below neutral rather than
+        # handing out half the quiet points for free.
+        return 0.35
     loc = cfg["location"]
     fw = ramp(geo.get("freeway_miles", 1.0), loc["freeway_zero_miles"], loc["freeway_ideal_miles"])
     street = STREET.get(geo.get("street_class", ""), 0.5)
@@ -157,6 +160,9 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         v = ai.get(k)
         return 0.5 if v is None else clamp(v / 10)
 
+    dog = ai10("dog_friendliness")
+    if ai.get("pets_policy", "unknown") == "unknown" and l.pets == "unknown":
+        dog = max(dog, 0.5)   # no pet policy stated is "no evidence", which is a neutral 5/10
     parts = {
         "quiet_location": s_quiet(l.geo, cfg),
         "kitchen": ai10("kitchen"),
@@ -165,7 +171,7 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         "yard": ai10("yard"),
         "walkability": s_walk(l.walk, cfg),
         "price": s_price(l.price, cfg),
-        "dog_friendliness": ai10("dog_friendliness"),
+        "dog_friendliness": dog,
         "layout": s_layout(l.beds, l.baths, l.description),
         "size": s_size(l.sqft),
     }
@@ -174,9 +180,7 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         breakdown["bedroom_penalty"] = -8.0      # 2bd+office: allowed, but it has to be great elsewhere
     total = sum(breakdown.values())
     risk = ai.get("scam_risk", "low")
-    if risk == "high":
-        breakdown["scam_penalty"] = round(min(0.0, 35 - total), 1)   # cap at 35
-    elif risk == "medium":
+    if risk == "medium":
         breakdown["scam_penalty"] = -10.0
     total += breakdown.get("scam_penalty", 0)
     return round(max(0.0, total), 1), breakdown

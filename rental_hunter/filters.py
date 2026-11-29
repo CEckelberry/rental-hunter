@@ -43,6 +43,10 @@ def soft_flags(l: Listing) -> list[str]:
         flags.append("beds not listed")
     if l.beds is not None and l.beds < 3:
         flags.append(f"only {l.beds:g} bd")
+    if l.baths is None:
+        flags.append("bath count not listed")
+    if not l.address:
+        flags.append("no street address, quiet-street check skipped")
     if l.baths is not None and l.baths < 2:
         flags.append(f"{l.baths:g} ba")
     if not l.photos:
