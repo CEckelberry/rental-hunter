@@ -64,12 +64,6 @@ sources:
     subareas: [pen, sby]      # peninsula + south bay
     housing_types: [6, 9, 2, 4]  # house, townhouse, condo, duplex
     fetch_detail_pages: true  # one polite GET per NEW post for map location + full text; backs off on any block
-  rentcast:
-    enabled: true
-    runs_per_day: 1           # free tier is 50 req/month; one wide-radius call per day fits
-    latitude: 37.4200
-    longitude: -122.1100
-    radius_miles: 11
   detail_pages:
     # Optional: fetch the listing page itself to get description/photos when the alert email is thin.
     # Off by default for the big portals; if a site blocks the request we skip it, we never work around it.

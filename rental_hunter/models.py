@@ -58,7 +58,7 @@ class Listing:
         return f"{self.address}{unit}{city}".strip(", ")
 
     def primary_url(self) -> str:
-        for s in ("redfin", "zillow", "realtor", "hotpads", "trulia", "craigslist", "apartments", "zumper", "rentcast"):
+        for s in ("redfin", "zillow", "realtor", "hotpads", "trulia", "craigslist", "apartments", "zumper"):
             if s in self.urls:
                 return self.urls[s]
         return next(iter(self.urls.values()), "")

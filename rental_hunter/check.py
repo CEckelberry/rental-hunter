@@ -71,5 +71,4 @@ def run() -> int:
     except Exception as e:
         fails += 1
         _row("geo", False, traceback.format_exc(limit=1)[-200:])
-    _row("rentcast", bool(env("RENTCAST_API_KEY")) or None, "key set (not spending a request on the check)" if env("RENTCAST_API_KEY") else "RENTCAST_API_KEY not set")
     return 1 if fails else 0

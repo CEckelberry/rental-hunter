@@ -11,7 +11,7 @@ from .config import ROOT, load_config
 from .enrich import details, geocode, osm, walkscore
 from .models import Listing
 from .normalize import match_city
-from .sources import craigslist, email_alerts, rentcast
+from .sources import craigslist, email_alerts
 from .store import Store, now_iso
 
 log = logging.getLogger("rental_hunter")
@@ -94,7 +94,7 @@ def mark_stale(store: Store, cfg: dict) -> None:
         if l.status != "active" or not l.last_seen:
             continue
         seen = datetime.fromisoformat(l.last_seen)
-        api_only = all(s in ("craigslist", "rentcast") for s in l.sources)
+        api_only = all(s == "craigslist" for s in l.sources)
         if (api_only and seen < api_cutoff) or seen < email_cutoff:
             l.status = "stale"
 
@@ -114,11 +114,6 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
             raws += craigslist.fetch(cfg, known)
         except Exception as e:
             log.exception("craigslist failed: %s", e)
-    if src_cfg["rentcast"]["enabled"]:
-        try:
-            raws += rentcast.fetch(cfg, store.meta)
-        except Exception as e:
-            log.exception("rentcast failed: %s", e)
 
     touched: dict[str, Listing] = {}
     counts = {"raw": len(raws), "new": 0, "updated": 0}

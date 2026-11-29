@@ -8,8 +8,7 @@ Three times a day a GitHub Action pulls new listings, merges duplicates across s
  Zillow · Redfin · Realtor · HotPads ─┐
  Apartments.com · Trulia · Zumper     ├─► saved-search alert emails ─► dedicated Gmail ─┐
  Craigslist (saved search)           ─┘                                                  │  Claude Haiku pulls
- Craigslist RSS feed ────────────────────────────────────────────────────────────────────┤  listings out of the emails
- RentCast API (1 call/day) ──────────────────────────────────────────────────────────────┘
+ Craigslist RSS feed ────────────────────────────────────────────────────────────────────┘  listings out of the emails
         │
         ▼
  merge + dedupe by address ─► dealbreakers ─► geocode (US Census) ─► OpenStreetMap: freeway distance,
@@ -61,7 +60,6 @@ Tip: Zillow and Redfin let you set alerts to "instantly". Good Peninsula houses 
 |---|---|---|
 | `ANTHROPIC_API_KEY` | console.anthropic.com | Pay per use. Only new or price-changed listings get scored |
 | `WALKSCORE_API_KEY` | walkscore.com/professional/api.php | Free tier, 5,000 calls/day |
-| `RENTCAST_API_KEY` | app.rentcast.io/app/api | Free tier is 50 requests/month; the app uses 1/day |
 | `GMAIL_ADDRESS` | the alerts Gmail | |
 | `GMAIL_APP_PASSWORD` | step 2 | |
 | `DIGEST_TO` | `cole@…, mia@…` (comma-separated) | |

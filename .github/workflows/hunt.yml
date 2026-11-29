@@ -43,7 +43,6 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           WALKSCORE_API_KEY: ${{ secrets.WALKSCORE_API_KEY }}
-          RENTCAST_API_KEY: ${{ secrets.RENTCAST_API_KEY }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
         run: |
           if [ "${{ inputs.no_digest }}" = "true" ]; then

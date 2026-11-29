@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from rental_hunter import digest, main, scoring  # noqa: E402
 from rental_hunter.config import load_config  # noqa: E402
 from rental_hunter.enrich import geocode, osm, walkscore  # noqa: E402
-from rental_hunter.sources import craigslist, email_alerts, rentcast  # noqa: E402
+from rental_hunter.sources import craigslist, email_alerts  # noqa: E402
 
 
 def photo(label: str, hue: int) -> str:
@@ -56,8 +56,8 @@ SAMPLES = [
                          questions_for_landlord=[])),
     ("zillow", dict(address="77 Mock St", city="Menlo Park", zip="94025", price=6900, beds=4, baths=2, sqft=1720,
                     property_type="single_family", pets="cats_only", url="https://example.com/zillow/77"), {}, {}, {}),
-    ("rentcast", dict(address="300 Fictional Blvd", unit="12", city="Santa Clara", zip="95051", price=5400, beds=3, baths=2, sqft=1280,
-                      property_type="condo", lat=37.35, lon=-121.985, url="https://example.com/rc/300"),
+    ("zumper", dict(address="300 Fictional Blvd", unit="12", city="Santa Clara", zip="95051", price=5400, beds=3, baths=2, sqft=1280,
+                      property_type="condo", lat=37.35, lon=-121.985, url="https://example.com/zumper/300"),
      dict(freeway_miles=0.6, freeway_name="CA 82", street_class="secondary", cul_de_sac=False, arterial_meters=30, rail_meters=700),
      dict(walk=58), dict(kitchen=5, overall_quality=5, yard=2, yard_type="balcony", dog_friendliness=4, pets_policy="dogs_ok", property_type="condo",
                          is_apartment_complex=False, evidence="very_little", summary="Basic condo on a busy street. Balcony only.",
@@ -68,9 +68,8 @@ SAMPLES = [
 def run_demo(out_dir: str, send: bool = False) -> str:
     cfg = load_config()
     by_addr = {s[1]["address"]: s for s in SAMPLES}
-    email_alerts.fetch = lambda c: [(s, r) for s, r, *_ in SAMPLES if s not in ("craigslist", "rentcast")]
+    email_alerts.fetch = lambda c: [(s, r) for s, r, *_ in SAMPLES if s != "craigslist"]
     craigslist.fetch = lambda c, k: [(s, r) for s, r, *_ in SAMPLES if s == "craigslist"]
-    rentcast.fetch = lambda c, m: [(s, r) for s, r, *_ in SAMPLES if s == "rentcast"]
     coords = iter([(37.3610, -122.0560), (37.3860, -122.0830), (37.4750, -122.2400), (37.4190, -122.1340), (37.4520, -122.1820)])
     geocode.geocode = lambda a, c, z="": (*next(coords), z)
     geocode.incorporated_place = lambda lat, lon: None

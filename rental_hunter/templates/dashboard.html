@@ -115,7 +115,7 @@ details[open] summary::before{content:"▾ ";}
 const DATA = /*__DATA__*/null;
 const LABELS = {quiet_location:"Quiet location",kitchen:"Kitchen",overall_quality:"Overall quality",home_type:"Home type",yard:"Yard",walkability:"Walkability",price:"Price",dog_friendliness:"Dog-friendly",layout:"Beds / baths",size:"Size"};
 const TYPES = {single_family:"House",townhouse:"Townhome",condo:"Condo",duplex:"Duplex",apartment:"Apartment",unknown:"Type unknown"};
-const SITE = {zillow:"Zillow",redfin:"Redfin",realtor:"Realtor",hotpads:"HotPads",apartments:"Apartments.com",trulia:"Trulia",zumper:"Zumper",craigslist:"Craigslist",rentcast:"RentCast","rent.com":"Rent.com","homes.com":"Homes.com",compass:"Compass",email:"Email"};
+const SITE = {zillow:"Zillow",redfin:"Redfin",realtor:"Realtor",hotpads:"HotPads",apartments:"Apartments.com",trulia:"Trulia",zumper:"Zumper",craigslist:"Craigslist","rent.com":"Rent.com","homes.com":"Homes.com",compass:"Compass",email:"Email"};
 
 const store = {
   get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
