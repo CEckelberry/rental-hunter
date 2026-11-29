@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rental Hunter · Cole, Mia & Willy</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+  --bg:#f6f4ef; --panel:#fffdf9; --ink:#1d1c1a; --muted:#6f6a61; --line:#e7e2d8;
+  --accent:#2f6b4f; --accent-soft:#e3efe8; --warn:#a1452b; --warn-soft:#f8e7e0;
+  --gold:#9a7b1f; --blue:#2f5f8f; --r:14px;
+  --font: ui-sans-serif, -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#161614;--panel:#1f1e1b;--ink:#efece6;--muted:#a39d92;--line:#33312c;--accent:#7fc4a0;--accent-soft:#24352c;--warn:#f0a38b;--warn-soft:#3a2620;--gold:#e0c46c;--blue:#8cb8e6}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--font)}
+a{color:inherit}
+header{padding:28px 28px 8px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;max-width:1400px;margin:auto}
+h1{font-family:var(--serif);font-weight:600;font-size:34px;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:14px;margin-top:4px}
+.who{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--muted)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:none;padding:7px 14px;font:inherit;font-size:13px;color:var(--muted);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.bar{position:sticky;top:0;z-index:500;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1400px;margin:auto;padding:12px 28px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.bar input[type=search],.bar select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
+.bar input[type=search]{min-width:200px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;color:var(--muted);user-select:none}
+.chip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:600}
+.range{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.range b{color:var(--ink);min-width:22px;display:inline-block}
+main{max-width:1400px;margin:auto;padding:20px 28px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card.dim{opacity:.55}
+.photo{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,var(--line),var(--bg));overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .nophoto{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:13px}
+.photo .nav{position:absolute;bottom:8px;right:8px;display:flex;gap:4px}
+.photo .nav button{border:0;border-radius:999px;width:28px;height:28px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+.score{position:absolute;top:10px;left:10px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:20px;color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.score small{display:block;font-size:9px;font-weight:600;opacity:.85;margin-top:-6px;text-align:center}
+.status{position:absolute;top:12px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.addr{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.2;text-decoration:none}
+.addr:hover{text-decoration:underline}
+.facts{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px}
+.facts .price{font-weight:700}
+.loc{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:3px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tag.good{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.tag.bad{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+.summary{font-size:14px}
+.flags{font-size:13px;color:var(--warn)}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-size:13px;color:var(--muted);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";}
+details[open] summary::before{content:"▾ ";}
+.bd{display:grid;grid-template-columns:118px 1fr 44px;gap:5px 8px;align-items:center;font-size:12.5px;margin-top:8px}
+.bd .track{height:7px;background:var(--bg);border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.bd .fill{height:100%;background:var(--accent);border-radius:9px}
+.bd .n{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px;margin-top:8px}
+.cols ul,.qs{margin:4px 0 0;padding-left:18px}
+.cols h4,.qs-h{margin:0;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px}
+.links a{padding:3px 9px;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--blue)}
+.votes{display:flex;gap:6px;align-items:center}
+.vote{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:5px 9px;cursor:pointer;font-size:14px;color:var(--muted)}
+.vote.on.up{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.vote.on.down{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.voters{font-size:11.5px;color:var(--muted)}
+#map{height:calc(100vh - 170px);border-radius:var(--r);border:1px solid var(--line)}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+.ws{font-size:11px;color:var(--muted)}
+.tools{display:flex;gap:6px;margin-left:auto}
+.tools button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:9px;padding:6px 10px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Rental Hunter</h1>
+    <div class="sub" id="sub"></div>
+  </div>
+  <div class="who">Voting as
+    <div class="seg" id="who"><button data-v="Cole">Cole</button><button data-v="Mia">Mia</button></div>
+  </div>
+</header>
+<div class="bar"><div class="bar-in">
+  <div class="seg" id="view">
+    <button data-v="all" class="on">All</button><button data-v="short">Shortlist</button><button data-v="new">New today</button><button data-v="map">Map</button><button data-v="hidden">Hidden</button>
+  </div>
+  <input type="search" id="q" placeholder="Search address, street, notes…">
+  <div class="chips" id="cities"></div>
+  <div class="range">Min score <input type="range" id="min" min="0" max="95" step="5" value="0"><b id="minv">0</b></div>
+  <select id="type"><option value="">Any type</option><option value="single_family">House</option><option value="townhouse">Townhome</option><option value="condo">Condo</option><option value="duplex">Duplex</option></select>
+  <select id="sort"><option value="score">Best score</option><option value="new">Newest</option><option value="price">Lowest rent</option><option value="quiet">Quietest</option></select>
+  <label class="range"><input type="checkbox" id="showall"> show filtered / gone</label>
+  <div class="tools"><button id="exp" title="Copy your votes to paste on another device">Export votes</button><button id="imp">Import</button></div>
+</div></div>
+<main><div id="out"></div></main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DATA = {"meta": {"last_run": "2026-11-29T22:31:01+00:00", "last_counts": {"raw": 0, "new": 0, "updated": 0}, "active": 0}, "weights": {"quiet_location": 20, "kitchen": 12, "overall_quality": 12, "home_type": 10, "yard": 10, "walkability": 10, "price": 10, "dog_friendliness": 6, "layout": 6, "size": 4}, "cities": ["Redwood City", "Menlo Park", "Atherton", "Palo Alto", "Mountain View", "Sunnyvale", "Cupertino", "Los Altos", "Santa Clara"], "max_rent": 7000, "listings": []};
+const LABELS = {quiet_location:"Quiet location",kitchen:"Kitchen",overall_quality:"Overall quality",home_type:"Home type",yard:"Yard",walkability:"Walkability",price:"Price",dog_friendliness:"Dog-friendly",layout:"Beds / baths",size:"Size"};
+const TYPES = {single_family:"House",townhouse:"Townhome",condo:"Condo",duplex:"Duplex",apartment:"Apartment",unknown:"Type unknown"};
+const SITE = {zillow:"Zillow",redfin:"Redfin",realtor:"Realtor",hotpads:"HotPads",apartments:"Apartments.com",trulia:"Trulia",zumper:"Zumper",craigslist:"Craigslist","rent.com":"Rent.com","homes.com":"Homes.com",compass:"Compass",email:"Email"};
+
+const store = {
+  get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+let votes = store.get("rh_votes",{});
+let who = store.get("rh_who","Cole");
+const openKeys = new Set();
+const state = {view:"all", q:"", cities:new Set(), min:0, type:"", sort:"score", showall:false};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = n => n ? "$" + Number(n).toLocaleString() : "";
+const color = s => s>=85?"#2f6b4f":s>=70?"#2f5f8f":s>=55?"#9a7b1f":"#8b6f66";
+const today = new Date().toISOString().slice(0,10);
+function myVote(k){return (votes[k]||{})[who]}
+function anyUp(k){return Object.values(votes[k]||{}).includes("up")}
+function anyDown(k){return Object.values(votes[k]||{}).includes("down")}
+
+function filtered(){
+  let rows = DATA.listings.filter(l => {
+    if(!state.showall && l.status!=="active") return false;
+    if(state.view==="short" && !anyUp(l.key)) return false;
+    if(state.view==="hidden") { if(!anyDown(l.key)) return false; }
+    else if(anyDown(l.key) && !anyUp(l.key) && state.view!=="short") return false;
+    if(state.view==="new" && (l.first_seen||"").slice(0,10)!==today) return false;
+    if(state.cities.size && !state.cities.has(l.city)) return false;
+    if(state.type && l.property_type!==state.type) return false;
+    if((l.score||0) < state.min && l.status==="active") return false;
+    if(state.q){
+      const hay = [l.display_address,l.city,l.ai?.summary,(l.ai?.pros||[]).join(" "),l.geo?.street_name].join(" ").toLowerCase();
+      if(!hay.includes(state.q.toLowerCase())) return false;
+    }
+    return true;
+  });
+  const by = {
+    score:(a,b)=>(b.score||0)-(a.score||0),
+    new:(a,b)=>(b.first_seen||"").localeCompare(a.first_seen||""),
+    price:(a,b)=>(a.price||1e9)-(b.price||1e9),
+    quiet:(a,b)=>(b.breakdown?.quiet_location||0)-(a.breakdown?.quiet_location||0)
+  }[state.sort];
+  return rows.sort((a,b)=> (a.status==="active"?0:1)-(b.status==="active"?0:1) || by(a,b));
+}
+
+function locTags(l){
+  const g=l.geo||{}, t=[];
+  if(g.freeway_miles!==undefined){
+    const cls = g.freeway_miles>=0.75?"good":g.freeway_miles<0.4?"bad":"";
+    t.push(`<span class="tag ${cls}">${g.freeway_miles} mi to ${esc(g.freeway_name||"freeway")}</span>`);
+  }
+  if(g.cul_de_sac) t.push(`<span class="tag good">Cul-de-sac</span>`);
+  else if(g.street_class && g.street_class!=="unknown"){
+    const busy=["primary","secondary","trunk"].includes(g.street_class), quiet=["residential","living_street"].includes(g.street_class);
+    t.push(`<span class="tag ${busy?"bad":quiet?"good":""}">${busy?"Busy":"On"} ${esc(g.street_class.replace("_"," "))} street</span>`);
+  }
+  if(g.arterial_meters!==undefined && g.arterial_meters<120 && !["primary","trunk"].includes(g.street_class)) t.push(`<span class="tag bad">${g.arterial_meters} m from ${esc(g.arterial_name||"arterial")}</span>`);
+  if(g.rail_meters!==undefined && g.rail_meters<400) t.push(`<span class="tag bad">${g.rail_meters} m to rail</span>`);
+  const w=l.walk||{};
+  if(w.walk!=null) t.push(`<span class="tag ${w.walk>=70?"good":w.walk<45?"bad":""}">Walk ${w.walk}${w.transit!=null?" · Transit "+w.transit:""}</span>`);
+  const y=l.ai?.yard_type; if(y && y!=="unknown") t.push(`<span class="tag ${["small_yard","large_yard"].includes(y)?"good":y==="none"?"bad":""}">Yard: ${esc(y.replace("_"," "))}</span>`);
+  if(l.pets==="dogs_ok") t.push(`<span class="tag good">Dogs OK</span>`);
+  return t.join("");
+}
+
+function card(l){
+  const ai=l.ai||{}, s=l.score;
+  const photos=l.photos||[];
+  const ph = photos.length ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(photos[0])}" data-i="0" onerror="this.remove()">` : "";
+  const nav = photos.length>1 ? `<div class="nav"><button data-p="-1">‹</button><button data-p="1">›</button></div>` : "";
+  const st = l.status!=="active" ? `<div class="status">${esc(l.status==="filtered"?"Filtered: "+l.filter_reason:"Maybe gone")}</div>` : (l.first_seen||"").slice(0,10)===today?`<div class="status">New</div>`:"";
+  const facts = [l.price?`<span class="price">${money(l.price)}/mo</span>`:"", l.beds!=null?`${l.beds} bd`:"", l.baths!=null?`${l.baths} ba`:"", l.sqft?`${l.sqft.toLocaleString()} sq ft`:"", TYPES[l.property_type]||"", l.available_date?`avail ${esc(l.available_date)}`:""].filter(Boolean).join("<span>·</span>");
+  const bd = Object.entries(DATA.weights).map(([k,w])=>{
+    const v=(l.breakdown||{})[k]||0; return `<div>${LABELS[k]||k}</div><div class="track"><div class="fill" style="width:${Math.round(100*v/w)}%"></div></div><div class="n">${v}/${w}</div>`}).join("")
+    + ((l.breakdown||{}).bedroom_penalty ? `<div style="color:var(--warn)">2 bd + office</div><div></div><div class="n" style="color:var(--warn)">${l.breakdown.bedroom_penalty}</div>` : "")
+    + ((l.breakdown||{}).scam_penalty ? `<div style="color:var(--warn)">Scam risk</div><div></div><div class="n" style="color:var(--warn)">${l.breakdown.scam_penalty}</div>` : "");
+  const li = a => (a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+  const ph_hist = (l.price_history||[]).length>1 ? `<div class="ws">Price history: ${(l.price_history).map(p=>`${money(p.price)} (${p.date})`).join(" → ")}</div>`:"";
+  const links = Object.entries(l.urls||{}).map(([src,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(SITE[src]||src)}</a>`).join("");
+  const mv = myVote(l.key); const voters = Object.entries(votes[l.key]||{}).map(([p,v])=>`${p} ${v==="up"?"♥":"✕"}`).join(" · ");
+  const ws = l.walk?.link ? `<a class="ws" href="${esc(l.walk.link)}" target="_blank" rel="noopener">Walk Score®</a>`:"";
+  return `<article class="card ${l.status!=="active"?"dim":""}" data-k="${esc(l.key)}">
+  <div class="photo">${ph}${photos.length?"":'<div class="nophoto">No photo in alert</div>'}${s!=null?`<div class="score" style="background:${color(s)}">${Math.round(s)}<small>/100</small></div>`:""}${st}${nav}</div>
+  <div class="body">
+    <a class="addr" href="${esc(l.primary_url)}" target="_blank" rel="noopener">${esc(l.display_address||"Address not listed")}</a>
+    <div class="facts">${facts}</div>
+    <div class="loc">${locTags(l)}</div>
+    ${ai.summary?`<div class="summary">${esc(ai.summary)}</div>`:""}
+    ${(ai.red_flags||[]).length?`<div class="flags">⚠ ${ai.red_flags.map(esc).join(" · ")}</div>`:""}
+    ${(l.flags||[]).length?`<div class="loc">${l.flags.map(f=>`<span class="tag">${esc(f)}</span>`).join("")}</div>`:""}
+    <details ${openKeys.has(l.key)?"open":""}><summary>Why ${s!=null?Math.round(s):"?"}? Score breakdown, pros & cons</summary>
+      <div class="bd">${bd}</div>
+      ${ai.kitchen_notes||ai.quality_notes?`<div class="ws" style="margin-top:8px">${esc(ai.kitchen_notes||"")} ${esc(ai.quality_notes||"")}</div>`:""}
+      <div class="cols"><div><h4>Pros</h4><ul>${li(ai.pros)}</ul></div><div><h4>Cons</h4><ul>${li(ai.cons)}</ul></div></div>
+      ${(ai.questions_for_landlord||[]).length?`<div style="margin-top:8px"><div class="qs-h">Ask the landlord</div><ul class="qs">${li(ai.questions_for_landlord)}</ul></div>`:""}
+      ${ph_hist}<div class="ws">First seen ${esc((l.first_seen||"").slice(0,10))} · via ${esc((l.sources||[]).map(s=>SITE[s]||s).join(", "))} ${ws}</div>
+    </details>
+    <div class="foot"><div class="links">${links}</div>
+      <div><div class="votes"><button class="vote up ${mv==="up"?"on":""}" data-v="up" title="Shortlist">♥</button><button class="vote down ${mv==="down"?"on":""}" data-v="down" title="Hide">✕</button></div><div class="voters">${voters}</div></div>
+    </div>
+  </div></article>`;
+}
+
+let map;
+function render(){
+  const rows = filtered(), out = document.getElementById("out");
+  if(state.view==="map"){
+    out.innerHTML = `<div id="map"></div>`;
+    map = L.map("map").setView([37.42,-122.10],12);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);
+    const pts=[];
+    rows.filter(l=>l.lat!=null).forEach(l=>{
+      const m=L.circleMarker([l.lat,l.lon],{radius:9,color:"#fff",weight:2,fillColor:color(l.score||0),fillOpacity:.95}).addTo(map);
+      m.bindPopup(`<b>${Math.round(l.score||0)}</b> · <a href="${esc(l.primary_url)}" target="_blank">${esc(l.display_address)}</a><br>${money(l.price)} · ${l.beds??"?"} bd · ${l.sqft?l.sqft+" sq ft":""}<br><small>${esc(l.ai?.summary||"")}</small>`);
+      pts.push([l.lat,l.lon]);
+    });
+    if(pts.length) map.fitBounds(pts,{padding:[30,30],maxZoom:14});
+    return;
+  }
+  out.innerHTML = rows.length ? `<div class="grid">${rows.map(card).join("")}</div>` : `<div class="empty">Nothing matches yet. New listings arrive 3× a day.</div>`;
+}
+
+function header(){
+  const m=DATA.meta||{}, act=DATA.listings.filter(l=>l.status==="active");
+  const great=act.filter(l=>(l.score||0)>=80).length;
+  const last=m.last_run?new Date(m.last_run).toLocaleString([], {weekday:"short",hour:"numeric",minute:"2-digit"}):"never";
+  document.getElementById("sub").textContent = `${act.length} active listings · ${great} scoring 80+ · last checked ${last}`;
+  const c=document.getElementById("cities");
+  c.innerHTML = DATA.cities.map(x=>`<span class="chip" data-c="${esc(x)}">${esc(x)}</span>`).join("");
+}
+
+document.addEventListener("click", e=>{
+  const t=e.target;
+  if(t.closest("#view button")){ state.view=t.dataset.v; document.querySelectorAll("#view button").forEach(b=>b.classList.toggle("on",b===t)); render(); }
+  else if(t.closest("#who button")){ who=t.dataset.v; store.set("rh_who",who); syncWho(); render(); }
+  else if(t.classList.contains("chip")){ const c=t.dataset.c; state.cities.has(c)?state.cities.delete(c):state.cities.add(c); t.classList.toggle("on"); render(); }
+  else if(t.classList.contains("vote")){
+    const k=t.closest(".card").dataset.k, v=t.dataset.v;
+    votes[k]=votes[k]||{}; votes[k][who] = votes[k][who]===v ? undefined : v; if(!votes[k][who]) delete votes[k][who];
+    store.set("rh_votes",votes); render();
+  }
+  else if(t.dataset.p){
+    const cardEl=t.closest(".card"), l=DATA.listings.find(x=>x.key===cardEl.dataset.k), img=cardEl.querySelector(".photo img");
+    if(!img) return; let i=(+img.dataset.i + +t.dataset.p + l.photos.length)%l.photos.length; img.src=l.photos[i]; img.dataset.i=i;
+  }
+  else if(t.id==="exp"){ const s=JSON.stringify(votes); navigator.clipboard?.writeText(s); alert("Votes copied. Paste them with Import on the other device."); }
+  else if(t.id==="imp"){ const s=prompt("Paste exported votes:"); if(s){ try{ const inc=JSON.parse(s); for(const [k,v] of Object.entries(inc)) votes[k]={...(votes[k]||{}),...v}; store.set("rh_votes",votes); render(); }catch(err){ alert("That didn't look like exported votes."); } } }
+});
+document.addEventListener("toggle", e=>{ const c=e.target.closest&&e.target.closest(".card"); if(c && e.target.tagName==="DETAILS"){ e.target.open?openKeys.add(c.dataset.k):openKeys.delete(c.dataset.k); } }, true);
+document.getElementById("q").addEventListener("input", e=>{state.q=e.target.value; render();});
+document.getElementById("min").addEventListener("input", e=>{state.min=+e.target.value; document.getElementById("minv").textContent=e.target.value; render();});
+document.getElementById("type").addEventListener("change", e=>{state.type=e.target.value; render();});
+document.getElementById("sort").addEventListener("change", e=>{state.sort=e.target.value; render();});
+document.getElementById("showall").addEventListener("change", e=>{state.showall=e.target.checked; render();});
+function syncWho(){document.querySelectorAll("#who button").forEach(b=>b.classList.toggle("on",b.dataset.v===who));}
+header(); syncWho(); render();
+</script>
+</body>
+</html>
