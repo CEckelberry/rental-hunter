@@ -25,6 +25,14 @@ Three times a day a GitHub Action pulls new listings, merges duplicates across s
 
 ## Setup (about 45 minutes, once)
 
+**Overall checklist** (details for each step below):
+- [ ] 1. Repo pushed to GitHub
+- [ ] 2. Alerts Gmail created + app password generated
+- [ ] 3. Saved searches + alerts on all sites (see the site checklist in step 3)
+- [ ] 4. API keys created and all 5 secrets + `DASHBOARD_URL` variable added
+- [ ] 5. Pages set to GitHub Actions, first workflow run is green
+- [ ] 6. First digest email received by both of you
+
 ### 1. Repo
 ```bash
 cd rental-hunter
@@ -39,21 +47,131 @@ GitHub Pages on a **private** repo needs GitHub Pro. On the free plan, make the 
 3. Every alert below goes to this address. The digest is sent *from* it to both of you.
 
 ### 3. Saved searches + alerts (the important part)
-Create one saved search per site, sign up with the new Gmail, and set alerts to **instant** where offered. Use these settings everywhere so the app has a wide funnel and does the fine filtering itself:
 
-| Setting | Value |
-|---|---|
-| Listing type | **For rent** |
-| Area | Draw the area on the map, or add each city: Redwood City, Menlo Park, Atherton, Palo Alto, Mountain View, Sunnyvale, Cupertino, Los Altos, Santa Clara |
-| Home type | Houses, Townhomes, Condos (no apartments) |
-| Beds / baths | 3+ bd, 2+ ba (add a second search with 2+ bd if you want 2bd+office candidates) |
-| Max rent | **$7,300** (the app penalizes $7,000–7,300 instead of hiding it) |
-| Pets | The site's "dogs allowed" / "large dogs OK" filter |
-| Sq ft | Leave blank. Many listings omit it, and the app drops anything under 1,200 itself |
+Rental Hunter only sees what these alerts send it, so a wide funnel matters more than tight filters. The app does the fine filtering itself (1,200+ sq ft, quiet streets, scoring), so on the sites, **filter only on the basics and leave everything else open.**
 
-Sites: **Zillow**, **Redfin**, **Realtor.com**, **HotPads**, **Apartments.com** (it has house/townhome/condo types), **Trulia**, **Zumper**, plus **Craigslist** (make an account, save the search, turn on email alerts; this is the backup if the RSS feed gets blocked from GitHub's servers). Each site will send a confirmation email: log into the Gmail and click them.
+#### The universal settings (use on every site)
 
-Tip: Zillow and Redfin let you set alerts to "instantly". Good Peninsula houses can go within days, so instant matters more than daily.
+| Setting | Value | Why |
+|---|---|---|
+| Listing type | **For rent** | |
+| Area | Draw one boundary on the map covering **Redwood City → Menlo Park → Atherton → Palo Alto → Mountain View → Los Altos → Cupertino → Sunnyvale → west Santa Clara** (stop around San Tomas Expressway). If a site has no draw tool, add the 9 cities one by one. | One search instead of nine. A bit of overlap into Los Altos Hills or San Carlos is fine: the app drops anything outside your cities |
+| Home type | **Houses, Townhomes, Condos**. Untick Apartments | Apartment complexes are dropped anyway, so leaving them in is just noise |
+| Beds | **3+** | Optional second search with **2+** if you want 2bd+office candidates (plain 2-beds get dropped) |
+| Baths | **2+** | |
+| Max rent | **$7,300** | $7,000–7,300 shows up with a price penalty instead of disappearing |
+| Min rent | Leave blank | |
+| Pets | **Dogs allowed** (pick "large dogs" when the site splits by size, since Willy is ~50 lb) | |
+| Sq ft | **Leave blank** | Many listings omit it, and some sites hide listings without it. The app drops anything that states <1,200 |
+| Keywords, amenities, year built, parking, laundry | **Leave blank** | Claude reads the description for these |
+| Move-in / available date | **Leave blank** | Listings often show the wrong date or "now", and landlords flex by a few weeks |
+| Alert frequency | **Instant** (or the fastest option offered) | Good houses here can go within days |
+| Alert email | **Your alerts Gmail** | Sign up on each site *with* that Gmail so alerts land there |
+
+Name every saved search the same, e.g. **"RH: Peninsula 3bd dogs"**, so they're easy to find later.
+
+#### Site by site
+
+Sites rename their filter menus now and then. If a label below doesn't match exactly, look for the closest equivalent.
+
+**Zillow** (zillow.com)
+1. Search "Palo Alto, CA", switch the toggle to **For Rent**.
+2. **Price:** max $7,300 (make sure it's monthly rent).
+3. **Beds & Baths:** 3+ / 2+.
+4. **Home Type:** tick Houses, Townhomes, Condos/Co-ops. Untick Apartments.
+5. **More:** under Pets, tick **Allows large dogs**. Leave everything else alone.
+6. Map: use **Draw** to outline the area (or zoom out to cover it).
+7. **Save search** → notifications **Instantly**, email on.
+
+**Redfin** (redfin.com)
+1. Search "Palo Alto, CA", choose **For rent**.
+2. **Price** max $7,300. **Beds** 3+, **Baths** 2+.
+3. **Home type:** House, Townhouse, Condo.
+4. **All filters:** set Pets to **Dog friendly**.
+5. Draw the area with **Draw** on the map.
+6. **Save search** → email frequency **Instantly**.
+
+**Realtor.com**
+1. Go to the **Rent** tab and search "Palo Alto, CA".
+2. Price max $7,300, Beds 3+, Baths 2+.
+3. Home type: Single family, Townhome, Condo.
+4. **More filters:** **Dogs allowed** / pet-friendly for dogs.
+5. Draw or widen the map to cover the area.
+6. **Save search** → turn on email alerts, as often as offered.
+
+**HotPads** (hotpads.com)
+1. Search the area, set **Rent** max $7,300.
+2. **Beds** 3+, **Baths** 2+.
+3. **Property type:** Houses, Townhomes, Condos (untick Apartments).
+4. **Pets:** **Dogs**.
+5. Draw the area on the map.
+6. **Save search** → alerts on, instant.
+
+**Apartments.com** (despite the name, it lists houses too)
+1. Search "Palo Alto, CA".
+2. Price max $7,300. Beds 3+, Baths 2+.
+3. **Property type / Home type:** Houses, Condos, Townhomes only.
+4. **Pets:** **Dog friendly**.
+5. Draw or widen the map.
+6. **Save search** → email alerts on.
+
+**Trulia** (trulia.com)
+1. Switch to **Rent**, search the area.
+2. Price max $7,300, Beds 3+, Baths 2+.
+3. Home type: Houses, Townhomes, Condos.
+4. **Pets:** **Dogs allowed** (large if offered).
+5. **Save search** → alerts instant/daily.
+
+**Zumper** (zumper.com, also covers PadMapper)
+1. Search the area, max $7,300, Beds 3+, Baths 2+.
+2. **Property type:** House, Townhouse, Condo.
+3. **Pets:** **Dogs**.
+4. **Save search** (or "Get alerts") → email on.
+
+**Craigslist** (sfbay.craigslist.org). This is the backup in case the RSS feed gets blocked from GitHub's servers.
+1. Make a free Craigslist account with the alerts Gmail and log in.
+2. Go to **housing → apts/housing for rent**, choose **peninsula** (do a second search for **south bay**).
+3. Set max price **7300**, min bedrooms **3**, bathrooms **2+**.
+4. Housing type: tick **house, townhouse, condo, duplex**.
+5. Tick **dogs ok**. Leave sq ft blank.
+6. Click **save search** at the top, then in your account's **searches** tab turn on **alerts**.
+
+**Optional extras** (the app already recognizes their emails): Compass rentals, Homes.com, Rent.com. Facebook Marketplace and Nextdoor don't send usable alerts, so check those by hand once in a while.
+
+#### After saving all of them
+1. Log into the alerts Gmail and **click every confirmation / verify email**. Some sites won't send alerts until you do.
+2. Leave the inbox alone. The app reads **unread** emails and marks them read. If you open an alert in Gmail first, mark it unread again or the app will skip it.
+3. Within a day you should see alert emails arriving. The first workflow run picks up everything waiting.
+
+#### Site checklist
+
+GitHub shows these boxes in the README but you can't click them there. To tick them, either edit this file (change `[ ]` to `[x]`) or paste the list into a GitHub Issue, where they're clickable.
+
+| Site | Saved search | Dogs filter | Instant alerts | Confirmation clicked |
+|---|---|---|---|---|
+| Zillow | [ ] | [ ] | [ ] | [ ] |
+| Redfin | [ ] | [ ] | [ ] | [ ] |
+| Realtor.com | [ ] | [ ] | [ ] | [ ] |
+| HotPads | [ ] | [ ] | [ ] | [ ] |
+| Apartments.com | [ ] | [ ] | [ ] | [ ] |
+| Trulia | [ ] | [ ] | [ ] | [ ] |
+| Zumper | [ ] | [ ] | [ ] | [ ] |
+| Craigslist (peninsula) | [ ] | [ ] | [ ] | [ ] |
+| Craigslist (south bay) | [ ] | [ ] | [ ] | [ ] |
+
+Same thing as a list that becomes clickable inside a GitHub Issue:
+
+- [ ] Zillow: saved, large dogs, instant, confirmed
+- [ ] Redfin: saved, dog friendly, instant, confirmed
+- [ ] Realtor.com: saved, dogs allowed, alerts on, confirmed
+- [ ] HotPads: saved, dogs, instant, confirmed
+- [ ] Apartments.com: saved, dog friendly, alerts on, confirmed
+- [ ] Trulia: saved, dogs allowed, alerts on, confirmed
+- [ ] Zumper: saved, dogs, alerts on, confirmed
+- [ ] Craigslist peninsula: saved, dogs ok, alerts on
+- [ ] Craigslist south bay: saved, dogs ok, alerts on
+- [ ] Clicked every verification email in the alerts Gmail
+- [ ] Alert emails are arriving (check the inbox a day later)
 
 ### 4. API keys
 | Secret | Where | Cost |
