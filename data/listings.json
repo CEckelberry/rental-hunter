@@ -1,12 +1,1451 @@
 {
  "meta": {
-  "last_run": "2026-11-29T23:18:23+00:00",
+  "last_run": "2026-11-29T23:25:18+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
+   "raw": 30,
+   "new": 30,
    "updated": 0
   },
-  "active": 0
+  "active": 6
  },
- "listings": []
+ "listings": [
+  {
+   "key": "3581 wolf pl|1654|santa clara",
+   "address": "3581 Wolf Pl",
+   "unit": "#1654",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5640,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS $5,640 \u00b7 4 Beds | 3 Baths 3581 Wolf Pl #1654, Santa Clara. Call (844) 326-4325 ext. 1435",
+   "photos": [
+    "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/pstKNUhUAwxquQFwDtSAzQ~~/AAPDZhA~/gD1sv993XPkNaenNRbieESyp4m_C-JakGKUr-0jj7FyV-gx6yRwjBCEuo5X7iz5K0e5aewa0qeice5Bygj1GxDLLpVA26UNQuFcKLIZQhUwyNCquSJP-kqiilLgVAFmYIp14XNeSLvl6TS5mA0XnUPdBHED_USUs5KjRAGNQvpHQjJl_2slMJWw6eQ-Pob6LcQ65qNGZ0xa-LcU1j7Hq-6C5e_wB0-RV6OeczfB04wgFvPsiirGCWUiKSl8gCaY2hb_w0ULTU8KGLBwztRDasK_XWGpr-4JKhRUZKs8noxOe5JdocgTQXulztWOcJ5MDR2kvYsjJAUk3REOtCLNhOmkOP--wpfeKJllLffQooBGio8VzX4lgcVCxkSD8VGPZ"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.350928605133,
+   "lon": -121.995499602126,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5640,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": 64.1,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 9.6,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "108 bryant st|1653|mountain view",
+   "address": "108 Bryant St",
+   "unit": "#1653",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 5640,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$5,640 \u00b7 3 Beds | 2 Baths 108 Bryant St #1653, Mountain View. Call (844) 334-1832 ext. 3756",
+   "photos": [
+    "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/yGyv7WMJhaX9qRenII_wvQ~~/AAPDZhA~/h4-cCwYGJ6mZuy1l8NXh3Lu3osGDvaslBwudguyi4iYCfm53jXgszpPttqrgYiZC03IoN4pj3iM4V5FwVdvbeJJmmyT0j0ssaP2J6KOmWuHmWzYgNN0pLRhmCV8c4movSasjrK4GhgdtJ_FgkCAAnQt1hdmwt6vWpITjoBVPHcSzxoaSMkogJsa0FvvCLoo3DHfQzIayhS9L-MmNMXGYnHWgVZtcO6jiam_nV1Kf_MwkGfVZuU-M7kWa9jsZb6qCFwuXQaTCDfyGWoVwT7knyLZeV-yPtijxnroMDTsyxZ1ZWptA78wNnIogBllTIR5744SRilYQvqPoZgjg_M4iBkjV3bpXn6PJw2o9glZCXAaSIfbyhB6oDV-hScDZR_2ffuHIpZAW-XxiwmOAKDZX-Q~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.395391955007,
+   "lon": -122.079398327201,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5640,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": 64.1,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 9.6,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20234 pacifica dr||cupertino",
+   "address": "20234 Pacifica Dr",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 5895,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$5,895 \u00b7 3 Beds | 2 Baths 20234 Pacifica Dr, Cupertino",
+   "photos": [
+    "https://img.zumpercdn.com/939189684/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/QNP8SirAYxe0kgRKXUDGfg~~/AAPDZhA~/DpYowtoUql04MacgcXC42RWBxvYf1CVYTairWU3eXAPb4XnMT5tTDFjeMlhSrimwtJVXkvUkKSOu-BQ-5N2NcRqyb6hyFLysN9n-j9_d1nx6vToXJqj-CuXwVGd99WqvSTPHZ6HU8OMO2ymgVOWzevCUw38-ju7s0GSSXXbEbMixybsJxBg0NofrcgmZlrqLILxsl0qNnN55JRoSS4c3kpi8Ds-2CeEIn3436L1X70rjSjuO4Cc1uNdJznKf_QbLMihfqSqtPZSKbkVyNJ7qu1q6R2wNGI6f50Cge6K6zJGsbf_SqaQrVXPi3fS9hTCtB-9Y7FwujaB7okzfquIvYFSfbXC-PxDPHfRIwvxs-h0yCVszEPXwTmS7A283LBzF"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.315952694113,
+   "lon": -122.027693384424,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5895,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": 63.3,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 8.8,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-beautiful3-bedroom-bathroom/vCtSu2fzqBhPQPQGP4FQGg",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3542,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1340,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "beautiful&3-bedroom, 2-bathroom&",
+   "photos": [
+    "https://images.craigslist.org/00k0k_2xsOtlzN4rm_0bB07X_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-beautiful3-bedroom-bathroom/vCtSu2fzqBhPQPQGP4FQGg"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3542,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": 58.4,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.4
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-mountain-view-paradise/cngBuzH7CdQ1pC6X69eH9U",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 3700,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Mountain View Paradise",
+   "photos": [
+    "https://images.craigslist.org/00t0t_fY44NSGxavn_0CI0pM_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-mountain-view-paradise/cngBuzH7CdQ1pC6X69eH9U"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3700,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": 58.0,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 6499,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1640,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "***Must See: Elegant, big, luxurious house in Cupertino/MontaVista***",
+   "photos": [
+    "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 6499,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": 57.0,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-beautiful-fully-renovated/9WXy3zd6LMT16zLcZThyn6",
+   "address": "",
+   "unit": "",
+   "city": "Hayward",
+   "zip": "",
+   "price": 4995,
+   "beds": 4,
+   "baths": null,
+   "sqft": 1524,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful Fully Renovated Home \u00e2 Central AC \u00e2 Hayward",
+   "photos": [
+    "https://images.craigslist.org/00909_leLtFnUur5d_0kk0ap_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-beautiful-fully-renovated/9WXy3zd6LMT16zLcZThyn6"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4995,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Hayward)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-bright-days-cozy-nights-your/qX1TuMsbaqbgwgEHa5N5S1",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3156,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Bright Days, Cozy Nights: Your Perfect Home Base!",
+   "photos": [
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-bright-days-cozy-nights-your/qX1TuMsbaqbgwgEHa5N5S1"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3156,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/loma-mar-cabin-among-the-pines/2iriaiFKPmtd2ivmkQpRLY",
+   "address": "",
+   "unit": "",
+   "city": "Loma Mar",
+   "zip": "",
+   "price": 2500,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1000,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cabin among the pines",
+   "photos": [
+    "https://images.craigslist.org/00I0I_fIZg2yf5fsD_0t20CI_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/loma-mar-cabin-among-the-pines/2iriaiFKPmtd2ivmkQpRLY"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 2500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1000 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-for-rent/6wCidmbS5EF56QrurWTbUz",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 2750,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1068,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "FOR RENT",
+   "photos": [
+    "https://images.craigslist.org/00k0k_34wvaudRT6O_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-for-rent/6wCidmbS5EF56QrurWTbUz"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 2750,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1068 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/union-city-beautiful-townhome-in/KJJktZPq8RG296LdtY2gfA",
+   "address": "",
+   "unit": "",
+   "city": "Union City",
+   "zip": "",
+   "price": 3600,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1315,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful Townhome in Northgate Community",
+   "photos": [
+    "https://images.craigslist.org/00I0I_3xMY2spwYNB_0cU09G_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/union-city-beautiful-townhome-in/KJJktZPq8RG296LdtY2gfA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3600,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-available-now/pmc5nitb74hoSLbkxVCjuT",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 3250,
+   "beds": 2,
+   "baths": null,
+   "sqft": 940,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "Available now",
+   "description": "Available now",
+   "photos": [
+    "https://images.craigslist.org/00U0U_6IdnKNy4AZC_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-available-now/pmc5nitb74hoSLbkxVCjuT"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3250,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "940 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-nice-and-lovely-bed-and-bath/gSB3d461eVUoL8fCjo6QGd",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1320,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Nice and lovely 2 bed and 1 bath home with private yard and garage for rent",
+   "photos": [
+    "https://images.craigslist.org/00L0L_jI9mB8hlE7k_0CI0t2_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-nice-and-lovely-bed-and-bath/gSB3d461eVUoL8fCjo6QGd"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1320,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-beautiful-4br-25ba-home-near/JnxDbEHs8RGER5mMc6xgSA",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 4800,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 1923,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful 4br, 2.5ba home near doantown Fremont",
+   "photos": [
+    "https://images.craigslist.org/00O0O_c2cX4XvhpaP_0oM0gw_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-beautiful-4br-25ba-home-near/JnxDbEHs8RGER5mMc6xgSA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3tnHwbpLZutEuy7iV6QHc7",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3156,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Dream Bigger, Live Better: Move in Today!",
+   "photos": [
+    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3tnHwbpLZutEuy7iV6QHc7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3156,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/saratoga-beautifully-remodeled-saratoga/fMywKbBvd5nur8AvngQiqS",
+   "address": "",
+   "unit": "",
+   "city": "Saratoga",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1646,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully Remodeled Saratoga Home on Nearly One Acre",
+   "photos": [
+    "https://images.craigslist.org/00V0V_g2H8l0Iwd5S_0CI0pO_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/saratoga-beautifully-remodeled-saratoga/fMywKbBvd5nur8AvngQiqS"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 5500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Saratoga)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-mateo-beds-baths-ba-house/hsddnyYnrG1SjrChbctMQw",
+   "address": "",
+   "unit": "",
+   "city": "San Mateo",
+   "zip": "",
+   "price": 3213,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2* beds \u2022 2 Baths ba \u2022house*",
+   "photos": [
+    "https://images.craigslist.org/01414_hs4o8p0KdxB_0bC07I_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-mateo-beds-baths-ba-house/hsddnyYnrG1SjrChbctMQw"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3213,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/union-city-2bd-25-ba-home/jf4ivpGmRXcuchqCPpCoSu",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2687,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1481,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2+bd \u20222.5 ba home@@",
+   "photos": [
+    "https://images.craigslist.org/00R0R_d2vRZHkkKBw_0hA0bF_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/union-city-2bd-25-ba-home/jf4ivpGmRXcuchqCPpCoSu"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 2687,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-mateo-bd-ba-home/1WDc4HMrVNjmgkrT5bd6bJ",
+   "address": "",
+   "unit": "",
+   "city": "San Mateo",
+   "zip": "",
+   "price": 3213,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2 bd \u2022 2 ba \u2022home*",
+   "photos": [
+    "https://images.craigslist.org/00Q0Q_ldts5k3YkRA_0bC07C_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-mateo-bd-ba-home/1WDc4HMrVNjmgkrT5bd6bJ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3213,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-find-your-rhythm-our-br-25-ba/8yvVT9wzQP9qMDFoqdR2gh",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3156,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Find your rhythm. Our 2 BR, 2.5 BA is a game-changer.",
+   "photos": [
+    "https://images.craigslist.org/00M0M_gfAH8mREtci_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-find-your-rhythm-our-br-25-ba/8yvVT9wzQP9qMDFoqdR2gh"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3156,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-in-the-heart-of-the-action-bed/vtZKPvaxvFs6Wnt6CeK1WW",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3156,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "In the heart of the action! 2 bed, 2.5 bath. Don't miss out!",
+   "photos": [
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-in-the-heart-of-the-action-bed/vtZKPvaxvFs6Wnt6CeK1WW"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3156,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-travelling-by-bus-were-near-the/71cmXtxtTqHwFYTSZQ5g22",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3156,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Travelling by bus? We're near the line! 2 br / 2.5 ba!",
+   "photos": [
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-travelling-by-bus-were-near-the/71cmXtxtTqHwFYTSZQ5g22"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3156,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-santa-clara-most-spacious/5vtXRve8WX7yjsiMK2o2f1",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 2800,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Santa Clara most spacious 2-bedroom home",
+   "photos": [],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-santa-clara-most-spacious/5vtXRve8WX7yjsiMK2o2f1"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 2800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3819 underwood dr|1|san jose",
+   "address": "3819 Underwood Dr",
+   "unit": "#1",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 4500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,500 \u00b7 3 Beds | 2 Baths 3819 Underwood Dr #1, San Jose",
+   "photos": [
+    "https://img.zumpercdn.com/933113942/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/kcjK9lk9uUFSGLkr5mHCoA~~/AAPDZhA~/H583LtJCU4soO1TAyYxuH5ArA0c8ojGzFuycl14SPjXP3bxAfkvp25qfji4YyrfWvst4CIDfqRHGvmX0HNS2ZKBY8a0tMkbGz7Lh2nLUnE7mPBGT74yXbfCVroG1jjXJ6kvPtyZlSc5Op2bVfdN2oHHSjbKeA7KMPZz4bkUP-9DoAzuNHocEACTEEBEal4LwL1E_EeMllqt5tKz0zhVm_CdMHg8JOSTxPOvlyEMmqYYK_mN3JMU-isggu6pVuPw4Lq3Z0nbmcdcCTfw2Xe0JGaELhym8VXsMOUauolsZ9iUuseLeT8314_BIjOIC7cqvkr249OIxmD17CLs6QsdD92pojznSVpFb5iTBKU8G82e04NfcSR9ZGazeWVzOJ9ZlgNSJ2iVz9nj7LPzRjS8Q-g~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.309923402063,
+   "lon": -121.967971926146,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2346 fatjo pl|1578|santa clara",
+   "address": "2346 Fatjo Pl",
+   "unit": "#1578",
+   "city": "Santa Clara",
+   "zip": "95050",
+   "price": 4130,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS $4,130 \u00b7 3 Beds | 1 Bath 2346 Fatjo Pl #1578, Santa Clara. Call (844) 335-5065 ext. 7774",
+   "photos": [
+    "https://img.zumpercdn.com/731806387/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/HmXhbCwMz5XCnPCiadbQew~~/AAPDZhA~/gD1sv993XPkNaenNRbieESyp4m_C-JakGKUr-0jj7FxKBI-LrTMvyvQKS6_R79tFoVcec9A3TMR1465OC2HURVpoVTu3BN5Tb8gBQaTLZblg9vxVauAn0EQITG9pBNz4GjWJwG8528mMvzleUmS9bljGufsM7M2_SUfv34ZRvBmx3M1Hc7X0DjnOVRnyViZULRtDtgQjGMA68j0zRBYDxuUGcJk8_Gjs43aLGpWeRDp_-jKfhLYKO0ji5GLWBtjehtRqa-A3RYDWku7okLEyrATEifxusPB9qXBrrITG2Q-ULkNMs5U_abHSmULWOaWbFDK3J_sRSvqr7xKEotNmCudPActg2cirk74dd0oQ7dLyDUjyEqcMB4RdTBOGz-42"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.355082721284,
+   "lon": -121.966299701424,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4130,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "10065 judy ave|1570|cupertino",
+   "address": "10065 Judy Ave",
+   "unit": "#1570",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 2910,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS $2,910 \u00b7 2 Beds | 2 Baths 10065 Judy Ave #1570, Cupertino. Call (844) 326-6607 ext. 7735",
+   "photos": [
+    "https://img.zumpercdn.com/760600148/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/icvshbTYArUzrso0AzWlhQ~~/AAPDZhA~/Wqt7GMw51w79Hj_-3yxuePmpL_cHGnxztIokbPvOyogt5aMFA5M9mZBgJuLWDYPxeQ5xNpo-wDAEt6qHJDNOowHhvrhz9S82GPRly7icZFHRaelWn5osqWaYE93AQw2CQ9mYGWAwVSHrUzQT3rngEmVO8eY2XYVLK2cb6VAVZVp9ox1SvY-nonoWATAgGZRPw94F7y0I1T2BjZtaTWd53VOYNrR-tBO1sZsT4RrzBmKbMBggvlIwuyprLCAdk5NkzFqE_H9OLDEfNPfp2H-QPT_1-bqRrqfAZNAML1IMTTP5SSpA1JL6mw5btCm9PJnhAxPAvN2Nq9czFiYHyDqMVYpxlTBItQ1JUimf8XUoOB-v-gwEvwCE4FQVB0Fh4VWcWUYPxRvm5L-koPAnQvyBZA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 2910,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "716 astor ct|1589|mountain view",
+   "address": "716 Astor Ct",
+   "unit": "#1589",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4370,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS $4,370 \u00b7 2 Beds | 2 Baths 716 Astor Ct #1589, Mountain View. Call (844) 326-6875 ext. 5105",
+   "photos": [
+    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/Ln6Lg4y0HBfN99Uz8Exa9w~~/AAPDZhA~/ReyHSKsb_Q3hpQpw15sIkA2KbukSYl1ed1P8JrcHwE7_r2e1OcE9zjHB32uFOtSgGVvrHEJP88-W6cWbOkETiOeGucLH1qUSkIv6Y-rsPEZNDxKQz_ObO1BQAtOackUgDa7J4H-TjsRQVsBVF0Nt0__0QxIdj3fOMu3gZHc3TTeYfJm64706WKdM9tT-j_bja2bwRg_GECr_BgsZQEEfEac8JK2Ic1mr4PBwv-I6NZ1-5IyZ3Wj1WoU0q6nSOlg16gPp-o8u3vRIWaa0PQ3XBgV2rJb3-c-M91F67UyobQJy_LXUB3NontCk9ij-R-_QZw6wcTcv83fVcsoBG0kMpA4cfnuynBrNR-MKJd2ASo7EgUmD9OhV0UDBiYKLJLfH"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4370,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3725 terstena pl|unit 144|unit 144",
+   "address": "3725 Terstena Place",
+   "unit": "Unit 144",
+   "city": "Unit 144",
+   "zip": "",
+   "price": 1880,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,880 \u00b7 1 Bed | 1 Bath 3725 Terstena Place, Unit 144",
+   "photos": [
+    "https://img.zumpercdn.com/929662586/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/RWm8nTM2zkHmgD_utxUu6A~~/AAPDZhA~/_Az0Lnq7v3f3vxFI538OVWBVB7srBRdkI1VGxgmYmZpsDhI43HUdl2AQCvnID_NS4RgjQyoMWYCO2kqY8lHlbgZ7u37BHHul1UrRn98bjT2DFPoXGCbyydWAxv5El7vhdDTnJX1teaHsVtsQZVSWRZpmpqw52QlaVQbo7fcC1Pu3Hu9h2TSz9SuCMxvUk2XYA2VjBCh1l43zKcxT5k8Nv8_fX2Sw3osUdi7Zh7yOdGzwmkagWPqCBdL9AQbzlGeK_tyawnagSRDGHcX2YGFyUyEemEzY6P80w5LTfs5cwvTnMAC6OGxE-TE53RTJVOLtlXMsN0kWTHNTUhCfIrFEZBcUZnR3R-KyNlPst48Iua5PWa0lPXfO7Pl2AxoeVGpt7a6WRZPiipF7JEyTk76SEA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1880,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "280 easy st||",
+   "address": "280 Easy St",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 1395,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,395 \u00b7 2 Beds | 2 Baths 280 Easy St",
+   "photos": [
+    "https://img.zumpercdn.com/938548760/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/KvfwmoNsrLoaZLXlGL877g~~/AAPDZhA~/wa6ffL5Si803Tr32U1pNsg_8JegO2H_Y54OMQJe23ur-jDrIfXwHazUJKW5a6wqj3n3nuEpgkK966RDiZTikVQMVCE7HMf1EjVsdhNfsidstTD90tgLlfQMfdzruK3YwV09Iijk-cv6px44vX1SPhLztNG_9oE4DK9nS41MWqaw_FTPIzwQwXJJAR91N5KGInxDkCcEXzpyojg-YLI7KkOmWlHWFBnmwD1tgDT1v7qtkAaHSWdtr5QRDhHXA4bVlBom71OkGzUufme7MnP-bh6KjkZkhDHNPXvIlnDzhVHpPm-8uR-tRasCctnRLGKLjQVkC74O7AGp638QrwOTb4wtxpbUaKxgXE3XHSN-9dum2bp-tbqd_RoQBADp91-PM8RsdD9SajUoWNlgfJ9StVi6chw1CSvw7atjp8hog8tQ~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1395,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4691 albany cir|unit 126|",
+   "address": "4691 Albany Circle",
+   "unit": "Unit 126",
+   "city": "",
+   "zip": "",
+   "price": 1850,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,850 \u00b7 1 Bed | 1 Bath 4691 Albany Circle, Unit 126",
+   "photos": [],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/GLIlm1yL9VkebuJR2IYZ3A~~/AAPDZhA~/uFmyaEIxKzubZ-1vfXt0lABAX7Bsl_ahojjHvGf4Ju5v2gLqwSu-pP_DqFdhAjW-rvvaMSHvy9KFT2RhffCL4ZFHFaBn840d_L_y8L65vrZMihOKWhH4ZACLvGpVVxJnxxg6Z914UGZzZuyYbF_nFOUmlHLS1oCOkpBbetF3pbUx_C4O-UxO2Nj8AtpFuw10yFQAXs98XsY9ZaOUHoTKBWn1gyx7C-wXnzDlhzJZF1uw2DuuYXXzKB7fz6DeMXs1sDcbVn1g3t4MwvNKeJyBR4QkRzzvA8948jhxTuLWfI2EOvGPRWbXHRvYMstcA2suxe9X2q9Mu5TiJ8zktywfbfngEg-fzFBczIN5uOKkBw1WVeLHXjLFITPZyFg3J60a2VM5gANl5Bj6kG0eeM7rxZKanv7esxeWCKS39LCMkiY~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-11-29T23:22:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 1850,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  }
+ ]
 }
