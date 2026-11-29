@@ -127,6 +127,15 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
             counts[status] += 1
             touched[l.key] = l
 
+    # Retry listings whose Claude rating or OSM lookup failed on an earlier run.
+    incomplete = [l for l in store.listings.values()
+                  if l.status == "active" and l.key not in touched
+                  and ((use_ai and not l.ai) or (l.lat is not None and "freeway_miles" not in l.geo))]
+    for l in incomplete[:40]:
+        touched[l.key] = l
+    if incomplete:
+        log.info("retrying %d listings with a missing rating or location check", min(len(incomplete), 40))
+
     for l in touched.values():
         try:
             enrich_and_score(l, cfg, use_ai=use_ai)
