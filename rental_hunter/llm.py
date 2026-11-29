@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+import json
 import logging
 from typing import Any
 
@@ -23,22 +24,44 @@ def client():
     return _client
 
 
-def call_tool(model: str, system: str, content: list[dict] | str, tool: dict, max_tokens: int = 4000) -> dict[str, Any]:
-    """Ask Claude to answer only by calling `tool`; return the tool input dict."""
+# Keywords the structured-outputs JSON schema subset rejects; ranges are clamped in code instead.
+_UNSUPPORTED = {"minimum", "maximum", "maxItems", "minLength", "maxLength"}
+
+
+def _strict_schema(node: Any) -> Any:
+    """Copy a tool input_schema into a form structured outputs accepts."""
+    if isinstance(node, list):
+        return [_strict_schema(n) for n in node]
+    if not isinstance(node, dict):
+        return node
+    out = {k: _strict_schema(v) for k, v in node.items() if k not in _UNSUPPORTED}
+    if out.get("type") == "object" or "properties" in out:
+        out["additionalProperties"] = False
+    return out
+
+
+def call_tool(model: str, system: str, content: list[dict] | str, tool: dict, max_tokens: int = 16000) -> dict[str, Any]:
+    """Get JSON matching `tool["input_schema"]` back from Claude.
+
+    Uses structured outputs (output_config.format) rather than a forced tool call: current models
+    (Sonnet 5.5, Opus 5.5, ...) reject tool_choice "tool"/"any" with a 400. max_tokens is generous
+    because adaptive thinking counts against it.
+    """
     if isinstance(content, str):
         content = [{"type": "text", "text": content}]
     resp = client().messages.create(
         model=model,
-        max_tokens=max_tokens,
-        system=system,
-        tools=[tool],
-        tool_choice={"type": "tool", "name": tool["name"]},
+        max_tokens=max(max_tokens, 16000),
+        system=f"{system}\n\nTask: {tool['description']}",
+        output_config={"format": {"type": "json_schema", "schema": _strict_schema(tool["input_schema"])}},
         messages=[{"role": "user", "content": content}],
     )
-    for block in resp.content:
-        if getattr(block, "type", "") == "tool_use":
-            return dict(block.input)
-    raise RuntimeError(f"model returned no tool call (stop_reason={resp.stop_reason})")
+    if resp.stop_reason in ("refusal", "max_tokens"):
+        raise RuntimeError(f"no usable answer from {model} (stop_reason={resp.stop_reason})")
+    text = next((b.text for b in resp.content if getattr(b, "type", "") == "text"), None)
+    if text is None:
+        raise RuntimeError(f"model returned no JSON (stop_reason={resp.stop_reason})")
+    return json.loads(text)
 
 
 def image_block(data: bytes, media_type: str) -> dict:
