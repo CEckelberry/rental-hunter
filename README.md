@@ -2,7 +2,7 @@
 
 A personal rental search for Cole, Mia and Willy: Silicon Valley, 3bd/2ba house (townhome/condo OK), move-in around Feb 1 2027.
 
-Three times a day a GitHub Action pulls new listings, merges duplicates across sites, drops dealbreakers, works out how quiet the street is, has Claude rate the kitchen, quality, yard and dog-friendliness from the photos and text, and scores every home out of 100. Results go to a dashboard on GitHub Pages, and anything new scoring 70+ is emailed to both of you.
+Three times a day a GitHub Action pulls new listings, merges duplicates across sites, drops dealbreakers, works out how quiet the street is, has Claude rate the kitchen, quality, yard and dog-friendliness from the photos and text, and scores every home out of 100. Results go to a dashboard on GitHub Pages, and anything new scoring 60+ is emailed to both of you.
 
 ```
  Zillow · Redfin · Realtor · HotPads ─┐
@@ -16,7 +16,7 @@ Three times a day a GitHub Action pulls new listings, merges duplicates across s
         │
         ├─► docs/  (dashboard, GitHub Pages)
         ├─► data/listings.json (state, committed back to the repo each run)
-        └─► email digest (new listings 70+)
+        └─► email digest (new listings 60+)
 ```
 
 **Why email alerts instead of crawling Zillow and friends?** The big portals block crawlers and their terms forbid scraping, so a crawler would spend its life fighting bot detection and breaking. Every one of them sends saved-search alerts, though, often within minutes of a listing going live. Claude reads those emails, so a template change on Zillow's side doesn't break anything.

@@ -83,7 +83,7 @@ scoring:
 
 digest:
   enabled: true
-  min_score: 70
+  min_score: 60
   hot_score: 85            # flagged with a fire emoji in the subject
   subject_prefix: "[Rental Hunter]"
 
