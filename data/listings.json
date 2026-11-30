@@ -1,9 +1,9 @@
 {
  "meta": {
-  "last_run": "2026-11-30T00:43:14+00:00",
+  "last_run": "2026-11-30T02:32:38+00:00",
   "last_counts": {
-   "raw": 44,
-   "new": 26,
+   "raw": 16,
+   "new": 11,
    "updated": 0
   },
   "active": 9
@@ -270,7 +270,7 @@
    "lat": 37.34616270258,
    "lon": -121.992921483813,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -646,7 +646,18 @@
     "pet policy not stated, ask about Willy"
    ],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 550,
+    "arterial_name": "South Mathilda Avenue",
+    "rail_meters": 249,
+    "street_name": "Carroll Street",
+    "street_class": "unclassified",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
    },
    "walk": {},
    "ai": {
@@ -861,7 +872,7 @@
    "lat": 37.320930120967,
    "lon": -122.013951645191,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -3083,7 +3094,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -3337,7 +3348,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -3679,7 +3690,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/759350049/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vz2w6vb908my04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=87c92611-02b5-4640-8d86-e9fa00d2b599&mid=e8e4d2fe-58eb-429c-923d-5fdf1aa9fead&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-11-30T00%3A20%3A28Z&T=email&C=listing-recommendations-list-followup-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=409&bsft_lx=59"
    },
@@ -3689,7 +3702,7 @@
    "lat": 37.301209710415,
    "lon": -121.929139694646,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -3959,6 +3972,505 @@
    ],
    "status": "filtered",
    "filter_reason": "320 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1274 flora ave|1|san jose",
+   "address": "1274 Flora Ave",
+   "unit": "1",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4100,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1180,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/936222941/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vl2q6eb00p1604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4100,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1180 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2990 neet ave||san jose",
+   "address": "2990 Neet Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3795,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1000,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/922552100/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vz2r65bt095f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3795,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1000 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1001 princess anne dr||san jose",
+   "address": "1001 Princess Anne Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4995,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1185,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/932084539/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vt2z6sbw02ht04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1185 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1824 market st||santa clara",
+   "address": "1824 Market St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95050",
+   "price": 4995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1594,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/929339617/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/va2j6lb40v4q04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.342385457763,
+   "lon": -121.952498679268,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vb296yb005jw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59",
+   "address": "Palms at the Pruneyard",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "",
+   "price": 3900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/934954629/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb296yb005jw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3900,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "350 rutland ave||san jose",
+   "address": "350 Rutland Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95128",
+   "price": 3830,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1216,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/730966236/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v62g6obv04m304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.322422634206,
+   "lon": -121.925830147019,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3830,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "19701 vineyard ln||saratoga",
+   "address": "19701 Vineyard Ln",
+   "unit": "",
+   "city": "Saratoga",
+   "zip": "95070",
+   "price": 4995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1392,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/934121533/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg2p6ibo0t5404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.277652293529,
+   "lon": -122.007313022167,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Saratoga)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-2bx2b-town-home-limited-time/kUcuCqsNG6rACba5u6mHGQ",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4590,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1336,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "\u00e2\u00ad2bx2b Town Home LIMITED-TIME OFFER! 2 Weeks FREE at Tamarind Square!",
+   "photos": [
+    "https://images.craigslist.org/00606_3ubHv564dMH_0zu0qC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-2bx2b-town-home-limited-time/kUcuCqsNG6rACba5u6mHGQ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4590,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vx2y6ab90lz604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=284b186b-c0d8-445e-9a34-c07f24f79808&mid=aa1ece48-a90c-4430-9221-4f576805c28f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-11-30T01%3A45%3A14Z&T=email&C=specials-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=416&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3499,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS 3D TOURS $3,499 2 Beds | 1 Bath Riley Square, Sunnyvale Call (408) 317-4146",
+   "photos": [
+    "https://img.zumpercdn.com/932202390/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vx2y6ab90lz604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=284b186b-c0d8-445e-9a34-c07f24f79808&mid=aa1ece48-a90c-4430-9221-4f576805c28f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-11-30T01%3A45%3A14Z&T=email&C=specials-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=416&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3499,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vh2s6ybs0eb104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=284b186b-c0d8-445e-9a34-c07f24f79808&mid=aa1ece48-a90c-4430-9221-4f576805c28f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-11-30T01%3A45%3A14Z&T=email&C=specials-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=416&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3087,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS 3D TOURS $3,087 1 Bed | 1 Bath Riley Square, Sunnyvale Call (408) 317-4146",
+   "photos": [
+    "https://img.zumpercdn.com/932202390/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vh2s6ybs0eb104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=284b186b-c0d8-445e-9a34-c07f24f79808&mid=aa1ece48-a90c-4430-9221-4f576805c28f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-11-30T01%3A45%3A14Z&T=email&C=specials-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=416&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3087,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2080 marich way|20|mountain view",
+   "address": "2080 Marich Way",
+   "unit": "20",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 6695,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $6,695/mo 2 beds 2080 Marich Way #20 Mountain View, CA 94040.",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/2080-marich-way-mountain-view-ca-94040-sq4u5k/20/pad?nid=ee451c1c-ec63-11f1-9a13-728a417f89f1&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-30T02:31:15+00:00",
+   "last_seen": "2026-11-30T02:31:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 6695,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
