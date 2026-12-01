@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_run": "2026-12-01T02:47:37+00:00",
+  "last_run": "2026-12-01T15:28:26+00:00",
   "last_counts": {
-   "raw": 46,
-   "new": 32,
-   "updated": 0
+   "raw": 33,
+   "new": 27,
+   "updated": 4
   },
-  "active": 18
+  "active": 22
  },
  "listings": [
   {
@@ -251,6 +251,125 @@
    "notified": true
   },
   {
+   "key": "230 serena way||santa clara",
+   "address": "230 Serena Way",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 6000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1719,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/933877246/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg216fcv06kh04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.324436709296,
+   "lon": -121.973347984065,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 6000,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.49,
+    "freeway_name": "I 280",
+    "arterial_meters": 139,
+    "arterial_name": "Stevens Creek Boulevard",
+    "rail_meters": 800,
+    "street_name": "Serena Way",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos and no description, so there is no evidence about the kitchen. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "Only the exterior photo is available. The house looks well kept, with a tidy lawn, mature landscaping, newer-looking roof and fencing, and a brick chimney. Interior condition, finishes, and light are unknown. Slightly above neutral for the curb appeal only.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba, 1719 sq ft stucco house with a brick chimney and a landscaped front lawn on a residential street in Santa Clara, listed at $6,000/mo. It meets the size, bedroom, and budget targets, but the listing has no description or interior photos, and its location is less quiet than Cole and Mia want.",
+    "pros": [
+     "Looks like a detached single-family house, not an apartment complex",
+     "1719 sq ft is well above the 1200 sq ft minimum",
+     "$6,000/mo is under the $7,000 budget",
+     "Well-kept exterior with front lawn and mature landscaping",
+     "Residential street, not a through arterial",
+     "A fenced side area is visible, which may mean usable outdoor space"
+    ],
+    "cons": [
+     "About 139 m from Stevens Creek Blvd, a busy arterial, so noise and traffic are likely",
+     "About 0.49 mi from I-280, which may mean some freeway noise",
+     "Not a cul-de-sac and not a dead end",
+     "No interior photos or kitchen info",
+     "Backyard size and fencing are unknown",
+     "Pet policy is not stated",
+     "No description and no available date, which is a problem for an early February move"
+    ],
+    "red_flags": [
+     "Listing has no description at all and no stated pet policy, so dog acceptance and any weight limit are unknown",
+     "No availability date listed",
+     "Only one exterior photo is visible, so interior condition can't be verified",
+     "Close to Stevens Creek Blvd (139 m) and I-280 (0.49 mi), which conflicts with the quiet-street goal"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight, breed, or deposit restriction for a ~50 lb mixed-breed dog?",
+     "Is there a private, fenced backyard, and how big is it?",
+     "Is the home available in early February, and what is the lease length?",
+     "Can we tour in person before any deposit or payment?",
+     "How has the kitchen been updated, and which appliances are included (dishwasher, range, washer/dryer)?",
+     "How much noise from Stevens Creek Blvd and I-280 is audible inside and in the yard?",
+     "Which utilities are included, and what are the typical monthly costs?",
+     "What are the security deposit and application fees?",
+     "Is it a single-family house on its own lot, and who is the owner or property manager?"
+    ]
+   },
+   "score": 67.6,
+   "breakdown": {
+    "quiet_location": 12.9,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 8.5,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 6000,
+   "notified": true
+  },
+  {
    "key": "1007 bryant way||sunnyvale",
    "address": "1007 Bryant Way",
    "unit": "",
@@ -454,6 +573,110 @@
      "What is the available date, lease length, and security deposit?",
      "Which utilities are included, and who maintains the yard?",
      "Can we tour in person before applying or paying any deposit?"
+    ]
+   },
+   "score": 65.0,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 8.8,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 5895,
+   "notified": true
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j4fVD86ZqFP7EMQz24LoYKPTrlF_UPAWPvvKvvDcCnxLmvo25xlouxx0NsPwbnjqN3DUaNbMLAtpxVOFQr3LQFnGwC-PdcMWlPyBU4uygJfljJZpeZHdIHnDbwtGcMR5TBpUMdWSywhIlyEvcJuGI0PyWpW2dxbX6knmPmIsXlHnlmYu-JoWVS4ILqGogLGht206OSwFnYzFK04RCsR3MGztpCzjDanf6cIE7jJMN93Cl9deP60i5sCCMzBVCTdb6TgM8WaXFz38aR-jpg7y_Joie-v8n9uo55pNUD2dBVVZHS22STZwczDcMhHInSLHup8R6-GApWCG5rkzmRzcJ47-L2yAh_e9YelmgXS9Wza5h_T_ALxGJz3lgkTd2Q1dW1qexQW8nOnBALL9XvMUwY5u2BUjZoY1wJE5XvqoEsbUsttLQzwCBJkY_uPHZkgqrAXBvaqw1c9GAFLWR3SX9Fycge5_o1YOwk_44pQLJcawfmVjnH0_jmeX02aIDvSoOWfFd_XVZmXocHUotlw7I_1kx79zxaBWBr9uceD85dmXs2nsYqkjAI2-BpBV1e5-JvGJjl6PcuN1RLbSKNae0Mbtd0qyU-BvRNSsSC6VHYshoow8XXXPL37d9eyOKGQmUg%3D",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 5895,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1879,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3 Bedroom Cupertino Home with a Large Backyard Near Apple Park. This 3 bedroom, 2 bathroom home offers 1,879 sq. ft. of living space on a 10,000 sq. ft. lot. The large backyard backs up to a creek, and the interior features fresh paint, new luxury vinyl plank...",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j4fVD86ZqFP7EMQz24LoYKPTrlF_UPAWPvvKvvDcCnxLmvo25xlouxx0NsPwbnjqN3DUaNbMLAtpxVOFQr3LQFnGwC-PdcMWlPyBU4uygJfljJZpeZHdIHnDbwtGcMR5TBpUMdWSywhIlyEvcJuGI0PyWpW2dxbX6knmPmIsXlHnlmYu-JoWVS4ILqGogLGht206OSwFnYzFK04RCsR3MGztpCzjDanf6cIE7jJMN93Cl9deP60i5sCCMzBVCTdb6TgM8WaXFz38aR-jpg7y_Joie-v8n9uo55pNUD2dBVVZHS22STZwczDcMhHInSLHup8R6-GApWCG5rkzmRzcJ47-L2yAh_e9YelmgXS9Wza5h_T_ALxGJz3lgkTd2Q1dW1qexQW8nOnBALL9XvMUwY5u2BUjZoY1wJE5XvqoEsbUsttLQzwCBJkY_uPHZkgqrAXBvaqw1c9GAFLWR3SX9Fycge5_o1YOwk_44pQLJcawfmVjnH0_jmeX02aIDvSoOWfFd_XVZmXocHUotlw7I_1kx79zxaBWBr9uceD85dmXs2nsYqkjAI2-BpBV1e5-JvGJjl6PcuN1RLbSKNae0Mbtd0qyU-BvRNSsSC6VHYshoow8XXXPL37d9eyOKGQmUg%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5895,
+     "source": "redfin"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "no photos"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "The visible description doesn't mention the kitchen at all, and no photos were provided, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The listing mentions fresh paint and new luxury vinyl plank flooring, which suggest recent refresh work. The description is truncated, and no photos were available to assess light, layout, or upkeep. Modest positive from the text only.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "summary": "A 3bd/2ba single-family home in Cupertino with 1,879 sq ft on a roughly 10,000 sq ft lot, with a large backyard that backs onto a creek, near Apple Park. It could suit Cole, Mia and Willy well on size, yard and price, provided the pet policy is confirmed and the street is quiet.",
+    "pros": [
+     "Single-family home matching the 3bd/2ba requirement",
+     "1,879 sq ft is well above the 1,200 sq ft minimum",
+     "Large backyard on a roughly 10,000 sq ft lot, backing to a creek, giving space for a dog",
+     "Fresh paint and new luxury vinyl plank flooring",
+     "Rent of $5,895 is under the $7,000 budget",
+     "Near Apple Park, which is convenient for software engineers"
+    ],
+    "cons": [
+     "Pet policy is not stated in the listing",
+     "Kitchen condition is not described",
+     "Street type, traffic and freeway proximity are unknown",
+     "Creek-adjacent yard may mean fencing gaps, damp or mosquito issues, or flood risk",
+     "Walkability is unknown because no walk score was given",
+     "Availability date is blank, so it is unclear whether it fits an early February move",
+     "Description is truncated, so some details may be missing"
+    ],
+    "red_flags": [
+     "Pet policy is not stated, so dogs are unconfirmed",
+     "Unclear whether the backyard is fully fenced next to the creek, which matters for a dog",
+     "No availability date listed"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there any weight or breed limits for a ~50 lb dog? What are the pet deposit or pet rent?",
+     "Is the backyard fully fenced and secure, including the creek side?",
+     "What is the kitchen like (appliances, counters, storage)? Can you share photos?",
+     "What is the street like: cul-de-sac or through street, and how close are the nearest major roads and freeways?",
+     "Is the home available for early February, and what is the lease term?",
+     "Is there any flood or drainage history from the creek?",
+     "Which utilities are included, and who maintains the yard?",
+     "Can we tour the home in person before submitting a deposit?"
     ]
    },
    "score": 65.0,
@@ -1586,7 +1809,18 @@
     "no photos"
    ],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 0.83,
+    "freeway_name": "I 280",
+    "arterial_meters": 387,
+    "arterial_name": "Sand Hill Road",
+    "rail_meters": 800,
+    "street_name": "Eastridge Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
    },
    "walk": {},
    "ai": {
@@ -1634,9 +1868,9 @@
      "Who is the owner or property manager, and can you verify ownership?"
     ]
    },
-   "score": 54.3,
+   "score": 56.7,
    "breakdown": {
-    "quiet_location": 16.5,
+    "quiet_location": 18.9,
     "kitchen": 6.0,
     "overall_quality": 6.0,
     "home_type": 5.0,
@@ -2006,6 +2240,111 @@
    "notified": false
   },
   {
+   "key": "740 arroyo rd||los altos",
+   "address": "740 Arroyo Rd",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1492,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $5,500 per month. New, $5,500/mo 3 bd | 2 ba | 1,492 sqft | Pets 740 Arroyo Rd, Los Altos, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/s6edZPmE7IEx1cvC7elZLw~~/AAAAARA~/U47rN3RlYT7m-xNNkjPXCQ7xXZV5Qv6WgdajaNByBHKOXX92FLA-sLM3lv1-naVPTahI5UHo93q9byO_fSgiJgTHLRLj0VUdzYSsY1dfonR66V04Hlzvk2B1406y1ueeqDItaqpQklEEBPTULp6dKw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19531035_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Db3c1af91-1417-44d1-9a64-6c9a52270456%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201070844e368fbc678bb482a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.381863094172,
+   "lon": -122.094320241621,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no photos"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No evidence about the kitchen in the listing text and no photos provided, so neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No photos or description of condition, finishes, light, or layout. Neutral 5 given no evidence.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba, 1,492 sqft rental at 740 Arroyo Rd in Los Altos for $5,500/mo, with almost no detail beyond the basic stats. It meets the size, bed/bath and budget criteria on paper, but home type, yard, pet rules, and condition are all unverified.",
+    "pros": [
+     "Meets 3bd/2ba requirement",
+     "1,492 sqft exceeds the 1,200 sqft minimum",
+     "$5,500/mo is under the $7,000 budget",
+     "Los Altos location is in a desirable Silicon Valley area",
+     "Listing mentions 'Pets' which may hint at some pet allowance"
+    ],
+    "cons": [
+     "No photos or description to judge kitchen, quality, or yard",
+     "Property type not stated, could be a house, townhome, or unit in a complex",
+     "Pet policy unclear, with no confirmation that dogs are allowed or any weight limit",
+     "Availability date missing, so February timing is unconfirmed",
+     "Street noise and proximity to busy roads are unknown",
+     "Walkability not scored"
+    ],
+    "red_flags": [
+     "Listing is extremely sparse and looks auto-generated, with no photos or description",
+     "Rent of $5,500 for 1,492 sqft in Los Altos is not obviously far below market, so no strong price-based scam signal, but it should still be verified",
+     "'Pets' is ambiguous, so it may mean cats only or small dogs only, and a weight limit could exclude a ~50 lb dog",
+     "No available date, no contact or landlord info"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is this a single-family home, townhome, or a unit in a complex?",
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb mixed-breed dog? What are the pet deposit or pet rent?",
+     "Is there a private yard, and is it fenced?",
+     "What is the move-in availability, and can we do an in-person tour before sending any deposit?",
+     "What is the condition of the kitchen, and have the appliances been updated?",
+     "Is the street quiet, and how close is it to major roads or Foothill Expressway/El Camino?",
+     "What is the lease term, and which utilities are included?",
+     "Can you confirm ownership or management company details?"
+    ]
+   },
+   "score": 50.9,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.4,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
    "key": "10067 judy ave||cupertino",
    "address": "10067 Judy Ave",
    "unit": "",
@@ -2130,6 +2469,131 @@
    "notified": false
   },
   {
+   "key": "34 starlite ct||mountain view",
+   "address": "34 Starlite Ct",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4750,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1200,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Enjoy comfort and convenience in this desirable 3-bedroom, 2.5-bathroom townhome situated in a well-maintained, centrally located community. - Spacious and inviting living areas featuring charming...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/49528e5d-4120-433d-9ae7-99ea3ded4c41/ruphoto/genRu.0_2.jpg",
+    "https://ap.rdcpix.com/11c9feb761c055e6cba6f02d01596cd3l-m523816059od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Fh4dUHy8gFQEHDYW27KYVw~~/AAAAARA~/wX8lcjxbiaEWyx2r_9Ws79a5IMe9SmLSY_ltWuDUYuB8AW1L_7sq7761FCAAaRtjBcWKZhuAPLMm8abVoWsgEBbJ1J0DdUdyA9220osJjS_Uk9Zot6GuPkc03H_0IjDsIrMiyfVm-KGwvft9ZWxjnQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F19513271_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1796089797606.Qjf1wbxWuZM5DOJ3oeCdzQ.JyC_MTpbC_rVO7vGYRvY2w.Ri_ETnFIr41w29oX5PlYUn1vUnwrQw1nbSJyz9-7Db4%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261201-13541323-090d-4469-b548-a4c6ee88d7b5%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=0295658ccb6e4753b7dc95b1abb2ed22&_e=Yc_87JtuEFfdxqRKt-UGjbKHrWeubvQ-5NxctWobXj1srsJz5RSRx16lS2-K01D_DROMXIe0du7T6RIfLQgOpn7sq6-rpkLtFV6FniTIHBcMX799L5YxiNvxRBX5QBXjGDBbJ3JVHu2k5Vld1eJtPd45mxDULNlKyCwjUr2ZUL2tEbTWRpmsJJb_uVnPHzLLoB8aUZ13q4T9NeGtshJY4mvZFb3ikfy7pkEqqNKXA2sZJDfLj0a8-UdRB9yieyH3ohqIZFCAVLbrnIIUs1Gdpid2U10XZ4cwUpfH42M5X7y50TJte4ZRDlF5yvnrOSNoZ2e17507N6toKDp1lj_Ty22OGXD7gwZZsTBGsWzxgD96gGjR_oBMvWYg75U-Zdq3nxrX0XCFcV6NDte2rtdYev3aIOaiq7gsBprMOZELE-rKEhu-yF_zOtl3S9-YRqiCnBl13dGyH7VDfWXmrZ-NWewmVlOBQPbQkRxwKaPxGJ76xFfyJ97R8Ni4qlkmvSlE-4Lz8xJHtfCOuPskoYjX3D9XsJBInDE3mGWqsFS52zIW6sJnHQ8Jm7rBvGyzGOQI1WszEpTA8IzE0FERuSDjZYTxl127-ArljJbce6ybS0jYilqyJ6dkkIx88wGsgx0zDdjVz7CYzxTxCgg9zuQ37KPZnZsj51E-zoCMvvICA6E%3D",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612011400:6b0ca2745060756ffc0587e4:1/25f836fc?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYxMzQ0MTUsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjBlZDQwMjE3YTBmOWEzMjkwZDJhNTAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzM0LVN0YXJsaXRlLUN0X01vdW50YWluLVZpZXdfQ0FfOTQwNDNfTTE1Mzc1LTMxODQ4P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMDExNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=mI-LdIlSruX18KLLnlRZTV2Zo2sdtC1D3Vfq54yoFA4#app"
+   },
+   "sources": [
+    "zillow",
+    "redfin",
+    "realtor"
+   ],
+   "lat": 37.406158796468,
+   "lon": -122.076341252336,
+   "first_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4750,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.29,
+    "freeway_name": "CA 85",
+    "arterial_meters": 155,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 800,
+    "street_name": "Linda Vista Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence. 'New' appears in the listing but may only mean newly listed. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No photos or condition details. Only 'New' is mentioned, which is ambiguous. Neutral 5. The location data shows CA 85 about 0.29 mi away and North Shoreline Blvd 155 m away, which suggests some road noise, but this score covers the unit itself and I'm not adjusting it for that.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/3ba, 1,200 sqft rental in Mountain View at $4,750/mo, with almost no listing detail: no photos, no confirmed property type, no yard information and no clear pet policy. It could suit Cole and Mia on price and size, but little else can be verified, and the location data points to noise from nearby CA 85 and Shoreline Blvd.",
+    "pros": [
+     "Rent of $4,750 is well under the $7,000 budget",
+     "3 bed / 3 bath meets the bedroom requirement and exceeds the bathroom requirement",
+     "Exactly 1,200 sqft, which meets the minimum",
+     "The listing mentions 'Pets', which might mean pets are allowed",
+     "Residential street with a 25 mph limit",
+     "Rail is 800 m away, which is not too close"
+    ],
+    "cons": [
+     "CA 85 is only about 0.29 mi away, so freeway noise is likely",
+     "North Shoreline Blvd, an arterial, is 155 m away",
+     "Not a cul-de-sac according to the location data, despite 'Ct' in the address",
+     "No photos or details on kitchen, condition or yard",
+     "Property type, availability date and pet policy are all unknown",
+     "3 baths in 1,200 sqft suggests a small townhome or condo, possibly in a complex",
+     "Walk score is not available"
+    ],
+    "red_flags": [
+     "Listing is extremely sparse: no photos, no real description, no availability date",
+     "The address says 'Starlite Ct' but the street data says Linda Vista Avenue and not a cul-de-sac, so the location may be imprecise or inconsistent",
+     "'Pets' is not an explicit 'dogs OK' and could hide breed or weight limits (Willy is about 50 lb)",
+     "Rent is somewhat low for a 3bd/3ba in Mountain View; not extreme, but worth verifying",
+     "Only one site (Zillow) is listed, so there is no cross-verification"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there any weight or breed limits for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
+     "What type of property is this (single-family, townhome, condo), and is it part of a complex or HOA?",
+     "Is there a private yard, patio or balcony, and is it fenced?",
+     "Can you share photos or a video of the kitchen and the whole interior?",
+     "What is the exact address and street, and is it on a cul-de-sac? How loud is it from CA 85 and Shoreline Blvd?",
+     "When is it available, and what is the lease term?",
+     "Can we tour in person before paying any deposit or application fee?",
+     "Who owns or manages the property, and can you confirm the ownership?",
+     "Which utilities are included, and is there parking or a garage?"
+    ]
+   },
+   "score": 48.5,
+   "breakdown": {
+    "quiet_location": 9.4,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 1.6,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 4750,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
    "address": "",
    "unit": "",
@@ -2155,7 +2619,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -2237,122 +2701,112 @@
    "notified": false
   },
   {
-   "key": "34 starlite ct||mountain view",
-   "address": "34 Starlite Ct",
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/6E5CI1Xt8RGEFLnY1Si61Q",
+   "address": "",
    "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 4750,
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4745,
    "beds": 3,
-   "baths": 3,
-   "sqft": 1200,
-   "property_type": "unknown",
+   "baths": null,
+   "sqft": 1552,
+   "property_type": "townhouse",
    "pets": "unknown",
    "available_date": "",
-   "description": "For rent, New. 3 bd | 3 ba | 1,200 sqft | Pets",
-   "photos": [],
+   "description": "Spacious 3-Bedroom Sunnyvale Townhome with 2-Car Garage",
+   "photos": [
+    "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg"
+   ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/Fh4dUHy8gFQEHDYW27KYVw~~/AAAAARA~/wX8lcjxbiaEWyx2r_9Ws79a5IMe9SmLSY_ltWuDUYuB8AW1L_7sq7761FCAAaRtjBcWKZhuAPLMm8abVoWsgEBbJ1J0DdUdyA9220osJjS_Uk9Zot6GuPkc03H_0IjDsIrMiyfVm-KGwvft9ZWxjnQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F19513271_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1796089797606.Qjf1wbxWuZM5DOJ3oeCdzQ.JyC_MTpbC_rVO7vGYRvY2w.Ri_ETnFIr41w29oX5PlYUn1vUnwrQw1nbSJyz9-7Db4%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261201-13541323-090d-4469-b548-a4c6ee88d7b5%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/6E5CI1Xt8RGEFLnY1Si61Q"
    },
    "sources": [
-    "zillow"
+    "craigslist"
    ],
-   "lat": 37.406158796468,
-   "lon": -122.076341252336,
-   "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
-     "price": 4750,
-     "source": "zillow"
+     "price": 4745,
+     "source": "craigslist"
     }
    ],
    "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
-    "no photos"
+    "bath count not listed",
+    "no street address, quiet-street check skipped"
    ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.29,
-    "freeway_name": "CA 85",
-    "arterial_meters": 155,
-    "arterial_name": "North Shoreline Boulevard",
-    "rail_meters": 800,
-    "street_name": "Linda Vista Avenue",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false
-   },
+   "geo": {},
    "walk": {},
    "ai": {
     "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description, so there is no evidence. 'New' appears in the listing but may only mean newly listed. Neutral 5.",
+    "kitchen_notes": "No kitchen photos or description; the only image is an exterior shot. Rated neutral at 5 because there is no evidence.",
     "overall_quality": 5,
-    "quality_notes": "No photos or condition details. Only 'New' is mentioned, which is ambiguous. Neutral 5. The location data shows CA 85 about 0.29 mi away and North Shoreline Blvd 155 m away, which suggests some road noise, but this score covers the unit itself and I'm not adjusting it for that.",
-    "yard": 5,
+    "quality_notes": "The exterior looks reasonably maintained, with a two-car garage, a wood fence and landscaping, but the photo was taken at dusk and the parking surface is cracked. There is no interior evidence on condition, finishes, light or layout, so this stays neutral.",
+    "yard": 4,
     "yard_type": "unknown",
-    "dog_friendliness": 5,
+    "dog_friendliness": 4,
     "pets_policy": "unknown",
-    "property_type": "unknown",
+    "property_type": "townhouse",
     "is_apartment_complex": false,
     "evidence": "very_little",
-    "summary": "A 3bd/3ba, 1,200 sqft rental in Mountain View at $4,750/mo, with almost no listing detail: no photos, no confirmed property type, no yard information and no clear pet policy. It could suit Cole and Mia on price and size, but little else can be verified, and the location data points to noise from nearby CA 85 and Shoreline Blvd.",
+    "summary": "A 3-bedroom, roughly 1,552 sq ft townhome in Sunnyvale with a 2-car garage, listed at $4,745/mo. It appears to fit Cole and Mia's size, type and budget criteria, but the kitchen, condition, yard and pet policy are all unverified.",
     "pros": [
-     "Rent of $4,750 is well under the $7,000 budget",
-     "3 bed / 3 bath meets the bedroom requirement and exceeds the bathroom requirement",
-     "Exactly 1,200 sqft, which meets the minimum",
-     "The listing mentions 'Pets', which might mean pets are allowed",
-     "Residential street with a 25 mph limit",
-     "Rail is 800 m away, which is not too close"
+     "Priced well under the $7,000 budget at $4,745/mo",
+     "1,552 sq ft exceeds the 1,200 sq ft minimum",
+     "3 bedrooms and a townhouse format match the wish list",
+     "2-car garage",
+     "Photo shows a fenced area that may be a private patio or yard",
+     "Exterior looks decently kept and part of a townhome community, not a large apartment complex"
     ],
     "cons": [
-     "CA 85 is only about 0.29 mi away, so freeway noise is likely",
-     "North Shoreline Blvd, an arterial, is 155 m away",
-     "Not a cul-de-sac according to the location data, despite 'Ct' in the address",
-     "No photos or details on kitchen, condition or yard",
-     "Property type, availability date and pet policy are all unknown",
-     "3 baths in 1,200 sqft suggests a small townhome or condo, possibly in a complex",
-     "Walk score is not available"
+     "Pet policy not stated, which is critical with a ~50 lb dog",
+     "Bathroom count not listed; 2 baths are needed",
+     "No interior photos, so kitchen and condition are unknown",
+     "Yard size and usability unknown; the fence may only enclose a small patio",
+     "Available date missing, so timing for early February is unclear",
+     "Exact address and street are unknown, so noise and walkability can't be judged",
+     "Cracked pavement in front, and the shared lot suggests an HOA or complex setting",
+     "Craigslist-only listing with a very thin description"
     ],
     "red_flags": [
-     "Listing is extremely sparse: no photos, no real description, no availability date",
-     "The address says 'Starlite Ct' but the street data says Linda Vista Avenue and not a cul-de-sac, so the location may be imprecise or inconsistent",
-     "'Pets' is not an explicit 'dogs OK' and could hide breed or weight limits (Willy is about 50 lb)",
-     "Rent is somewhat low for a 3bd/3ba in Mountain View; not extreme, but worth verifying",
-     "Only one site (Zillow) is listed, so there is no cross-verification"
+     "Listing has almost no detail (no address, baths, pet policy or availability), so verify it is real before sharing personal info",
+     "Price is not suspiciously low for a 1,552 sq ft Sunnyvale townhome, but it is on the lower side; never send a deposit before an in-person viewing",
+     "Possible breed or weight limits in HOA or community rules could affect Willy"
     ],
     "scam_risk": "medium",
     "questions_for_landlord": [
-     "Are dogs allowed, and are there any weight or breed limits for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
-     "What type of property is this (single-family, townhome, condo), and is it part of a complex or HOA?",
-     "Is there a private yard, patio or balcony, and is it fenced?",
-     "Can you share photos or a video of the kitchen and the whole interior?",
-     "What is the exact address and street, and is it on a cul-de-sac? How loud is it from CA 85 and Shoreline Blvd?",
-     "When is it available, and what is the lease term?",
-     "Can we tour in person before paying any deposit or application fee?",
-     "Who owns or manages the property, and can you confirm the ownership?",
-     "Which utilities are included, and is there parking or a garage?"
+     "Are dogs allowed, and is there any weight, breed or pet rent/deposit limit for a ~50 lb mixed-breed dog?",
+     "How many bathrooms are there?",
+     "What is the exact address, and can we see interior photos or a video tour?",
+     "Is there a private fenced yard or patio, and how big is it?",
+     "What is the move-in date, and is early February available?",
+     "Is this part of an HOA or complex, and what are the rules?",
+     "What is the condition of the kitchen and appliances, and are any included, like a washer/dryer?",
+     "How close is it to main roads or freeways, and is the street quiet?",
+     "What are the lease terms, deposit and application process, and can we tour in person before paying anything?"
     ]
    },
-   "score": 47.0,
+   "score": 45.7,
    "breakdown": {
-    "quiet_location": 9.4,
+    "quiet_location": 7.0,
     "kitchen": 6.0,
     "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 5.0,
+    "home_type": 6.5,
+    "yard": 4.0,
     "walkability": 5.0,
     "price": 10.0,
     "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 1.6,
+    "layout": 4.5,
+    "size": 3.7,
     "scam_penalty": -10.0
    },
-   "scored_price": 4750,
+   "scored_price": 4745,
    "notified": false
   },
   {
@@ -4110,7 +4564,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 4009,
+   "price": 3877,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -4119,7 +4573,8 @@
    "available_date": "",
    "description": "SPECIALS 3D TOURS 3 Beds | 2 Baths Call (408) 317-4261",
    "photos": [
-    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/897206207/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vm2m6ob50zpd04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -4130,7 +4585,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-11-30T20:45:54+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -4145,6 +4600,11 @@
     {
      "date": "2026-11-30",
      "price": 4009,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3877,
      "source": "zumper"
     }
    ],
@@ -5178,7 +5638,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95050",
-   "price": 4995,
+   "price": 4895,
    "beds": 3,
    "baths": 2,
    "sqft": 1594,
@@ -5188,7 +5648,8 @@
    "description": "",
    "photos": [
     "https://img.zumpercdn.com/929339617/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/934954629/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/934954629/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/916462038/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/va2j6lb40v4q04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=75c2dad3-c899-4a81-a85a-4ef7fad4f22e&mid=0f38a953-3c4e-435a-a5e7-03a33ddb0844&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-11-30T00%3A38%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
@@ -5199,11 +5660,16 @@
    "lat": 37.342385457763,
    "lon": -121.952498679268,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
      "price": 4995,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-01",
+     "price": 4895,
      "source": "zumper"
     }
    ],
@@ -8331,7 +8797,8 @@
    "description": "$4,250 \u00b7 3 Beds | 2 Baths 2090 Harrison St, Santa Clara",
    "photos": [
     "https://img.zumpercdn.com/936698362/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/936698362/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/uMmQORqloP3NTccyxHL79g~~/AAPDZhA~/P-pJ3URIOtH316y6CqFwbvfb4F5WuMaaP6PpRoO70ka3FovHW8Gs9ukb0wfZNakgABGtVdLFWGRDp9B5LqGaPBT_is9Qdmg6JlfQkCxXxMM-3ND3MzBv74yOZggkg9Z8viU3XNKIxWH3aQB2StpBgn3hkc2L7Eb4JDmIoKpxXNC47RKeTl-t0rP9cRtvfYqvfuIiWGd0RXlK7IMA1tCI6sTGlI2c9brg2d1vASmI5OaNJLr7ti5akMpH6Iky0aca9n3JjSfsZoeVH6P4Qh3nnvFYc4CvkLKuyaZNfgV-Xhuowv8Jy4IAtfSZ3MJJ1OO_eylUj_zbjfUNz6QVATPPEYfOzjwI9OD9BwNot1n20Reo-RrvN9a5_IQrlx45sHtx"
@@ -8342,7 +8809,7 @@
    "lat": 37.34918269981,
    "lon": -121.961632417968,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -9019,6 +9486,1029 @@
    "geo": {
     "place_checked": true
    },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-this-single-family-home/hSvSbaKuPGa4wUG4e1VGQX",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1200,
+   "beds": 4,
+   "baths": null,
+   "sqft": 1040,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,200 - 4br - 1040ft 2 - ## This single-family home $# (San Jose, CA)",
+   "photos": [
+    "https://images.craigslist.org/00T0T_joKliSveSVI_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-this-single-family-home/hSvSbaKuPGa4wUG4e1VGQX"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1040 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-brand-new-bedroom-bath-back/8MuC5LUAk2tMqnv3FLMoVP",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto, Ca",
+   "zip": "",
+   "price": 1500,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1097,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "~!@Brand new 2 bedroom 1 bath back house%^",
+   "photos": [
+    "https://images.craigslist.org/01515_4C5q9NwIyag_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-brand-new-bedroom-bath-back/8MuC5LUAk2tMqnv3FLMoVP"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 1500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1097 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/atherton-recently-updated-single-family/tRhu6qqr7mncvyfptcfL3N",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1295,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Recently updated single-family 2-bedroom, 1-bath home",
+   "photos": [
+    "https://images.craigslist.org/00101_930fr2kSJl3_0fu0bC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/atherton-recently-updated-single-family/tRhu6qqr7mncvyfptcfL3N"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 1295,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/atherton-recently-updated-single-family/hwSWabCpHs6tWKsZSkKEsb",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1200,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Recently updated single-family 2-bedroom, 1-bath home (Redwood City)",
+   "photos": [
+    "https://images.craigslist.org/00909_MjYpIIn0X3_09i06Y_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/atherton-recently-updated-single-family/hwSWabCpHs6tWKsZSkKEsb"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "665 kirkland dr|10|sunnyvale",
+   "address": "665 Kirkland Dr",
+   "unit": "10",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 980,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$980 - 2br - 665 Kirkland Dr #10 Sunnyvale HOME (sunnyvale)",
+   "photos": [
+    "https://images.craigslist.org/00E0E_6HX2gAdRHYX_0gw09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-665-kirkland-dr-10-sunnyvale/4hRCxZ5tjPUryqDHKEyEC7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 980,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4969 bunkhouse st||fremont, ca",
+   "address": "4969 Bunkhouse St",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94555",
+   "price": 5299,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1973,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $5,299 per month. For rent, New: $5,299/mo 4 bd | 3 ba | 1,973 sqft | Pets",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/MRaA-web01dt4PrmDai00Q~~/AAAAARA~/LGEbBOa8SCoIUceb8CT5ftlJZwbn-jNk_gvKOUTFORr51BcZSqHfLakoRgC-ZwRgaR_zoyntjU4RonDxhkTTNvWL0BQ2vG4cnHBTBaZLSmOINF5N85DVv4S7n_F36rcS7zPHYVbO4y8tGujuGj8gwQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F250134918_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D3858a94b-b376-4a17-8022-bc3b12280d40%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026120105375460f265c18de0e172%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.571133486162,
+   "lon": -122.061441572677,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5299,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1327 maria way||san jose",
+   "address": "1327 Maria Way",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 5100,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1350,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $5,100 per month (total monthly price). For rent, New. $5,100/mo Total monthly price. 3 bd | 2 ba | 1,350 sqft | Pets. 1327 Maria Way, San Jose, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19608911_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=ea48be0b-99ad-45d5-9e0f-2c7f88137c62%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_medium=email&utm_content=forrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.300839753374,
+   "lon": -121.958677092275,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-well-appointed-bedroom-25/wmq7kuhxVhViopuCCNMY9d",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 3755,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Well appointed 2 bedroom, 2.5 Palo Alto Home (palo alto)",
+   "photos": [
+    "https://images.craigslist.org/00t0t_kmQ0giP9K4x_0kE0dK_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-well-appointed-bedroom-25/wmq7kuhxVhViopuCCNMY9d"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3755,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-bedroom-bath-condominium/hGLNjbtvuJCsnSXp1upBeD",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 3789,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "condo",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,789 - 2br - 2-bedroom, 2-bath condominium (menlo park)",
+   "photos": [
+    "https://images.craigslist.org/00O0O_7u8VAoU2SVC_0aJ077_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-bedroom-bath-condominium/hGLNjbtvuJCsnSXp1upBeD"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3789,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2347 boxwood dr||san jose",
+   "address": "2347 Boxwood Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4600,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1040,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/719857158/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v12p6ac00a2304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4600,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1040 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vz296vcl0qs604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3748,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Willow Creek, San Jose. Total Monthly Price.",
+   "photos": [
+    "https://img.zumpercdn.com/380575339/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vz296vcl0qs604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3748,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "207 watson dr||campbell",
+   "address": "207 Watson Dr",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "",
+   "price": 4095,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 810,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/939360770/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vq2e67cg0rnp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4095,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "810 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vr216ecu0asf04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3095,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Menclair Apartments, San Jose",
+   "photos": [
+    "https://img.zumpercdn.com/922195449/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vr216ecu0asf04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3095,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vk286mc1017q04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "",
+   "price": 4237,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Revere Campbell, Campbell. Call (925) 568-7594. SPECIALS, 3D TOURS",
+   "photos": [
+    "https://img.zumpercdn.com/932200715/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vk286mc1017q04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4237,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vp2p6dc80uds04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3539,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Marina Cove, Santa Clara. Call (408) 317-4530. 3D TOURS",
+   "photos": [
+    "https://img.zumpercdn.com/932200596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vp2p6dc80uds04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3539,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vy2k6zcf0bef04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3167,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Le Parc, Santa Clara. Call (408) 317-4285. 3D TOURS",
+   "photos": [
+    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2k6zcf0bef04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3167,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vg2y6ock00ao04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3110,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Creekside Apartments, San Jose",
+   "photos": [
+    "https://img.zumpercdn.com/936698362/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg2y6ock00ao04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3110,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j5_bGrhu73QJZpU2QFy3QCALJN93BaS-4E5okUcfFnwsdnnPpdBLPUhztgQNN6w52Dw9SRZAwv6LFHG-W1evONGebbWtkLu2bywdm7JCV6Cuc4jZsUrm_IdN7xeq0ClURhEHQ6POqNShrV2ywIyRRA0ORZCJoQ8c3D8cZ4nZHCx8vRWuLOyHo1BW66KntW52-EIdfgBuFQUFH_OCAXcc4LSj3GoDDeQ6vlONAkXKpj_ao4ac7itxERfoPLvlRMdJIK_Q3v1eOjKoKuOrb25dBwmR6L8xpcZn2gyxMTTHa6e0akGne8-a-JmrUGlJg0VcuVWcPpfer2gAHwfYRFtcEwvgGNcu-xxz6wEteuGIVvWoz_e2ScdUd0YRpjx8Vy11shoO7w7HqphQ0nWtvARt5--OAaV6aUDW4nzjIlB9RPokJ94MVQZ3ZezFP7hrqJqRIZUitPQWOk5FBTd1GwY672fpScehc26bPH3vWOabrmxjuCIY13GBbE2Q5NPbBpMdXxKdPVVBejVGLvXhCUhGPDAXXpekVM-Rs0-xr8rVq7BIUaa2akJixBlLCsioXGBK8pG7sCQHS-Wx7MiAIqtQRfLbkr1jNbXCgWwpXo_at_LQAcBwUXfxc6Ratg1qqDV1jPEMH-VoXInyS_XN5ZXDm6thtFC0En6ItEKPeCICXtJw%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 3364,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Villages at Cupertino, Cupertino, CA 95014. Apartment listing: 0-3 Beds, 1-2 Baths, 506-1,241 Sq. Ft. Price range $3,364-$5,680/mo; low end recorded.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j5_bGrhu73QJZpU2QFy3QCALJN93BaS-4E5okUcfFnwsdnnPpdBLPUhztgQNN6w52Dw9SRZAwv6LFHG-W1evONGebbWtkLu2bywdm7JCV6Cuc4jZsUrm_IdN7xeq0ClURhEHQ6POqNShrV2ywIyRRA0ORZCJoQ8c3D8cZ4nZHCx8vRWuLOyHo1BW66KntW52-EIdfgBuFQUFH_OCAXcc4LSj3GoDDeQ6vlONAkXKpj_ao4ac7itxERfoPLvlRMdJIK_Q3v1eOjKoKuOrb25dBwmR6L8xpcZn2gyxMTTHa6e0akGne8-a-JmrUGlJg0VcuVWcPpfer2gAHwfYRFtcEwvgGNcu-xxz6wEteuGIVvWoz_e2ScdUd0YRpjx8Vy11shoO7w7HqphQ0nWtvARt5--OAaV6aUDW4nzjIlB9RPokJ94MVQZ3ZezFP7hrqJqRIZUitPQWOk5FBTd1GwY672fpScehc26bPH3vWOabrmxjuCIY13GBbE2Q5NPbBpMdXxKdPVVBejVGLvXhCUhGPDAXXpekVM-Rs0-xr8rVq7BIUaa2akJixBlLCsioXGBK8pG7sCQHS-Wx7MiAIqtQRfLbkr1jNbXCgWwpXo_at_LQAcBwUXfxc6Ratg1qqDV1jPEMH-VoXInyS_XN5ZXDm6thtFC0En6ItEKPeCICXtJw%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3364,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j60q2a7Sq1JfIQo8wcsD0hyOxaHMtp9tiyCOdkM_vOet8Nd6g7METzP3AjPDiR7J5qViAwsMhWCg85n6t0_K8cqzW-Ptnk56Z3RdIPNJHuSMo5A4np2TRdCkOXLT76HwPCQJFUBiAkR8u0UkSljrssxIV4JYub8ybvEFYm3hXauJ0yFxBUa-IAIleZ0geDFxTSapvPZkF7SIjZEYCnKt1Lh_bCMSZClx3Vkq3LWB3o_-3NBr4AvdD26BKQJEyE2cmzeZOAxfuWro97yKaFmMM8-R7DBiJycwpIl9tD-bJt7ZYZ0KmT6eCDeiUOFYgdae5f14nPWscSx12T3Sslz1iq8nSq2gHuJiLfJ36mLdG4Yq-cDsDPxAFx2jvshANZb8p7c1KkRhBb_JjEEWPyrIq1Cmb5uLUjCmYJ-wR6-ULePrziRHHF8Hx6W7K9LuxHA9dJvlx_zY-D-DXmdXYn0QdSG3OCr7dFRzMbSbl7clim3LxofyIEXM6f8RgpPe_Y2HhnneBdaVyKcs68ijjmLLsAaq2KvKfcDgJ45zHQg6Jw6vC-Lw9D6Qsq9InF1zXAzkbXHIdaZQQq-MKVwOPVpHpPNxiqERi7Xlp1GYB1hQ6AE3PKBUmNNNvnu7HkQQ5ICZTZiLHK8-LLXRGdWbyrcnAeOtlmlqh0Fs3AvarBzBQVZ4Q%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 4015,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cupertino Park Center, Cupertino, CA 95014. Apartment listing: 1-2 Beds, 1-2 Baths, 897-1,340 Sq. Ft. Price range $4,015-$5,223/mo; low end recorded.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j60q2a7Sq1JfIQo8wcsD0hyOxaHMtp9tiyCOdkM_vOet8Nd6g7METzP3AjPDiR7J5qViAwsMhWCg85n6t0_K8cqzW-Ptnk56Z3RdIPNJHuSMo5A4np2TRdCkOXLT76HwPCQJFUBiAkR8u0UkSljrssxIV4JYub8ybvEFYm3hXauJ0yFxBUa-IAIleZ0geDFxTSapvPZkF7SIjZEYCnKt1Lh_bCMSZClx3Vkq3LWB3o_-3NBr4AvdD26BKQJEyE2cmzeZOAxfuWro97yKaFmMM8-R7DBiJycwpIl9tD-bJt7ZYZ0KmT6eCDeiUOFYgdae5f14nPWscSx12T3Sslz1iq8nSq2gHuJiLfJ36mLdG4Yq-cDsDPxAFx2jvshANZb8p7c1KkRhBb_JjEEWPyrIq1Cmb5uLUjCmYJ-wR6-ULePrziRHHF8Hx6W7K9LuxHA9dJvlx_zY-D-DXmdXYn0QdSG3OCr7dFRzMbSbl7clim3LxofyIEXM6f8RgpPe_Y2HhnneBdaVyKcs68ijjmLLsAaq2KvKfcDgJ45zHQg6Jw6vC-Lw9D6Qsq9InF1zXAzkbXHIdaZQQq-MKVwOPVpHpPNxiqERi7Xlp1GYB1hQ6AE3PKBUmNNNvnu7HkQQ5ICZTZiLHK8-LLXRGdWbyrcnAeOtlmlqh0Fs3AvarBzBQVZ4Q%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4015,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j7H3JhOmOlVfsNxSM4IHNh-c1ao63xyRlC_lyDA3QuuGBjwHoPEVxyOkbLsgxJTVCxWdEMx6O5_A7G_6AGgnQYBvwNmJbrhV9cx2aNq6xeZRxEVLDi6rEIu84xeAonKCY42QNmqtQU5SzYgxSqAGHUjXi6uV3mu_BfVWdAxMz_aHP6Dw79zFNnZEo1yiN_VMFRyy1RQQkF-RALDZo1p05N4HDf92prSkhe_5dGImC2kLfugOb0M61Mk0rjplAtiLQUQWag_MPiuvJFwek1nAWIzZqb_rqbgn5hBw6SOuxtpKa_uw4w80rbq3MSljeB2gmtUgB3O0f6CT0wn2djSI60plHyj084j57GhUpBEdbb4bGrNT5N3vhUYmSyTs1ED_k1o6S6BNfQF95MvDZBRy0-fbdVkaZiZ2f6sztZznWDKBCkRJCsiepGNM1mf06StSwdQfd8ySap0GxEwEIwZHNNrPimGmYG1bgRN4ll5je3WeGTz6F7FlYiBau4NDdlmhdoUtOYm2GvN4Dyl9D6wHNI9c610tpVPGdFQqB1Qx1dNHS_sD0Nq-rf2_pb07THAb68AvMohMWIpQaPTLxnZ_-QZhbNTyycRepWlt2GLLCMO33cwFV2ORC3lwUrp3K9tYRjWYkN23VRyERiiqsRq6WUY",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 3100,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Podium, Cupertino, CA 95014. Apartment, 1 Bed, 1 Bath, 669-805 Sq. Ft., $3,100-$3,215/mo; low end recorded.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j7H3JhOmOlVfsNxSM4IHNh-c1ao63xyRlC_lyDA3QuuGBjwHoPEVxyOkbLsgxJTVCxWdEMx6O5_A7G_6AGgnQYBvwNmJbrhV9cx2aNq6xeZRxEVLDi6rEIu84xeAonKCY42QNmqtQU5SzYgxSqAGHUjXi6uV3mu_BfVWdAxMz_aHP6Dw79zFNnZEo1yiN_VMFRyy1RQQkF-RALDZo1p05N4HDf92prSkhe_5dGImC2kLfugOb0M61Mk0rjplAtiLQUQWag_MPiuvJFwek1nAWIzZqb_rqbgn5hBw6SOuxtpKa_uw4w80rbq3MSljeB2gmtUgB3O0f6CT0wn2djSI60plHyj084j57GhUpBEdbb4bGrNT5N3vhUYmSyTs1ED_k1o6S6BNfQF95MvDZBRy0-fbdVkaZiZ2f6sztZznWDKBCkRJCsiepGNM1mf06StSwdQfd8ySap0GxEwEIwZHNNrPimGmYG1bgRN4ll5je3WeGTz6F7FlYiBau4NDdlmhdoUtOYm2GvN4Dyl9D6wHNI9c610tpVPGdFQqB1Qx1dNHS_sD0Nq-rf2_pb07THAb68AvMohMWIpQaPTLxnZ_-QZhbNTyycRepWlt2GLLCMO33cwFV2ORC3lwUrp3K9tYRjWYkN23VRyERiiqsRq6WUY"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3100,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j60q2a7Sq1JfIQo8wcsD0hyd7P3DTH8XI1NH-c6qxA8Hh62keV74FaeYCrnYQgPUFPANG8C2_dQ36ENMNuTLSLD_0BcUwvMbRNUT3PEvufbL6UElhhb1cqzrMWN_EiYoxS97HgTmOmdLlckKmAKqNMIfDLmReYmCVDpYP_N5QDMF2e0p7rvY_j4UiN2EOLrjw5GFi83Z6ZwPFbxi7S8dsrbza0_6Q7Ef96Fdp75FO--BX8QcsNtqSuat0GCGjqjyNFLFtUIGvDKO3dF_gpJmr3yi21HKmcySU4prt_RRZYbhyiifNZp_O-cpZ18RHSrMMn7wWlJsk2U-U5E86Vs04XAyKGekxkD7stjcb4C_-c5hu98xJHGNKuzR34jWIx8ECz4imgAruXHaSBxr2IszjX3gAOWAOLyIjsuvz2vNvy3HuO4-e4BieRzcFodhsnhmGXHuYjWkxVXzBORnG8VGxrjajB_WGgA5TpejjElqRCCOxX9Ued-MK2QwjLgvON55EI3WEIrWWaf4SH7sbTDqFJGs8OzvrMix306sJzc_FZ_U9rO6c9Ebp81KETn7suSsSJF0ZI5SvwdG4s-1f6lTyivoBYVIcdraMGIKTaR41gBuX1dNag9RUrbfa8SaOrkzkImlA5KC_90fZvqdtInOX0Uq176sXuY2qmbzIbft_Wp3w%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 4935,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 933,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cupertino City Center, Cupertino, CA 95014. Apartment, 2 Beds, 2 Baths, 933-950 Sq. Ft., $4,935-$5,055/mo.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j60q2a7Sq1JfIQo8wcsD0hyd7P3DTH8XI1NH-c6qxA8Hh62keV74FaeYCrnYQgPUFPANG8C2_dQ36ENMNuTLSLD_0BcUwvMbRNUT3PEvufbL6UElhhb1cqzrMWN_EiYoxS97HgTmOmdLlckKmAKqNMIfDLmReYmCVDpYP_N5QDMF2e0p7rvY_j4UiN2EOLrjw5GFi83Z6ZwPFbxi7S8dsrbza0_6Q7Ef96Fdp75FO--BX8QcsNtqSuat0GCGjqjyNFLFtUIGvDKO3dF_gpJmr3yi21HKmcySU4prt_RRZYbhyiifNZp_O-cpZ18RHSrMMn7wWlJsk2U-U5E86Vs04XAyKGekxkD7stjcb4C_-c5hu98xJHGNKuzR34jWIx8ECz4imgAruXHaSBxr2IszjX3gAOWAOLyIjsuvz2vNvy3HuO4-e4BieRzcFodhsnhmGXHuYjWkxVXzBORnG8VGxrjajB_WGgA5TpejjElqRCCOxX9Ued-MK2QwjLgvON55EI3WEIrWWaf4SH7sbTDqFJGs8OzvrMix306sJzc_FZ_U9rO6c9Ebp81KETn7suSsSJF0ZI5SvwdG4s-1f6lTyivoBYVIcdraMGIKTaR41gBuX1dNag9RUrbfa8SaOrkzkImlA5KC_90fZvqdtInOX0Uq176sXuY2qmbzIbft_Wp3w%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4935,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "933 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j6-5vhtrtjINA8kfPyX8Z7ZEoHmex-pECx6Ot9ErSA47BIrFqGLxRLBXViS0G7VCoSd5MC7W_3ovmp8XSn23bpT2HCqqDWZ1PCivpz-GQJOclY3WXx9_0B4TsA-24n1jRBBl25trbsY92BWOhvu19jefVQ3i-bLUAmqHK9YDMuT_uYvHRZGCzZgjzRo9V-5PvTYkhiwAqbpQsPQmauZow9xxN6GPYvaqAzQkRX362-fMZnfLipWpEtuE7SkcFtidYQSbDbp8XdRzJO3IRtblAIVc7BRPYBMdxLf_UXffqRvWt0sTlHQVlEy2Bu1nxpv8BXzu56S0NHlg7DXVQiO1LPH6Bj92WG6JWF_wEVMrQ2txz_2FX32YLFtS2v0zxiIQSK6cBSZS_SZOg37kVbhG1znJ66I12MK-DXJ56O6ReLqicISnNJg0q-jK36DLbDiV5oV5y9D90izIviMHZf40oMiqBILlpe9C0DqW2mLECe3YaNVlITTbkl0DlWy0FNw__qYm7PuA_8hiKNGfT3jrz3sH86OLX7oTHsxWxINpvByeZcU_iZRjueNftHv1Jr-IzI7yarJ-fUitU25wsX7KuDxap8-XBb4ExyZD-s58q4etTP_rXIhYHN_5iDFvFRqAVcNc_PpTVrXixj0wkYjwzkb",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 4745,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1147,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Holloway, Cupertino, CA 95014. Apartment, 2 Beds, 2 Baths, 1,147 Sq. Ft., $4,745-$4,770/mo.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j6-5vhtrtjINA8kfPyX8Z7ZEoHmex-pECx6Ot9ErSA47BIrFqGLxRLBXViS0G7VCoSd5MC7W_3ovmp8XSn23bpT2HCqqDWZ1PCivpz-GQJOclY3WXx9_0B4TsA-24n1jRBBl25trbsY92BWOhvu19jefVQ3i-bLUAmqHK9YDMuT_uYvHRZGCzZgjzRo9V-5PvTYkhiwAqbpQsPQmauZow9xxN6GPYvaqAzQkRX362-fMZnfLipWpEtuE7SkcFtidYQSbDbp8XdRzJO3IRtblAIVc7BRPYBMdxLf_UXffqRvWt0sTlHQVlEy2Bu1nxpv8BXzu56S0NHlg7DXVQiO1LPH6Bj92WG6JWF_wEVMrQ2txz_2FX32YLFtS2v0zxiIQSK6cBSZS_SZOg37kVbhG1znJ66I12MK-DXJ56O6ReLqicISnNJg0q-jK36DLbDiV5oV5y9D90izIviMHZf40oMiqBILlpe9C0DqW2mLECe3YaNVlITTbkl0DlWy0FNw__qYm7PuA_8hiKNGfT3jrz3sH86OLX7oTHsxWxINpvByeZcU_iZRjueNftHv1Jr-IzI7yarJ-fUitU25wsX7KuDxap8-XBb4ExyZD-s58q4etTP_rXIhYHN_5iDFvFRqAVcNc_PpTVrXixj0wkYjwzkb"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4745,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1147 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j6At7u9-7fMDT9gBPV6T2YsJqHH6U27rFP6PVgm_xpp9YjvcGdlW-uAEjLQBUD98jGmdq7aDImrSWXs3niEgswYUNAFpHdNvEQOIKu9JQt0L0nu5bRZBgON31ny2Il7WeTuTQMPYUo7oU2Gg67Lr6Ulx2DM0h2YfCEXoslu4vcVlhzXDbj0d1infQAwdfkUUEUUlBodBtV1JbDRRaJzBYvIm2WMAI-1mIMIyORxBqY02A40F34Q9ytYlJ--2ABr1HmeZG7refdn67lNeUgA37NMJIYG3hik1AL_KgCy-Wp-pQ8_19LDjf4YJrJj4bak211r28di_NP5zldpzdCVQJR9T7QvDciqRWnpJhNd4E3iZJFsLulZvOKaoSnN6R_eaGU5UKH5Mk35c5FoLyEobE6TFS0LpNQcNA3joL3u8NT9LiFB7ihFGFZoVPRS_BmvzLWpOzuscamhMXcX-LOe6R4EnqOsVWKkZs46p3JOP-Tu2yNQAcIagxwSMlrUKRYh05QKtoJoxb9MHbKh-IdNzb8OPqe3XJvQT4lgwULWRTiqlii9dFPnSyWJujG6UGMryZSH0HAea4S8e0tgxOVlkHqujiToN9VR5LUhQ9hj_rUNlNNXhJ-Toiev6PRfRHXOX21sKvvLbpQCaqPJt6ov1XUiHsHTI-FHQI4OwyHVmRa8Yw%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 3495,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 600,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Glenbrook, Cupertino, CA 95014. Apartment, 1-3 Beds, 1-2 Baths, 600-1,340 Sq. Ft., $3,495-$6,695/mo; low end recorded. Listed as Deal 3D Walkthrough.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=6dde673dca6e4b2995216a661bad1308&_e=K94Tx2D8B4_u1PiZQxtMt7ZEILxJ5u3wRk7kwotl-j6At7u9-7fMDT9gBPV6T2YsJqHH6U27rFP6PVgm_xpp9YjvcGdlW-uAEjLQBUD98jGmdq7aDImrSWXs3niEgswYUNAFpHdNvEQOIKu9JQt0L0nu5bRZBgON31ny2Il7WeTuTQMPYUo7oU2Gg67Lr6Ulx2DM0h2YfCEXoslu4vcVlhzXDbj0d1infQAwdfkUUEUUlBodBtV1JbDRRaJzBYvIm2WMAI-1mIMIyORxBqY02A40F34Q9ytYlJ--2ABr1HmeZG7refdn67lNeUgA37NMJIYG3hik1AL_KgCy-Wp-pQ8_19LDjf4YJrJj4bak211r28di_NP5zldpzdCVQJR9T7QvDciqRWnpJhNd4E3iZJFsLulZvOKaoSnN6R_eaGU5UKH5Mk35c5FoLyEobE6TFS0LpNQcNA3joL3u8NT9LiFB7ihFGFZoVPRS_BmvzLWpOzuscamhMXcX-LOe6R4EnqOsVWKkZs46p3JOP-Tu2yNQAcIagxwSMlrUKRYh05QKtoJoxb9MHbKh-IdNzb8OPqe3XJvQT4lgwULWRTiqlii9dFPnSyWJujG6UGMryZSH0HAea4S8e0tgxOVlkHqujiToN9VR5LUhQ9hj_rUNlNNXhJ-Toiev6PRfRHXOX21sKvvLbpQCaqPJt6ov1XUiHsHTI-FHQI4OwyHVmRa8Yw%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3495,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "600 sq ft < 1200",
+   "flags": [],
+   "geo": {},
    "walk": {},
    "ai": {},
    "score": null,
