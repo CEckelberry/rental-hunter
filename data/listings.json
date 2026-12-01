@@ -1,14 +1,130 @@
 {
  "meta": {
-  "last_run": "2026-12-01T15:28:26+00:00",
+  "last_run": "2026-12-01T20:53:42+00:00",
   "last_counts": {
-   "raw": 33,
-   "new": 27,
-   "updated": 4
+   "raw": 24,
+   "new": 20,
+   "updated": 0
   },
-  "active": 22
+  "active": 26
  },
  "listings": [
+  {
+   "key": "931 larkspur ave||sunnyvale",
+   "address": "931 Larkspur Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94086",
+   "price": 5700,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1488,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/932137560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2i6mc008tp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.361107718861,
+   "lon": -122.012421595727,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 743,
+    "arterial_name": "East El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Larkspur Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No interior photos or description, so there is no evidence about the kitchen. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "Only the exterior is shown. The single-story ranch looks well kept, with a tidy front, a newer-looking garage door and mature landscaping, in good light. Nothing on interior condition, finishes or layout.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "summary": "A 4bd/2ba, 1488 sq ft single-story detached house on a residential 25 mph street in Sunnyvale, with a two-car garage and driveway. It fits Cole and Mia's size, type and budget well, but the interior, yard and pet policy are unverified.",
+    "pros": [
+     "Detached single-family look, 4 beds, 1488 sq ft, above their 1200 sq ft minimum",
+     "$5,700/mo is well under the $7,000 budget",
+     "Residential street with a 25 mph limit, not a cul-de-sac but not a through arterial",
+     "About 1.25 miles from the nearest freeway and 743 m from East El Camino Real, so likely quiet",
+     "2-car garage and driveway",
+     "Well-kept exterior with mature landscaping"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "No interior photos, so kitchen and condition are unknown",
+     "Backyard not shown, and the front is gravel/landscaping only",
+     "Not a cul-de-sac",
+     "No walk score; El Camino is about 743 m away, so walkability is probably moderate",
+     "No availability date or description",
+     "Rail line about 800 m away could mean some train noise"
+    ],
+    "red_flags": [
+     "Pet policy unknown, so confirm dogs are allowed and check for a weight limit before touring",
+     "Listing has no description and no availability date; this is thin rather than a scam pattern"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb mixed-breed dog? Any pet deposit or pet rent?",
+     "Is the backyard fenced and private, and how big is it?",
+     "When is it available, and can it be ready for early February?",
+     "Has the kitchen been updated, and what appliances are included?",
+     "Is there a washer/dryer, A/C, or other in-unit amenities?",
+     "Which rooms count as the 4 bedrooms, and what is the lease length and deposit?",
+     "Is there any noticeable train noise from the rail line nearby?",
+     "Who is the owner or manager, and can we view in person before paying anything?"
+    ]
+   },
+   "score": 73.8,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 9.4,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.3
+   },
+   "scored_price": 5700,
+   "notified": true
+  },
   {
    "key": "20234 pacifica dr||cupertino",
    "address": "20234 Pacifica Dr",
@@ -25,7 +141,8 @@
    "description": "New rental in Palo Alto saved search: For rent $5,895/mo, 3 bed 2 bath 1,879 sqft, 20234 Pacifica Dr Cupertino, CA 95014",
    "photos": [
     "https://img.zumpercdn.com/939189684/1280x960?fit=crop&h=592&w=888",
-    "https://ap.rdcpix.com/cd468cdcb9afd19d9d132cfb10acfe0al-m969365428od-r4_w560_h300.jpg"
+    "https://ap.rdcpix.com/cd468cdcb9afd19d9d132cfb10acfe0al-m969365428od-r4_w560_h300.jpg",
+    "https://img.zumpercdn.com/939189684/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/QNP8SirAYxe0kgRKXUDGfg~~/AAPDZhA~/DpYowtoUql04MacgcXC42RWBxvYf1CVYTairWU3eXAPb4XnMT5tTDFjeMlhSrimwtJVXkvUkKSOu-BQ-5N2NcRqyb6hyFLysN9n-j9_d1nx6vToXJqj-CuXwVGd99WqvSTPHZ6HU8OMO2ymgVOWzevCUw38-ju7s0GSSXXbEbMixybsJxBg0NofrcgmZlrqLILxsl0qNnN55JRoSS4c3kpi8Ds-2CeEIn3436L1X70rjSjuO4Cc1uNdJznKf_QbLMihfqSqtPZSKbkVyNJ7qu1q6R2wNGI6f50Cge6K6zJGsbf_SqaQrVXPi3fS9hTCtB-9Y7FwujaB7okzfquIvYFSfbXC-PxDPHfRIwvxs-h0yCVszEPXwTmS7A283LBzF",
@@ -38,7 +155,7 @@
    "lat": 37.315952694113,
    "lon": -122.027693384424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-30T15:18:45+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -129,6 +246,123 @@
     "size": 4.0
    },
    "scored_price": 5895,
+   "notified": true
+  },
+  {
+   "key": "3581 wolf pl||santa clara",
+   "address": "3581 Wolf Pl",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5700,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1993,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/730965542/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vo2m6mc70v5o04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.350928605133,
+   "lon": -121.995499602126,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 65,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Wolf Place",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": true,
+    "dead_ends": 1
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Photo shows a partial view: cherry-toned cabinets, tile backsplash, a breakfast bar with stools, and a stainless trash can. It looks decent but not clearly updated or spacious. Appliances, counters and storage can't be fully judged, so I rated it a bit above neutral.",
+    "overall_quality": 6,
+    "quality_notes": "The one photo shows bright rooms with plantation shutters, large tile floors, a French door and an open living/dining/kitchen layout. It appears well kept. The home is furnished in the photo, and the 'Actual Home 1-12+ months' banner suggests a furnished or flexible-term rental. Only one photo and no description, so bedrooms, bathrooms and the rest of the home are unverified.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "summary": "A 4bd/3ba, 1,993 sq ft home in Santa Clara on a cul-de-sac, shown in one photo as a bright, furnished open-plan space. It could suit Cole and Mia on space, price and street quiet, but the dog policy, yard and property type are all unconfirmed.",
+    "pros": [
+     "4 bed/3 bath at 1,993 sq ft exceeds the size and bedroom requirements",
+     "$5,700 is well under the $7,000 budget",
+     "Located on a residential cul-de-sac (Wolf Place), which is the ideal street type",
+     "Bright open layout with plantation shutters and a French door that may lead outside",
+     "Possible flexible lease terms (1-12+ months)"
+    ],
+    "cons": [
+     "Lawrence Expressway is only about 65 m away, so traffic noise is likely despite the cul-de-sac",
+     "Pet policy not stated",
+     "Yard not confirmed; the French door could lead to a patio or small yard but nothing shows this",
+     "Property type unclear; the layout and style suggest a townhome or condo in a planned community, possibly with an HOA",
+     "Only one photo and no description",
+     "Furnished and flexible-term framing may mean a higher rate or a corporate/short-term style lease",
+     "Walk score unavailable"
+    ],
+    "red_flags": [
+     "Listing has no description and very little detail, so the pet policy, availability date and lease terms are unknown",
+     "'Actual Home' banner with 1-12+ month terms suggests a furnished or corporate-housing listing; confirm it is not a short-term rental with different terms and pricing",
+     "Lawrence Expressway about 65 m away is a busy arterial that conflicts with the quiet-street goal",
+     "No dog policy; ask about weight limits, breed restrictions and pet rent or deposit"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there weight or breed limits for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
+     "Is the home furnished, and can it be rented unfurnished? Does the $5,700 rent include furniture, utilities or services?",
+     "What is the property type (single-family, townhome or condo), and is there an HOA with pet rules?",
+     "Is there a private yard, patio or fenced outdoor space, and how big is it?",
+     "How much noise from Lawrence Expressway reaches the home, and which side of the house do the bedrooms face?",
+     "What is the available date, minimum lease length, and what are the deposit and application requirements?",
+     "Can we tour in person or by live video before paying anything?",
+     "Are there more photos, especially of the bedrooms, bathrooms, kitchen appliances and outdoor space?"
+    ]
+   },
+   "score": 69.8,
+   "breakdown": {
+    "quiet_location": 18.0,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 9.4,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 5700,
    "notified": true
   },
   {
@@ -1177,6 +1411,127 @@
    "notified": false
   },
   {
+   "key": "1931 saint lawrence dr||santa clara",
+   "address": "1931 Saint Lawrence Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1750,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938672970/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vr2266cx0fks04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.357648543435,
+   "lon": -121.992589399971,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 300,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Saint Lawrence Drive",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos and no description, so there is no evidence about the kitchen. Neutral score of 5.",
+    "overall_quality": 5,
+    "quality_notes": "The only photo is the exterior: a stucco single-story home with a two-car garage, solar panels on the roof, and a fairly well-kept facade. Nothing shows interior condition, finishes, light, or layout, so the score is neutral. The exterior looks decent but not special.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "This looks like a detached single-story stucco house in Santa Clara with a two-car garage, listed as 3bd/2ba and 1750 sq ft for $5,500. It would suit Cole and Mia on size and price, but the listing gives almost no information on interior, yard, or pet policy.",
+    "pros": [
+     "3bd/2ba and 1750 sq ft meet and exceed the size requirement",
+     "$5,500 is well under the $7,000 budget",
+     "Appears to be a detached single-family home with a two-car garage, not an apartment complex",
+     "Residential street, with the freeway 1.25 miles away",
+     "Solar panels visible on the roof, which may mean lower utility bills",
+     "Side gates and fencing are visible, so there may be some outdoor space"
+    ],
+    "cons": [
+     "No interior photos or description, so kitchen and overall condition are unknown",
+     "Pet policy not stated, and dogs are a must-have for Willy",
+     "Yard size and fencing can't be confirmed from the photo",
+     "Lawrence Expressway is only about 300 m away and may bring traffic noise",
+     "Not a cul-de-sac",
+     "Rail line about 800 m away could add noise",
+     "No walk score available",
+     "No availability date, so unclear if it fits early February"
+    ],
+    "red_flags": [
+     "Listing has no description and only one exterior photo, so there is very little to verify",
+     "Pet policy is unknown, so confirm dogs are allowed and there is no tight weight limit before touring",
+     "Lawrence Expressway about 300 m away is a major road and may be noisy",
+     "Price of $5,500 for 1750 sq ft in Santa Clara is on the low side but plausible for an older single-story home, so it is not a clear scam signal on its own"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there any weight or breed limits for a ~50 lb mixed breed? What is the pet deposit or pet rent?",
+     "Is the backyard fully fenced, and how big is it?",
+     "What is the property type and is the whole house included (no shared units or ADU)?",
+     "Can we see interior photos or tour in person before sending any deposit?",
+     "When is it available, and what is the lease length?",
+     "How noticeable is noise from Lawrence Expressway and the nearby rail line?",
+     "What is the kitchen like, and when were the appliances last updated?",
+     "Who owns or manages the property, and are the solar panels owned (utility cost impact)?",
+     "What are the deposit, application fee, and utilities that are included?"
+    ]
+   },
+   "score": 63.9,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
+   "notified": true
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-features-bedrooms-and/3npJ4z84gT3QYWdVeayb7b",
    "address": "Carroll St",
    "unit": "",
@@ -2132,6 +2487,122 @@
    "notified": false
   },
   {
+   "key": "740 arroyo rd||los altos",
+   "address": "740 Arroyo Rd",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1492,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $5,500 per month. New, $5,500/mo 3 bd | 2 ba | 1,492 sqft | Pets 740 Arroyo Rd, Los Altos, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/s6edZPmE7IEx1cvC7elZLw~~/AAAAARA~/U47rN3RlYT7m-xNNkjPXCQ7xXZV5Qv6WgdajaNByBHKOXX92FLA-sLM3lv1-naVPTahI5UHo93q9byO_fSgiJgTHLRLj0VUdzYSsY1dfonR66V04Hlzvk2B1406y1ueeqDItaqpQklEEBPTULp6dKw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19531035_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Db3c1af91-1417-44d1-9a64-6c9a52270456%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201070844e368fbc678bb482a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.381863094172,
+   "lon": -122.094320241621,
+   "first_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T15:24:50+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no photos"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 844,
+    "arterial_name": "West El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Arroyo Road",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No evidence about the kitchen in the listing text and no photos provided, so neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No photos or description of condition, finishes, light, or layout. Neutral 5 given no evidence.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba, 1,492 sqft rental at 740 Arroyo Rd in Los Altos for $5,500/mo, with almost no detail beyond the basic stats. It meets the size, bed/bath and budget criteria on paper, but home type, yard, pet rules, and condition are all unverified.",
+    "pros": [
+     "Meets 3bd/2ba requirement",
+     "1,492 sqft exceeds the 1,200 sqft minimum",
+     "$5,500/mo is under the $7,000 budget",
+     "Los Altos location is in a desirable Silicon Valley area",
+     "Listing mentions 'Pets' which may hint at some pet allowance"
+    ],
+    "cons": [
+     "No photos or description to judge kitchen, quality, or yard",
+     "Property type not stated, could be a house, townhome, or unit in a complex",
+     "Pet policy unclear, with no confirmation that dogs are allowed or any weight limit",
+     "Availability date missing, so February timing is unconfirmed",
+     "Street noise and proximity to busy roads are unknown",
+     "Walkability not scored"
+    ],
+    "red_flags": [
+     "Listing is extremely sparse and looks auto-generated, with no photos or description",
+     "Rent of $5,500 for 1,492 sqft in Los Altos is not obviously far below market, so no strong price-based scam signal, but it should still be verified",
+     "'Pets' is ambiguous, so it may mean cats only or small dogs only, and a weight limit could exclude a ~50 lb dog",
+     "No available date, no contact or landlord info"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is this a single-family home, townhome, or a unit in a complex?",
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb mixed-breed dog? What are the pet deposit or pet rent?",
+     "Is there a private yard, and is it fenced?",
+     "What is the move-in availability, and can we do an in-person tour before sending any deposit?",
+     "What is the condition of the kitchen, and have the appliances been updated?",
+     "Is the street quiet, and how close is it to major roads or Foothill Expressway/El Camino?",
+     "What is the lease term, and which utilities are included?",
+     "Can you confirm ownership or management company details?"
+    ]
+   },
+   "score": 53.3,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.4,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-spacious-bed-bath-home-in/oKWZJSTt8RGm0ryM4_wPlw",
    "address": "",
    "unit": "",
@@ -2240,108 +2711,111 @@
    "notified": false
   },
   {
-   "key": "740 arroyo rd||los altos",
-   "address": "740 Arroyo Rd",
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-bedroom-bathroom-in-fantastic/LmfPIrrt8RG2H42Xdv1HNQ",
+   "address": "",
    "unit": "",
-   "city": "Los Altos",
-   "zip": "94024",
-   "price": 5500,
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 5000,
    "beds": 3,
-   "baths": 2,
-   "sqft": 1492,
-   "property_type": "unknown",
+   "baths": 3,
+   "sqft": 1538,
+   "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "This home has been listed for rent at $5,500 per month. New, $5,500/mo 3 bd | 2 ba | 1,492 sqft | Pets 740 Arroyo Rd, Los Altos, CA",
-   "photos": [],
+   "description": "$5000.00 - 3br - 1538ft 2 - 3 bedroom 3 bathroom in a fantastic location!",
+   "photos": [
+    "https://images.craigslist.org/00L0L_ia2JFCdAAKW_0bi07w_300x300.jpg"
+   ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/s6edZPmE7IEx1cvC7elZLw~~/AAAAARA~/U47rN3RlYT7m-xNNkjPXCQ7xXZV5Qv6WgdajaNByBHKOXX92FLA-sLM3lv1-naVPTahI5UHo93q9byO_fSgiJgTHLRLj0VUdzYSsY1dfonR66V04Hlzvk2B1406y1ueeqDItaqpQklEEBPTULp6dKw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19531035_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Db3c1af91-1417-44d1-9a64-6c9a52270456%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201070844e368fbc678bb482a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-bedroom-bathroom-in-fantastic/LmfPIrrt8RG2H42Xdv1HNQ"
    },
    "sources": [
-    "zillow"
+    "craigslist"
    ],
-   "lat": 37.381863094172,
-   "lon": -122.094320241621,
-   "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-01T15:24:50+00:00",
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
-     "price": 5500,
-     "source": "zillow"
+     "price": 5000,
+     "source": "craigslist"
     }
    ],
    "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
-    "no photos"
+    "no street address, quiet-street check skipped"
    ],
-   "geo": {
-    "place_checked": true
-   },
+   "geo": {},
    "walk": {},
    "ai": {
     "kitchen": 5,
-    "kitchen_notes": "No evidence about the kitchen in the listing text and no photos provided, so neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "No photos or description of condition, finishes, light, or layout. Neutral 5 given no evidence.",
-    "yard": 0,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence to rate it. Neutral score of 5.",
+    "overall_quality": 6,
+    "quality_notes": "The one exterior photo shows a well-kept single-story home with a modern wood-look garage door, stucco, a wide paver driveway, mature landscaping and a wooden side gate. That suggests decent upkeep and a likely recent refresh on the outside. Nothing shows the interior, light or layout.",
+    "yard": 5,
     "yard_type": "unknown",
-    "dog_friendliness": 5,
+    "dog_friendliness": 4,
     "pets_policy": "unknown",
-    "property_type": "unknown",
+    "property_type": "single_family",
     "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A 3bd/2ba, 1,492 sqft rental at 740 Arroyo Rd in Los Altos for $5,500/mo, with almost no detail beyond the basic stats. It meets the size, bed/bath and budget criteria on paper, but home type, yard, pet rules, and condition are all unverified.",
+    "evidence": "photos_and_text",
+    "summary": "This looks like a single-story 3bd/3ba detached house in Palo Alto with a garage and a gated side area, listed on Craigslist with almost no details. It could suit Cole and Mia on size, bedrooms and price, but pets, yard, kitchen and street noise are all unverified.",
     "pros": [
-     "Meets 3bd/2ba requirement",
-     "1,492 sqft exceeds the 1,200 sqft minimum",
-     "$5,500/mo is under the $7,000 budget",
-     "Los Altos location is in a desirable Silicon Valley area",
-     "Listing mentions 'Pets' which may hint at some pet allowance"
+     "3 bed / 3 bath meets the bedroom requirement",
+     "1538 sq ft is above the 1200 minimum",
+     "$5,000/mo is well under the $7,000 budget",
+     "Appears to be a detached single-story house, not an apartment complex",
+     "Exterior looks well maintained with a modern garage door and mature landscaping",
+     "Side gate hints at a possible private yard area",
+     "Palo Alto location is in the Silicon Valley core"
     ],
     "cons": [
-     "No photos or description to judge kitchen, quality, or yard",
-     "Property type not stated, could be a house, townhome, or unit in a complex",
-     "Pet policy unclear, with no confirmation that dogs are allowed or any weight limit",
-     "Availability date missing, so February timing is unconfirmed",
-     "Street noise and proximity to busy roads are unknown",
-     "Walkability not scored"
+     "Pet policy is not stated, so dogs are unconfirmed",
+     "No interior or kitchen photos",
+     "Yard size and fencing are unknown",
+     "Street type and traffic are unknown, so a quiet cul-de-sac is unconfirmed",
+     "Description is a single vague line and gives no address, availability date or lease terms",
+     "Walkability is unknown, since the exact address is not given"
     ],
     "red_flags": [
-     "Listing is extremely sparse and looks auto-generated, with no photos or description",
-     "Rent of $5,500 for 1,492 sqft in Los Altos is not obviously far below market, so no strong price-based scam signal, but it should still be verified",
-     "'Pets' is ambiguous, so it may mean cats only or small dogs only, and a weight limit could exclude a ~50 lb dog",
-     "No available date, no contact or landlord info"
+     "Rent of $5,000 for a 3bd/3ba house of about 1538 sq ft in Palo Alto is well below typical market, which is a classic scam price signal",
+     "Craigslist-only listing with a vague, generic description ('fantastic location!') and no street address",
+     "No pet policy, availability date or contact or lease details",
+     "Only one photo, and it could be copied from a sale or older listing; run a reverse image search",
+     "3 baths in 1538 sq ft is unusual for the size, so confirm the real layout and details"
     ],
     "scam_risk": "medium",
     "questions_for_landlord": [
-     "Is this a single-family home, townhome, or a unit in a complex?",
-     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb mixed-breed dog? What are the pet deposit or pet rent?",
-     "Is there a private yard, and is it fenced?",
-     "What is the move-in availability, and can we do an in-person tour before sending any deposit?",
-     "What is the condition of the kitchen, and have the appliances been updated?",
-     "Is the street quiet, and how close is it to major roads or Foothill Expressway/El Camino?",
-     "What is the lease term, and which utilities are included?",
-     "Can you confirm ownership or management company details?"
+     "Are dogs allowed? Is there a weight or breed limit for a ~50 lb dog, and what is the pet deposit or rent?",
+     "What is the exact address, and can we tour in person before any deposit?",
+     "Who owns the property, and can you verify ownership or management?",
+     "Is there a fenced, private backyard, and how big is it?",
+     "What is the street like: cul-de-sac or through street, and how far from busy roads or freeways?",
+     "What is the kitchen like: appliances, counters and recent updates?",
+     "What is the available date, lease length, deposit and utilities arrangement?",
+     "Can you send interior photos or a video walkthrough?"
     ]
    },
-   "score": 50.9,
+   "score": 52.8,
    "breakdown": {
-    "quiet_location": 16.5,
+    "quiet_location": 7.0,
     "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 0.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 5.0,
     "walkability": 5.0,
     "price": 10.0,
     "dog_friendliness": 3.0,
     "layout": 6.0,
-    "size": 3.4,
+    "size": 3.6,
     "scam_penalty": -10.0
    },
-   "scored_price": 5500,
+   "scored_price": 5000,
    "notified": false
   },
   {
@@ -5613,7 +6087,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -5660,7 +6134,7 @@
    "lat": 37.342385457763,
    "lon": -121.952498679268,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -8743,13 +9217,14 @@
    "price": 5000,
    "beds": 4,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1685,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
    "description": "$5,000 \u00b7 4 Beds | 2 Baths 2249 Lenox Pl, Santa Clara",
    "photos": [
-    "https://img.zumpercdn.com/780514800/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/780514800/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/780514800/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/av5xPEgNtHeErh5PraMipQ~~/AAPDZhA~/P-pJ3URIOtH316y6CqFwbvfb4F5WuMaaP6PpRoO70kaNraUb5QifYs_oRVc1JxI9rRCWQdoeoT5_gH33GA9Vc_R2GscA6FuVz5p1E85LAF4xFCN5oJMPwGnz-PRcspxqYv3IQy-F7hXWaZq4n9HO92WkBZQGuF7Drfw22e1srzCFps7WDFnNbQyoScrpzRq9xqeUUG6DefF70xZ5LYo1WXZqxKkUqjTpcR29ZrguQTtsAU6AhWOMYv_BcJON0nPMSOPJtys9Z7ePiNh2EuX-IkX0fqfs8_1s9eFQWNOo5EQSjHXoQwKmW-7iZxnwoWEn8AqwkHFikdNX20w8W7hPUXTsSXxIut4Z1fkPTqbgRbV2q3y67Xq2x6JDx-yjFCVX"
@@ -8760,7 +9235,7 @@
    "lat": 37.399617043866,
    "lon": -121.963459281861,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -10507,6 +10982,769 @@
    ],
    "status": "filtered",
    "filter_reason": "600 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/newark-story-bedrooms-baths-home/ur2gNCqEGUkWTtVHLXAvVS",
+   "address": "",
+   "unit": "",
+   "city": "Newark, Ca",
+   "zip": "",
+   "price": 3731,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2427,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,731 - 4br - 2427ft 2 - 2-story 4 bedrooms, 3 baths home",
+   "photos": [
+    "https://images.craigslist.org/00V0V_9rUnV9MvAPf_0bu07s_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/newark-story-bedrooms-baths-home/ur2gNCqEGUkWTtVHLXAvVS"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3731,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Newark, Ca)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/newark-two-story-bedrooms-baths-home/eWFAxT8LZT3PzfpRZgFDjB",
+   "address": "",
+   "unit": "",
+   "city": "Newark, Ca",
+   "zip": "",
+   "price": 3731,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2427,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,731 - 4br - 2427ft 2 - two-story 4 bedrooms, 3 baths home",
+   "photos": [
+    "https://images.craigslist.org/00V0V_9rUnV9MvAPf_0bu07s_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/newark-two-story-bedrooms-baths-home/eWFAxT8LZT3PzfpRZgFDjB"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3731,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Newark, Ca)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/newark-story-bedrooms-baths-home/bxCi6qDJtCKWjH76MDxU1s",
+   "address": "",
+   "unit": "",
+   "city": "Newark, Ca",
+   "zip": "",
+   "price": 3731,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2427,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,731 - 4br - 2427ft 2 - 2-story 4 bedrooms, 3 baths home",
+   "photos": [
+    "https://images.craigslist.org/00V0V_9rUnV9MvAPf_0bu07s_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/newark-story-bedrooms-baths-home/bxCi6qDJtCKWjH76MDxU1s"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3731,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Newark, Ca)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/newark-two-story-bedrooms-baths-home/7xynoA1LPkAE5CvHLJ8mp3",
+   "address": "",
+   "unit": "",
+   "city": "Newark, Ca",
+   "zip": "",
+   "price": 3731,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2427,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,731 - 4br - 2427ft 2 - two-story 4 bedrooms, 3 baths home",
+   "photos": [
+    "https://images.craigslist.org/00V0V_9rUnV9MvAPf_0bu07s_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/newark-two-story-bedrooms-baths-home/7xynoA1LPkAE5CvHLJ8mp3"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3731,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Newark, Ca)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3500 palmilla dr|103961|san jose",
+   "address": "3500 Palmilla Dr",
+   "unit": "103961",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5910,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1325,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "For rent. New. $5,910/mo 3 bd | 2 ba | 1,325 sqft | Pets 3500 Palmilla Dr #103961, San Jose, CA. This home has been listed for rent at $5,910 per month.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Kgg8nOMLX3GO-BWmDbg3HA~~/AAAAARA~/XHL7kk66LAWSBnj6u_SmVuu_4AEDGQoOeG8lcBTSVY2eQnZq8tA1oTksUCe8oxDRlYxa2RMshphyceypb8Z3HTqYeexoWw9pFPwKIS_bdLYR3rtHsjOmiM0W5FEsNx0vr9TLXZEXmjhbcqTliNdWOw~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fnorth-park-apartment-homes%2F5XjLFd%2F%3Fz%26rtoken%3D3738d6de-cb87-4019-a8fc-0800521cf526%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201173720db73034c70f48da2%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5910,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3500 palmilla dr||san jose",
+   "address": "3500 Palmilla Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 6770,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1405,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "New. For rent. $6,770/mo 3 bd | 2 ba | 1,405 sqft | Pets 3500 Palmilla Dr #103967, San Jose, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/san-jose-ca/north-park-apartment-homes/5XjLFd/?z&rtoken=b2c0d711-8091-4028-8394-8aab1b51151b%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A202612011737289e3e4aaa4a244225&utm_medium=email&utm_content=forrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 6770,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3500 palmilla dr|103971|san jose",
+   "address": "3500 Palmilla Dr",
+   "unit": "103971",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5720,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1325,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "For rent New $5,720/mo 3 bd | 2 ba | 1,325 sqft | Pets 3500 Palmilla Dr #103971, San Jose, CA. This home has been listed for rent at $5,720 per month",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/4yEkrwwQFd8ABlg8a3OtIQ~~/AAAAARA~/X_aY2G46rSD5105SEfxvgekHbXPmSv3_NATPXCiEkkyqPXlJmHDci2YjFJ4BVwcmkoXuWn0WsWf0oZ2O_MbaUeJJ_JjCx-IbDI8WFcVi5bNsnNPL55EFC-a9eaeZH02n2fgMfPta__iv2tjR9BO8yQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fnorth-park-apartment-homes%2F5XjLFd%2F%3Fz%26rtoken%3D455546c7-a492-4a81-b489-aa26dbfc3903%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201173737a0329fae5d162dd1%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5720,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4516 carlyle ct||santa clara",
+   "address": "4516 Carlyle Ct",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95134",
+   "price": 5410,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1345,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/738848391/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v92v65ct0bqq04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.4031501,
+   "lon": -121.9510397,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5410,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vm2f6jci0xgv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vm2f6jci0xgv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "261 washington||santa clara",
+   "address": "261 Washington",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95110",
+   "price": 5775,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/933296699/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vh2566ci01ho04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.3191414,
+   "lon": -121.8843635,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5775,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vg276ncv0ys604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 6297,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/867840784/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg276ncv0ys604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 6297,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photo shows a modern updated kitchen with two-tone cabinets, dark tile backsplash, stainless gas range, microwave, dishwasher, quartz island with seating and open shelving. Looks new and attractive; counter and storage space seem decent but the full size is unclear.",
+    "overall_quality": 7,
+    "quality_notes": "Single photo shows a bright, newly finished open living/kitchen area with LVP flooring, recessed lighting, a large window and staged decor. Looks modern and well kept, but only one interior photo, so layout, bedrooms and bathrooms are unseen. Staging suggests a professionally marketed unit.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "photos_and_text",
+    "summary": "This appears to be a newly renovated 3bd/2ba unit in what looks like a multi-story apartment building in Santa Clara, with a stylish modern kitchen. It suits renters wanting a modern finish and who accept apartment living, but it does not fit the single-family, yard and quiet-street wishes.",
+    "pros": [
+     "Modern updated kitchen with gas range, island and stainless appliances",
+     "Bright open living area with a large window",
+     "3bd/2ba at $6,297 is within the $7,000 budget",
+     "Looks well maintained and professionally staged"
+    ],
+    "cons": [
+     "Photo shows a multi-story building outside the window, strongly suggesting an apartment complex, which Cole and Mia want to avoid",
+     "No evidence of a yard; likely none or only a balcony",
+     "Pet policy not stated, and dog weight limits are common in complexes",
+     "No square footage, exact address, or description",
+     "Only one photo, so bedrooms, baths and street noise are unknown"
+    ],
+    "red_flags": [
+     "No pet policy listed, so a 50 lb dog may hit a weight limit or breed restrictions",
+     "Listing has no description, sqft, address or availability date, so it is hard to verify",
+     "Likely an apartment complex, which conflicts with the stated requirements",
+     "Staged marketing photo could be a model unit, not the actual unit"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this an apartment complex or a standalone home or townhome?",
+     "Are dogs allowed, and is there a weight, breed, or number limit for a ~50 lb mixed breed? What are the pet deposit and pet rent?",
+     "What is the exact address and unit, and is the photo of the actual unit or a model?",
+     "What is the square footage?",
+     "Is there any private outdoor space such as a patio or balcony, and where is the nearest dog area?",
+     "How close is it to freeways or busy roads, and how noisy is the unit?",
+     "What is the move-in date for early February, and what are the deposit and fees?",
+     "Are parking and in-unit laundry included?"
+    ]
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6297,
+   "notified": false
+  },
+  {
+   "key": "3658 debra way||san jose",
+   "address": "3658 Debra Way",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 6700,
+   "beds": 4,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/939332344/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2p6mcb0cx204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.314212043859,
+   "lon": -121.964582556866,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 6700,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1384 yosemite way||hayward",
+   "address": "1384 Yosemite Way",
+   "unit": "",
+   "city": "Hayward",
+   "zip": "94545",
+   "price": 5500,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2890,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $5,500 per month. New. $5,500/mo 5 bd | 4 ba | 2,890 sqft | Pets",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ov3BNgLiSI0Mvf3UGtmzLg~~/AAAAARA~/JgFgqGIFV0211SdaB3MxG6mBaKZ5RiZVQC4IozldRziaBbr45n8qPbgbIXn19aL9AJ10dOA6PsE5RhvOGSBEV0pdbE3CEA3lVPN2k4uuTlEY1AYpUZQItWzeLM7aNry-R6MQZ6PhvvFF11kc4yXWOw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F24977946_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D52619b1f-6db4-4606-b2ab-d44851794335%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261201180205ffba57a96111a4f6%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.648313678318,
+   "lon": -122.112461663488,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Hayward)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "427 rosewood ave||san jose, ca",
+   "address": "427 Rosewood Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 4775,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1465,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $4,775 per month. New. $4,775/mo 3 bd | 2 ba | 1,465 sqft | Pets 427 Rosewood Ave, San Jose, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/4t0YjZGX3MD3FT679h3BAg~~/AAAAARA~/K9cFBM5P6n6_DLu9hqSOMOmHld05fxonYqQi2GP9s26CA-Paq8oDDO58j49m5bWrocSuSgcfOxbQeeDBGvBR4Hj-NyvO-VuFik1r4-_w_MBLc66EJzK9wtPlH9QfW-k8dL02tt1cr79s-7AaRLbsFA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19608328_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dfce4e53a-cd5a-4ae7-a5e0-6d4b5459b982%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612011803064e99cf3868dd12b7%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.320275423043,
+   "lon": -121.954438186261,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 4775,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-public-transportation-close-by/sRDyLF6UHNzbK4oSBXdesj",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3267,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Public transportation close by! Great commuter location. 2 bed, 2.5 ba",
+   "photos": [
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-public-transportation-close-by/sRDyLF6UHNzbK4oSBXdesj"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3267,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/3Pqrb6S5F5WfcfpUXLCXx5",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3267,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Just the place you're looking for! Come and see!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/3Pqrb6S5F5WfcfpUXLCXx5"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-01T20:47:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3267,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
