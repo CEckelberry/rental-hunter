@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_run": "2026-12-05T02:35:41+00:00",
+  "last_run": "2026-12-05T15:18:12+00:00",
   "last_counts": {
-   "raw": 51,
-   "new": 21,
-   "updated": 7
+   "raw": 19,
+   "new": 8,
+   "updated": 3
   },
-  "active": 60
+  "active": 63
  },
  "listings": [
   {
@@ -362,6 +362,112 @@
    "notified": true
   },
   {
+   "key": "3407 bella vista ave||santa clara",
+   "address": "3407 Bella Vista Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1470,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.358316382318,
+   "lon": -121.990015894711,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "Only the exterior photo is available. The stucco single-story home looks tidy, with a newer-looking composition roof, a trimmed landscaped front yard, a two-car garage, and a fenced side yard. No interior condition, finishes, or light can be judged, so the score is modest.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "summary": "This is a single-story detached 3bd/2ba house of about 1,470 sq ft in Santa Clara, with a landscaped front yard, a two-car garage, and a fenced side yard. It could suit Cole, Mia and Willy on size, price and layout, but the listing has no description, pet policy, or interior photos, so the kitchen, quality, and dog policy are unverified.",
+    "pros": [
+     "Detached single-family house that appears to be single-story",
+     "3bd/2ba and 1,470 sq ft meet the size requirement",
+     "$5,700/mo is well under the $7,000 budget",
+     "Fenced side/back area is visible and may be usable for Willy",
+     "Two-car garage and driveway",
+     "Appears to sit on a residential street with mature trees",
+     "Exterior looks well maintained"
+    ],
+    "cons": [
+     "No pet policy stated",
+     "No interior or kitchen photos or description",
+     "No availability date",
+     "Corner lot, so it may see more traffic than a cul-de-sac",
+     "Yard size and usability are unclear",
+     "Walk score not provided"
+    ],
+    "red_flags": [
+     "Listing has an empty description and no move-in date, so little can be verified",
+     "Pet policy is unknown; confirm dogs are allowed and ask about any weight limit before applying",
+     "Only a single exterior photo is available, and this is common on aggregator reposts, so verify the listing is real"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit, breed restriction, or pet deposit/rent for a ~50 lb dog?",
+     "Is the backyard fully fenced and secure, and how large is it?",
+     "Can we see interior photos or a video, especially of the kitchen and bathrooms?",
+     "When is it available, and can it be ready for early February?",
+     "How busy is the street, and is the house on a corner?",
+     "Are any appliances included (washer/dryer, dishwasher), and what is the kitchen like?",
+     "What is the lease term, security deposit, and are utilities included?",
+     "Can we tour in person before paying any deposit?"
+    ]
+   },
+   "score": 72.3,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 9.4,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.2
+   },
+   "scored_price": 5700,
+   "notified": true
+  },
+  {
    "key": "20234 pacifica dr||cupertino",
    "address": "20234 Pacifica Dr",
    "unit": "",
@@ -484,6 +590,112 @@
     "size": 4.0
    },
    "scored_price": 5895,
+   "notified": true
+  },
+  {
+   "key": "528 anacapa ter||sunnyvale",
+   "address": "528 Anacapa Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94085",
+   "price": 5300,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1468,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1 New rental from Palo Alto saved search: For rent $5,300/mo, 3 bed 3 bath 1,468 sqft, 528 Anacapa Ter Sunnyvale, CA 94085.",
+   "photos": [
+    "https://ap.rdcpix.com/a9159d713f20eab25dc21ff690c529dcl-m1382059027od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612051400:6b0ca2745060756ffc0587e4:1/c3925ddc?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY0Nzk3MjcsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjE0MTlmNmQ1OGVhZTkyYWIwMTlkNTAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzUyOC1BbmFjYXBhLVRlcl9TdW5ueXZhbGVfQ0FfOTQwODVfTTI1NDY5LTQyMjk1P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMDUxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=n2PTqjVMWB9k0pPH2b5jgACaxLgliiuVSyBNq4OSfrA#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "lat": 37.390633238392,
+   "lon": -122.017746503562,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5300,
+     "source": "realtor"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description. Only the exterior is shown, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The exterior photo shows a well-kept two-story home with a tidy front lawn, landscaping, an attached 2-car garage and a modern craftsman-style facade. It looks fairly recent and well maintained. There are no interior photos or details, so interior condition, finishes and light are unknown.",
+    "yard": 4,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "This looks like a 3 bed, 3 bath, 1,468 sqft two-story detached-style home on a terrace street in Sunnyvale, listed at $5,300/mo. It could suit Cole and Mia on size, price and layout, but the listing has almost no detail on pets, yard, kitchen or interior.",
+    "pros": [
+     "Meets bed count with 3 bedrooms and exceeds the bath requirement with 3 baths",
+     "1,468 sqft is above the 1,200 sq ft minimum",
+     "$5,300/mo is well under the $7,000 budget",
+     "Exterior appears well kept with an attached 2-car garage and a front lawn",
+     "'Terrace' street name and the photo suggest a residential street, possibly quiet",
+     "Appears to be a single-family-style home rather than an apartment complex"
+    ],
+    "cons": [
+     "Pet policy is not stated",
+     "No interior or kitchen photos or description",
+     "Backyard is not shown, and the home appears to be in a dense small-lot neighborhood where the yard may be small or absent",
+     "Neighboring home is very close on the left, with homes close together",
+     "Availability date is not given, so early February timing is unconfirmed",
+     "No walk score, so walkability is unknown",
+     "The Sunnyvale 94085 area is near major roads and the 237/101 corridor, so noise is unverified"
+    ],
+    "red_flags": [
+     "Pet policy is unknown, so dog acceptance and any weight limit are unconfirmed",
+     "Listing text is just an auto-generated summary with no landlord or property details",
+     "Photo shows a house number that does not clearly match 528 (it looks like '176' or similar), so verify the photo matches the address"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit, breed restriction or pet deposit for a ~50 lb dog?",
+     "Is this a detached single-family home or part of an HOA or townhome community?",
+     "Is there a fenced backyard, and how large is it?",
+     "When is it available, and what is the lease length?",
+     "Can we see interior photos, especially the kitchen, or tour in person?",
+     "How close is it to major roads, highways or train lines, and is the street through traffic or a dead end?",
+     "Which utilities are included, and what are the deposit and application fees?",
+     "Does the exterior photo match this address?"
+    ]
+   },
+   "score": 70.9,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 4.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.2
+   },
+   "scored_price": 5300,
    "notified": true
   },
   {
@@ -2624,7 +2836,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94088",
-   "price": 4790,
+   "price": 4840,
    "beds": 3,
    "baths": 3,
    "sqft": 2010,
@@ -2644,7 +2856,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-04T20:44:09+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -2654,6 +2866,11 @@
     {
      "date": "2026-12-04",
      "price": 4790,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4840,
      "source": "zumper"
     }
    ],
@@ -2679,53 +2896,48 @@
    "walk": {},
    "ai": {
     "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral score.",
+    "kitchen_notes": "No kitchen photo and no description, so there is no evidence about the kitchen. Neutral 5.",
     "overall_quality": 7,
-    "quality_notes": "The one photo shows a bright, modern living space with large windows, recessed lighting, clean LVP flooring and a wide open layout. It looks newly built or recently renovated and well kept. Only one room is shown, and it is staged, so the rest of the home is unverified.",
+    "quality_notes": "The one photo shows a bright, modern living or flex room with large windows, recessed lighting, and clean luxury-vinyl plank flooring. It looks staged and well kept, but it is a single room and the photo is labeled 'Actual Home'. Condition of the rest of the unit is unknown.",
     "yard": 5,
     "yard_type": "unknown",
-    "dog_friendliness": 5,
+    "dog_friendliness": 4,
     "pets_policy": "unknown",
     "property_type": "unknown",
     "is_apartment_complex": false,
     "evidence": "very_little",
-    "summary": "A 3bd/3ba, roughly 2,010 sq ft modern-looking home in Sunnyvale at $4,790/mo, listed on Zumper with no description. The numbers and the bright, open living room fit Cole and Mia's needs, but the pet policy, yard, kitchen and home type are all unconfirmed.",
+    "summary": "A 3bd/3ba, 2,010 sq ft rental in Sunnyvale at $4,840, well under budget and with more space than requested. Only one interior photo and no description are available, so it suits Cole and Mia only if the pet policy, yard, and home type check out.",
     "pros": [
-     "Rent of $4,790 is well under the $7,000 budget",
-     "3 beds and 3 baths with about 2,010 sq ft, well over the 1,200 sq ft minimum",
-     "Bright, modern-looking living area with lots of natural light and a built-in desk run that suits remote work",
-     "On a residential street about 1.25 miles from the nearest freeway",
-     "Rail is about 800 m away, so commuting and walkability may be decent",
-     "The 'Actual Home' and '1-12+ months' banner suggests flexible lease terms"
+     "Rent of $4,840 is well under the $7,000 budget",
+     "2,010 sq ft and 3 baths exceed the size and bath requirements",
+     "Bright, modern-looking interior with large windows and nice flooring",
+     "On a residential street, about 1.25 miles from a freeway",
+     "Large room could work well as a home office for two software engineers"
     ],
     "cons": [
-     "Pet policy is unknown, which matters for Willy",
-     "Yard is unknown and may be none",
+     "Pet policy is not stated",
+     "No information on a yard or outdoor space",
+     "No kitchen photos or details",
      "Not a cul-de-sac",
-     "East El Camino Real is about 363 m away, so some traffic noise is possible",
-     "No kitchen photos",
-     "No listing description and no availability date",
-     "Property type is unclear and could be an attached unit in a complex",
-     "The photo looks staged or furnished, so it is unclear what is included"
+     "East El Camino Real, a busy arterial, is about 363 m away, so some road noise is possible",
+     "Home type is unknown; a 'Ter' address and the modern look could mean a townhome or condo in a larger development",
+     "Available date is blank, so it is unclear if it fits early February"
     ],
     "red_flags": [
-     "The listing has no description at all, so almost nothing can be verified",
-     "The price looks somewhat low for 2,000+ sq ft and 3 baths in Sunnyvale. It is not extreme, but confirm it is genuine",
-     "The 'Actual Home' banner suggests a furnished or corporate-style rental, so the real lease terms and fees may differ",
-     "Pet policy and any dog weight limit are unknown"
+     "Pet policy is unknown, so dogs may not be allowed and a weight limit for a ~50 lb dog is possible",
+     "Rent looks low for 2,010 sq ft in Sunnyvale, though a townhome or condo could explain it",
+     "The listing has no description, a single photo, and no availability date, so verify that it is real and that the unit is available",
+     "The 'ACTUAL HOME' banner suggests a platform-verified listing, but it is not proof of legitimacy"
     ],
     "scam_risk": "medium",
     "questions_for_landlord": [
-     "Are dogs allowed, and are there any weight or breed limits for a ~50 lb dog? What is the pet deposit or pet rent?",
-     "Is there a private yard, patio or balcony? Is it fenced?",
-     "Is this a single-family home, townhome or condo? Is it part of an HOA or complex?",
-     "Is the home furnished, and is the furniture in the photo included?",
-     "What is the lease length and the earliest move-in date? Can it start in early February?",
-     "Can we tour in person before paying any deposit or fees?",
-     "What is the security deposit, and are there application or other fees?",
-     "What are the kitchen appliances and counters like? Can you share kitchen photos?",
-     "How much traffic or train noise is there from El Camino Real and the rail line?",
-     "Which utilities are included, and is there parking or a garage?"
+     "Are dogs allowed, and are there weight, breed, or number limits for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
+     "Is this a single-family home, townhome, or condo, and is it part of an apartment-style complex?",
+     "Is there a private yard, patio, or balcony, and is it fenced?",
+     "What is the move-in date, and can the lease start in early February?",
+     "Can I see photos of the kitchen, bedrooms, and bathrooms, and can I tour in person before paying anything?",
+     "How much road noise comes from El Camino Real or the rail line at the unit?",
+     "Which utilities, HOA fees, and parking are included?"
     ]
    },
    "score": 61.3,
@@ -2742,7 +2954,7 @@
     "size": 4.0,
     "scam_penalty": -10.0
    },
-   "scored_price": 4790,
+   "scored_price": 4840,
    "notified": true
   },
   {
@@ -3863,7 +4075,7 @@
    "lat": 37.346356381382,
    "lon": -121.979598485223,
    "first_seen": "2026-12-03T15:23:28+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -4086,7 +4298,8 @@
    "available_date": "",
    "description": "3 Beds | 2 Baths | 1250 sqft",
    "photos": [
-    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vd2l6mb70guv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -4097,7 +4310,7 @@
    "lat": 37.34616270258,
    "lon": -121.992921483813,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -4209,7 +4422,8 @@
    "available_date": "",
    "description": "3 Beds | 2 Baths | 1552 sqft",
    "photos": [
-    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/939848530/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vv2p6cbz0xck04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -4220,7 +4434,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -4580,7 +4794,8 @@
    "description": "3 Beds | 2 Baths.",
    "photos": [
     "https://img.zumpercdn.com/827865850/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/827865850/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/827865850/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vp2g65cq01sp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b40f7439-cf41-406d-b97b-120c9e08c8a4&mid=395bd69b-e14d-484b-a71c-91aa1e701979&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-04T13%3A26%3A01Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -4591,7 +4806,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -6426,6 +6641,129 @@
     "size": 4.0
    },
    "scored_price": 7240,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vj2f6kct07o204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "MARSHALL COURT 1729 A & B",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/827865850/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vj2f6kct07o204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.338223864825,
+   "lon": -122.064397251404,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.25,
+    "freeway_name": "CA 85",
+    "arterial_meters": 355,
+    "arterial_name": "Foothill Expressway",
+    "rail_meters": 800,
+    "street_name": "Marshall Court",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence either way. Neutral score of 5.",
+    "overall_quality": 6,
+    "quality_notes": "Only one exterior photo: a stucco townhouse-style building with attached garages, a tidy landscaped island, and a well-kept look. Interior condition, finishes, light and layout are unknown. Slightly above neutral for the well-kept exterior only.",
+    "yard": 3,
+    "yard_type": "unknown",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba two-story townhome-style unit in a multi-unit complex on a Marshall Court cul-de-sac in Los Altos, listed at $5,500/mo with almost no details. It could suit Cole and Mia on price and location, but interior, yard, and pet policy must be confirmed before they spend time on it.",
+    "pros": [
+     "Rent of $5,500 is well under the $7,000 budget",
+     "3 bed / 2 bath matches the target",
+     "Located on a residential cul-de-sac",
+     "Attached garages (appears to be a 2-car garage) and tidy, well-maintained exterior",
+     "Los Altos location with good schools and a desirable area, though that matters less for them",
+     "Appears to be a townhome, not a large apartment complex"
+    ],
+    "cons": [
+     "CA 85 is only about 0.25 miles away, so freeway noise is likely",
+     "Foothill Expressway is about 355 m away, a busy arterial",
+     "Yard is unknown; the photo shows only shared landscaping and a driveway/fire lane, no private yard",
+     "Pets policy not stated",
+     "Square footage not given, so the 1200+ sq ft requirement can't be verified",
+     "No interior photos, so kitchen and quality can't be judged",
+     "Parking-lot and fire-lane setup suggests an HOA or planned-unit development with shared common areas and rules",
+     "Walk score not available",
+     "Availability date is blank, so a February move-in is unconfirmed"
+    ],
+    "red_flags": [
+     "Listing has no description, no square footage, and only one exterior photo; this is very thin information",
+     "Pets policy is unknown and HOA or complex rules may restrict dogs or impose weight limits",
+     "Address reads '1729 A & B', which is ambiguous about which unit is being rented",
+     "Price of $5,500 for a 3bd/2ba in Los Altos is plausible, if on the low side, so not a clear scam signal, but verify the listing is genuine and the poster has authority to rent it",
+     "Freeway proximity (0.25 mi to CA 85) conflicts with the quiet-street requirement"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there any weight, breed, or number limits for a ~50 lb dog? Is there a pet deposit or pet rent?",
+     "Is there a private yard, patio, or fenced outdoor space, or only shared common areas?",
+     "What is the square footage, and is this unit A or B?",
+     "Can you share interior photos, especially the kitchen, and a floor plan?",
+     "What is the move-in date, and is it available in early February?",
+     "Is the property in an HOA, and are there rules affecting renters or dogs?",
+     "How much freeway noise from CA 85 is audible inside and in the yard?",
+     "What are the lease length, security deposit, and utilities arrangement, and are there laundry hookups in the unit?",
+     "Can we tour in person before any deposit, and who is the owner or property manager?"
+    ]
+   },
+   "score": 49.7,
+   "breakdown": {
+    "quiet_location": 11.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
    "notified": false
   },
   {
@@ -9238,7 +9576,8 @@
    "description": "3D TOURS. 3 Beds | 2 Baths. 1000 Kiely, Santa Clara. Call (408) 317-4261",
    "photos": [
     "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/897206207/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/897206207/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vm2m6ob50zpd04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -9249,7 +9588,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -13529,7 +13868,8 @@
    "available_date": "",
    "description": "$5,799 \u00b7 3 Beds | 2 Baths 1097 Kentwood Ave, Cupertino",
    "photos": [
-    "https://img.zumpercdn.com/938498728/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/938498728/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/936696794/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/s_Vmd3_jL2--crUNffFMtA~~/AAPDZhA~/U0_E-qnJYlzyx6vDdXkWAi3eorkOdGCHggkAt8jEDnBjLnQe99ULyfP7xKdyGgXlMqyycG4RQih7wUnn5TXs9t-E5YXnnF2JLcNKixxZXcI8uquQ7rt_D7A_GZkFm_hk7FeYJifuUS8aVuhrJw0J-AOXPuI4Tyt7_xSNW3Aqc3C6PWzzN_s8WJMCGWCOs_BtNz_XoOpwkU8K2ms18_7RhEamFUolMihNIJjFwHkl1eOcKlDJcgX9B2lsoamY91LjOO0qZPnpcTrSs2idQcoahUFc_OiTckBikZP1uCkynZjSf6ZHt1ZoijBmX3o-EuYzMnlmyJmP5DMcTLA__4C0dkpqclWpKNzgyupDEUCnyWHiHwB08Er3SmH5aHMF9jFI"
@@ -13540,7 +13880,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -17871,7 +18211,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-02T15:22:30+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -18472,7 +18812,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95050",
-   "price": 4380,
+   "price": 4090,
    "beds": 3,
    "baths": 1,
    "sqft": 1420,
@@ -18481,7 +18821,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/787160658/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vr2m6ocf0baf04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=031019b7-28e9-4e71-8d30-fab7f5ef6897&mid=167eef1d-3ec7-40c4-9e30-461ab400aacb&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-02T13%3A08%3A35Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -18492,7 +18833,7 @@
    "lat": 37.355082721284,
    "lon": -121.966299701424,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-03T20:48:57+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -18502,6 +18843,11 @@
     {
      "date": "2026-12-03",
      "price": 4380,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4090,
      "source": "zumper"
     }
    ],
@@ -19412,7 +19758,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 6090,
+   "price": 5970,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -19421,7 +19767,8 @@
    "available_date": "",
    "description": "3D TOURS. 3 Beds | 2 Baths. 355 North Wolfe Road, Sunnyvale",
    "photos": [
-    "https://img.zumpercdn.com/787160658/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/787160658/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940095730/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vb296jc20cqt04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e1eda30-74b3-41d8-bf77-e28728ec9284&mid=89969b98-aa68-478f-87a2-0ddcb8e1f0c0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-02T22%3A41%3A03Z&T=email&C=welcome-day-5-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=456&bsft_lx=68"
@@ -19432,7 +19779,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -19442,6 +19789,11 @@
     {
      "date": "2026-12-04",
      "price": 6090,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5970,
      "source": "zumper"
     }
    ],
@@ -23876,7 +24228,8 @@
    "photos": [
     "https://img.zumpercdn.com/940095730/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/939805299/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/940095730/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/940095730/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/938498728/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v8296pc9005604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b40f7439-cf41-406d-b97b-120c9e08c8a4&mid=395bd69b-e14d-484b-a71c-91aa1e701979&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-04T13%3A26%3A01Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -23887,7 +24240,7 @@
    "lat": 37.307895146775,
    "lon": -121.98696120101,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -25562,6 +25915,229 @@
    ],
    "status": "filtered",
    "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-live-the-dream-life-in-our/3tnHwbpLZutEuy7iV6QHc7",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3297,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Live the dream life in our gorgeous community! Stop by for a tour!",
+   "photos": [
+    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-live-the-dream-life-in-our/3tnHwbpLZutEuy7iV6QHc7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 3297,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20 willow rd|40|menlo park",
+   "address": "20 Willow Rd",
+   "unit": "40",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 5062,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "New! 2 beds 20 Willow Rd #40 Menlo Park, CA 94025 $5,062/mo. Matched saved search: Los Altos Hills 2 Beds Up to $7300.",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/20-willow-rd-menlo-park-ca-94025-snr5dd/40/pad?nid=594b4e5d-f060-11f1-b592-16ceaf4be4b5&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5062,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-beautifully-maintained-bed/jJS21SZ4tEU6GYb5FZAZ9V",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1350,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 936,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully maintained 2 bed and 1 bath home",
+   "photos": [
+    "https://images.craigslist.org/00404_gSawOSoemrg_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-beautifully-maintained-bed/jJS21SZ4tEU6GYb5FZAZ9V"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 1350,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "936 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "899 morrison park dr|4-107|san jose",
+   "address": "899 Morrison Park Dr",
+   "unit": "4-107",
+   "city": "San Jose",
+   "zip": "95126",
+   "price": 5150,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1497,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "New $5,150/mo 3 bd | 3 ba | 1,497 sqft | Pets 899 Morrison Park Dr #4-107, San Jose, CA. This home has been listed for rent at $5,150 per month.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/63B4b9VGui1VvG9MavbuhQ~~/AAAAARA~/kh0D-9TbKk1hFIU8mbukz3S1GPogDwGjEULTApGyAZM316-1PXdptM7Yu0syM0P5D5a_9C17IoF9_BXgm5wv35gC69L_Q-la5dwGe57mPez3nZOywS5PkZXDGsA2AbE-o4JOg9wlCbwOn5-HCDn98Q~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fbell-diridon%2F5gLSDv%2F%3Fz%26rtoken%3Df085a2f1-0137-43ac-ab9f-41268eadbc5e%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261205053818f2b8e517527f63be%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.333650146341,
+   "lon": -121.908033791491,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5150,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-charming-4bed-single-family/3B2j3WjxMSGh4AJKJhkX45",
+   "address": "",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "",
+   "price": 2500,
+   "beds": 4,
+   "baths": null,
+   "sqft": 1398,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 4bed single family home",
+   "photos": [
+    "https://images.craigslist.org/00M0M_alTRzv1BwGg_0hw08Y_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-charming-4bed-single-family/3B2j3WjxMSGh4AJKJhkX45"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-05T15:16:43+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 2500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
    "flags": [],
    "geo": {},
    "walk": {},
