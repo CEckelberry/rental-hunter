@@ -1,14 +1,132 @@
 {
  "meta": {
-  "last_run": "2026-12-06T02:33:56+00:00",
+  "last_run": "2026-12-06T15:20:46+00:00",
   "last_counts": {
-   "raw": 41,
-   "new": 15,
-   "updated": 2
+   "raw": 27,
+   "new": 11,
+   "updated": 4
   },
-  "active": 69
+  "active": 70
  },
  "listings": [
+  {
+   "key": "3407 bella vista ave||santa clara",
+   "address": "3407 Bella Vista Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1470,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940274837/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.358316382318,
+   "lon": -121.990015894711,
+   "first_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 5700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 526,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Bella Vista Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": true,
+    "dead_ends": 2
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "Only the exterior photo is available. The stucco single-story home looks tidy, with a newer-looking composition roof, a trimmed landscaped front yard, a two-car garage, and a fenced side yard. No interior condition, finishes, or light can be judged, so the score is modest.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "summary": "This is a single-story detached 3bd/2ba house of about 1,470 sq ft in Santa Clara, with a landscaped front yard, a two-car garage, and a fenced side yard. It could suit Cole, Mia and Willy on size, price and layout, but the listing has no description, pet policy, or interior photos, so the kitchen, quality, and dog policy are unverified.",
+    "pros": [
+     "Detached single-family house that appears to be single-story",
+     "3bd/2ba and 1,470 sq ft meet the size requirement",
+     "$5,700/mo is well under the $7,000 budget",
+     "Fenced side/back area is visible and may be usable for Willy",
+     "Two-car garage and driveway",
+     "Appears to sit on a residential street with mature trees",
+     "Exterior looks well maintained"
+    ],
+    "cons": [
+     "No pet policy stated",
+     "No interior or kitchen photos or description",
+     "No availability date",
+     "Corner lot, so it may see more traffic than a cul-de-sac",
+     "Yard size and usability are unclear",
+     "Walk score not provided"
+    ],
+    "red_flags": [
+     "Listing has an empty description and no move-in date, so little can be verified",
+     "Pet policy is unknown; confirm dogs are allowed and ask about any weight limit before applying",
+     "Only a single exterior photo is available, and this is common on aggregator reposts, so verify the listing is real"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit, breed restriction, or pet deposit/rent for a ~50 lb dog?",
+     "Is the backyard fully fenced and secure, and how large is it?",
+     "Can we see interior photos or a video, especially of the kitchen and bathrooms?",
+     "When is it available, and can it be ready for early February?",
+     "How busy is the street, and is the house on a corner?",
+     "Are any appliances included (washer/dryer, dishwasher), and what is the kitchen like?",
+     "What is the lease term, security deposit, and are utilities included?",
+     "Can we tour in person before paying any deposit?"
+    ]
+   },
+   "score": 75.8,
+   "breakdown": {
+    "quiet_location": 20.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 9.4,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 3.2
+   },
+   "scored_price": 5700,
+   "notified": true
+  },
   {
    "key": "1075 kildare ave||sunnyvale",
    "address": "1075 Kildare Ave",
@@ -357,113 +475,6 @@
     "dog_friendliness": 3.0,
     "layout": 6.0,
     "size": 3.3
-   },
-   "scored_price": 5700,
-   "notified": true
-  },
-  {
-   "key": "3407 bella vista ave||santa clara",
-   "address": "3407 Bella Vista Ave",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 5700,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1470,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/940274837/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "lat": 37.358316382318,
-   "lon": -121.990015894711,
-   "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-05",
-     "price": 5700,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
-    "overall_quality": 6,
-    "quality_notes": "Only the exterior photo is available. The stucco single-story home looks tidy, with a newer-looking composition roof, a trimmed landscaped front yard, a two-car garage, and a fenced side yard. No interior condition, finishes, or light can be judged, so the score is modest.",
-    "yard": 6,
-    "yard_type": "small_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "summary": "This is a single-story detached 3bd/2ba house of about 1,470 sq ft in Santa Clara, with a landscaped front yard, a two-car garage, and a fenced side yard. It could suit Cole, Mia and Willy on size, price and layout, but the listing has no description, pet policy, or interior photos, so the kitchen, quality, and dog policy are unverified.",
-    "pros": [
-     "Detached single-family house that appears to be single-story",
-     "3bd/2ba and 1,470 sq ft meet the size requirement",
-     "$5,700/mo is well under the $7,000 budget",
-     "Fenced side/back area is visible and may be usable for Willy",
-     "Two-car garage and driveway",
-     "Appears to sit on a residential street with mature trees",
-     "Exterior looks well maintained"
-    ],
-    "cons": [
-     "No pet policy stated",
-     "No interior or kitchen photos or description",
-     "No availability date",
-     "Corner lot, so it may see more traffic than a cul-de-sac",
-     "Yard size and usability are unclear",
-     "Walk score not provided"
-    ],
-    "red_flags": [
-     "Listing has an empty description and no move-in date, so little can be verified",
-     "Pet policy is unknown; confirm dogs are allowed and ask about any weight limit before applying",
-     "Only a single exterior photo is available, and this is common on aggregator reposts, so verify the listing is real"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit, breed restriction, or pet deposit/rent for a ~50 lb dog?",
-     "Is the backyard fully fenced and secure, and how large is it?",
-     "Can we see interior photos or a video, especially of the kitchen and bathrooms?",
-     "When is it available, and can it be ready for early February?",
-     "How busy is the street, and is the house on a corner?",
-     "Are any appliances included (washer/dryer, dishwasher), and what is the kitchen like?",
-     "What is the lease term, security deposit, and are utilities included?",
-     "Can we tour in person before paying any deposit?"
-    ]
-   },
-   "score": 72.3,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 7.2,
-    "home_type": 10.0,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 9.4,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 3.2
    },
    "scored_price": 5700,
    "notified": true
@@ -2946,124 +2957,6 @@
    "notified": true
   },
   {
-   "key": "3478 & 3482 angelina dr||santa clara",
-   "address": "3478 & 3482 Angelina Dr",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 4495,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1250,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vt2e6vcl0u6v04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f9920907-0bc5-4c9e-a160-a0960680a14f&mid=90002d86-b607-47af-a72b-e7b9f3d55bd1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-01T00%3A32%3A36Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "lat": 37.34616270258,
-   "lon": -121.992921483813,
-   "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-04T02:33:09+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "price": 4495,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 1.25,
-    "freeway_name": "",
-    "arterial_meters": 244,
-    "arterial_name": "Lawrence Expressway",
-    "rail_meters": 800,
-    "street_name": "Angelina Drive",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "Only a sliver of the kitchen is visible in the photo (dark wood cabinets, tile counter edge, ceiling fan). The cabinets and tile look dated, but there is not enough to judge appliances, counters, or storage, so this stays at a neutral 5 with a lean toward dated.",
-    "overall_quality": 5,
-    "quality_notes": "One photo of the living area. It is bright, with laminate or wood-look floors in good shape and fresh-looking neutral paint. The 1970s wood-paneled fireplace wall and dated kitchen tile suggest an older, lightly refreshed unit. There is no evidence on the bedrooms, bathrooms, or exterior.",
-    "yard": 0,
-    "yard_type": "unknown",
-    "dog_friendliness": 4,
-    "pets_policy": "unknown",
-    "property_type": "unknown",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A 3bd/2ba, 1250 sq ft unit in Santa Clara at $4,495, with one photo showing a bright living room with a fireplace and a dated kitchen. It could suit Cole and Mia on price and size, but the property type, pet policy, and outdoor space are all unknown.",
-    "pros": [
-     "Well under the $7,000 budget at $4,495",
-     "3bd/2ba and 1250 sq ft meet the size minimum",
-     "Bright living room with decent flooring and a fireplace",
-     "Residential street, not a through arterial",
-     "Sliding glass door in the photo may open to a patio or balcony"
-    ],
-    "cons": [
-     "No pet policy stated, so dogs are unconfirmed",
-     "Property type unknown; the dual address (3478 & 3482) suggests a duplex, townhome cluster, or small multi-unit building",
-     "Lawrence Expressway is only about 244 m away, so there may be traffic noise",
-     "Not a cul-de-sac",
-     "Kitchen looks dated, with dark cabinets and tile counters",
-     "Wood-paneled fireplace wall looks dated",
-     "No yard evidence",
-     "No description and no available date"
-    ],
-    "red_flags": [
-     "Listing has no description, no pet policy, and no availability date",
-     "Two addresses listed (3478 & 3482), so it is unclear which unit is for rent or whether it is part of a multi-unit complex",
-     "Lawrence Expressway about 244 m away is a noise concern",
-     "Price is plausible for the area and not suspiciously low, but a thin listing on Zumper only calls for normal caution"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight, breed, or deposit restriction for a ~50 lb dog?",
-     "What type of property is this (duplex, townhome, or part of a larger complex), and which unit is for rent?",
-     "Is there a private yard, patio, or balcony, and is it fenced?",
-     "What is the move-in date, and is a lease starting early February possible?",
-     "How much noise is there from Lawrence Expressway and the nearby rail line?",
-     "What is the condition of the kitchen appliances, and is a dishwasher or in-unit laundry included?",
-     "What are the deposit, lease term, and utility arrangements?",
-     "Can we tour in person before any payment?"
-    ]
-   },
-   "score": 61.3,
-   "breakdown": {
-    "quiet_location": 18.4,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 5.0,
-    "yard": 0.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 3.0,
-    "layout": 6.0,
-    "size": 1.9
-   },
-   "scored_price": 4495,
-   "notified": true
-  },
-  {
    "key": "922 magnolia ter||sunnyvale",
    "address": "922 Magnolia Ter",
    "unit": "",
@@ -3089,7 +2982,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -4624,115 +4517,126 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/vb2w6wc90vi504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=71c2899b-c123-42f3-a916-5bd54d396a48&mid=b155ae04-0bce-4699-a3c2-aac2df222ac3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-06T00%3A33%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59",
-   "address": "Bollinger",
+   "key": "3478 & 3482 angelina dr||santa clara",
+   "address": "3478 & 3482 Angelina Dr",
    "unit": "",
-   "city": "Cupertino",
-   "zip": "95014",
-   "price": 5500,
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 3950,
    "beds": 3,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1250,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vb2w6wc90vi504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=71c2899b-c123-42f3-a916-5bd54d396a48&mid=b155ae04-0bce-4699-a3c2-aac2df222ac3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-06T00%3A33%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vt2e6vcl0u6v04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f9920907-0bc5-4c9e-a160-a0960680a14f&mid=90002d86-b607-47af-a72b-e7b9f3d55bd1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-01T00%3A32%3A36Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
    },
    "sources": [
     "zumper"
    ],
-   "lat": 37.3121885,
-   "lon": -122.0328459,
-   "first_seen": "2026-12-06T02:30:00+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "lat": 37.34616270258,
+   "lon": -121.992921483813,
+   "first_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
+     "date": "2026-12-01",
+     "price": 4495,
+     "source": "zumper"
+    },
+    {
      "date": "2026-12-06",
-     "price": 5500,
+     "price": 3950,
      "source": "zumper"
     }
    ],
    "status": "active",
    "filter_reason": "",
    "flags": [
-    "sq ft not listed",
     "pet policy not stated, ask about Willy"
    ],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 244,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Angelina Drive",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
    },
    "walk": {},
    "ai": {
-    "kitchen": 6,
-    "kitchen_notes": "Only evidence is the flyer text: 'modern kitchen with stainless steel appliances' and brand-new construction. There are no kitchen photos, and nothing on counters, storage or layout, so this is a slightly above-average guess.",
-    "overall_quality": 6,
-    "quality_notes": "The flyer claims brand-new construction, high-end finishes, solar, A/C and in-unit washer/dryer, which would be good if true. There are no interior photos, and the only exterior view is a cropped, render-like image of a modern building. Light, layout and upkeep can't be judged.",
+    "kitchen": 5,
+    "kitchen_notes": "Only a partial glimpse of dark wood cabinets and a tiled counter edge in the background. Looks dated, but there is not enough to judge appliances, counters, or storage. Neutral rating given.",
+    "overall_quality": 5,
+    "quality_notes": "One photo of the living area shows bright natural light, laminate or wood-look floors, a dated wood-paneled fireplace surround, and a ceiling fan. It looks clean and open but somewhat dated. No other rooms, bathrooms, or exterior shown, so condition is mostly unknown.",
     "yard": 5,
     "yard_type": "unknown",
-    "dog_friendliness": 5,
+    "dog_friendliness": 4,
     "pets_policy": "unknown",
     "property_type": "unknown",
     "is_apartment_complex": false,
-    "evidence": "text_only",
-    "summary": "This is a reportedly new-construction 3bd/2ba unit on Bollinger in Cupertino with a private entrance and yard, listed at $5,500. It might suit Cole and Mia if the real size, pet policy and street noise check out, but at about 979 sq ft it falls short of their 1200 sq ft minimum.",
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba, 1250 sq ft unit at a dual address (3478 & 3482 Angelina Dr) in Santa Clara, shown with one bright but dated living room photo and no description. It could suit Cole and Mia on price and size, but the property type, pet policy, and yard are all unconfirmed.",
     "pros": [
-     "Rent of $5,500 is under the $7,000 budget",
-     "3 bed / 2 bath as wanted",
-     "Private entrance and yard claimed",
-     "Brand-new construction with a modern kitchen and stainless appliances",
-     "In-unit washer/dryer, A/C and solar",
-     "Cupertino schools area and a likely good location"
+     "$3,950/mo is well under the $7,000 budget",
+     "3 beds / 2 baths and 1250 sq ft meet the size requirement",
+     "Bright living area with a fireplace and an open flow into the kitchen/dining",
+     "Street is classified residential, not a through arterial"
     ],
     "cons": [
-     "Flyer shows 979 sq ft, below the 1200 sq ft minimum, and the listing's sqft field is blank",
-     "Property type is unclear: private entrance suggests an ADU, duplex or attached unit rather than a single-family house",
-     "Yard size and whether it is private or shared are unknown",
-     "Pet policy is not stated",
-     "No street number, so noise and traffic can't be assessed; Bollinger is a named arterial-type road and may not be quiet",
-     "No interior photos and the description is empty",
-     "Available date is blank, so the early February timing is unconfirmed"
+     "Pet policy not stated, so dogs are not confirmed",
+     "No info on yard or outdoor space",
+     "Not on a cul-de-sac",
+     "Lawrence Expressway is only about 244 m away, so traffic noise is likely",
+     "Dated finishes (wood paneling, older cabinets)",
+     "Dual address suggests a duplex, townhome row, or small multi-unit building, not a standalone house",
+     "No description, no availability date, and no walk score"
     ],
     "red_flags": [
-     "Sqft mismatch: the flyer says 979 sq ft while the structured listing has none",
-     "The listing has no street address, no description and no availability date",
-     "The flyer image looks like a stylized marketing graphic or render, not real photos",
-     "Pets policy unknown, so dog weight limits or pet rent can't be ruled out",
-     "Only one site (Zumper) was found, so the listing is unverified elsewhere"
+     "Listing has no description and no stated pet policy, so dog acceptance and any weight limit are unknown",
+     "Dual address (3478 & 3482) is ambiguous about which unit is for rent, and it may be a multi-unit building",
+     "Rent of $3,950 for a 3bd/2ba in Santa Clara is below typical market, which is a mild scam-pattern concern, especially with a sparse single-source listing",
+     "Lawrence Expressway is within about 250 m, which conflicts with the quiet-street preference"
     ],
     "scam_risk": "medium",
     "questions_for_landlord": [
-     "What is the exact address and can we tour in person before paying anything?",
-     "What is the true square footage, and is this a detached house, ADU, duplex or attached unit?",
-     "Are dogs allowed, and is there a weight limit, pet deposit or pet rent for a ~50 lb dog?",
-     "Is the yard private and fenced, and about how large is it?",
-     "Is it on Bollinger Road itself or a quiet side street, and how bad is traffic noise?",
-     "What is the move-in date, lease length and total upfront cost?",
-     "Are the new construction and permits verifiable, and are the photos of this actual unit?",
-     "Which utilities are included, and how is the solar handled?",
-     "Can we see interior photos, especially the kitchen?"
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog, plus any pet deposit or rent?",
+     "Which unit is available, and is it a duplex, townhome, or part of a larger complex?",
+     "Is there a private yard, patio, or fenced outdoor space?",
+     "How much noise comes from Lawrence Expressway, and which way do the unit and bedrooms face?",
+     "What is the available date, lease term, and deposit?",
+     "Can we tour in person before any payment, and who is the owner or property manager?",
+     "Are the kitchen appliances updated, and is laundry in the unit?",
+     "Which utilities are included, and what is the parking situation?"
     ]
    },
-   "score": 56.9,
+   "score": 56.3,
    "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 7.2,
-    "overall_quality": 7.2,
+    "quiet_location": 18.4,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
     "home_type": 5.0,
     "yard": 5.0,
     "walkability": 5.0,
     "price": 10.0,
     "dog_friendliness": 3.0,
     "layout": 6.0,
-    "size": 2.0,
+    "size": 1.9,
     "scam_penalty": -10.0
    },
-   "scored_price": 5500,
-   "notified": false
+   "scored_price": 3950,
+   "notified": true
   },
   {
    "key": "3478 3478 & 3482 angelina dr||santa clara",
@@ -4885,7 +4789,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -5257,7 +5161,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -5834,6 +5738,114 @@
    "notified": false
   },
   {
+   "key": "zumper:https://links.zumper.com/z/vj2f6kct07o204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4873ed75-bcd4-40f6-8e6a-82d551883d08&mid=e7e95f4b-8e59-4c76-9fed-675cb6a37639&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-06T13%3A24%3A48Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "MARSHALL COURT 1729 A & B",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vj2f6kct07o204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4873ed75-bcd4-40f6-8e6a-82d551883d08&mid=e7e95f4b-8e59-4c76-9fed-675cb6a37639&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-06T13%3A24%3A48Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.338223864825,
+   "lon": -122.064397251404,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no photos"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No description or photos provided, so there is no evidence about the kitchen. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No evidence on condition, finishes, light, or upkeep. Neutral 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A 3bd/2ba rental listed at $5,500/mo on Marshall Court in Los Altos, with no description, photos, square footage, or pet policy. The 'A & B' in the address suggests a duplex or a unit in a small multi-unit property, so it might suit Cole and Mia on price and bed/bath count, but nothing else can be confirmed.",
+    "pros": [
+     "3 bed / 2 bath matches the requirement",
+     "$5,500 is well under the $7,000 budget",
+     "Court address hints at a possible cul-de-sac or quiet street (unverified)",
+     "Los Altos is a desirable Silicon Valley location"
+    ],
+    "cons": [
+     "No description, photos, or square footage, so 1200+ sq ft is unconfirmed",
+     "Pet policy unknown; dog allowance for a 50 lb dog is unconfirmed",
+     "Property type unknown; 'A & B' suggests a duplex or multi-unit building",
+     "Yard, kitchen, and quality all unverifiable",
+     "No availability date, so the early February timing is unconfirmed",
+     "No walk score"
+    ],
+    "red_flags": [
+     "Listing is nearly empty, with no description, photos, sqft, or availability date",
+     "Listed only on Zumper, so it cannot be cross-checked",
+     "Address '1729 A & B' is ambiguous about which unit is being offered",
+     "Price is plausible rather than far below market for a 3/2 in Los Altos, but verify it is not low for the actual size and type",
+     "Do not send a deposit or wire money before viewing in person"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Which unit (A or B) is available, and is this a duplex, a single-family home, or part of a larger complex?",
+     "What is the square footage?",
+     "Are dogs allowed, and are there weight, breed, or deposit restrictions for a ~50 lb mixed breed?",
+     "Is there a private, fenced yard or patio, and is it exclusive to this unit?",
+     "Is the street a quiet cul-de-sac, and how close is it to busy roads or freeways?",
+     "What is the move-in date, and can it be available for early February?",
+     "Can you share photos or a video walkthrough, and when can we view in person?",
+     "What condition is the kitchen in, and which appliances are included?",
+     "What are the lease length, security deposit, and utilities arrangement?",
+     "Who is the owner or property manager, and can they be verified?"
+    ]
+   },
+   "score": 54.5,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
    "key": "1421 san antonio st||menlo park",
    "address": "1421 San Antonio St",
    "unit": "",
@@ -5951,6 +5963,117 @@
     "scam_penalty": -10.0
    },
    "scored_price": 5830,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-spacious-4br-3ba-cupertino/pSoi76b9HhPL5YEvbfUR92",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4850,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1800,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious 4br/3ba Cupertino house, EV, Back yard [10010B]",
+   "photos": [
+    "https://images.craigslist.org/00101_4RnzpsAaDq_0pO0hf_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-spacious-4br-3ba-cupertino/pSoi76b9HhPL5YEvbfUR92"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 4850,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped"
+   ],
+   "geo": {},
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The only photo is an exterior shot of a single-story house. It shows a tidy front yard, a wide concrete driveway and a wood side fence, and it looks reasonably maintained. Interior condition, finishes, light and layout are unknown. The photo shows overhead power lines and a larger office building behind the house.",
+    "yard": 6,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "summary": "A single-story 4bd/3ba, 1800 sqft house in Cupertino with a back yard and EV charging, listed on Craigslist for $4,850. It would suit Cole and Mia on space and budget if the listing is real and dogs are allowed, but the price is very low for the area and the listing says almost nothing.",
+    "pros": [
+     "4bd/3ba and about 1800 sqft, above their 3bd/2ba and 1200 sqft minimums",
+     "Single-family house, not an apartment complex",
+     "Back yard mentioned, and a fence is visible in the photo",
+     "EV charging mentioned",
+     "Rent of $4,850 is well under their $7,000 cap",
+     "Cupertino location, with good schools and Silicon Valley access",
+     "Wide driveway with off-street parking"
+    ],
+    "cons": [
+     "Pet policy is not stated",
+     "No interior or kitchen photos",
+     "Yard size and fencing are unverified",
+     "Street type is unknown, so it is unclear whether it is quiet or a cul-de-sac",
+     "Walkability is unknown",
+     "Overhead power lines and a nearby office building are visible",
+     "Listing has no available date and no real address (only 'Cupertino')"
+    ],
+    "red_flags": [
+     "Rent looks far below market for a 4bd/3ba, 1800 sqft house in Cupertino, which is a classic too-good-to-be-true signal",
+     "Listing text is minimal, with no pet policy, lease terms, availability date or contact details",
+     "The '[10010B]' tag and the watermarked street address in the photo don't match the 'Cupertino'-only address field, so it could be a unit within a lot or a reposted listing",
+     "Posted on Craigslist only, with no cross-listing to verify it",
+     "Dog policy unknown, and any weight limit could rule out a 50 lb dog"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight, breed or size limit for a ~50 lb mixed-breed? What are the pet deposit and pet rent?",
+     "What is the exact address, and is unit 'B' a separate home, a back unit or a shared lot?",
+     "Can we tour in person before paying any deposit or application fee?",
+     "Who owns or manages the property, and can you verify ownership?",
+     "What are the lease length, deposit and move-in date for early February?",
+     "Is the back yard fully fenced, and is it private or shared with another unit?",
+     "What is the kitchen like (appliances, counters, updates)? Can you send interior photos?",
+     "What type of EV charger is installed, and who pays for the electricity?",
+     "How busy is the street, and how close is it to major roads or freeways?",
+     "Which utilities are included, and is there laundry in the unit?"
+    ]
+   },
+   "score": 54.2,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 4.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 4850,
    "notified": false
   },
   {
@@ -6343,7 +6466,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -7092,6 +7215,128 @@
     "size": 4.0
    },
    "scored_price": 7240,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vb2w6wc90vi504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=71c2899b-c123-42f3-a916-5bd54d396a48&mid=b155ae04-0bce-4699-a3c2-aac2df222ac3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-06T00%3A33%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59",
+   "address": "Bollinger",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb2w6wc90vi504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=71c2899b-c123-42f3-a916-5bd54d396a48&mid=b155ae04-0bce-4699-a3c2-aac2df222ac3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-06T00%3A33%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.3121885,
+   "lon": -122.0328459,
+   "first_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-06T02:30:00+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.5,
+    "freeway_name": "CA 85",
+    "arterial_meters": 42,
+    "arterial_name": "South De Anza Boulevard",
+    "rail_meters": 800,
+    "street_name": "Bollinger Road",
+    "street_class": "tertiary",
+    "street_lanes": "",
+    "street_maxspeed": "30 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Only evidence is the flyer text: 'modern kitchen with stainless steel appliances' and brand-new construction. There are no kitchen photos, and nothing on counters, storage or layout, so this is a slightly above-average guess.",
+    "overall_quality": 6,
+    "quality_notes": "The flyer claims brand-new construction, high-end finishes, solar, A/C and in-unit washer/dryer, which would be good if true. There are no interior photos, and the only exterior view is a cropped, render-like image of a modern building. Light, layout and upkeep can't be judged.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "summary": "This is a reportedly new-construction 3bd/2ba unit on Bollinger in Cupertino with a private entrance and yard, listed at $5,500. It might suit Cole and Mia if the real size, pet policy and street noise check out, but at about 979 sq ft it falls short of their 1200 sq ft minimum.",
+    "pros": [
+     "Rent of $5,500 is under the $7,000 budget",
+     "3 bed / 2 bath as wanted",
+     "Private entrance and yard claimed",
+     "Brand-new construction with a modern kitchen and stainless appliances",
+     "In-unit washer/dryer, A/C and solar",
+     "Cupertino schools area and a likely good location"
+    ],
+    "cons": [
+     "Flyer shows 979 sq ft, below the 1200 sq ft minimum, and the listing's sqft field is blank",
+     "Property type is unclear: private entrance suggests an ADU, duplex or attached unit rather than a single-family house",
+     "Yard size and whether it is private or shared are unknown",
+     "Pet policy is not stated",
+     "No street number, so noise and traffic can't be assessed; Bollinger is a named arterial-type road and may not be quiet",
+     "No interior photos and the description is empty",
+     "Available date is blank, so the early February timing is unconfirmed"
+    ],
+    "red_flags": [
+     "Sqft mismatch: the flyer says 979 sq ft while the structured listing has none",
+     "The listing has no street address, no description and no availability date",
+     "The flyer image looks like a stylized marketing graphic or render, not real photos",
+     "Pets policy unknown, so dog weight limits or pet rent can't be ruled out",
+     "Only one site (Zumper) was found, so the listing is unverified elsewhere"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the exact address and can we tour in person before paying anything?",
+     "What is the true square footage, and is this a detached house, ADU, duplex or attached unit?",
+     "Are dogs allowed, and is there a weight limit, pet deposit or pet rent for a ~50 lb dog?",
+     "Is the yard private and fenced, and about how large is it?",
+     "Is it on Bollinger Road itself or a quiet side street, and how bad is traffic noise?",
+     "What is the move-in date, lease length and total upfront cost?",
+     "Are the new construction and permits verifiable, and are the photos of this actual unit?",
+     "Which utilities are included, and how is the solar handled?",
+     "Can we see interior photos, especially the kitchen?"
+    ]
+   },
+   "score": 49.7,
+   "breakdown": {
+    "quiet_location": 9.3,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 3.0,
+    "layout": 6.0,
+    "size": 2.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5500,
    "notified": false
   },
   {
@@ -9103,7 +9348,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -10249,7 +10494,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 4459,
+   "price": 4527,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -10271,7 +10516,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -10306,6 +10551,11 @@
     {
      "date": "2026-12-05",
      "price": 4459,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4527,
      "source": "zumper"
     }
    ],
@@ -14563,7 +14813,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -19512,7 +19762,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "3D TOURS",
    "photos": [
     "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/787160658/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -19526,7 +19776,7 @@
    "lat": 37.355082721284,
    "lon": -121.966299701424,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -20472,7 +20722,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21105,7 +21355,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-03T02:42:15+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24696,20 +24946,25 @@
    "description": "Charming 2-bedroom, 1-bathroom single-family home in Palo Altos desirable Ventura neighborhood. Enjoy spacious private front and back yards, an attached two-car garage, and an upgraded...",
    "photos": [
     "https://ssl.cdn-redfin.com/photo/rent/563ee329-b7c2-438a-b2be-45971aff2509/ruphoto/genRu.0_2.jpg",
-    "https://ap.rdcpix.com/25ee19747f090353063c6a511edf4459l-m4247194366od-r4_w560_h300.jpg"
+    "https://ap.rdcpix.com/25ee19747f090353063c6a511edf4459l-m4247194366od-r4_w560_h300.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/3c6df90f7e0c8c75cdaacd9e895c1b38-full.jpg"
    ],
    "urls": {
     "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcf1310843fa459886ae791e7de0e2c8&_e=SmSicMIzBApnflkHbNGdapQJG8Q2G188_KZakvTTfweTCtqCmUmdFSCAunAs3bUWfbEx5_Orv2z-WVjNS83LZjpC9YzVWu6NIu2ConxlsG26BSwcP4bEaSd74g3oxTJn1CwsJ4hbS7Bw3JA4qBUYHUCvVaIT47465iCG1W5CWoH6eG2IPRlnaeg-ujgj0rd5AB-06oAWaqXXw6k3omykp0CU1FboiLY6vxzIyQUPPfxj9KKmkvtFTJzgUqp-kdWN05L5_HfSRkFGoeQHMDxMnu7IxEnLXAGlgHWsraRSvVR9KXdAnJrCfKh3sEkPn-XeJS7C6uuaFyudJ25v_kbU21tcx_YdvpFsUN893MUTnsKPwumg5WVhM9mtv4QkqLn_6f9qhddCP1E_6QpvKCb4SB93vWYjx9_kXlv2hsBLrTkE3hnt1SKmOdIwnBPWsPOnjDy5VVgpSb1UvKXpJ5vGEVmMXdBv9jEROX8-s_L6eqglF4_DGgRSGZ_XJS1Uhbd7as1R4HC5vnj-1-2Zbtk_u2ZySYumfzmIJ36c19BUQvEUQPKbI9IgVx3K7jy4nAJhVfDO6pbK7gCrzjWMxwW2bnvOy6BlFY-3nwO5SlG2BYRNU-aP0jlys6W_uzqZd5BnF8Zv5WIn1r1FK6K8bUYObDqx_Ug-8ZJ-Vi4CLXrPVmE%3D",
-    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612041400:6b0ca2745060756ffc0587e4:1/0f039904?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYzOTM2NTUsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjEyYzg3OWM2MzFmZTA1MWYwZjBmMDEiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzM5NS1WZW50dXJhLUF2ZV9QYWxvLUFsdG9fQ0FfOTQzMDZfTTI3MjkzLTcwNDU2P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMDQxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=jVimgl_vHF2BYamACKevuC-y2IgM21rBJEg9hL8iDng#app"
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612041400:6b0ca2745060756ffc0587e4:1/0f039904?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYzOTM2NTUsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjEyYzg3OWM2MzFmZTA1MWYwZjBmMDEiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzM5NS1WZW50dXJhLUF2ZV9QYWxvLUFsdG9fQ0FfOTQzMDZfTTI3MjkzLTcwNDU2P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMDQxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=jVimgl_vHF2BYamACKevuC-y2IgM21rBJEg9hL8iDng#app",
+    "trulia": "https://click.alerts.trulia.com/f/trulia/x5TLhtV93O6VcT4rSvFRSw~~/AAAAARA~/YpbpU_l9bp6GCQuH_YXAKhiQE_0tVxZD-DDpVnhUdt8LrhdSs2P5m-ZgEFGwSmpgrB_wCdyqPelVca7eA8caeQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dbd2822c9e191d0233950a6b767bbea71358059cd7d3507dd12bdf5ec2ed23639%26alrt%3Db4526cc7c05b80ed4e9956b7ac8499a2a2f76baf448c400df22785ebc2a62b20%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F395-ventura-ave-palo-alto-ca-94306-19503729%253Falat%253Dbd2822c9e191d0233950a6b767bbea71358059cd7d3507dd12bdf5ec2ed23639%2526alrt%253Db4526cc7c05b80ed4e9956b7ac8499a2a2f76baf448c400df22785ebc2a62b20%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1796558104818",
+    "hotpads": "https://hotpads.com/395-ventura-ave-palo-alto-ca-94306-1m7ja13/pad?nid=730fa708-f171-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
     "redfin",
-    "realtor"
+    "realtor",
+    "trulia",
+    "hotpads"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -24933,7 +25188,7 @@
    "lat": 37.307895146775,
    "lon": -121.98696120101,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -28227,6 +28482,465 @@
    "score": null,
    "breakdown": {},
    "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/4uCP74FHisCFhjt3j4Z6pS",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3297,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Central Fremont beckons! Secure this 2 bed, 2.5 bath now!",
+   "photos": [
+    "https://images.craigslist.org/00H0H_3eJQthkxdMc_0kU0cE_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/4uCP74FHisCFhjt3j4Z6pS"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 3297,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "79 bates ln||milpitas",
+   "address": "79 Bates Ln",
+   "unit": "",
+   "city": "Milpitas",
+   "zip": "95035",
+   "price": 5195,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2490,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "\u25cf For rent New $5,195/mo 4 bd | 4 ba | 2,490 sqft | Pets 79 Bates Ln, Milpitas, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ToWxAah1cfwet0apQ6f_Ow~~/AAAAARA~/VACIXbwTBQ0FcZk5ZWioGXTCc9oE-Mp8gNQOFVu1mBWK05lsdAa0hZLlOKc93hG11_o7Kyy7kD1_Kq-dT6C0PvcoRM99gk9AcxOOrQe9kJjJJzuB8SlSS5YtIsSXf5iizZctuAROF1p9g_ukGflK-A~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F116156697_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Db54d9eaf-3d80-4f5b-8287-954d427dee0b%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261206030718cd82113a15c92c46%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.432762358505,
+   "lon": -121.890652247221,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 5195,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "495 snap dragon st||milpitas",
+   "address": "495 Snap Dragon St",
+   "unit": "",
+   "city": "Milpitas",
+   "zip": "95035",
+   "price": 4500,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1666,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $4,500 per month. New. $4,500/mo 3 bd | 4 ba | 1,666 sqft | Pets 495 Snap Dragon St, Milpitas, CA",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/fKvNmJUZql7NRdaqntAF3Q~~/AAAAARA~/-NvWp3Y872VpviWMDSwSfLEwiQSOYGnntsoM3wt5PikuX2U9lFSKRIHKAHNV1mRsvKU8iZOjrFFuihgeBsticA2507ZU0hoV14Mu8KW5lANF4DyFz14cP6Qof8gPRK5jsAutA4TBIFood-1Op0Hnnw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F304841384_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D0fb32b49-c511-4ff1-9e4a-bd374c23a521%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261206062349d06773d98fff9726%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "lat": 37.448023363492,
+   "lon": -121.918993394978,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 4500,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-newly-updated-2bed-1bath/lqNVpUDx8RGZp9DpLdGarg",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 6300,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1300,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Newly updated 2bed/1bath listing in Mt. Carmel, Redwood City",
+   "photos": [
+    "https://images.craigslist.org/00y0y_gQDLq5xjEvi_0ak07K_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-newly-updated-2bed-1bath/lqNVpUDx8RGZp9DpLdGarg"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 6300,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1556 james ave||redwood city",
+   "address": "1556 James Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94062",
+   "price": 6300,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1300,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "NEW $6,300/mo 2 Beds \u00b7 1 Bath \u00b7 1,300 Sq. Ft. 1556 James Ave, Redwood City, CA 94062. Enjoy spacious, modern living in this newly renovated 1,300 sq. ft. single-family home in Redwood City's desirable Mt. Carmel neighborhood. This beautifully renovated home features brand-new...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/5517a661-9610-47ed-9c8e-6adb039fedd3/ruphoto/genRu.0_2.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=9515a63e96a541d0afd3f409e62871c3&_e=_0C3SP0KH_-921G75nEBpK6f77gZXx4S8_WFmZtVVQRGGfYw4Fb1-dY8kcyeHMzbpyeELksXuB4xaL7JmCjNR8BAoMIi6-WdMl239zpeo4tIj1IQto-7WfNBQcOpJ3IvWn12Pb8lWRSC17EZ9YjFtmygeZEsntIAZkb208luPyeaAO-HKtkturYIYmJd-JmE81OcY3vvEYPL5HOK0UkYaTfDGAL9WfK00pinO1ZlWzMV-b8uBsdgObfAHmp5SxjGzufkWGBBCu-9mu8qot7GPXe5_7FBUG5Gm9uBLrfPNu-Qdnh79edePh7is54_tXKTjtvUyaEQdKF0-mkIyUpWjTmzkqTMW1ponYObg8tNj_-s7hPrMtFG7EfenAZtt6tyKm6rkFCt93N-RtRLdOrXNqz3tczdGb7EIw_Qd-TSqGjM8mnyCra4mpvUMp8zdGxAJvDHi-1njFiBnsiGQohw3LNi2v3NecaFcp2tbI7MT6JomvrnfehV125dBfgNRdXzkWJnz7ah4ygp5glJZQRFj3KXyrc1LLsrm6d17yRg_3VcMoS3Qwul4q7s9iQjmdvJYRCiOQ0UAq-LPSwfjAo3LO9JOG-4v7oSf5pRmmIYaCbyqyalseE7Q_cUkhIDgCoUTEAja8XbqAOBi5QcExfOYk6UgtUORxqd6IGEf02gGmY%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 6300,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1242 university dr||menlo park",
+   "address": "1242 University Dr",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 4495,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,495/mo 2 beds 1242 University Dr Menlo Park, CA 94025",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/1242-university-dr-menlo-park-ca-94025-1m75ny8/pad?nid=7db9ea02-f15b-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 4495,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1320 crane st||menlo park",
+   "address": "1320 Crane St",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 6450,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$6,450/mo 2 beds 1320 Crane St Menlo Park, CA 94025",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/1320-crane-st-menlo-park-ca-94025-1m75pfj/pad?nid=7db9ea02-f15b-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 6450,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-comfortable-living-at/c5mEo93xTfBhpNMu46uhxk",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1700,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,700 - 2br - Comfortable living at 2-bedroom apartment is located in a Desirable (Redwood City)",
+   "photos": [
+    "https://images.craigslist.org/00h0h_kDvCSortV28_0CI0rh_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-comfortable-living-at/c5mEo93xTfBhpNMu46uhxk"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 1700,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://links.zumper.com/z/vc276nc208yx04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4873ed75-bcd4-40f6-8e6a-82d551883d08&mid=e7e95f4b-8e59-4c76-9fed-675cb6a37639&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-06T13%3A24%3A48Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+   "address": "The Pointe at Cupertino",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4609,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vc276nc208yx04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4873ed75-bcd4-40f6-8e6a-82d551883d08&mid=e7e95f4b-8e59-4c76-9fed-675cb6a37639&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-06T13%3A24%3A48Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "lat": 37.3328909,
+   "lon": -122.0215841,
+   "first_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-06T15:16:26+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 4609,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.06,
+    "freeway_name": "I 280",
+    "arterial_meters": 940,
+    "arterial_name": "North De Anza Boulevard",
+    "rail_meters": 800,
+    "street_name": "",
+    "street_class": "unknown",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No photos or kitchen description in the listing, so there is no evidence. Neutral score of 5.",
+    "overall_quality": 5,
+    "quality_notes": "The only description is '3D TOURS', with no photos or details on condition, finishes, or layout. Neutral score of 5.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 3,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "summary": "The Pointe at Cupertino appears to be a named apartment community with a 3bd/1ba unit at $4,609/mo, located about 0.06 miles from I-280. It does not fit Cole and Mia's needs: it has only 1 bath, likely no private yard, unconfirmed pet policy, and heavy freeway proximity.",
+    "pros": [
+     "Rent of $4,609 is well under the $7,000 budget",
+     "3 bedrooms",
+     "Cupertino location",
+     "3D tour is available to view the unit remotely"
+    ],
+    "cons": [
+     "Only 1 bathroom versus the 2 wanted",
+     "Appears to be an apartment complex, which they want to avoid",
+     "Very close to I-280 (about 0.06 mi), so likely noisy",
+     "No cul-de-sac or quiet street evidence",
+     "Square footage not listed",
+     "Pet policy unknown, and complexes often have breed or weight limits",
+     "No evidence of a yard",
+     "Availability date not given",
+     "No walk score or kitchen details"
+    ],
+    "red_flags": [
+     "Property name suggests an apartment complex, which is a stated deal-breaker",
+     "Freeway about 0.06 miles away, so noise and air quality are likely problems",
+     "Only 1 bath for a 3-bedroom",
+     "Pet policy unknown; possible dog weight or breed limits for a ~50 lb dog",
+     "Listing has almost no detail (description is only '3D TOURS'), so claims can't be verified"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this an apartment community, and what is the unit's square footage?",
+     "Are dogs allowed, and are there weight, breed, deposit, or pet rent limits for a ~50 lb dog?",
+     "Is the unit really 1 bath?",
+     "How loud is I-280 noise in the unit, and which direction do the windows face?",
+     "Is there any private patio, yard, or dog area?",
+     "What is the move-in date, lease term, and total move-in cost?",
+     "Can we tour in person before paying any deposit?",
+     "What are the kitchen appliances and is in-unit laundry included?"
+    ]
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 4609,
    "notified": false
   }
  ]
