@@ -10,7 +10,7 @@ from . import dashboard, digest, filters, scoring
 from .config import ROOT, load_config
 from .enrich import details, geocode, osm, walkscore
 from .models import Listing
-from .normalize import match_city
+from .normalize import infer_alert_kinds, match_city
 from .sources import craigslist, email_alerts
 from .store import Store, now_iso
 
@@ -35,8 +35,7 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
                     l.pets = d["pets"]
 
     if not l.alert_kinds:
-        # Listings stored before alert kinds were tracked: infer from the links we kept.
-        l.alert_kinds = sorted({email_alerts.alert_kind(src, url) for src, url in l.urls.items()})
+        l.alert_kinds = infer_alert_kinds(l.urls)
     reason = filters.hard_filter(l, cfg) or filters.unverified_pets(l)
     if reason:
         l.status, l.filter_reason = "filtered", reason
@@ -126,7 +125,8 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
         except Exception as e:
             log.exception("craigslist failed: %s", e)
 
-    touched: dict[str, Listing] = {k: store.listings[k] for k in store.merged_keys if k in store.listings}
+    touched: dict[str, Listing] = {k: store.listings[k] for k in store.merged_keys
+                                   if k in store.listings and store.listings[k].status in ("active", "filtered")}
     counts = {"raw": len(raws), "new": 0, "updated": 0}
     for src, raw in raws:
         try:
@@ -137,6 +137,9 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
         if status in ("new", "updated"):
             counts[status] += 1
             touched[l.key] = l
+
+    # Upserts can merge or re-key records already in `touched`: keep each live record once.
+    touched = {l.key: l for l in touched.values() if store.listings.get(l.key) is l}
 
     # Retry listings whose Claude rating or OSM lookup failed on an earlier run.
     incomplete = [l for l in store.listings.values()

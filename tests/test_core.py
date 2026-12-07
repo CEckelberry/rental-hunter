@@ -446,3 +446,38 @@ def test_dedupe_cli_is_registered(monkeypatch):
     monkeypatch.setattr("sys.argv", ["rental_hunter", "dedupe"])
     main.main()
     assert called == {"ok": True}
+
+
+def test_legacy_search_listing_survives_a_recommendation_sighting(tmp_path):
+    # Review finding: an old record (no alert_kinds yet) from a saved-search link must not lose that
+    # evidence when a recommendation email mentions it later.
+    path = tmp_path / "l.json"
+    old = Listing(key="20234 pacifica dr||cupertino", address="20234 Pacifica Dr", city="Cupertino", price=5895,
+                  beds=3, urls={"zumper": "https://clicks.zumper.com/f/a/abc"}, sources=["zumper"], status="active")
+    json.dump({"meta": {}, "listings": [old.to_dict()]}, open(path, "w"))
+    store = Store(str(path))
+    l, _ = store.upsert({"address": "20234 Pacifica Dr", "city": "Cupertino", "price": 5895, "beds": 3,
+                         "url": "https://links.zumper.com/z/x?C=listing-recommendations-v3",
+                         "alert_kind": "recommendation"}, "zumper")
+    assert "search" in l.alert_kinds and filters.unverified_pets(l) == ""
+
+
+def test_building_names_and_size_conflicts_block_merges():
+    from rental_hunter.store import _same_home
+    named = Listing(key="zumper:u1", city="Mountain View", beds=2, price=3900, sources=["zumper"],
+                    description="Americana Apartments, Mountain View. Pool and gym")
+    other = Listing(key="905 w middlefield rd||mountain view", address="905 W Middlefield Rd",
+                    city="Mountain View", beds=2, price=3900)
+    assert not _same_home(named, other)
+    a = Listing(key="zumper:a", city="Sunnyvale", beds=3, price=5000, sqft=1500)
+    b = Listing(key="zumper:b", city="Sunnyvale", beds=3, price=5000, sqft=996)
+    assert not _same_home(a, b)
+    assert _same_home(a, Listing(key="zumper:c", city="Sunnyvale", beds=3, price=5020, sqft=1480))
+
+
+def test_merge_keeps_newest_price():
+    from rental_hunter.store import merge_into
+    keep = Listing(key="k", price=4745, last_seen="2026-12-01T00:00:00+00:00")
+    other = Listing(key="o", price=4650, last_seen="2026-12-05T00:00:00+00:00")
+    merge_into(keep, other)
+    assert keep.price == 4650 and keep.last_seen.startswith("2026-12-05")

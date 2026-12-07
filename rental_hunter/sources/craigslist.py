@@ -86,7 +86,8 @@ def fetch(cfg: dict, known_urls: set[str]) -> list[tuple[str, dict]]:
         log.info("craigslist %s: %d posts", sub, len(feed.entries))
         for e in feed.entries:
             link = e.get("link", "")
-            raw = {"url": link, "source_id": re.sub(r"\D", "", link.rsplit("/", 1)[-1]) or link}
+            raw = {"url": link, "source_id": re.sub(r"\D", "", link.rsplit("/", 1)[-1]) or link,
+                   "alert_kind": "search"}   # the feed query has dogs ok set, like a saved search
             raw.update(parse_title(e.get("title", "")))
             summary = htmllib.unescape(re.sub(r"<[^>]+>", " ", e.get("summary", "")))
             raw["description"] = re.sub(r"\s+", " ", summary).strip()

@@ -21,7 +21,8 @@ from collections import Counter
 from datetime import datetime, timezone
 
 from .models import Listing, clean_unit
-from .normalize import canonical_key, clean_address, clean_city, is_address_key, make_key, name_tokens, split_unit
+from .normalize import (canonical_key, clean_address, clean_city, infer_alert_kinds, is_address_key, make_key,
+                        name_tokens, split_unit)
 
 log = logging.getLogger("rental_hunter")
 
@@ -56,8 +57,18 @@ def _addressed(l: Listing) -> bool:
     return is_address_key(l.key)
 
 
+BUILDING_HEAD = re.compile(r"^\s*((?:[A-Z][\w'&.-]*\s+){0,5}[A-Z][\w'&.-]*)\s*(?:,|-|–|\|)")
+
+
 def _names(l: Listing) -> frozenset:
-    return name_tokens(l.address, l.city)
+    """Street or building name tokens. Address-less Zumper listings often carry the building name only
+    at the start of the description ("Americana Apartments, Mountain View ..."), so read that too."""
+    names = name_tokens(l.address, l.city)
+    if not names and l.description:
+        m = BUILDING_HEAD.match(l.description)
+        if m:
+            names = name_tokens(m.group(1), l.city)
+    return names
 
 
 def _price_close(a: int | None, b: int | None, tol: float) -> bool:
@@ -84,6 +95,10 @@ def _same_home(a: Listing, b: Listing) -> bool:
         return False
     na, nb = _names(a), _names(b)
     if na and nb and not (na & nb):
+        return False
+    if a.sqft and b.sqft and abs(a.sqft - b.sqft) > 0.05 * max(a.sqft, b.sqft):
+        return False
+    if a.baths is not None and b.baths is not None and float(a.baths) != float(b.baths):
         return False
     if not _addressed(a) and not _addressed(b):
         sa, sb = _slug(a), _slug(b)
@@ -119,13 +134,16 @@ def merge_into(keep: Listing, other: Listing) -> None:
     keep.photos = (keep.photos + [p for p in other.photos if p not in keep.photos])[:12]
     firsts = [t for t in (keep.first_seen, other.first_seen) if t]
     keep.first_seen = min(firsts) if firsts else ""
-    keep.last_seen = max(keep.last_seen or "", other.last_seen or "")
+    newer_last_seen = max(keep.last_seen or "", other.last_seen or "")
     if len(other.description) > len(keep.description):
         keep.description = other.description
     if other.pets != "unknown" and (keep.pets == "unknown" or
                                      (other.pets in RESTRICTIVE_PETS and keep.pets not in RESTRICTIVE_PETS)):
         keep.pets = other.pets
     keep.notified = keep.notified or other.notified
+    if other.price and (other.last_seen or "") > (keep.last_seen or ""):
+        keep.price = other.price   # the more recent sighting has the current rent
+    keep.last_seen = newer_last_seen
     for attr in ("unit", "zip", "price", "beds", "baths", "sqft", "available_date", "lat", "lon", "scored_price"):
         if getattr(keep, attr) in (None, "") and getattr(other, attr) not in (None, ""):
             setattr(keep, attr, getattr(other, attr))
@@ -152,6 +170,10 @@ class Store:
             self.meta = raw.get("meta", {})
             for d in raw.get("listings", []):
                 lst = Listing.from_dict(d)
+                if not lst.alert_kinds:
+                    # Stored before alert kinds were tracked: infer now, before a new sighting adds a
+                    # kind and hides the old evidence (e.g. a saved-search link) from the inference.
+                    lst.alert_kinds = infer_alert_kinds(lst.urls)
                 self.listings[lst.key] = lst
 
     def save(self) -> None:
@@ -337,6 +359,8 @@ class Store:
             log.info("dedupe (%s): %s -> %s", cause, other.key, keep.key)
 
         # 1. Address keys built before the junk-unit / repeated-number / ', CA' cleanup.
+        for l in self.listings.values():
+            l.city = clean_city(l.city)
         for l in sorted(self.listings.values(), key=lambda l: l.first_seen or ""):
             if l.key not in self.listings or not _addressed(l):
                 continue

@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 
 from .. import llm
 from ..config import env
+from ..normalize import alert_kind  # noqa: F401  (re-exported; used below)
 
 log = logging.getLogger(__name__)
 
@@ -124,23 +125,6 @@ def html_to_compact_text(html: str, limit: int = 40000) -> str:
     text = re.sub(r"[ \t ‌​]+", " ", text)
     text = re.sub(r"\s*\n\s*", "\n", text)
     return text[:limit]
-
-
-ZUMPER_MARKETING = re.compile(r"//links\.zumper\.com/.*[?&]C=", re.I)   # Blueshift campaign links
-
-
-def alert_kind(source: str, url: str, email_kind: str | None = None) -> str:
-    """"search" if the listing came from a saved-search alert (so the site's dogs/beds/price filters were
-    applied), "recommendation" if it came from the portal's marketing mail, which ignores those filters."""
-    url = url or ""
-    if source == "zumper":
-        # Zumper's saved-search alerts link through clicks.zumper.com; every recommendation / welcome /
-        # "new this week" / urgency email links through links.zumper.com with a campaign (C=) parameter.
-        if ZUMPER_MARKETING.search(url):
-            return "recommendation"
-        if "clicks.zumper.com" in url:
-            return "search"
-    return "recommendation" if email_kind == "recommendation" else "search"
 
 
 def extract_listings(subject: str, sender: str, html: str, model: str) -> list[dict]:

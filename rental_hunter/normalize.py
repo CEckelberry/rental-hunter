@@ -114,3 +114,25 @@ def match_city(city: str, zip_code: str, lon: float | None, cfg: dict) -> tuple[
     if found in cmax and lon is not None and lon > cmax[found]:
         return None, f"{found} but east of cutoff"
     return found, ""
+
+
+ZUMPER_MARKETING = re.compile(r"//links\.zumper\.com/.*[?&]C=", re.I)   # Blueshift campaign links
+
+
+def alert_kind(source: str, url: str, email_kind: str | None = None) -> str:
+    """"search" if the listing came from a saved-search alert (so the site's dogs/beds/price filters were
+    applied), "recommendation" if it came from the portal's marketing mail, which ignores those filters."""
+    url = url or ""
+    if source == "zumper":
+        # Zumper's saved-search alerts link through clicks.zumper.com; every recommendation / welcome /
+        # "new this week" / urgency email links through links.zumper.com with a campaign (C=) parameter.
+        if ZUMPER_MARKETING.search(url):
+            return "recommendation"
+        if "clicks.zumper.com" in url:
+            return "search"
+    return "recommendation" if email_kind == "recommendation" else "search"
+
+
+def infer_alert_kinds(urls: dict) -> list:
+    """For listings stored before alert kinds were tracked: infer them from the links we kept."""
+    return sorted({alert_kind(src, url) for src, url in (urls or {}).items()})
