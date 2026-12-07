@@ -1,9 +1,9 @@
 {
  "meta": {
-  "last_run": "2026-12-07T02:24:31+00:00",
+  "last_run": "2026-12-07T05:19:48+00:00",
   "last_counts": {
-   "raw": 10,
-   "new": 9,
+   "raw": 3,
+   "new": 1,
    "updated": 1
   },
   "active": 26
@@ -13763,7 +13763,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3267,
+   "price": 3297,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -13772,7 +13772,8 @@
    "available_date": "",
    "description": "Public transportation close by! Great commuter location. 2 bed, 2.5 ba",
    "photos": [
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-public-transportation-close-by/sRDyLF6UHNzbK4oSBXdesj"
@@ -13786,11 +13787,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-07T05:19:48+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
      "price": 3267,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3297,
      "source": "craigslist"
     }
    ],
@@ -22198,7 +22204,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-07T05:19:48+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -25118,6 +25124,54 @@
      "date": "2026-12-07",
      "price": 3690,
      "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-charming-single-family-home/iSyHSm6hLyQMWFgbhrvWq7",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 1200,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming single-family home",
+   "photos": [
+    "https://images.craigslist.org/00N0N_gaGUg2l9u7_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-charming-single-family-home/iSyHSm6hLyQMWFgbhrvWq7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T05:19:48+00:00",
+   "last_seen": "2026-12-07T05:19:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 1200,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
