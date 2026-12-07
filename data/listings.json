@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_run": "2026-12-07T05:19:48+00:00",
+  "last_run": "2026-12-07T14:19:49+00:00",
   "last_counts": {
-   "raw": 3,
-   "new": 1,
-   "updated": 1
+   "raw": 20,
+   "new": 5,
+   "updated": 2
   },
-  "active": 26
+  "active": 27
  },
  "listings": [
   {
@@ -2134,6 +2134,121 @@
    "notified": false
   },
   {
+   "key": "221 dali ave||mountain view",
+   "address": "221 Dali Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 5995,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1591,
+   "property_type": "condo",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful 3 bedroom / 3.5 bath end unit townhome nestled in the heart of Mountain View! Fresh paint, recessed lighting & an abundance of natural light. Formal entry leading into ground floor suite w/...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/56c4221c-bf10-40f9-8a0d-743a05c727ae/ruphoto/genRu.0_2.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=e93a32cdb82d402eb9da05c7ac9e7ba3&_e=FMkoqu9KziHTjx1tBiVdQlvTOtvuWEkbyQE2UmvnClzJSlUSjlqgNQgowZN1QJvPed--6nqTrq8Pa1DPb0DW9kLiZdhA_wphDPeD1fDpVuGrkxZstViLPWmNE2aZjd0K5oqoBim9NnRMRJE3DYs9vdbQC2tNcqEkq3rXQaEDCb6r46d9dVZnipy5tP96Ls8KS8KJHwbf82_YNni3tbqicUAOzs55-n9Z44AqIFbLskIA-QmYK0XatQX2efcmKcXbB-6lq8ylu4Ru4UvwSuj0Eo8jtjs7LrN_oiZ8jbvF9a_3bnbJCoLFX_CLFYxueTriD-W0A4uUFH0plL2GNeKexAqN3eNtvQvxt5tFM3oxJDs4vIxVQ0dTiEGY2C5XbZn-yerl9i9lqeDQyQN23R-KtD9IK1UmM9NKPOJVs979gQfIPYt8yd72geVD3x2TOs295yODmNbIsHXCHyd5-W1_NF9sBWXWlM4ECndIYj0iz_5yspHJ5-c0Oh7hTFfA4tGW_ruG7GLJvQ-bRXh8lboRxaWjvjkWAvCGBv-5jZQNL6Q2_Rwt_9ZMjq6DL3_wwHbks2OMkpSOSBbIe5di44LRejcioBRf_Ya4dYIxlrdxjR_y4k2PvTrFJRPv-NUpejxWmNo3WVa_F4oAnPHJHT_jPfTh9g_gLsiuNOEggu4ju5IlLIOgR8UJzsZpclHQ8JPA"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.386152374781,
+   "lon": -122.055715885924,
+   "first_seen": "2026-12-07T14:19:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 5995,
+     "source": "redfin"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and the description is truncated before any kitchen details, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo is available. The facade looks well kept and the text mentions fresh paint, recessed lighting and natural light, but no interior is shown, so capped at 5.",
+    "yard": 0,
+    "yard_type": "none",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3 bed / 3.5 bath end-unit townhome of about 1591 sq ft in a planned townhome community in Mountain View, listed at $5,995. It could suit Cole and Mia on size, bath count and budget, but the pet policy, yard and interior condition are unconfirmed.",
+    "pros": [
+     "3 bed / 3.5 bath, about 1591 sq ft, meets size and bedroom needs",
+     "$5,995 is under the $7,000 budget",
+     "End unit, so likely fewer shared walls and more light",
+     "Fresh paint, recessed lighting and lots of natural light per the description",
+     "Tree-lined, pedestrian-style frontage that looks quiet",
+     "Central Mountain View location, likely decent walkability"
+    ],
+    "cons": [
+     "No private yard visible; only a small front entry and common lawn",
+     "Pet policy not stated",
+     "Townhome community, so there may be HOA pet rules",
+     "Only one exterior photo and a truncated description",
+     "Kitchen not shown",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Pet policy unknown. Confirm dogs are allowed and check for weight limits or breed restrictions, since the HOA may have its own rules.",
+     "Description is cut off, so key details are missing."
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction (our dog is ~50 lb)? Any pet deposit or pet rent?",
+     "Does the HOA impose additional pet rules?",
+     "Is there any private outdoor space, such as a patio or balcony, or only the front entry?",
+     "Can you share interior photos, especially the kitchen?",
+     "What is the move-in date, and is early February possible?",
+     "What lease term is offered, and what are the deposit and utility arrangements?",
+     "Is the street quiet, and how is parking handled (garage, assigned)?"
+    ],
+    "v": 2
+   },
+   "score": 52.8,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 4.5,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 8.5,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 3.9,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 5995,
+   "notified": false
+  },
+  {
    "key": "4178 alta mesa ave||palo alto",
    "address": "4178 Alta Mesa Ave",
    "unit": "",
@@ -3723,7 +3838,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4966,7 +5081,7 @@
    "lat": 37.34616270258,
    "lon": -121.992921483813,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -5200,7 +5315,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -6736,7 +6851,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -7267,7 +7382,7 @@
    "lat": 37.355082721284,
    "lon": -121.966299701424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -7931,7 +8046,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 4527,
+   "price": 4337,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -7956,7 +8071,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -7996,6 +8111,11 @@
     {
      "date": "2026-12-06",
      "price": 4527,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4337,
      "source": "zumper"
     }
    ],
@@ -11882,7 +12002,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -13982,7 +14102,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-06T20:43:34+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -17257,7 +17377,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -20467,7 +20587,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "New! 2 beds 2047 Montecito Ave #1 Mountain View, CA 94043 $3,995/mo. Matches saved search: Los Altos Hills 2 Beds Up to $7300.",
+   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $3,995/mo 2 beds 2047 Montecito Ave #1 Mountain View, CA 94043",
    "photos": [
     "https://ap.rdcpix.com/85ad2735e6ce4b78578b34dbc5d722f5l-m2026628723od-r4_w560_h300.jpg",
     "https://img.zumpercdn.com/940164874/1280x960?fit=crop&h=592&w=888"
@@ -20488,7 +20608,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -20972,7 +21092,7 @@
    "lat": 37.307895146775,
    "lon": -121.98696120101,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -22016,7 +22136,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -24573,7 +24693,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24734,13 +24854,16 @@
    "available_date": "",
    "description": "Stunning 2-Bedroom, 3-Bathroom Townhouse in Redwood City - Move-In Ready! Experience modern living in this beautifully designed, newly built 2-bedroom, 3-bathroom townhouse in the heart of Redwood...",
    "photos": [
-    "https://ssl.cdn-redfin.com/photo/rent/dbbdf654-4565-48ad-aac9-50538e907eed/ruphoto/genRu.0_2.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/dbbdf654-4565-48ad-aac9-50538e907eed/ruphoto/genRu.0_2.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/10bf68e9b1f4aa7e4cbb54b4a33a197d-full.jpg"
    ],
    "urls": {
-    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yu75sXRWPh3Kg3X0mEiDFKT3kxeLMKvjmJ_6iEH7MU5ZyCuF9a_aUYC5TCs0Z9GKVcWUpbx7e2BBJTVcZcm3PdNYUIraNx29cgQr_FKZfGV0wq-m8w8Aeu0qwpxQ36O-5yw9pg9zToajZZQVyYDh6QRJLpMBgBCaDOQ4Lhx0FkjiPNoPLM4jr7T5Xo2eskEaHddUQm6yfS74dIDjd4eOV-hNOBGCGXdCHmfHPhYKzOQwYhQluIGlzIIiYxM21tUBFBeJtvdY5SWFFaYwdTn1L3fgTBefTTbuadK0a4MI54qYnvyjl6T-5t2iRQnkZ9el5eU2mkmE3U6h8ek0gfob63KY4yniSfWFpDmQ_cprzBf012JACu-DNaEb_shYaqWdacZ8-gwZn70UIhZRV1KfhP2t7bxjOkqIoGEIDrxcWynR3al0FgAU62GnGKG2TbLj50vru2-nDJfEQ_8-RlZPxJMPeDIypKc2ZcpuFEdqT7rdUawYRULPoc0jIkn2UmAoGtuxN25oHxqdboCU_bE9KskOLme4sQ0rf4qhRsQgqyxwIcdjLpsGtBW32O5P4fCqoOEvFJjAQqi_3bns8TxTNcPfB1-vKOEz-oWuUt4sHa4f5_GlyX5tAGGtsVR76m8MSQ%3D"
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yu75sXRWPh3Kg3X0mEiDFKT3kxeLMKvjmJ_6iEH7MU5ZyCuF9a_aUYC5TCs0Z9GKVcWUpbx7e2BBJTVcZcm3PdNYUIraNx29cgQr_FKZfGV0wq-m8w8Aeu0qwpxQ36O-5yw9pg9zToajZZQVyYDh6QRJLpMBgBCaDOQ4Lhx0FkjiPNoPLM4jr7T5Xo2eskEaHddUQm6yfS74dIDjd4eOV-hNOBGCGXdCHmfHPhYKzOQwYhQluIGlzIIiYxM21tUBFBeJtvdY5SWFFaYwdTn1L3fgTBefTTbuadK0a4MI54qYnvyjl6T-5t2iRQnkZ9el5eU2mkmE3U6h8ek0gfob63KY4yniSfWFpDmQ_cprzBf012JACu-DNaEb_shYaqWdacZ8-gwZn70UIhZRV1KfhP2t7bxjOkqIoGEIDrxcWynR3al0FgAU62GnGKG2TbLj50vru2-nDJfEQ_8-RlZPxJMPeDIypKc2ZcpuFEdqT7rdUawYRULPoc0jIkn2UmAoGtuxN25oHxqdboCU_bE9KskOLme4sQ0rf4qhRsQgqyxwIcdjLpsGtBW32O5P4fCqoOEvFJjAQqi_3bns8TxTNcPfB1-vKOEz-oWuUt4sHa4f5_GlyX5tAGGtsVR76m8MSQ%3D",
+    "trulia": "https://click.alerts.trulia.com/f/trulia/Eg3YXRA5Gy-ogp8PVIJd_A~~/AAAAARA~/RRP52qX7MgCWoI9wVW-Kh4cF_7HNCViwQaGYe84iImbFVI_lygba5Xjx36-8VjiQVntUCprsbDd3sYxkJncJiQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dbd2822c9e191d0233950a6b767bbea71358059cd7d3507dd12bdf5ec2ed23639%26alrt%3Db4526cc7c05b80ed4e9956b7ac8499a2a2f76baf448c400df22785ebc2a62b20%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F55-center-st-redwood-city-ca-94061-465481657%253Falat%253Dbd2822c9e191d0233950a6b767bbea71358059cd7d3507dd12bdf5ec2ed23639%2526alrt%253Db4526cc7c05b80ed4e9956b7ac8499a2a2f76baf448c400df22785ebc2a62b20%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1796620850916"
    },
    "sources": [
-    "redfin"
+    "redfin",
+    "trulia"
    ],
    "alert_kinds": [
     "search"
@@ -24748,7 +24871,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -25152,7 +25275,8 @@
    "available_date": "",
    "description": "Charming single-family home",
    "photos": [
-    "https://images.craigslist.org/00N0N_gaGUg2l9u7_09G07g_300x300.jpg"
+    "https://images.craigslist.org/00N0N_gaGUg2l9u7_09G07g_300x300.jpg",
+    "https://images.craigslist.org/00F0F_fUr6NVBiKrL_09G07g_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/palo-alto-charming-single-family-home/iSyHSm6hLyQMWFgbhrvWq7"
@@ -25166,7 +25290,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T05:19:48+00:00",
-   "last_seen": "2026-12-07T05:19:48+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -25176,6 +25300,196 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-newly-updated-bedroom/2U9xrgYVKML6FvMPHrzpWU",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1200,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "NEWLY UPDATED 2 BEDROOM 2 BATH HOME FOR RENT",
+   "photos": [
+    "https://images.craigslist.org/00o0o_fsmdlfb3bTx_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-newly-updated-bedroom/2U9xrgYVKML6FvMPHrzpWU"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T14:19:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-beautiful-cottage-in-the/grGHN47XrMuufDKG2HUWtc",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1140,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful Cottage in the Heart of Old Mountain View",
+   "photos": [
+    "https://images.craigslist.org/00A0A_fS5OZ9nhTHF_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-beautiful-cottage-in-the/grGHN47XrMuufDKG2HUWtc"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T14:19:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 1140,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "736 elm st||san jose",
+   "address": "736 Elm St",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 850,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$850 - 2br - 736 Elm St----------San Jose, CA (san jose downtown)",
+   "photos": [
+    "https://images.craigslist.org/00k0k_9sS9jaOc6jF_0gw0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-736-elm-st-san-jose-ca/mHDGS4XDs8QrLKEcZ9sC2f"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T14:19:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 850,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "131 - 3385/3391/3395 monroe st||santa clara",
+   "address": "131 - 3385/3391/3395 Monroe St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4295,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb2j6wc90qv704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a1a0ca81-c82f-4d70-a4aa-9fe0cddff577&mid=febdaef0-9895-42f3-a83e-9f7f8aa12cf1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-07T13%3A28%3A39Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T14:19:37+00:00",
+   "last_seen": "2026-12-07T14:19:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 4295,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
