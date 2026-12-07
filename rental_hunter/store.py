@@ -91,6 +91,11 @@ class Store:
             lst.sources.append(source)
             if status == "seen":
                 status = "updated"
+        kind = raw.get("alert_kind")
+        if kind and kind not in lst.alert_kinds:
+            lst.alert_kinds.append(kind)
+            if status == "seen":
+                status = "updated"   # e.g. first seen in a recommendation, now in a filtered search
 
         price = raw.get("price")
         if price:

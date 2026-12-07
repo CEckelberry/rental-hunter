@@ -29,6 +29,10 @@ class Listing:
     photos: list[str] = field(default_factory=list)
     urls: dict[str, str] = field(default_factory=dict)  # source -> url
     sources: list[str] = field(default_factory=list)
+    # Which kinds of alert email this home arrived in: "search" = a saved-search alert, which honors the
+    # site's filters (dogs allowed, beds, price); "recommendation" = a portal's marketing email
+    # ("recommended for you", "new this week"), which ignores them.
+    alert_kinds: list[str] = field(default_factory=list)
     lat: float | None = None
     lon: float | None = None
 
