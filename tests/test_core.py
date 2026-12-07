@@ -280,3 +280,169 @@ def test_stored_ratings_from_older_prompt_are_redone(monkeypatch):
                 alert_kinds=["search"], ai={"kitchen": 5, "scam_risk": "low"}, scored_price=5000)
     main.enrich_and_score(l, CFG)
     assert calls == [1] and l.ai["v"] == scoring.RATING_VERSION
+
+
+# ---- duplicate listings ----------------------------------------------------------------------
+
+def _zumper(n, **kw):
+    """A Zumper alert entry: every email wraps the same home in a fresh tracking redirect."""
+    return {"address": "", "city": "Los Altos", "price": 5500, "beds": 3,
+            "url": f"https://links.zumper.com/z/v{n}x?uid=abc&txnid={n}", **kw}
+
+
+def test_tracking_urls_do_not_create_new_listings(tmp_path):
+    s = Store(str(tmp_path / "l.json"))
+    first, st1 = s.upsert(_zumper(1, address="MARSHALL COURT 1729 A & B"), "zumper")
+    again, st2 = s.upsert(_zumper(2, address="MARSHALL COURT 1729 A & B", alert_kind="search"), "zumper")
+    assert st1 == "new" and again is first and st2 == "updated" and len(s.listings) == 1
+    assert first.key.startswith("fp:") and "zumper.com" not in first.key
+    # Other homes at the same price stay separate: different street name, beds, city.
+    s.upsert({"address": "740 Arroyo Rd", "city": "Los Altos", "price": 5500, "beds": 3, "url": "https://z/740"}, "zillow")
+    s.upsert(_zumper(3, address="Bollinger"), "zumper")
+    s.upsert(_zumper(4, address="MARSHALL COURT 1729 A & B", beds=4), "zumper")
+    s.upsert(_zumper(5, address="MARSHALL COURT 1729 A & B", city="Cupertino"), "zumper")
+    assert len(s.listings) == 5 and "740 arroyo rd||los altos" in s.listings
+    # A listing with no price or beds can't be fingerprinted and keeps the old per-URL key.
+    s.upsert({"address": "", "city": "Cupertino", "url": "https://redmail3.redfin.com/a/click?x=1"}, "redfin")
+    s.upsert({"address": "", "city": "Cupertino", "url": "https://redmail3.redfin.com/a/click?x=2"}, "redfin")
+    assert len(s.listings) == 7
+
+
+def test_craigslist_keeps_post_id_and_matches_reposts_by_slug(tmp_path):
+    s = Store(str(tmp_path / "l.json"))
+    raw = {"address": "", "city": "Fremont", "price": 3267, "beds": 2,
+           "url": "https://www.craigslist.org/view/d/fremont-fluffy-fido-and-you/AAA111"}
+    a, _ = s.upsert(raw, "craigslist")
+    assert a.key == "craigslist:" + raw["url"]
+    b, st = s.upsert({**raw, "url": raw["url"].replace("AAA111", "BBB222")}, "craigslist")   # repost
+    assert b is a and st == "seen"
+    # A different ad at the same price is a different post, not a repost.
+    c, st = s.upsert({**raw, "url": "https://www.craigslist.org/view/d/fremont-dream-bigger/CCC333"}, "craigslist")
+    assert c is not a and st == "new"
+
+
+def test_junk_units_and_repeated_house_numbers():
+    from rental_hunter.models import clean_unit
+    from rental_hunter.normalize import canonical_key, clean_address, clean_city
+    for junk in ("NA", "N/A", "none", "0", "-", "Unit NA"):
+        assert clean_unit(junk) == "", junk
+    assert clean_unit("#1654") == "1654" and clean_unit("Unit 144") == "144"
+    assert make_key("1075 Kildare Ave", "NA", "Sunnyvale") == make_key("1075 Kildare Ave", "", "Sunnyvale")
+    assert clean_address("3478 3478 & 3482 Angelina Dr") == "3478 & 3482 Angelina Dr"
+    assert make_key("3478 3478 & 3482 Angelina Dr", "", "Santa Clara") == "3478 & 3482 angelina dr||santa clara"
+    assert clean_address("10 100 Main St") == "10 100 Main St"   # only an exact repeat is dropped
+    assert clean_city("San Jose, CA") == "San Jose"
+    assert canonical_key("1075 kildare ave|na|sunnyvale") == "1075 kildare ave||sunnyvale"
+    assert canonical_key("4691 albany cir|unit 126|") == "4691 albany cir|126|"
+    assert canonical_key("craigslist:https://x/y") == "craigslist:https://x/y"
+
+
+def test_no_unit_merges_into_single_unit_sibling_only(tmp_path):
+    s = Store(str(tmp_path / "l.json"))
+    unit, _ = s.upsert({"address": "3581 Wolf Pl", "unit": "#1654", "city": "Santa Clara", "price": 5640, "beds": 4}, "zumper")
+    bare, st = s.upsert({"address": "3581 Wolf Pl", "city": "Santa Clara", "price": 5700, "beds": 4}, "hotpads")
+    assert bare is unit and st == "updated" and len(s.listings) == 1
+    # The other way round: a bare address learns its unit.
+    first, _ = s.upsert({"address": "922 Magnolia Ter", "city": "Sunnyvale", "price": 4840, "beds": 3}, "zumper")
+    second, _ = s.upsert({"address": "922 Magnolia Ter #1734", "city": "Sunnyvale", "price": 4810, "beds": 3}, "zillow")
+    assert second is first and first.key == "922 magnolia ter|1734|sunnyvale" and first.unit == "1734"
+    # Big complex: several units at one address, so a bare copy is ambiguous and stays separate.
+    for u, p in (("1108", 6770), ("2-1311", 5720)):
+        s.upsert({"address": f"3500 Palmilla Dr #{u}", "city": "San Jose", "price": p, "beds": 3}, "zillow")
+    s.upsert({"address": "3500 Palmilla Dr", "city": "San Jose", "price": 6770, "beds": 3}, "zillow")
+    assert "3500 palmilla dr||san jose" in s.listings
+    # Beds disagree or price >3% apart: different homes.
+    s.upsert({"address": "1 Elm St #2", "city": "Sunnyvale", "price": 4000, "beds": 2}, "zillow")
+    s.upsert({"address": "1 Elm St", "city": "Sunnyvale", "price": 4000, "beds": 3}, "zillow")
+    s.upsert({"address": "2 Elm St #2", "city": "Sunnyvale", "price": 4000, "beds": 3}, "zillow")
+    s.upsert({"address": "2 Elm St", "city": "Sunnyvale", "price": 4200, "beds": 3}, "zillow")
+    assert {"1 elm st||sunnyvale", "2 elm st||sunnyvale"} <= set(s.listings)
+
+
+def test_addressless_listing_merges_into_unique_addressed_match(tmp_path):
+    s = Store(str(tmp_path / "l.json"))
+    home, _ = s.upsert({"address": "1007 Bryant Way", "city": "Sunnyvale", "price": 4650, "beds": 3,
+                        "url": "https://z/1007", "pets": "dogs_ok"}, "zumper")
+    cl = {"address": "", "city": "Sunnyvale", "price": 4650, "beds": 3, "pets": "cats_only",
+          "url": "https://www.craigslist.org/view/d/spacious-bedroom-sunnyvale/XYZ"}
+    got, st = s.upsert(cl, "craigslist")
+    assert got is home and st == "updated" and set(home.urls) == {"zumper", "craigslist"}
+    assert home.pets == "cats_only" and len(s.listings) == 1
+    # The same post seen again (e.g. via RSS) still lands on the merged listing.
+    assert s.upsert(cl, "craigslist")[0] is home
+    # Two addressed homes within 1%: ambiguous unless exactly one has the identical price.
+    s.upsert({"address": "1662 Hollenbeck Ave", "city": "Palo Alto", "price": 6950, "beds": 3}, "zumper")
+    s.upsert({"address": "1 Alma St", "city": "Palo Alto", "price": 6960, "beds": 3}, "zumper")
+    lone, st = s.upsert({"address": "", "city": "Palo Alto", "price": 6955, "beds": 3, "url": "https://r/t1"}, "redfin")
+    assert st == "new" and lone.key.startswith("fp:")
+    exact, _ = s.upsert({"address": "", "city": "Palo Alto", "price": 6960, "beds": 3, "url": "https://r/t2"}, "zillow")
+    assert exact.key == "1 alma st||palo alto"
+    # Address-less copy arrives first; the addressed listing absorbs it when it shows up.
+    early, _ = s.upsert({"address": "", "city": "Menlo Park", "price": 7240, "beds": 3,
+                         "url": "https://www.craigslist.org/view/d/menlo-park-home/Q1"}, "craigslist")
+    oak, st = s.upsert({"address": "1038 Oakland Ave", "city": "Menlo Park", "price": 7240, "beds": 3}, "zillow")
+    assert early.key not in s.listings and "craigslist" in oak.urls and st == "new"
+
+
+def _l(key, **kw):
+    base = dict(city="Cupertino", price=5895, beds=3, status="filtered", first_seen="2026-12-01T00:00:00+00:00",
+                last_seen="2026-12-01T00:00:00+00:00")
+    return Listing(key=key, **{**base, **kw})
+
+
+def test_merge_duplicates_cleans_stored_data():
+    s = Store("/nonexistent/l.json")
+    addressed = _l("20234 pacifica dr||cupertino", address="20234 Pacifica Dr", sources=["zumper"],
+                   urls={"zumper": "https://z/1"}, pets="dogs_ok", geo={"freeway_miles": 1.2},
+                   first_seen="2026-11-29T00:00:00+00:00")
+    copies = [_l(f"redfin:https://redmail3.redfin.com/a/click?t={i}", sources=["redfin"], alert_kinds=["search"],
+                 urls={"redfin": f"https://redmail3.redfin.com/a/click?t={i}"}, status="active", notified=(i == 1),
+                 photos=[f"https://p/{i}.jpg"], description="x" * (10 * i), pets="no_pets" if i == 2 else "unknown",
+                 ai={"kitchen": 7}, last_seen=f"2026-12-0{i + 2}T00:00:00+00:00") for i in range(3)]
+    junk = [_l("1075 kildare ave||sunnyvale", address="1075 Kildare Ave", city="Sunnyvale", price=5400),
+            _l("1075 kildare ave|na|sunnyvale", address="1075 Kildare Ave", unit="NA", city="Sunnyvale", price=5400),
+            _l("3478 3478 & 3482 angelina dr||santa clara", address="3478 3478 & 3482 Angelina Dr",
+               city="Santa Clara", price=3950)]
+    units = [_l("3581 wolf pl||santa clara", address="3581 Wolf Pl", city="Santa Clara", price=5700, beds=4),
+             _l("3581 wolf pl|1654|santa clara", address="3581 Wolf Pl", unit="1654", city="Santa Clara",
+                price=5640, beds=4)]
+    reposts = [_l(f"craigslist:https://www.craigslist.org/view/d/palo-alto-bedroom-fantastic/{i}", city="Palo Alto",
+                  price=5000, sources=["craigslist"],
+                  urls={"craigslist": f"https://www.craigslist.org/view/d/palo-alto-bedroom-fantastic/{i}"})
+               for i in "AB"]
+    alta = _l("4178 alta mesa ave||palo alto", address="4178 Alta Mesa Ave", city="Palo Alto", price=5000)
+    keep_apart = [_l("740 arroyo rd||los altos", address="740 Arroyo Rd", city="Los Altos", price=5500),
+                  _l("zumper:https://links.zumper.com/z/1", address="MARSHALL COURT 1729 A & B", city="Los Altos",
+                     price=5500)]
+    for l in [addressed, *copies, *junk, *units, *reposts, alta, *keep_apart]:
+        s.listings[l.key] = l
+
+    assert s.merge_duplicates() == 7
+    assert s.last_merge_causes == {"junk unit / address noise": 1, "unit vs no unit": 1, "fingerprint": 2,
+                                   "no address -> address": 2, "craigslist repost": 1}
+    assert set(s.listings) == {"20234 pacifica dr||cupertino", "1075 kildare ave||sunnyvale",
+                               "3478 & 3482 angelina dr||santa clara", "3581 wolf pl|1654|santa clara",
+                               "4178 alta mesa ave||palo alto", *(l.key for l in keep_apart)}
+    m = s.listings["20234 pacifica dr||cupertino"]
+    assert m.address == "20234 Pacifica Dr" and set(m.sources) == {"zumper", "redfin"} and m.alert_kinds == ["search"]
+    assert m.urls["zumper"] == "https://z/1" and len(m.photos) == 3 and m.description == "x" * 20
+    assert m.first_seen.startswith("2026-11-29") and m.last_seen.startswith("2026-12-04")
+    assert m.pets == "no_pets" and m.notified and m.status == "active"
+    assert m.geo == {"freeway_miles": 1.2} and m.ai == {"kitchen": 7}
+    assert s.listings["3478 & 3482 angelina dr||santa clara"].address == "3478 & 3482 Angelina Dr"
+    assert "craigslist" in s.listings["4178 alta mesa ave||palo alto"].urls
+    assert "20234 pacifica dr||cupertino" in s.merged_keys and "740 arroyo rd||los altos" not in s.merged_keys
+    assert s.merge_duplicates() == 0   # idempotent
+    # The next tracking-URL copy of a merged home goes straight to it.
+    again, st = s.upsert({"address": "", "city": "Cupertino", "price": 5895, "beds": 3,
+                          "url": "https://redmail3.redfin.com/a/click?t=9"}, "redfin")
+    assert again is m and st == "seen"
+
+
+def test_dedupe_cli_is_registered(monkeypatch):
+    from rental_hunter import main
+    called = {}
+    monkeypatch.setattr(main, "dedupe", lambda cfg: called.setdefault("ok", True))
+    monkeypatch.setattr("sys.argv", ["rental_hunter", "dedupe"])
+    main.main()
+    assert called == {"ok": True}

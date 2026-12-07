@@ -111,6 +111,7 @@ def mark_stale(store: Store, cfg: dict) -> None:
 
 def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: bool = True, use_ai: bool = True) -> dict:
     store = Store(data_path)
+    store.merge_duplicates()   # self-healing: fold in duplicates left by older dedupe rules
     raws: list[tuple[str, dict]] = []
     src_cfg = cfg["sources"]
     if src_cfg["email_alerts"]["enabled"]:
@@ -125,7 +126,7 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
         except Exception as e:
             log.exception("craigslist failed: %s", e)
 
-    touched: dict[str, Listing] = {}
+    touched: dict[str, Listing] = {k: store.listings[k] for k in store.merged_keys if k in store.listings}
     counts = {"raw": len(raws), "new": 0, "updated": 0}
     for src, raw in raws:
         try:
@@ -179,6 +180,21 @@ def rescore_all(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS) -> None:
     dashboard.build(store, cfg, docs_dir)
 
 
+def dedupe(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS) -> int:
+    """One-off cleanup: merge duplicate listings already stored, rescore the survivors (no Claude calls)."""
+    store = Store(data_path)
+    n = store.merge_duplicates()
+    for k in store.merged_keys:
+        l = store.listings[k]
+        if l.status in ("active", "filtered"):
+            enrich_and_score(l, cfg, use_ai=False)
+    store.meta["active"] = sum(1 for l in store.listings.values() if l.status == "active")
+    store.save()
+    dashboard.build(store, cfg, docs_dir)
+    log.info("dedupe: merged %d duplicates, %d listings left", n, len(store.listings))
+    return n
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     p = argparse.ArgumentParser(prog="rental_hunter")
@@ -188,6 +204,7 @@ def main() -> None:
     r.add_argument("--no-ai", action="store_true", help="skip Claude rating (objective scores only)")
     sub.add_parser("rescore", help="re-apply config weights and filters to stored listings (no Claude calls)")
     sub.add_parser("dashboard", help="rebuild docs/ from data/listings.json")
+    sub.add_parser("dedupe", help="merge duplicate listings already stored, then rescore them (no Claude calls)")
     sub.add_parser("check", help="test every integration (keys, Gmail, Craigslist, geo, Walk Score)")
     a = p.parse_args()
     cfg = load_config()
@@ -198,6 +215,8 @@ def main() -> None:
         raise SystemExit(check.run())
     elif a.cmd == "rescore":
         rescore_all(cfg)
+    elif a.cmd == "dedupe":
+        dedupe(cfg)
     else:
         dashboard.build(Store(DATA), cfg, DOCS)
 
