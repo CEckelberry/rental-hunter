@@ -128,7 +128,8 @@ SYSTEM = """You help a couple (Cole and Mia, both software engineers) and their 
 They want: 3bd/2ba single-family home (townhome/condo OK, no apartment complexes), 1200+ sq ft, quiet street away from freeways and busy roads (cul-de-sac ideal), a yard even if small, dogs allowed, a nice kitchen, good overall quality, decent walkability, <= $7,000/mo.
 Rate only from evidence in the listing text and photos. When there is no evidence for a factor, give 5 and say so in the notes; do not guess high.
 Kitchen: give 5 unless a photo or the description actually shows the kitchen. Overall quality: with only exterior photos, at most 5 (a nice facade says little about the inside). Dog-friendliness: 5 means the policy isn't stated; above 5 needs an explicit "dogs OK" without a weight limit under 50 lb, and a fenced yard or nearby park adds to it.
-Watch for rental scams (price far below market, owner abroad, wire/deposit before viewing, copied listing) and say so in red_flags."""
+Watch for rental scams and say so in red_flags. Local market for reference (late 2026): a 3-bed house or townhome in Sunnyvale, Santa Clara, Mountain View, Redwood City or Cupertino normally rents for about $4,500-$7,000/mo, and about $5,500-$8,500 in Palo Alto, Los Altos or Menlo Park; condos run a little lower. A price inside that range is normal and is NOT a scam signal.
+scam_risk: low unless there is a concrete scam pattern. medium = one concrete sign, e.g. rent more than ~25% below the range above, owner "abroad" or unable to show the home, contact only by text/email to a personal address, or copied photos/description. high = several signs or a classic pattern (deposit or wire before viewing, keys by mail). A thin listing or an unstated pet deposit is not a scam sign."""
 
 
 MEDIA = {"jpg": "image/jpeg", "jpeg": "image/jpeg", "png": "image/png", "webp": "image/webp", "gif": "image/gif"}
@@ -152,7 +153,7 @@ def _fetch_images(urls: list[str], n: int) -> list[dict]:
     return blocks
 
 
-RATING_VERSION = 2   # bump when RATE_TOOL or SYSTEM changes so stored ratings are redone
+RATING_VERSION = 3   # bump when RATE_TOOL or SYSTEM changes so stored ratings are redone
 
 
 def ai_rate(l: Listing, cfg: dict) -> dict:
