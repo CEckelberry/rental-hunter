@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-07T01:38:55+00:00",
+  "last_run": "2026-12-07T02:24:31+00:00",
   "last_counts": {
-   "raw": 40,
-   "new": 10,
-   "updated": 4
+   "raw": 10,
+   "new": 9,
+   "updated": 1
   },
   "active": 26
  },
@@ -7717,52 +7717,6 @@
     {
      "date": "2026-11-29",
      "price": 3395,
-     "source": "hotpads"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "hotpads:https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
-   "address": "2110-2120 W Middlefield Rd",
-   "unit": "2125",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 3995,
-   "beds": 2,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$3,995/mo 2 beds 2110-2120 W Middlefield Rd #2125 Mountain View, CA 94043",
-   "photos": [],
-   "urls": {
-    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
-   },
-   "sources": [
-    "hotpads"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 3995,
      "source": "hotpads"
     }
    ],
@@ -16350,20 +16304,24 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "94041",
-   "price": 4250,
+   "price": 4230,
    "beds": 2,
    "baths": 1,
    "sqft": 1356,
-   "property_type": "unknown",
+   "property_type": "townhouse",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Mountain View 2BR townhome with a calm, garden/foliage feel,",
+   "photos": [
+    "https://images.craigslist.org/00707_hJy24LN7vAy_0ak07K_300x300.jpg"
+   ],
    "urls": {
-    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612021400:6b0ca2745060756ffc0587e4:1/2af2229e?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYyMjA1NTgsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjEwMjU3Y2ZhZTJiZTIyM2QwMTc2MjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzYwNS1Nb3VudGFpbi1WaWV3LUF2ZV9Nb3VudGFpbi1WaWV3X0NBXzk0MDQxX00xMjgxNi01MTc1MD9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjAyMTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=jtgw7-rhQxGdb3UmFuWiHkU_Ez3ZItvQ0FIdWo6tzCI#app"
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612021400:6b0ca2745060756ffc0587e4:1/2af2229e?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYyMjA1NTgsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjEwMjU3Y2ZhZTJiZTIyM2QwMTc2MjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzYwNS1Nb3VudGFpbi1WaWV3LUF2ZV9Nb3VudGFpbi1WaWV3X0NBXzk0MDQxX00xMjgxNi01MTc1MD9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjAyMTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=jtgw7-rhQxGdb3UmFuWiHkU_Ez3ZItvQ0FIdWo6tzCI#app",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-mountain-view-2br/43YSZZqUzmDFr52WnhLEur"
    },
    "sources": [
-    "realtor"
+    "realtor",
+    "craigslist"
    ],
    "alert_kinds": [
     "search"
@@ -16371,12 +16329,17 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-02T15:22:30+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 4250,
      "source": "realtor"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4230,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -23497,59 +23460,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/v92p64cp0l9w04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "Central Park at Whisman Station",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4203,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. $4,203 Total Monthly Price. 2 Beds | 1 Bath.",
-   "photos": [
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v92p64cp0l9w04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-05",
-     "price": 4245,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-06",
-     "price": 4203,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/dQEXcoBxJ943T7vCenaxKx",
    "address": "",
    "unit": "",
@@ -24514,10 +24424,10 @@
   },
   {
    "key": "fp:mountain view:2:4023:",
-   "address": "",
-   "unit": "",
+   "address": "2110-2120 W Middlefield Rd",
+   "unit": "2125",
    "city": "Mountain View",
-   "zip": "",
+   "zip": "94043",
    "price": 4023,
    "beds": 2,
    "baths": 2,
@@ -24525,24 +24435,32 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "eaves Mountain View at Middlefield. SPECIALS. Call (669) 721-1201",
+   "description": "$3,995/mo 2 beds 2110-2120 W Middlefield Rd #2125 Mountain View, CA 94043",
    "photos": [
     "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-07T01:34:37+00:00",
+   "first_seen": "2026-11-29T23:38:53+00:00",
    "last_seen": "2026-12-07T01:34:37+00:00",
    "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3995,
+     "source": "hotpads"
+    },
     {
      "date": "2026-12-07",
      "price": 4023,
@@ -24562,7 +24480,7 @@
   },
   {
    "key": "fp:mountain view:2:4167:",
-   "address": "",
+   "address": "Central Park at Whisman Station",
    "unit": "",
    "city": "Mountain View",
    "zip": "",
@@ -24573,9 +24491,10 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments. SPECIALS",
+   "description": "Central Park at Whisman Station, Mountain View. $4,203 Total Monthly Price. 2 Beds | 1 Bath.",
    "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -24588,9 +24507,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-07T01:34:37+00:00",
+   "first_seen": "2026-12-05T02:29:59+00:00",
    "last_seen": "2026-12-07T01:34:37+00:00",
    "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 4245,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4203,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-07",
      "price": 4167,
@@ -24771,6 +24700,424 @@
      "date": "2026-12-07",
      "price": 1250,
      "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "55 center st||redwood city",
+   "address": "55 Center St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5600,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1417,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Stunning 2-Bedroom, 3-Bathroom Townhouse in Redwood City - Move-In Ready! Experience modern living in this beautifully designed, newly built 2-bedroom, 3-bathroom townhouse in the heart of Redwood...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/dbbdf654-4565-48ad-aac9-50538e907eed/ruphoto/genRu.0_2.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yu75sXRWPh3Kg3X0mEiDFKT3kxeLMKvjmJ_6iEH7MU5ZyCuF9a_aUYC5TCs0Z9GKVcWUpbx7e2BBJTVcZcm3PdNYUIraNx29cgQr_FKZfGV0wq-m8w8Aeu0qwpxQ36O-5yw9pg9zToajZZQVyYDh6QRJLpMBgBCaDOQ4Lhx0FkjiPNoPLM4jr7T5Xo2eskEaHddUQm6yfS74dIDjd4eOV-hNOBGCGXdCHmfHPhYKzOQwYhQluIGlzIIiYxM21tUBFBeJtvdY5SWFFaYwdTn1L3fgTBefTTbuadK0a4MI54qYnvyjl6T-5t2iRQnkZ9el5eU2mkmE3U6h8ek0gfob63KY4yniSfWFpDmQ_cprzBf012JACu-DNaEb_shYaqWdacZ8-gwZn70UIhZRV1KfhP2t7bxjOkqIoGEIDrxcWynR3al0FgAU62GnGKG2TbLj50vru2-nDJfEQ_8-RlZPxJMPeDIypKc2ZcpuFEdqT7rdUawYRULPoc0jIkn2UmAoGtuxN25oHxqdboCU_bE9KskOLme4sQ0rf4qhRsQgqyxwIcdjLpsGtBW32O5P4fCqoOEvFJjAQqi_3bns8TxTNcPfB1-vKOEz-oWuUt4sHa4f5_GlyX5tAGGtsVR76m8MSQ%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 5600,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "707 leahy||redwood city",
+   "address": "707 Leahy",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 3460,
+   "beds": 0,
+   "baths": 1,
+   "sqft": 411,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "DEAL $3,460-$4,073/mo 0-1 Beds \u00b7 1 Bath \u00b7 411-638 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/971850a2-ae5b-4d14-827c-9464c04a0829/ruphoto/genRu.0_1.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yvF5ohql4K0Jqmv_DXlOmLUVjOVJZzAuzKzaz1YmAvpzGtEFfkxC2Cn1so0Sa98DyQr4rre2KcPfbyl3uyOVgt-gC4-Wywao5mqG4mALAAVuv1CyrfzyU90UhXWenSbdNbZ-Wen0Igc6Z91XtEgF32INrPS2cJmybg3KuYaSEqxhHyXirkn0j85kCehMHL_MXv2c0ITrr9mwdXnBIXUvlbw3eFABtoT-_dYSvuqQbwB0d7AOntCeOc-vHkEWKaU8Zn5Jzqa_oom_KCL_PQ6TMwV-_TlLTK6noq_lOqfmgoY40IRukv47WflqNAJfzIj1ohDLYEkmQnDxqOCmf0XkJZbkV8BNJw6R8te_kWGdDI9DQSBZobkmvKIThUJNhHO1qID84CG46k1Jz-Y5bQQEdpn_RoInYrEnP0Bb1EPSE9WWNKpKzPM85IjWVMxRammG0cPAzfYQaqLTm-vVn4xjZbEyPJ4FIoT1fGLkwu22w5weG9foIhV7tpNjQWCUI-G0l3wvqVUO73NBBGUiYkq8gvq-aJYpzZ4iqb3_Y4PqCcg4bFikNKgCMzIBDJfII85oZBBP3FK-v1Ra6NacdF8IF7w4UkTfMcEHhP-H7GbvT33doEUc5CcGEqG9rNY_tO62Oanov9RTvOkyjFJsBdSKWzo"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 3460,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "411 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:redwood city:1:4355:franklin",
+   "address": "Franklin Street",
+   "unit": "Homes",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4355,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 827,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,355-$5,705/mo 1-2 Beds \u00b7 1-2 Baths \u00b7 827-1,268 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/fab16da1-101d-421a-95bd-65662543dc50/ruphoto/genRu.0_5.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yvnfsuWqUQr0dtUdnVfKvLjxYogBfUEWbYiEO11nFgS3s1pBYbTtwH4CY8Tt8iOAQM9iZoR_EaYGDtgijq22VZ7kWttTlmBeDzw6jWpcEuMSzvpA-XChj1yMfU7mzrF17_qrsxEmG3o3oHOrBvBts6rDbYWIzBj4FDJNzB71eJVAejL5wMEG9Fa0kSTFqtGbUrj0L_45Eod9UL9hrmFSXvz3e0VWz2RHIuUL0L64sT97hpSsFdTkc4a8RIfRTVSwx5ud4JhJSz3CTb5cFtvuG2LNyX6qrfb7quSSfSqIhyZOdh_dC-a5bBAHJ7fUHZAx_EOEFKJi9u1eiPWTcLPmo72GYgbuGNK_neZZh6u6Z6FQmiRHFFcN49jwJyZMn6sGc5wS0oa39GAs5MKdH5NjFImZdN2Zok6KnlHG8zIUIyRDA815lFEyOFFxGsDeYVHFklE6lT859-tU5KHzTZfRIQkkyhu7OOsNwVkFtpQiF2CR3cQryFULXdOoIvEoVP7cxCsASMsaPI4yN1-3hvnBC-1M0X7_OeFtFJnK-xsWBRCg_g13oiUeTSmtcamUqj59AcC1oNDB74YX1JMDXSkRzLgVNgNN6dBAOMa4ZcLfmUgA3rG0IQv4wkLjGIcWbkB4YR1OHcFhYgHi-l_OhbZ3vvB-9_C4SstiRlp1JNVjSK94dlCFMAOPrDT8P5xN1HCX7c%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 4355,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "827 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:redwood city:1:3672:cirrus",
+   "address": "Cirrus Redwood City",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 3672,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 650,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,672-$5,282/mo 1-2 Beds \u00b7 1-2 Baths \u00b7 650-960 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/dc771dd3-c5a8-464d-b8dd-02540184537b/ruphoto/genRu.0_5.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yv8M3e__TznonAIOX2sTps1GLdNNwgtC817ZX8951zmxMVz_GKexn_jlb8-KkEtTlphdxsugz5XkOSMqHujt2P_UGQNjYYv0VbXAFNse-dDReQrDVBvKd_QSenTVesoY3_MQ51Ty9EWXGjXWt1RnM-O3fFsitFAgWkNCcBMaljjvB1BK_dYOYGrDW3bf6jTY4fCPtI5uxp6UfowNlXav1evYNWfiWcxupsY3t3ajecAqnfeKJI7W-mBSKxzhOrQ09D9BfMSfbTiURCngAqLSqDsFzzTF8o8au4gJ92KzBzXJ0y-6MvQuHM-0tP3IEilr_1l6zWiBNnE8F2YO5XO6UUdn2X1sCQOqNG2LRW9Q4wF3GxH01BhbLM4Ye5k3FRjw7BV4KsTBo6gwNMgsNO0nFKh3JGS4xFUi3yygoI7HRWyY3MY-4lM9qcoTo8RdCMN4gwiOdEJodnTyxe7DYN2G8XFk0EWw91KxMUyTObnjdKdM3tmRsJFTBZkh5N-Pn3vRrqYCIe0OPHy1ZtzwISAQ2kmM_f63wiNGJ-eoSirG1QTNCBu315j5PzqhhhmutFDUg7_yr55hQ_TAhwgUKJ0zU984WyDRaWGikqlxb6JdeNp_cngdax-0nRt69zjeO4uJMg1m-zAVIzmOZsUrGJRzeuvRu2r1TXCUTSChD7vdg3J9A%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 3672,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "650 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "926 woodside rd||redwood city",
+   "address": "926 Woodside Road",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 2695,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 635,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$2,695/mo 1 Bed \u00b7 1 Bath \u00b7 635 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/f27112ba-b8f4-41af-ae57-45d96d08bc9d/ruphoto/genRu.0_3.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yuUVx6Pue8rwUUobrpcK_zQmvV-lrQ1jHmbITjJG6ZhFpElSJ8EvyZvM1xr3em_cQqelluTlnoHtsI6aJvOoviVYHrRN6YOHsG3hUTJa4UB_ocWpyOGxm4n-l0EW-2lBlR0hSqWNcx12yhCzim_k6J8JM3ldmlgb_GKSLMGn3UPgqb6zhFo2pu64ukaazbDUSlFC-TaYBTqM5GNeD5vwU_MdH_gqk0kBaYCzWvUOJIts_rC40Q4W9e30VXoC6jdM8gfdlt7UXZr2DLbG6Agf1MSPqgpGZ7-mSRZaXFLfgx0Rr6ValR1qgPNjZoeF8BVslwOjGc_XXRAMhHPGC5NRq8_0_ovwXDCelZvHDxt1pVf1PHk5MWRIA_-dFULCMaMfxUqGaM327qRabaTYfhWhs0fBOf6oY5fg7J9EWj1XSmkpxIp4MxclaCa0iHECEzuPWTOEE_mfAnouvVS_FPL56l1XpQU19mknaolnXJ-NQTAj5AU20ssiRn3viDjRErmsTsM_LG27lF7s_pAZVae-7EdE4BGEDl73La4m-2HzcY2d1juuNxPHuOxIP8itEY1p2Ai1ZiA7lbBcuxDcqsjF6_XxkznQGjVvkArozyUvX2keGhjlyjy0-MlSrcXKhkGTXulAgKwPEbPXf7qS2sVbe_u4yVhpxR3kG6UD9qYZ1RAGw%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 2695,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "635 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5ysLYPNqimsyX8wpHOqnwhty6lnRuXsQEIelCgvTYl9EafFhLahj5SnM1vm7ti5jBpJ9gSq0kAuoRneD7cC3UrzNCKfSDZfJPIIa69zrcRQdLSjBUCRLcsr0-ztrY4apKSONXbZhQEjKq9Lgrp6dFumM9FKl2dDzFyXLhVtKrjRRhBEb1buHxzPva1VgZDTwRL585jf8B7vlJotU6_3jlJJzaYLCIlgD98VpvFnYh3Sa0jXtzCJ5THQ3-A4GjcACPtwpdgaRqmsQgPFW4J26RvqewtkebzNumrahVTv7qqdYlDDOWmfaMnThSkB3qx6PmvMz4xyFmBYptQ8EmNa63frNdip41rDZAUgeZHaiNdAdCUUFY-p8lWjk3OcYNdvInXnZRqeO92Abwv1E7YPfUiUcZC_3Kt2jy4iNdzJXCMoenY6GoMYW_e8MPMkAO6hhKI3ceWflEOAfQ5Kza7z37wttTEMg2VoaiElAg5AOHf0WZKfpQc0cRhxf9GBfUvHuB_iLnOrKgLniQU180RJj0I74sC3DHX9zgvAGJL0jyL-TnP5VHL8xHufYfk3NL24PtNrpH2yTP06mp9JWrhnrFRFdf5W699H5fLbzejxv1nHI6pe8RKmxvZD0q4FIw_O_fi4nPXXiCiNDbkVB8HQ4YlNq",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Contact for Price 2-3 Beds \u00b7 1-2 Baths \u00b7 Hampshire, Redwood City, CA 94063",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/5e8c7403-84ca-40a5-86d1-ddbaf880a9bf/ruphoto/genRu.0_7.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5ysLYPNqimsyX8wpHOqnwhty6lnRuXsQEIelCgvTYl9EafFhLahj5SnM1vm7ti5jBpJ9gSq0kAuoRneD7cC3UrzNCKfSDZfJPIIa69zrcRQdLSjBUCRLcsr0-ztrY4apKSONXbZhQEjKq9Lgrp6dFumM9FKl2dDzFyXLhVtKrjRRhBEb1buHxzPva1VgZDTwRL585jf8B7vlJotU6_3jlJJzaYLCIlgD98VpvFnYh3Sa0jXtzCJ5THQ3-A4GjcACPtwpdgaRqmsQgPFW4J26RvqewtkebzNumrahVTv7qqdYlDDOWmfaMnThSkB3qx6PmvMz4xyFmBYptQ8EmNa63frNdip41rDZAUgeZHaiNdAdCUUFY-p8lWjk3OcYNdvInXnZRqeO92Abwv1E7YPfUiUcZC_3Kt2jy4iNdzJXCMoenY6GoMYW_e8MPMkAO6hhKI3ceWflEOAfQ5Kza7z37wttTEMg2VoaiElAg5AOHf0WZKfpQc0cRhxf9GBfUvHuB_iLnOrKgLniQU180RJj0I74sC3DHX9zgvAGJL0jyL-TnP5VHL8xHufYfk3NL24PtNrpH2yTP06mp9JWrhnrFRFdf5W699H5fLbzejxv1nHI6pe8RKmxvZD0q4FIw_O_fi4nPXXiCiNDbkVB8HQ4YlNq"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yvnfsuWqUQr0dtUdnVfKvLjPfprrTq9aGtnZTng3TxCXvOPmJDxmzCN8I5gxFoOpUxWHUVcmb4jFlTJNKtLbfuCxkr954vKmZBqq2GuERIF3ezseHi927xUXRLLN6DQTTPHkwNnStS6RSVwnF8Xc8ZmFCjAlxwszD42VTBAyDuViSTfY15rOcN0d987ySQx6yfos6ZaGSmVpRJTKwG-C9epvHJdM1W8DmB80wkRpY5TI0esiG_L7eQEX2CY7z0nZC76omucrIFgfT_EodxO7bSRX5jZcS7sf8rKho6wO8WCyymuXnz47Catg6ptI8FXcKKVV2qbjCLnNfUTL-MZKzcJKKKNGHx5eO4FxCinFlOLOXk6vDWqJFgwr3IP-AVogZA_CLg8BBAann-ReQ5GjLtGismx8j93LA5Z_OdxGI9J1skTvTuz0cdMRBMF-EIT1n8yw63cqQAdhAZR9nGX0DIQIu2nM5L81czV-iXb3MeP3Ih0kW5gD2LP7IW7LQSA0Zj3Co8KTWT4_Q5IPwElia2YVIHEJ4PnajPh_nKh7e9QEum_nE3Ms7nMc1Fu8pcdxLE5kflAtFOQRfDoeGcqegG_8k8fLE36SC9pqR-ugr6IVfo7G6Wjmx_-ScpvZKw5xJXWdsg4KqWlN8l9Tv-bSbd1RgQ3o_JukFEOlwt3QICFCA%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": null,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Contact for Price 0 Beds \u00b7 1 Bath \u00b7 Fair Oaks Commons, Redwood City, CA 94061",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/99349578-ebe9-40c4-a4b8-3a10625a67cb/ruphoto/genRu.0_1.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=5360364e4f414589912f8adc02c6417e&_e=07e0ti4mGe_VkXQ-fNc1Okf0V0-nuz6PpRlzKD9R5yvnfsuWqUQr0dtUdnVfKvLjPfprrTq9aGtnZTng3TxCXvOPmJDxmzCN8I5gxFoOpUxWHUVcmb4jFlTJNKtLbfuCxkr954vKmZBqq2GuERIF3ezseHi927xUXRLLN6DQTTPHkwNnStS6RSVwnF8Xc8ZmFCjAlxwszD42VTBAyDuViSTfY15rOcN0d987ySQx6yfos6ZaGSmVpRJTKwG-C9epvHJdM1W8DmB80wkRpY5TI0esiG_L7eQEX2CY7z0nZC76omucrIFgfT_EodxO7bSRX5jZcS7sf8rKho6wO8WCyymuXnz47Catg6ptI8FXcKKVV2qbjCLnNfUTL-MZKzcJKKKNGHx5eO4FxCinFlOLOXk6vDWqJFgwr3IP-AVogZA_CLg8BBAann-ReQ5GjLtGismx8j93LA5Z_OdxGI9J1skTvTuz0cdMRBMF-EIT1n8yw63cqQAdhAZR9nGX0DIQIu2nM5L81czV-iXb3MeP3Ih0kW5gD2LP7IW7LQSA0Zj3Co8KTWT4_Q5IPwElia2YVIHEJ4PnajPh_nKh7e9QEum_nE3Ms7nMc1Fu8pcdxLE5kflAtFOQRfDoeGcqegG_8k8fLE36SC9pqR-ugr6IVfo7G6Wjmx_-ScpvZKw5xJXWdsg4KqWlN8l9Tv-bSbd1RgQ3o_JukFEOlwt3QICFCA%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [],
+   "status": "filtered",
+   "filter_reason": "0 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-beautifully-bed-bath-home/2SQRM4zhNw65LE4ckWsMo7",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1250,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 936,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully 2 Bed / 1 Bath home.",
+   "photos": [
+    "https://images.craigslist.org/01414_5ZyE7s4S1jJ_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-beautifully-bed-bath-home/2SQRM4zhNw65LE4ckWsMo7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 1250,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "936 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "938 clark ave|33|mountain view",
+   "address": "938 Clark Ave",
+   "unit": "33",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 3690,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "New! Total price 2 beds 938 Clark Ave #33 Mountain View, CA 94040",
+   "photos": [],
+   "urls": {
+    "hotpads": "https://hotpads.com/938-clark-ave-mountain-view-ca-94040-sngsv1/33/pad?nid=3985782d-f1e1-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-07T02:24:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 3690,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
