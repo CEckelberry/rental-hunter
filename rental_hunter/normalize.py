@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 
 SUFFIXES = {
     "street": "st", "str": "st", "avenue": "ave", "av": "ave", "drive": "dr", "court": "ct",
@@ -11,6 +12,22 @@ SUFFIXES = {
 }
 DIRECTIONS = {"north": "n", "south": "s", "east": "e", "west": "w"}
 UNIT_RE = re.compile(r"\s*(?:#|\bunit\b|\bapt\.?\b|\bapartment\b|\bsuite\b|\bste\b)\s*([\w-]+)\s*$", re.I)
+# Placeholder units the extractor sometimes fills in when a listing has none.
+JUNK_UNITS = {"na", "n/a", "n.a.", "none", "null", "0", "-", "--"}
+# Words that don't identify a street or building (used when comparing address-less listings).
+NAME_STOPWORDS = {"the", "at", "of", "on", "and", "in", "near", "by", "unit", "apt", "ca"}
+STREET_WORDS = set(SUFFIXES) | set(SUFFIXES.values()) | set(DIRECTIONS) | set(DIRECTIONS.values())
+
+
+def clean_unit(unit: str | None) -> str:
+    """'#1654', 'Unit 144', 'Apt. 3' -> '1654', '144', '3'; 'NA', 'N/A', 'none', '0', '-' -> ''."""
+    u = re.sub(r"^\s*(#|unit\b|apt\.?|apartment\b|suite\b|ste\b)\s*#?\s*", "", unit or "", flags=re.I).strip()
+    return "" if u.lower() in JUNK_UNITS else u
+
+
+def clean_address(address: str) -> str:
+    """Drop a house number the extractor repeated: '3478 3478 & 3482 Angelina Dr' -> '3478 & 3482 Angelina Dr'."""
+    return re.sub(r"^(\d+\w?)\s+\1\b\s*", r"\1 ", (address or "").strip())
 
 
 def split_unit(address: str) -> tuple[str, str]:
@@ -37,16 +54,44 @@ def normalize_street(street: str) -> str:
 def make_key(address: str, unit: str, city: str, zip_code: str = "") -> str | None:
     """Stable key across sites. Needs a street number to be trustworthy."""
     street, unit2 = split_unit(address)
-    unit = (unit or unit2 or "").lower().lstrip("#")
-    norm = normalize_street(street)
+    unit = clean_unit(unit or unit2).lower().lstrip("#")
+    norm = normalize_street(clean_address(street))
     if not re.match(r"^\d+\w?\s+\S", norm):
         return None
-    place = (city or "").lower().strip() or (zip_code or "")
+    place = clean_city(city).lower() or (zip_code or "")
     return f"{norm}|{unit}|{place}"
 
 
+def is_address_key(key: str) -> bool:
+    """True for 'street|unit|place' keys built by make_key (vs. source-id or fingerprint keys)."""
+    parts = (key or "").split("|")
+    return len(parts) == 3 and bool(re.match(r"^\d+\w?\s+\S", parts[0]))
+
+
+def canonical_key(key: str) -> str:
+    """Re-apply today's cleanup (junk units, repeated house number, ', CA') to a stored address key."""
+    if not is_address_key(key):
+        return key
+    street, unit, place = key.split("|")
+    street = normalize_street(clean_address(street))
+    unit = clean_unit(unit).lower().lstrip("#")
+    return f"{street}|{unit}|{clean_city(place).lower() or place}"
+
+
+@lru_cache(maxsize=4096)
+def name_tokens(address: str, city: str = "") -> frozenset:
+    """Identifying words of a street or building name, minus numbers, suffixes and the city:
+    'MARSHALL COURT 1729 A & B' -> {'marshall'}, 'The Pointe at Cupertino' -> {'pointe'}."""
+    city_words = set(re.findall(r"[a-z]{2,}", (city or "").lower()))
+    words = [w for w in re.findall(r"[a-z]{2,}", normalize_street(address))
+             if w not in NAME_STOPWORDS and w not in STREET_WORDS]
+    # ...but keep them when the name is nothing else ('605 Mountain View Ave' in Mountain View)
+    return frozenset(w for w in words if w not in city_words) or frozenset(words)
+
+
 def clean_city(city: str) -> str:
-    return " ".join(w.capitalize() for w in (city or "").strip().split())
+    city = re.sub(r",\s*(ca|california)\.?$", "", (city or "").strip(), flags=re.I)
+    return " ".join(w.capitalize() for w in city.split())
 
 
 def match_city(city: str, zip_code: str, lon: float | None, cfg: dict) -> tuple[str | None, str]:

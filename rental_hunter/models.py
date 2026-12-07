@@ -1,14 +1,10 @@
 """Listing data model. One Listing = one physical home, possibly seen on several sites."""
 from __future__ import annotations
 
-import re
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
-
-def clean_unit(unit: str | None) -> str:
-    """'#1654', 'Unit 144', 'Apt. 3' -> '1654', '144', '3'."""
-    return re.sub(r"^\s*(#|unit\b|apt\.?|apartment\b|suite\b|ste\b)\s*#?\s*", "", unit or "", flags=re.I).strip()
+from .normalize import clean_unit  # noqa: F401  (lives in normalize with the rest of the address cleanup)
 
 
 @dataclass
