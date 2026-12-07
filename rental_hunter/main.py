@@ -34,9 +34,13 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
                 if d.get("pets") and l.pets == "unknown":
                     l.pets = d["pets"]
 
-    reason = filters.hard_filter(l, cfg)
+    if not l.alert_kinds:
+        # Listings stored before alert kinds were tracked: infer from the links we kept.
+        l.alert_kinds = sorted({email_alerts.alert_kind(src, url) for src, url in l.urls.items()})
+    reason = filters.hard_filter(l, cfg) or filters.unverified_pets(l)
     if reason:
         l.status, l.filter_reason = "filtered", reason
+        l.score, l.breakdown = None, {}
         return
 
     if l.lat is None and l.address:
@@ -64,7 +68,8 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
     if l.lat is not None and not l.walk:
         l.walk = walkscore.walk_scores(f"{l.display_address}, CA", l.lat, l.lon)
 
-    needs_ai = not l.ai or (cfg["scoring"].get("rescore_on_price_change") and l.scored_price != l.price)
+    needs_ai = (not l.ai or l.ai.get("v", 1) < scoring.RATING_VERSION
+                or (cfg["scoring"].get("rescore_on_price_change") and l.scored_price != l.price))
     if use_ai and needs_ai:
         try:
             l.ai = scoring.ai_rate(l, cfg)
@@ -72,13 +77,13 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
         except Exception as e:
             log.warning("claude rating failed for %s: %s", l.display_address, e)
     if l.ai:
-        if l.pets == "unknown" and l.ai.get("pets_policy") != "unknown":
+        if l.pets == "unknown" and l.ai.get("pets_policy", "unknown") != "unknown":
             l.pets = l.ai["pets_policy"]
-        if l.property_type == "unknown" and l.ai.get("property_type") != "unknown":
+        if l.property_type == "unknown" and l.ai.get("property_type", "unknown") != "unknown":
             l.property_type = l.ai["property_type"]
         if l.ai.get("is_apartment_complex") and cfg["search"].get("exclude_apartment_complexes"):
             l.property_type = "apartment"
-        reason = filters.hard_filter(l, cfg)
+        reason = filters.hard_filter(l, cfg) or filters.ai_dealbreaker(l)
         if not reason and l.ai.get("scam_risk") == "high":
             reason = SCAM_REASON   # dropped before scoring; kept in data only so it isn't re-rated
         if reason:
@@ -135,7 +140,8 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
     # Retry listings whose Claude rating or OSM lookup failed on an earlier run.
     incomplete = [l for l in store.listings.values()
                   if l.status == "active" and l.key not in touched
-                  and ((use_ai and not l.ai) or (l.lat is not None and "freeway_miles" not in l.geo))]
+                  and ((use_ai and (not l.ai or l.ai.get("v", 1) < scoring.RATING_VERSION))
+                       or (l.lat is not None and "freeway_miles" not in l.geo))]
     for l in incomplete[:40]:
         touched[l.key] = l
     if incomplete:

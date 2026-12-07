@@ -2,7 +2,7 @@
 
 A personal rental search for Cole, Mia and Willy: Silicon Valley, 3bd/2ba house (townhome/condo OK), move-in around Feb 1 2027.
 
-Three times a day a GitHub Action pulls new listings, merges duplicates across sites, drops dealbreakers, works out how quiet the street is, has Claude rate the kitchen, quality, yard and dog-friendliness from the photos and text, and scores every home out of 100. Results go to a dashboard on GitHub Pages, and anything new scoring 60+ is emailed to both of you.
+Six times a day a GitHub Action pulls new listings, merges duplicates across sites, drops dealbreakers, works out how quiet the street is, has Claude rate the kitchen, quality, yard and dog-friendliness from the photos and text, and scores every home out of 100. Results go to a dashboard on GitHub Pages, and anything new scoring 60+ is emailed to both of you.
 
 ```
  Zillow · Redfin · Realtor · HotPads ─┐
@@ -196,7 +196,7 @@ Same thing as a list that becomes clickable inside a GitHub Issue:
 1. Pages and the first run are handled by `bootstrap.sh`. By hand: **Settings → Pages → Source: GitHub Actions**, then **Actions → rental-hunt → Run workflow**. The first run processes the backlog of alert emails.
 3. Optional, locally: export the same env vars and run `python -m rental_hunter check`. It tests Claude, Gmail, Craigslist, the geo stack and Walk Score one by one.
 
-It then runs on its own at about 7:10am, 12:40pm and 6:20pm Pacific.
+It then runs on its own six times a day, at about 6:10am, 9:10am, 12:10pm, 3:10pm, 6:10pm and 9:10pm Pacific.
 
 ---
 
@@ -204,21 +204,23 @@ It then runs on its own at about 7:10am, 12:40pm and 6:20pm Pacific.
 
 | Part | Pts | How |
 |---|---|---|
-| Quiet location | 20 | OpenStreetMap: freeway distance (full at ≥0.75 mi, zero at ≤0.25 mi), street class (cul-de-sac/residential high, primary/secondary low), distance from the nearest arterial, Caltrain/rail distance |
+| Quiet location | 20 | OpenStreetMap: freeway distance (full at ≥0.75 mi, zero at ≤0.25 mi), street class (cul-de-sac/residential high, primary/secondary low), distance from the nearest arterial, Caltrain/rail distance. Capped at 10/20 within 150 m of an arterial (even on a cul-de-sac), and at 8/20 when Claude sees the home faces a busy road |
 | Kitchen | 12 | Claude, from photos + description |
 | Overall quality | 12 | Claude |
 | Home type | 10 | House 10 · duplex 7.5 · townhome 6.5 · condo 4.5 |
 | Yard | 10 | Claude (none / balcony / patio / small / large / shared) |
 | Walkability | 10 | Walk Score: 35 → 0 pts, 85+ → full |
-| Price | 10 | ≤$5,500 full, $7,000 = 5.5, $7,300 = 0 |
-| Dog-friendliness | 6 | Claude: explicit dogs OK, weight limits, fenced yard |
+| Price | 10 | ≤$5,500 full, $7,000 = 5.5, $7,300 = 0. A 3-bed under $4,200 gets 7 and a "verify" flag: that's more often a room, a typo or a scam |
+| Dog-friendliness | 6 | Claude: explicit dogs OK, weight limits, fenced yard. A stated "dogs OK" gets at least 4.2; no policy stated gets 2.4 |
 | Beds / baths | 6 | 3bd/2ba full |
 | Size | 4 | 1,200 → 1.6 pts, 1,600+ → full |
-| Penalties | | 2bd+office −8 · scam risk "medium" −10 |
+| Penalties | | 2bd+office −8 · scam risk "medium" −10 · thin listing (Claude: very little info) −6, text only −2 · clearly not available around Feb 1 −6 |
 
-**Dropped outright:** Claude rates scam risk "high" (dropped before scoring and never shown on the dashboard), no dogs / cats only, stated sq ft under 1,200, rent over $7,300, apartment complexes, plain 2-beds without an office/den, anything outside the nine cities. Santa Clara only counts west of San Tomas Expressway (`city_max_longitude` in config).
+**Dropped outright:** Claude rates scam risk "high" (dropped before scoring and never shown on the dashboard); Claude finds it's a room or shared housing, a short-term or furnished-only lease, or has a dog weight limit under 50 lb; no dogs / cats only; stated sq ft under 1,200, rent over $7,300, apartment complexes, plain 2-beds without an office/den, anything outside the nine cities. Santa Clara only counts west of San Tomas Expressway (`city_max_longitude` in config).
 
-**Kept but flagged:** sq ft not listed, pet policy not stated, bath count not listed, no street address, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top. The code enforces this for dog-friendliness when no pet policy is stated, scores unknown baths on a 3-bed at 4.5/6, and gives listings with no street address (common on Craigslist) 7/20 for quiet location, since the street can't be checked.
+**Portal recommendation emails:** besides your saved-search alerts, Zumper (and sometimes Redfin and Zillow) send marketing mail like "recommended for you", "new this week" or "similar to homes you viewed". Those emails ignore your Dogs filter, and many of their homes are no-pets. Rental Hunter records which kind of email each home came from. A home seen *only* in recommendation emails, with no pet policy stated anywhere, is dropped as "pet policy unverified". If it later shows up in a real saved-search alert, it's re-evaluated and kept.
+
+**Kept but flagged:** sq ft not listed, pet policy not stated, bath count not listed, no street address, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top. Claude's kitchen and quality ratings stay at 5 unless photos or text actually show the kitchen and interior. The code scores unknown baths on a 3-bed at 4.5/6, and gives listings with no street address (common on Craigslist) 7/20 for quiet location, since the street can't be checked.
 
 Every card has a "Why 82?" breakdown, Claude's summary, pros and cons, red flags, and questions to ask the landlord.
 

@@ -34,6 +34,8 @@ EXTRACT_TOOL = {
         "type": "object",
         "properties": {
             "is_listing_alert": {"type": "boolean"},
+            "email_kind": {"type": "string", "enum": ["saved_search_alert", "recommendation", "account_or_other"],
+                           "description": "saved_search_alert = homes matching a search the user saved (\"new listings match your search\", \"N rentals that match your search\"). recommendation = the site's own suggestions that ignore the saved filters (\"recommended for you\", \"homes you may like\", \"new this week\", \"similar to ones you viewed\", \"popular\", welcome series). account_or_other = sign-up, verification, receipts."},
             "listings": {
                 "type": "array",
                 "items": {
@@ -58,7 +60,7 @@ EXTRACT_TOOL = {
                 },
             },
         },
-        "required": ["is_listing_alert", "listings"],
+        "required": ["is_listing_alert", "email_kind", "listings"],
     },
 }
 
@@ -124,14 +126,33 @@ def html_to_compact_text(html: str, limit: int = 40000) -> str:
     return text[:limit]
 
 
+ZUMPER_MARKETING = re.compile(r"//links\.zumper\.com/.*[?&]C=", re.I)   # Blueshift campaign links
+
+
+def alert_kind(source: str, url: str, email_kind: str | None = None) -> str:
+    """"search" if the listing came from a saved-search alert (so the site's dogs/beds/price filters were
+    applied), "recommendation" if it came from the portal's marketing mail, which ignores those filters."""
+    url = url or ""
+    if source == "zumper":
+        # Zumper's saved-search alerts link through clicks.zumper.com; every recommendation / welcome /
+        # "new this week" / urgency email links through links.zumper.com with a campaign (C=) parameter.
+        if ZUMPER_MARKETING.search(url):
+            return "recommendation"
+        if "clicks.zumper.com" in url:
+            return "search"
+    return "recommendation" if email_kind == "recommendation" else "search"
+
+
 def extract_listings(subject: str, sender: str, html: str, model: str) -> list[dict]:
     text = html_to_compact_text(html)
     prompt = f"From: {sender}\nSubject: {subject}\n\n{text}"
     out = llm.call_tool(model, SYSTEM, prompt, EXTRACT_TOOL, max_tokens=8000)
     listings = out.get("listings") or []
+    src = source_for(sender)
     for l in listings:
         if l.get("photo_url"):
             l["photos"] = [l.pop("photo_url")]
+        l["alert_kind"] = alert_kind(src, l.get("url", ""), out.get("email_kind"))
     return listings
 
 

@@ -2,10 +2,14 @@ name: rental-hunt
 
 on:
   schedule:
-    # GitHub cron is UTC. Pacific is UTC-8 until Mar 8 2027, so these land at ~7:10am, 12:40pm, 6:20pm PT.
-    - cron: "10 15 * * *"
-    - cron: "40 20 * * *"
-    - cron: "20 2 * * *"
+    # Six runs a day. GitHub cron is UTC; Pacific is UTC-8 until Mar 8 2027, so these land at
+    # ~6:10am, 9:10am, 12:10pm, 3:10pm, 6:10pm and 9:10pm PT (an hour later in summer time).
+    - cron: "10 14 * * *"
+    - cron: "10 17 * * *"
+    - cron: "10 20 * * *"
+    - cron: "10 23 * * *"
+    - cron: "10 2 * * *"
+    - cron: "10 5 * * *"
   workflow_dispatch:
     inputs:
       no_digest:

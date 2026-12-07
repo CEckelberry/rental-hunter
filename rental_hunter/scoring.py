@@ -22,6 +22,9 @@ def ramp(x: float, zero: float, full: float) -> float:
 
 # ---------------- objective sub-scores (0..1) ----------------
 
+LOW_PRICE = 4200   # a whole 3-bed house in these cities under this is suspicious
+
+
 def s_price(price: int | None, cfg: dict) -> float:
     if not price:
         return 0.5
@@ -76,7 +79,10 @@ def s_quiet(geo: dict, cfg: dict) -> float:
         street = 1.0
     arterial = ramp(geo.get("arterial_meters", 2000), 60, 310)
     rail = ramp(geo.get("rail_meters", 800), loc["rail_zero_meters"], loc["rail_ideal_meters"])
-    return 0.45 * fw + 0.35 * street + 0.10 * arterial + 0.10 * rail
+    q = 0.45 * fw + 0.35 * street + 0.10 * arterial + 0.10 * rail
+    if geo.get("arterial_meters", 2000) < 150:
+        q = min(q, 0.5)   # a cul-de-sac 60 m off an expressway is not a quiet street
+    return q
 
 
 # ---------------- Claude-rated sub-scores ----------------
@@ -97,7 +103,13 @@ RATE_TOOL = {
             "pets_policy": {"type": "string", "enum": ["dogs_ok", "cats_only", "no_pets", "unknown"], "description": "Only from what the listing says"},
             "property_type": {"type": "string", "enum": ["single_family", "townhouse", "condo", "duplex", "apartment", "unknown"]},
             "is_apartment_complex": {"type": "boolean"},
-            "evidence": {"type": "string", "enum": ["photos_and_text", "text_only", "very_little"]},
+            "evidence": {"type": "string", "enum": ["photos_and_text", "text_only", "very_little"],
+                         "description": "photos_and_text = at least 3 photos including the interior AND a real description (200+ characters). text_only = a real description but no interior photos. very_little = anything thinner, e.g. one exterior photo and a line of text."},
+            "dog_weight_limit_lb": {"type": ["integer", "null"], "description": "A stated dog weight limit in pounds, null if none is stated"},
+            "room_or_shared": {"type": "boolean", "description": "True if this is a room, in-law unit or shared housing rather than the whole home"},
+            "short_term_or_furnished_only": {"type": "boolean", "description": "True if only a short-term (under 12 months) or furnished/corporate lease is offered"},
+            "available_by_feb1": {"type": "string", "enum": ["yes", "no", "unknown"], "description": "Could they move in around Feb 1 2027? no = clearly unavailable until March or later, or must start a lease much earlier with no flexibility"},
+            "on_busy_road": {"type": "boolean", "description": "True if the text or photos show the home faces or backs onto a busy road, expressway or freeway"},
             "summary": {"type": "string", "description": "Two plain sentences: what this place is and who it suits"},
             "pros": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
             "cons": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
@@ -106,7 +118,8 @@ RATE_TOOL = {
             "questions_for_landlord": {"type": "array", "items": {"type": "string"}, "maxItems": 4},
         },
         "required": ["kitchen", "overall_quality", "yard", "yard_type", "dog_friendliness", "pets_policy",
-                     "property_type", "is_apartment_complex", "evidence", "summary", "pros", "cons",
+                     "property_type", "is_apartment_complex", "evidence", "dog_weight_limit_lb", "room_or_shared",
+                     "short_term_or_furnished_only", "available_by_feb1", "on_busy_road", "summary", "pros", "cons",
                      "red_flags", "scam_risk", "questions_for_landlord"],
     },
 }
@@ -114,6 +127,7 @@ RATE_TOOL = {
 SYSTEM = """You help a couple (Cole and Mia, both software engineers) and their ~50 lb mixed-breed dog Willy pick a rental in Silicon Valley for early February.
 They want: 3bd/2ba single-family home (townhome/condo OK, no apartment complexes), 1200+ sq ft, quiet street away from freeways and busy roads (cul-de-sac ideal), a yard even if small, dogs allowed, a nice kitchen, good overall quality, decent walkability, <= $7,000/mo.
 Rate only from evidence in the listing text and photos. When there is no evidence for a factor, give 5 and say so in the notes; do not guess high.
+Kitchen: give 5 unless a photo or the description actually shows the kitchen. Overall quality: with only exterior photos, at most 5 (a nice facade says little about the inside). Dog-friendliness: 5 means the policy isn't stated; above 5 needs an explicit "dogs OK" without a weight limit under 50 lb, and a fenced yard or nearby park adds to it.
 Watch for rental scams (price far below market, owner abroad, wire/deposit before viewing, copied listing) and say so in red_flags."""
 
 
@@ -138,6 +152,9 @@ def _fetch_images(urls: list[str], n: int) -> list[dict]:
     return blocks
 
 
+RATING_VERSION = 2   # bump when RATE_TOOL or SYSTEM changes so stored ratings are redone
+
+
 def ai_rate(l: Listing, cfg: dict) -> dict:
     facts = {
         "address": l.display_address, "rent": l.price, "beds": l.beds, "baths": l.baths, "sqft": l.sqft,
@@ -147,7 +164,9 @@ def ai_rate(l: Listing, cfg: dict) -> dict:
     }
     content = _fetch_images(l.photos, cfg["scoring"]["max_photos"])
     content.append({"type": "text", "text": "Listing:\n" + json.dumps(facts, indent=1, default=str)})
-    return llm.call_tool(cfg["scoring"]["score_model"], SYSTEM, content, RATE_TOOL, max_tokens=2000)
+    out = llm.call_tool(cfg["scoring"]["score_model"], SYSTEM, content, RATE_TOOL, max_tokens=2000)
+    out["v"] = RATING_VERSION
+    return out
 
 
 # ---------------- combine ----------------
@@ -161,8 +180,10 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         return 0.5 if v is None else clamp(v / 10)
 
     dog = ai10("dog_friendliness")
-    if ai.get("pets_policy", "unknown") == "unknown" and l.pets == "unknown":
-        dog = max(dog, 0.5)   # no pet policy stated is "no evidence", which is a neutral 5/10
+    if "dogs_ok" in (l.pets, ai.get("pets_policy")):
+        dog = max(dog, 0.7)   # a stated "dogs OK" must beat every unverified listing
+    elif ai.get("pets_policy", "unknown") == "unknown" and l.pets == "unknown":
+        dog = 0.4             # not stated: a little below neutral, since it still has to be confirmed
     parts = {
         "quiet_location": s_quiet(l.geo, cfg),
         "kitchen": ai10("kitchen"),
@@ -175,7 +196,18 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         "layout": s_layout(l.beds, l.baths, l.description),
         "size": s_size(l.sqft),
     }
+    if l.price and l.price < LOW_PRICE and (l.beds or 0) >= 3:
+        parts["price"] = 0.7   # far below market for a 3-bed here: more likely a room, a typo or a scam
+    if ai.get("on_busy_road"):
+        parts["quiet_location"] = min(parts["quiet_location"], 0.4)
     breakdown = {k: round(parts[k] * w[k], 1) for k in w}
+    evidence = ai.get("evidence")
+    if evidence == "very_little":
+        breakdown["thin_listing_penalty"] = -6.0     # one photo and a line of text can't earn a top spot
+    elif evidence == "text_only":
+        breakdown["thin_listing_penalty"] = -2.0
+    if ai.get("available_by_feb1") == "no":
+        breakdown["move_in_penalty"] = -6.0
     if l.beds is not None and l.beds < cfg["search"]["ideal_beds"]:
         breakdown["bedroom_penalty"] = -8.0      # 2bd+office: allowed, but it has to be great elsewhere
     total = sum(breakdown.values())

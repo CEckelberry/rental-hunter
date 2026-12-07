@@ -33,6 +33,38 @@ def hard_filter(l: Listing, cfg: dict) -> str:
     return ""
 
 
+def ai_dealbreaker(l: Listing) -> str:
+    """Dealbreakers Claude spots in the listing that the alert email's fields don't carry."""
+    ai = l.ai or {}
+    if ai.get("room_or_shared"):
+        return "room or shared housing, not a whole home"
+    if ai.get("short_term_or_furnished_only"):
+        return "short-term or furnished lease only"
+    limit = ai.get("dog_weight_limit_lb")
+    if isinstance(limit, (int, float)) and 0 < limit < 50:
+        return f"dog weight limit {limit:g} lb (Willy is ~50 lb)"
+    return ""
+
+
+DOGS_STATED_RE = re.compile(r"\b(dogs?|pets?)\s+(are\s+)?(ok|okay|allowed|welcome|friendly|considered|negotiable)\b|\bpet[- ]friendly\b|\bdog[- ]friendly\b", re.I)
+UNVERIFIED_PETS = "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)"
+
+
+def unverified_pets(l: Listing) -> str:
+    """Drop homes we only know about from portal marketing mail when nothing says dogs are allowed.
+
+    Saved-search alerts are filtered to dogs-allowed by the site itself, so an unstated policy there is
+    fine. Recommendation emails ("recommended for you", "new this week") skip that filter, and many of
+    those homes turn out to be no-pets. If the same home later shows up in a saved-search alert, it is
+    re-evaluated and kept.
+    """
+    if l.pets != "unknown" or "search" in l.alert_kinds or not l.alert_kinds:
+        return ""
+    if DOGS_STATED_RE.search(l.description or ""):
+        return ""
+    return UNVERIFIED_PETS
+
+
 def soft_flags(l: Listing) -> list[str]:
     flags = []
     if l.sqft is None:
@@ -51,4 +83,14 @@ def soft_flags(l: Listing) -> list[str]:
         flags.append(f"{l.baths:g} ba")
     if not l.photos:
         flags.append("no photos")
+    from .scoring import LOW_PRICE
+    if l.price and l.price < LOW_PRICE and (l.beds or 0) >= 3:
+        flags.append("price unusually low for a 3-bed, verify")
+    ai = l.ai or {}
+    if ai.get("evidence") == "very_little":
+        flags.append("very little info in the listing")
+    if ai.get("available_by_feb1") == "unknown":
+        flags.append("confirm Feb 1 availability")
+    if ai.get("available_by_feb1") == "no":
+        flags.append("probably not available around Feb 1")
     return flags

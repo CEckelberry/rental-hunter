@@ -174,7 +174,7 @@ def test_thin_listing_gets_no_free_points():
     _, b = scoring.combine(thin, CFG)
     assert b["quiet_location"] == pytest.approx(0.35 * CFG["weights"]["quiet_location"], abs=0.1)
     assert b["layout"] == pytest.approx(0.75 * CFG["weights"]["layout"], abs=0.1)
-    assert b["dog_friendliness"] == pytest.approx(0.5 * CFG["weights"]["dog_friendliness"], abs=0.1)
+    assert b["dog_friendliness"] == pytest.approx(0.4 * CFG["weights"]["dog_friendliness"], abs=0.1)
     assert "scam_penalty" not in b
 
 
@@ -195,3 +195,88 @@ def test_high_scam_risk_is_dropped_before_scoring_and_hidden(tmp_path, monkeypat
 def test_unit_hash_not_doubled():
     assert Listing(key="u", address="3581 Wolf Pl", unit="#1654", city="Santa Clara").display_address == "3581 Wolf Pl #1654, Santa Clara"
     assert Listing(key="v", address="3725 Terstena Pl", unit="Unit 144", city="Santa Clara").display_address == "3725 Terstena Pl #144, Santa Clara"
+
+
+def test_zumper_marketing_links_are_recommendations():
+    rec = "https://links.zumper.com/z/vn2i6mc008tp04?uid=x&T=email&C=new-this-week-v3&gallery"
+    alert = "https://clicks.zumper.com/f/a/Y37iHk2Qz0rL1oeBChxKbA~~/AAPDZhA~/FuTQ"
+    assert email_alerts.alert_kind("zumper", rec) == "recommendation"
+    assert email_alerts.alert_kind("zumper", alert) == "search"
+    assert email_alerts.alert_kind("redfin", "https://redmail3.redfin.com/a/click?x", "recommendation") == "recommendation"
+    assert email_alerts.alert_kind("craigslist", "https://www.craigslist.org/view/d/x/abc") == "search"
+
+
+def test_extract_tags_alert_kind(monkeypatch):
+    def fake(model, system, content, tool, max_tokens):
+        return {"is_listing_alert": True, "email_kind": "recommendation", "listings": [
+            {"address": "931 Larkspur Ave", "city": "Sunnyvale", "price": 5700, "url": "https://click.zillow.com/abc"}]}
+    monkeypatch.setattr(email_alerts.llm, "call_tool", fake)
+    out = email_alerts.extract_listings("Homes you may like", "Zillow <alerts@zillow.com>", "<p>hi</p>", "m")
+    assert out[0]["alert_kind"] == "recommendation"
+
+
+def test_recommendation_only_homes_need_a_stated_pet_policy(monkeypatch):
+    from rental_hunter import main
+    called = []
+    monkeypatch.setattr(main.scoring, "ai_rate", lambda l, cfg: called.append(l.key) or {})
+    rec_url = "https://links.zumper.com/z/abc?C=listing-recommendations-v3"
+    l = Listing(key="r", address="931 Larkspur Ave", city="Sunnyvale", zip="94086", price=5700, beds=3, baths=2,
+                urls={"zumper": rec_url}, sources=["zumper"], score=73.8)
+    main.enrich_and_score(l, CFG)
+    assert l.status == "filtered" and l.filter_reason == filters.UNVERIFIED_PETS and l.score is None
+    assert l.alert_kinds == ["recommendation"] and called == []          # dropped before any Claude call
+
+    ok = Listing(key="d", city="Sunnyvale", price=5700, beds=3, baths=2, alert_kinds=["recommendation"],
+                 description="Charming house, dogs welcome, fenced yard")
+    assert filters.unverified_pets(ok) == ""
+    seen_in_search = Listing(key="s", city="Sunnyvale", price=5700, beds=3, alert_kinds=["recommendation", "search"])
+    assert filters.unverified_pets(seen_in_search) == ""
+
+
+def test_store_records_alert_kinds(tmp_path):
+    store = Store(str(tmp_path / "l.json"))
+    raw = {"address": "931 Larkspur Ave", "city": "Sunnyvale", "price": 5700, "url": "u1", "alert_kind": "recommendation"}
+    l, st = store.upsert(raw, "zumper")
+    assert st == "new" and l.alert_kinds == ["recommendation"]
+    l, st = store.upsert({**raw, "url": "u2", "alert_kind": "search"}, "zumper")
+    assert st == "updated" and l.alert_kinds == ["recommendation", "search"]
+
+
+def test_confirmed_dogs_beat_unverified_and_thin_listings_drop():
+    base = dict(price=5800, beds=3, baths=2, sqft=1500, property_type="single_family",
+                geo={"freeway_miles": 1.0, "street_class": "residential", "arterial_meters": 500, "rail_meters": 900})
+    rich = Listing(key="a", pets="dogs_ok", **base,
+                   ai={"kitchen": 6, "overall_quality": 6, "yard": 6, "dog_friendliness": 6, "pets_policy": "dogs_ok",
+                       "evidence": "photos_and_text"})
+    thin = Listing(key="b", pets="unknown", **base,
+                   ai={"kitchen": 6, "overall_quality": 6, "yard": 6, "dog_friendliness": 6, "pets_policy": "unknown",
+                       "evidence": "very_little"})
+    s_rich, _ = scoring.combine(rich, CFG)
+    s_thin, b_thin = scoring.combine(thin, CFG)
+    assert s_rich - s_thin >= 7 and b_thin["thin_listing_penalty"] == -6.0
+
+
+def test_noisy_cul_de_sac_and_busy_road_capped():
+    geo = {"freeway_miles": 1.0, "street_class": "residential", "cul_de_sac": True, "arterial_meters": 65, "rail_meters": 900}
+    assert scoring.s_quiet(geo, CFG) == pytest.approx(0.5)
+    l = Listing(key="q", price=5800, beds=3, baths=2, geo={**geo, "arterial_meters": 600}, ai={"on_busy_road": True})
+    _, b = scoring.combine(l, CFG)
+    assert b["quiet_location"] == pytest.approx(0.4 * CFG["weights"]["quiet_location"], abs=0.1)
+
+
+def test_ai_dealbreakers():
+    assert "room" in filters.ai_dealbreaker(Listing(key="1", ai={"room_or_shared": True}))
+    assert "short-term" in filters.ai_dealbreaker(Listing(key="2", ai={"short_term_or_furnished_only": True}))
+    assert "35 lb" in filters.ai_dealbreaker(Listing(key="3", ai={"dog_weight_limit_lb": 35}))
+    assert filters.ai_dealbreaker(Listing(key="4", ai={"dog_weight_limit_lb": 80})) == ""
+
+
+def test_stored_ratings_from_older_prompt_are_redone(monkeypatch):
+    from rental_hunter import main
+    calls = []
+    monkeypatch.setattr(main.scoring, "ai_rate", lambda l, cfg: calls.append(1) or {"v": scoring.RATING_VERSION, "scam_risk": "low"})
+    monkeypatch.setattr(main.geocode, "geocode", lambda *a: None)
+    l = Listing(key="o", address="", city="Sunnyvale", zip="94086", price=5000, beds=3, baths=2,
+                alert_kinds=["search"], ai={"kitchen": 5, "scam_risk": "low"}, scored_price=5000)
+    main.enrich_and_score(l, CFG)
+    assert calls == [1] and l.ai["v"] == scoring.RATING_VERSION
