@@ -481,3 +481,68 @@ def test_merge_keeps_newest_price():
     other = Listing(key="o", price=4650, last_seen="2026-12-05T00:00:00+00:00")
     merge_into(keep, other)
     assert keep.price == 4650 and keep.last_seen.startswith("2026-12-05")
+
+
+# ---------------- listing pages ----------------
+
+REALTOR_PAGE = """<html><head>
+<meta property="og:description" content="Active rental currently listed at $5300/mo. View 29 photos.">
+<script type="application/ld+json">{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Sunnyvale dog-friendly?",
+ "acceptedAnswer":{"@type":"Answer","text":"Pets welcome! 96% say it's dog friendly"}}]}</script>
+<script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"initialReduxState":{"home":{
+ "pet_policy":{"cats":true,"dogs":true,"text":null},
+ "description":{"beds":3,"text":"Beautiful home. Open floor plan, great outdoor patio and backyard. Corner lot. 2 car garage."},
+ "photos":[{"href":"https://ap.rdcpix.com/abc-m1s.jpg","tags":[{"label":"house_view"}]},
+           {"href":"https://ap.rdcpix.com/abc-m2s.jpg","tags":[{"label":"bathroom"}]},
+           {"href":"https://ap.rdcpix.com/abc-m3s.jpg","tags":[{"label":"kitchen"}]}]}}}}}</script>
+</head><body><a>Pet-friendly rentals nearby</a></body></html>"""
+
+
+def _fake_page(monkeypatch, html):
+    from rental_hunter import http as rh_http
+
+    class R:
+        text = html
+    monkeypatch.setattr(rh_http, "get", lambda *a, **k: R)
+
+
+def test_realtor_page_gives_pet_policy_description_and_kitchen_photo_first(monkeypatch):
+    from rental_hunter.enrich import details
+    _fake_page(monkeypatch, REALTOR_PAGE)
+    d = details.page_details("https://www.realtor.com/rentals/details/x")
+    assert d["pets"] == "dogs_ok"
+    assert d["description"].startswith("Beautiful home")
+    assert d["photos"][:2] == ["https://ap.rdcpix.com/abc-m1od-w1024_h768.jpg", "https://ap.rdcpix.com/abc-m3od-w1024_h768.jpg"]
+
+
+def test_page_furniture_never_sets_the_pet_policy(monkeypatch):
+    from rental_hunter.enrich import details
+    page = """<html><head><meta name="description" content="Condo for rent. View photos.">
+<script type="application/ld+json">{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it dog-friendly?",
+ "acceptedAnswer":{"@type":"Answer","text":"Pets welcome"}}]}</script></head>
+<body><span>Pet-friendly rentals nearby</span><span>Dogs allowed</span></body></html>"""
+    _fake_page(monkeypatch, page)
+    assert "pets" not in details.page_details("https://hotpads.com/x")
+    nested = """<script type="application/ld+json">{"@graph":[{"@type":"Apartment","description":"Nice condo near 101.",
+ "petsAllowed":"Cats and Dogs Allowed"}]}</script>"""
+    _fake_page(monkeypatch, nested)
+    assert details.page_details("https://hotpads.com/x")["pets"] == "dogs_ok"
+    assert details.pets_from_text("Sorry, no pets.") == {"pets": "no_pets"}
+
+
+def test_listing_page_fills_gaps_once_and_forces_a_rerate(monkeypatch):
+    from rental_hunter import main
+    calls = []
+    page = {"pets": "dogs_ok", "description": "x" * 500, "photos": ["https://p/1.jpg", "https://p/2.jpg"]}
+    monkeypatch.setattr(main.details, "page_details", lambda url: calls.append(url) or page)
+    l = Listing(key="k", address="528 Anacapa Ter", city="Sunnyvale", beds=3, price=5300,
+                description="1 New rental", photos=["https://email/thumb.jpg"],
+                urls={"realtor": "https://realtor/x", "redfin": "https://redfin/x"}, ai={"v": 2, "kitchen": 5})
+    main.read_listing_pages(l, CFG)
+    assert calls == ["https://realtor/x"]                # redfin pages are off (it blocks us)
+    assert l.pets == "dogs_ok" and len(l.description) == 500
+    assert l.photos[0] == "https://p/1.jpg" and l.photos[-1] == "https://email/thumb.jpg"
+    assert l.ai == {}                                    # new facts, so Claude rates it again
+    main.read_listing_pages(l, CFG)
+    assert calls == ["https://realtor/x"]                # never fetched twice
+    assert main.pending_detail_sources(l, CFG) == []

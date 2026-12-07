@@ -43,6 +43,7 @@ class Listing:
     # enrichment
     geo: dict[str, Any] = field(default_factory=dict)       # freeway/street/rail facts
     walk: dict[str, Any] = field(default_factory=dict)      # walk/transit/bike scores
+    details_checked: list[str] = field(default_factory=list)  # sources whose listing page we've read
     ai: dict[str, Any] = field(default_factory=dict)        # Claude's ratings + notes
     score: float | None = None
     breakdown: dict[str, float] = field(default_factory=dict)

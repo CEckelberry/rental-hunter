@@ -66,19 +66,21 @@ sources:
     fetch_detail_pages: true  # one polite GET per NEW post for map location + full text; backs off on any block
   detail_pages:
     # Optional: fetch the listing page itself to get description/photos when the alert email is thin.
-    # Off by default for the big portals; if a site blocks the request we skip it, we never work around it.
+    # On for sites that serve their pages to a plain, honestly-labelled request (checked Dec 2026).
+    # Redfin (403) and Zumper (bot challenge) refuse, so they stay off: if a site blocks us we skip it,
+    # we never work around it.
     redfin: false
-    zillow: false
-    realtor: false
-    hotpads: false
+    zillow: true
+    realtor: true
+    hotpads: true
     apartments: false
-    trulia: false
+    trulia: true
     zumper: false
 
 scoring:
   extract_model: claude-haiku-5-5     # parsing alert emails into listings
   score_model: claude-sonnet-5-5      # rating kitchen/quality/yard/dog-friendliness from text + photos
-  max_photos: 4
+  max_photos: 6
   rescore_on_price_change: true
 
 digest:

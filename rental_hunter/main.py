@@ -22,17 +22,40 @@ DOCS = os.path.join(ROOT, "docs")
 
 SCAM_REASON = "likely scam (Claude: high risk)"
 
+def pending_detail_sources(l: Listing, cfg: dict) -> list[str]:
+    """Sites with readable listing pages that we haven't read yet for this home. Only worth a fetch
+    when the alert email left something out: the pet policy, the description or the photos."""
+    if l.pets != "unknown" and len(l.description) >= 400 and len(l.photos) >= 4:
+        return []
+    on = cfg["sources"].get("detail_pages", {})
+    return [s for s in l.urls if on.get(s) and s not in l.details_checked]
+
+
+def read_listing_pages(l: Listing, cfg: dict) -> None:
+    """Fill in what the alert email left out from the listing page itself (one plain GET per site,
+    once per home; a site that blocks us is skipped). If the page adds anything, Claude re-rates."""
+    changed = False
+    for src in pending_detail_sources(l, cfg):
+        l.details_checked.append(src)
+        d = details.page_details(l.urls[src])
+        desc = d.get("description", "")
+        if len(desc) > len(l.description) + 40:
+            l.description, changed = desc[:6000], True
+        page_photos = [p for p in d.get("photos", []) if p not in l.photos]
+        if page_photos:
+            # The page's own photos (front, then kitchen and living room) go ahead of email thumbnails.
+            l.photos, changed = page_photos + l.photos, True
+        if d.get("pets") and d["pets"] != l.pets:
+            # The listing page states the landlord's policy; it beats a blank or guessed one.
+            l.pets, changed = d["pets"], True
+        if l.pets != "unknown" and len(l.description) >= 400:
+            break
+    if changed:
+        l.ai = {}
+
+
 def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
-    # Optional page fetch when an alert email was thin (off by default for the big portals).
-    if len(l.description) < 200:
-        for src, url in l.urls.items():
-            if cfg["sources"]["detail_pages"].get(src):
-                d = details.page_details(url)
-                if d.get("description") and len(d["description"]) > len(l.description):
-                    l.description = d["description"][:6000]
-                l.photos += [p for p in d.get("photos", []) if p not in l.photos]
-                if d.get("pets") and l.pets == "unknown":
-                    l.pets = d["pets"]
+    read_listing_pages(l, cfg)
 
     if not l.alert_kinds:
         l.alert_kinds = infer_alert_kinds(l.urls)
@@ -142,14 +165,19 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
     touched = {l.key: l for l in touched.values() if store.listings.get(l.key) is l}
 
     # Retry listings whose Claude rating or OSM lookup failed on an earlier run.
+    # Also read listing pages we haven't read yet: for active homes, and for homes dropped only
+    # because a recommendation email didn't say whether dogs are OK (the page may say).
     incomplete = [l for l in store.listings.values()
-                  if l.status == "active" and l.key not in touched
-                  and ((use_ai and (not l.ai or l.ai.get("v", 1) < scoring.RATING_VERSION))
-                       or (l.lat is not None and "freeway_miles" not in l.geo))]
+                  if l.key not in touched
+                  and ((l.status == "active"
+                        and ((use_ai and (not l.ai or l.ai.get("v", 1) < scoring.RATING_VERSION))
+                             or (l.lat is not None and "freeway_miles" not in l.geo)))
+                       or ((l.status == "active" or l.filter_reason == filters.UNVERIFIED_PETS)
+                           and pending_detail_sources(l, cfg)))]
     for l in incomplete[:40]:
         touched[l.key] = l
     if incomplete:
-        log.info("retrying %d listings with a missing rating or location check", min(len(incomplete), 40))
+        log.info("retrying %d listings with a missing rating, location check or listing page", min(len(incomplete), 40))
 
     for l in touched.values():
         try:
