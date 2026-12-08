@@ -1,9 +1,9 @@
 {
  "meta": {
-  "last_run": "2026-12-08T02:22:29+00:00",
+  "last_run": "2026-12-08T05:18:14+00:00",
   "last_counts": {
-   "raw": 2,
-   "new": 1,
+   "raw": 9,
+   "new": 8,
    "updated": 0,
    "delisted": 0
   },
@@ -24608,7 +24608,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-06T15:16:26+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -27459,6 +27459,420 @@
    ],
    "status": "filtered",
    "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "743 roble ave|2|menlo park",
+   "address": "743 Roble Ave",
+   "unit": "2",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 5760,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Show up and start living from day one in Menlo Park with this sophisticated two bedroom Blueground apartment. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Downtown Menlo Park home. (ID #SFO1498)\n\nThe advertised rate of $5,760/month is the lowest available price, based on a 10 month(s) and 17 day(s) stay with a move-in date of June 4, 2027.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom apartment. Ideally located in Menlo Park, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This apartment also offers in-apartment laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.\nAlso note\n\nThere are stairs leading up to the entrance of this apartment, but no elevator",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/5c6c53a7d2d520083beeb8cb85db4165-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5c6c53a7d2d520083beeb8cb85db4165-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/5f6a546d2d22cdba9103fb18d5e4368d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/16a145cf73ca5c3f5728e1b9e392c706-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/84e6853f890532ab023f17814fe2fece-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/8e67579b78380bfef48a36b6d8bcf634-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/743-roble-ave-menlo-park-ca-94025-ttv4s7/2-id1498/pad?nid=06a1dc72-f2b1-11f1-b322-1ed1712134c1&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 5760,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "8901 brewer blvd||fort worth",
+   "address": "8901 Brewer Blvd",
+   "unit": "",
+   "city": "Fort Worth",
+   "zip": "76123",
+   "price": 1599,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avendale Chisholm Trail Ranch. Price $1,599 - $2,749; 1 Bed - 4 Beds; 1 - 2.5 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/fwWBl1iyFFAOzjTRaH-kO5_-hrhLUcMpCydTVmxxORY/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwODQsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMCY9lUv5j3PLCdLsNForBXO8KdCVZrvxD4KYBRuGoyKrFtEpbedmtJzvUWzTpgHfHGOXJC13YgpLVEeQ46VzVDihq8L_0M3igEDcwXiv0"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 1599,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3201 sw randolph ave||topeka",
+   "address": "3201 SW Randolph Ave",
+   "unit": "",
+   "city": "Topeka",
+   "zip": "66611",
+   "price": 1055,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Misty Glen Apartments and Townhomes. Price $1,055 - $1,465; 1 Bed - 3 Beds; 1 - 1.5 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/QnmyAN7dt8dRQqVXAZC6DlC2kRWA2XeOQ2RSZw49ZkY/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwODQsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMCY9lUwYEGnACiwAlddhm2hA6A2lZxJDQBAkLxtIpta5b_oOb5lowaceML-ddrdCz7816qbUsCg5_kNI5agKaabnrtN67RN79c7r66IDM"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 39.010349403994,
+   "lon": -95.711532308966,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 1055,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Topeka)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "10215 crescent meadow blvd||parker",
+   "address": "10215 Crescent Meadow Blvd",
+   "unit": "",
+   "city": "Parker",
+   "zip": "80134",
+   "price": 1322,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Meadows at Meridian Apartments. Total Monthly Price $1,322 - $3,427; Studio - 3 Beds; 1 - 3 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/LCxJiredQLG5pwABaX2NaUajrKvc3cToLG-RB4wJMVc/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwODQsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMCY9lUw_Z0H_tZP5OxOhj9f1tr55f8zS_Xb138_QZ0EYb5o6ZUTlMZxC8BKRYfbV9OUw3RFAjTapnnGpP84hfLx9HDVik-JdCAdF7_kKM"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 1322,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "5935 central college rd||new albany",
+   "address": "5935 Central College Rd",
+   "unit": "",
+   "city": "New Albany",
+   "zip": "43054",
+   "price": 1382,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Gramercy New Albany. Price $1,382 - $5,213; 1 Bed - 3 Beds; 1 - 2.5 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/fwWBl1iyFFAOzjTRaH-kO5_-hrhLUcMpCydTVmxxORY/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwODQsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMCY9lUxdBIMLcQOJkWM-sCdo9BydQ88wum18YIi4IcztcJuZUCvIll3lNABnPa8U7caWp6z3-u2f16jmKNUrbvYAgNdWuPQzKtV_svm1s"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 1382,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39984 e las palmas ct||fremont",
+   "address": "39984 E Las Palmas Ct",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94539",
+   "price": 5800,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2600,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful upgraded home with top rated mission schools. Lot of space with 4 bedrooms+1 den+1 office. Amazing floor plan with a full bath and bed downstairs along with a large bonus room! Hardwood floors throughout with remodeled kitchen, fireplaces, baths, breakfast island and large master bedroom. Recessed lighting all over the house. Large lot (12000 sf) with park like backyard and kids play area with swings and slides. Located on a cul-de-sac and walking to Gomes and Basis. 3 car garage. Located across the road from the Mission Hills Racket and Swim club with tennis courts, gym and pool. Easy access to 680, 880 and 2 miles from Bart. Amazing hill views from the backyard!\n\nRenter responsible for utilities.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0adb405268b39eb63531b6a33b26a165-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/0adb405268b39eb63531b6a33b26a165-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/8sGK5XGl2y1KoWeR_Johvg~~/AAAAARA~/FCaYsbZg5iDFtJcNnFMXmqsuy0bAFNsUlIx--O6x0jcVsIbOrPQJZSRPn7MQ6ro4o7PMejAmABsOq2EC2UkzERNOedKsEnyRAy3wcJawOfm1TW5mtlPiPx_y48w7yhfr6A-iMIS3c6rHs08po9a12A~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F25033984_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dda74497b-127e-4a8d-9553-13ac47067aa0%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026120802582070ebc458358629c9%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.557721262546,
+   "lon": -121.950914158188,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 5800,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/stanford-charming-single-family-home/kp9pcaagn1ijf3msRaodWK",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 1400,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1252,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming Single Family Home",
+   "photos": [
+    "https://images.craigslist.org/00H0H_4hiOrZzFmuG_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/stanford-charming-single-family-home/kp9pcaagn1ijf3msRaodWK"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 1400,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/la-honda-redwood-cabin-retreat-semi/rd92YM5qK87svJBZEsjUtt",
+   "address": "",
+   "unit": "",
+   "city": "La Honda",
+   "zip": "",
+   "price": 3500,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Redwood Cabin Retreat (Semi-Furnished) (san mateo)",
+   "photos": [
+    "https://images.craigslist.org/00Z0Z_6hfRjmlDdM0_0CI0hT_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/la-honda-redwood-cabin-retreat-semi/rd92YM5qK87svJBZEsjUtt"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T05:18:07+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 3500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
