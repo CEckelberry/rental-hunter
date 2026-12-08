@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-08T17:16:11+00:00",
+  "last_run": "2026-12-08T20:19:02+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
-   "updated": 0,
-   "delisted": 0
+   "raw": 21,
+   "new": 6,
+   "updated": 7,
+   "delisted": 1
   },
-  "active": 22
+  "active": 23
  },
  "listings": [
   {
@@ -490,9 +490,7 @@
     "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m173207221od-w1024_h768.jpg",
     "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m26103103od-w1024_h768.jpg",
     "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m786978781od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2586417379od-w1024_h768.jpg",
-    "https://img.zumpercdn.com/768619707/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2631648254od-r4_w560_h300.jpg"
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2586417379od-w1024_h768.jpg"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vf2h6xcz0ejy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7bd766fd-017d-4717-8b33-04c397732351&mid=cfcea742-3788-4395-8618-7af99f2a8f44&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-08T13%3A06%3A57Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
@@ -509,7 +507,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-08T14:19:24+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -915,7 +913,7 @@
    "lat": 37.383046139069,
    "lon": -122.051636786753,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -945,7 +943,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-08T01:13:27+00:00",
+   "listed_checked_at": "2026-12-08T20:18:57+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a remodeled galley-style kitchen: white shaker cabinets, quartz counters, stainless steel appliances including a gas range and large fridge, hood, window over the sink, and light hardwood-look flooring. Looks updated and bright; storage seems decent, though the galley layout is somewhat narrow.",
@@ -2906,6 +2904,126 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-beatiful-updated-bd-house/baMx3W4pXVxMp4zL88nfuP",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5250,
+   "beds": 4,
+   "baths": null,
+   "sqft": 1288,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beatiful Updated 4 bd House for rent",
+   "photos": [
+    "https://images.craigslist.org/00i0i_d4u2k6w5FxR_0mu0da_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-beatiful-updated-bd-house/baMx3W4pXVxMp4zL88nfuP"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 5250,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "bath count not listed",
+    "no street address, quiet-street check skipped",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-08T20:18:57+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and the description only says 'updated' in general terms. There is no evidence about the kitchen, so it gets a neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "The only photo shows the backyard and the exterior of the house. It looks tidy, but the interior can't be judged. The description says 'Beautiful Updated' with no detail, so capped at 5.",
+    "yard": 7,
+    "yard_type": "large_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 4-bedroom single-family house in Santa Clara, about 1,288 sq ft, listed at $5,250/mo on Craigslist. It has a visible fenced backyard with a patio, a pergola and a small lawn, which could suit Cole, Mia and Willy if pets are allowed and the interior holds up.",
+    "pros": [
+     "Single-family house with 4 bedrooms, so there is room for a home office",
+     "Fenced backyard with patio, pergola and a patch of lawn is usable for a dog",
+     "Rent of $5,250 is within the normal Santa Clara range and under the $7,000 budget",
+     "Description says the house is updated",
+     "Sqft of 1,288 meets the 1,200+ requirement"
+    ],
+    "cons": [
+     "Pet policy is not stated",
+     "Only one photo, of the backyard. No interior or kitchen photos",
+     "Bathroom count is not given, and they want 2 or more",
+     "Availability date is not given",
+     "Street type, noise and proximity to busy roads are unknown",
+     "Overhead power lines run over the yard",
+     "Description is a single vague line with a typo and no details",
+     "Gravel side area looks low-maintenance but not especially nice"
+    ],
+    "red_flags": [
+     "Pet policy is not stated, so dogs are unconfirmed",
+     "Very thin listing with one photo and a one-line description",
+     "Bathroom count missing, which matters for the 2 ba requirement"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "How many bathrooms does the house have?",
+     "Is the backyard fully fenced, and is the fence in good condition?",
+     "What is available to move in, and is a Feb 1 start possible?",
+     "Can you share interior photos, especially the kitchen, and what was updated?",
+     "What street is it on, and is it near a busy road or freeway?",
+     "What are the lease length, deposit and utilities arrangement?",
+     "Can we schedule an in-person viewing?"
+    ],
+    "v": 3
+   },
+   "score": 54.0,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 7.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 4.5,
+    "size": 2.1,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 5250,
+   "notified": false
+  },
+  {
    "key": "2798 washington ave||",
    "address": "2798 Washington Avenue",
    "unit": "",
@@ -4775,7 +4893,7 @@
    "lat": 37.324436709296,
    "lon": -121.973347984065,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -8498,15 +8616,22 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "94043",
-   "price": 5150,
+   "price": 4880,
    "beds": 2,
    "baths": null,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $5,150/mo 2 beds 14 Forest Glen St Mountain View, CA 94043.",
-   "photos": [],
+   "description": "Show up and start living from day one in Mountain View with this cozy two bedroom Blueground house. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Mountain View home. (ID #SFO841)\n\nThe advertised rate of $4,880/month is the lowest available price, based on a 11 month(s) and 14 day(s) stay with a move-in date of February 7, 2028.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom house. Ideally located in Mountain View, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This house also offers in-house laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom house include an on-site:\n - Dryer\n - Swimming pool\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire house is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nIdeally Located\n\nThis furnished home is located in Mountain View, in Santa Clara County. It is named for the unbeatable views of the Santa Cruz Mountains. Situated in the southern end of the San Francisco Bay Area, residents enjoy the many parks, specifically Shoreline Park, which is the largest in Mountain View and includes an amphitheater and golf course. Go for a walk or run on the San Francisco Bay Trail. In addition, Stevens Creek goes through Mountain View and empties in Shoreline. A paved path for pedestrians and bikes runs alongside the creek, which is ideal for nature lovers. The nearby cities of Palo Alto, Los Altos and Sunnyvale are all easily connected by bus and rail service.\n\nOther things to note\n\nBuilding amenities may have an extra cost.\nThis Blueground house has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/7a46849dfd2d4add4b5a0d2015a051d8-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/54c3f1724ba615af9aecaf187e48ddd8-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/da760ba670643b0fcdafe207e01de4ce-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4d7cb99d2d4b6442b447163a557fe384-rentals_large_1200_1200.webp"
+   ],
    "urls": {
     "hotpads": "https://hotpads.com/14-forest-glen-st-mountain-view-ca-94043-txwa2y/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
@@ -8519,7 +8644,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-03T20:48:57+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -8530,6 +8655,11 @@
      "date": "2026-12-03",
      "price": 5150,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4880,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -8537,7 +8667,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -20244,15 +20376,17 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4873,
+   "price": 4860,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS. Total Monthly Price. Naya, Sunnyvale",
-   "photos": [],
+   "description": "Naya (community name, street address not given); SPECIALS; Total Monthly Price",
+   "photos": [
+    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2q61cx0v6p04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3d313571-5e9c-4628-bce6-955f4635551a&mid=b9969b28-c961-4661-985a-95b3469b9e9a&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-03T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -20265,7 +20399,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -20275,6 +20409,11 @@
     {
      "date": "2026-12-07",
      "price": 4873,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4860,
      "source": "zumper"
     }
    ],
@@ -22525,7 +22664,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 5890,
+   "price": 6210,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -22548,11 +22687,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T20:44:09+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
      "price": 5890,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 6210,
      "source": "zumper"
     }
    ],
@@ -24110,7 +24254,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4650,
+   "price": 4720,
    "beds": 2,
    "baths": 2,
    "sqft": 1336,
@@ -24137,7 +24281,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -24152,6 +24296,11 @@
     {
      "date": "2026-12-05",
      "price": 4650,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4720,
      "source": "zumper"
     }
    ],
@@ -24279,7 +24428,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4699,
+   "price": 4777,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -24288,7 +24437,8 @@
    "available_date": "",
    "description": "3D TOURS. 2 Beds | 2 Baths. 1250 Lakeside, Sunnyvale. Call (341) 201-6554",
    "photos": [
-    "https://img.zumpercdn.com/922190475/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/922190475/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vl2v6ucv0but04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -24302,11 +24452,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
      "price": 4487,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4780,
      "source": "zumper"
     },
     {
@@ -24318,55 +24473,10 @@
      "date": "2026-12-07",
      "price": 4699,
      "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/vf2b6ncj0hgv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4780,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS. 2 Beds | 2 Baths. 6tenEast, Sunnyvale",
-   "photos": [
-    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2b6ncj0hgv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
-   "price_history": [
+    },
     {
-     "date": "2026-12-05",
-     "price": 4780,
+     "date": "2026-12-08",
+     "price": 4777,
      "source": "zumper"
     }
    ],
@@ -24803,7 +24913,8 @@
    "photos": [
     "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg",
     "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg",
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/dQEXcoBxJ943T7vCenaxKx"
@@ -24817,7 +24928,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-08T01:13:24+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -24858,7 +24969,8 @@
    "available_date": "",
    "description": "Central Fremont beckons! Secure this 2 bed, 2.5 bath now!",
    "photos": [
-    "https://images.craigslist.org/00H0H_3eJQthkxdMc_0kU0cE_300x300.jpg"
+    "https://images.craigslist.org/00H0H_3eJQthkxdMc_0kU0cE_300x300.jpg",
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/4uCP74FHisCFhjt3j4Z6pS"
@@ -24872,7 +24984,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-06T15:16:26+00:00",
-   "last_seen": "2026-12-08T05:18:07+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -26748,15 +26860,17 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4369,
+   "price": 4367,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Reed Square (community name, street address not given); 3D TOURS; Call (408) 317-4535",
+   "photos": [
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vj2u66c408ss04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -26769,11 +26883,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
      "price": 4369,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4367,
      "source": "zumper"
     }
    ],
@@ -26900,7 +27019,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/920013882/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v42m6ec40nqr04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -26913,7 +27034,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -27000,8 +27121,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Lorien (community name, street address not given); NEW CONSTRUCTION; Call (510) 890-3816",
+   "photos": [
+    "https://img.zumpercdn.com/786078783/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vm2161cj02kk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -27014,7 +27137,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -27048,8 +27171,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Tuscany (community name, street address not given); SPECIALS; Total Monthly Price",
+   "photos": [
+    "https://img.zumpercdn.com/563125435/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v02v6wc90j1g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -27062,7 +27187,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -28372,6 +28497,267 @@
    ],
    "status": "filtered",
    "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2358 velocity cmn|308|fremont",
+   "address": "2358 Velocity Cmn",
+   "unit": "308",
+   "city": "Fremont",
+   "zip": "94539",
+   "price": 5995,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This resort style condo in the newly built Chancery Lane at Metro Crossing is an absolute MUST SEE!\nBe the first to live in this fabulous property!\n\nAmenities include:\n\n*Cable ready\n*Elevator Access\n*Exterior Gas Fireplace\n*New Paint throughout\n*Washer and Dryer Included\n*Updated modern light fixtures \n*All new Stainless Steel Appliances\n*Two large exterior patios with amazing views\n*Large 2 car garage with additional storage space & Electric Vehicle charging station \n* 2 master suites\n*R/O system \n*Media room\n*Rooftop deck\n*Trellis\n\nThis gorgeous home has an open floor plan with oversized windows and soaring ceiling heights. The penthouse plan includes an outdoor roof terrace featuring a beautiful gas fireplace, perfect for entertaining! Spacious kitchen with Modern lights, gleaming white quarts countertops and brand new Stainless Steel Whirlpool appliances. This property has seamless Luxury Vinyl plank floors throughout the interior with an abundance of natural lighting. All of the bedrooms are overly sized complete amazing walk in closets. You will enjoy exclusive access to the resort-style Community Recreation center with a fitness center, complimentary wi-fi, indoor/outdoor entertainment areas, cabanas, outdoor barbecue, and sparkling pool! Located directly adjacent to BART Warm Springs/South Fremont Station offers convenient access to much of the San Francisco Bay Area. This property is just a short distance from multiple highly sought out Fremont schools. Also just a few minutes from the popular Auto Mall Parkway, Fine Dining and Shopping. Water and Garbage will be included. \n\nCome and check out this gorgeous property and be the first to make it your home!!\n\nPets ok!\n\n1 Year Lease minimum\n\nQualifications: 650+ credit score from anyone 18+ living in the unit, a combined gross household income that triples the rental price, and we do check prior rental history.\n\nProperties can't be rented sight unseen. Once you've seen the property and would like to move forward with application process, you'll be able to do so through our website.\n\nTo view the property, contact is below:\n\nSarah Garcia\nBest Property Management Inc.\nResidential Sales & Property Management\n 106 office\nBRE#02106907",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/d31864225829427c6818d118880909c0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/d31864225829427c6818d118880909c0-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/0yjETJlHm43-mY7C2Q6nHA~~/AAAAARA~/FoXnIkJh8YLJX7G7F9WkSfOlorjkexqT50MJzi12WHggCnj0HPCmZ57_t58EhzGVZ6N16Mf6IpUpv8pEhS_aGjNf6befTXhZEJZENOAHkK-IoeoQaMQn1XVpw3rvho6GmMkdxf4ddAZdYLRXitc1Ig~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F333759604_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D2ec7608b-f7c9-487c-9e57-c78b0fa92ba8%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261208172354fd31dd8a3413de8b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.504785082989,
+   "lon": -121.935641796494,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 5995,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-space-to-breathe-room-to-dream/mUrqLc3AN4MA3q2Ld7fFGv",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3297,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Space to breathe, room to dream: Discover our community!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-space-to-breathe-room-to-dream/mUrqLc3AN4MA3q2Ld7fFGv"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 3297,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-your-next-chapter-starts-now/bQjg4pKBbUdfpY4sLYF43d",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3297,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Your next chapter starts now: Perfect 2 BR, 2.5 BA spaces.",
+   "photos": [
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-your-next-chapter-starts-now/bQjg4pKBbUdfpY4sLYF43d"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 3297,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4580:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4579,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Bristol Commons (community name, street address not given); 3D TOURS; Call (408) 317-4236",
+   "photos": [
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2b6dcn06az04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b5f31576-3a86-4588-b898-f5d99deb8b5a&mid=02bc599f-3fd8-4203-aa33-5b4a3de9e4d2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-08T18%3A36%3A34Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 4580,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4579,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:2:5029:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 5029,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Nineteen800 Apartments (community name, street address not given); SPECIALS; Total Monthly Price",
+   "photos": [
+    "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v22n6oci0jfb04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b5f31576-3a86-4588-b898-f5d99deb8b5a&mid=02bc599f-3fd8-4203-aa33-5b4a3de9e4d2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-08T18%3A36%3A34Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 5029,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
