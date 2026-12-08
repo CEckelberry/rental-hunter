@@ -36,7 +36,7 @@ class Listing:
     first_seen: str = ""
     last_seen: str = ""
     price_history: list[dict[str, Any]] = field(default_factory=list)
-    status: str = "active"                    # active | stale | filtered
+    status: str = "active"                    # active | stale | filtered | delisted
     filter_reason: str = ""
     flags: list[str] = field(default_factory=list)
 
@@ -44,6 +44,7 @@ class Listing:
     geo: dict[str, Any] = field(default_factory=dict)       # freeway/street/rail facts
     walk: dict[str, Any] = field(default_factory=dict)      # walk/transit/bike scores
     details_checked: list[str] = field(default_factory=list)  # sources whose listing page we've read
+    listed_checked_at: str = ""               # last time we asked the listing pages if it's still for rent
     ai: dict[str, Any] = field(default_factory=dict)        # Claude's ratings + notes
     score: float | None = None
     breakdown: dict[str, float] = field(default_factory=dict)

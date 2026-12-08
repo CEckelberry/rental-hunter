@@ -546,3 +546,56 @@ def test_listing_page_fills_gaps_once_and_forces_a_rerate(monkeypatch):
     main.read_listing_pages(l, CFG)
     assert calls == ["https://realtor/x"]                # never fetched twice
     assert main.pending_detail_sources(l, CFG) == []
+
+
+# ---------------- still listed? ----------------
+
+def test_page_status_reads_each_sites_own_field():
+    from rental_hunter.enrich.details import page_status
+    nd = lambda obj: f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(obj)}</script>'
+    realtor = lambda st: nd({"props": {"home": {"pet_policy": {}, "status": st}}})
+    assert page_status("realtor", realtor("for_rent")) == ("open", "")
+    assert page_status("realtor", realtor("sold")) == ("closed", "Realtor: rented")
+    zillow = lambda st: nd({"props": {"pageProps": {"componentProps": {"gdpClientCache": json.dumps(
+        {"q": {"property": {"zpid": 1, "homeStatus": st}}})}}}})
+    assert page_status("zillow", zillow("FOR_RENT"))[0] == "open"
+    assert page_status("zillow", zillow("OTHER")) == ("closed", "Zillow: off market")
+    assert page_status("trulia", '"currentStatus":{"isOffMarket":true,"isActiveForRent":false}')[0] == "closed"
+    assert page_status("trulia", '"currentStatus":{"isOffMarket":false,"isActiveForRent":true}')[0] == "open"
+    assert page_status("craigslist", "<h2>This posting has expired.</h2>")[0] == "closed"
+    assert page_status("zillow", "<html>Access denied</html>") == ("unknown", "")
+
+
+def test_still_listed_check_delists_only_on_clear_evidence(monkeypatch, tmp_path):
+    from rental_hunter import main
+    s = Store(str(tmp_path / "l.json"))
+    homes = {
+        "gone": {"realtor": "closed", "zillow": "closed"},
+        "one_site_still_up": {"realtor": "closed", "zillow": "open"},
+        "blocked": {"zillow": "unknown"},
+        "zumper_only": {},
+    }
+    for name, sites in homes.items():
+        urls = {src: f"https://{src}/{name}" for src in sites} or {"zumper": "https://zumper/x"}
+        s.listings[name] = Listing(key=name, address=name, status="active", urls=urls, score=70)
+    calls = []
+
+    def fake(src, url):
+        calls.append(url)
+        state = homes[url.rsplit("/", 1)[1]][src]
+        return state, f"{src}: gone" if state == "closed" else ""
+    monkeypatch.setattr(main.details, "listing_status", fake)
+    assert main.check_still_listed(s, CFG) == 1
+    assert s.listings["gone"].status == "delisted"
+    assert s.listings["gone"].filter_reason == "no longer listed (realtor: gone; zillow: gone)"
+    assert [s.listings[k].status for k in ("one_site_still_up", "blocked", "zumper_only")] == ["active"] * 3
+    n = len(calls)
+    main.check_still_listed(s, CFG)
+    assert len(calls) == n                                     # not re-asked within recheck_hours
+
+    # A fresh alert for a delisted home brings it back (re-listed); its pages get asked again.
+    s2 = Store(str(tmp_path / "m.json"))
+    l, _ = s2.upsert({"address": "12 Oak Ct", "city": "Sunnyvale", "price": 5000, "url": "https://realtor/12"}, "realtor")
+    l.status, l.filter_reason, l.listed_checked_at = "delisted", "no longer listed (x)", "2026-12-07T00:00:00+00:00"
+    l2, _ = s2.upsert({"address": "12 Oak Ct", "city": "Sunnyvale", "price": 5000, "url": "https://realtor/12"}, "realtor")
+    assert l2 is l and (l.status, l.filter_reason, l.listed_checked_at) == ("active", "", "")

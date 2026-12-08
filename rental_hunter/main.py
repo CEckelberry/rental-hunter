@@ -118,6 +118,41 @@ def enrich_and_score(l: Listing, cfg: dict, use_ai: bool = True) -> None:
     l.score, l.breakdown = scoring.combine(l, cfg)
 
 
+DELISTED_PREFIX = "no longer listed"
+
+
+def check_still_listed(store: Store, cfg: dict) -> int:
+    """Ask each active home's listing pages whether it's still for rent (one plain GET per site, every
+    `recheck_hours`). Delisted only when a page says it's gone and no page says it's still up; a blocked
+    or unreadable page never counts. Returns how many were delisted."""
+    c = cfg.get("still_listed", {})
+    if not c.get("enabled", True):
+        return 0
+    sites = c.get("sites", details.STATUS_SITES)
+    now = datetime.now(timezone.utc)
+    due_before = (now - timedelta(hours=c.get("recheck_hours", 12))).isoformat(timespec="seconds")
+    todo = [l for l in store.listings.values()
+            if l.status == "active" and (l.listed_checked_at or "") < due_before
+            and any(s in l.urls for s in sites)]
+    todo.sort(key=lambda l: -(l.score or 0))          # best homes first, in case the run is cut short
+    gone = 0
+    for l in todo[: c.get("max_per_run", 60)]:
+        closed = []
+        for src in [s for s in sites if s in l.urls]:
+            state, why = details.listing_status(src, l.urls[src])
+            if state == "open":
+                closed = []
+                break
+            if state == "closed":
+                closed.append(why)
+        l.listed_checked_at = now.isoformat(timespec="seconds")
+        if closed:
+            l.status, l.filter_reason = "delisted", f"{DELISTED_PREFIX} ({'; '.join(closed)})"
+            gone += 1
+            log.info("%s is no longer listed: %s", l.display_address, "; ".join(closed))
+    return gone
+
+
 def mark_stale(store: Store, cfg: dict) -> None:
     now = datetime.now(timezone.utc)
     api_cutoff = now - timedelta(days=cfg.get("stale_after_days", 5))
@@ -185,6 +220,7 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
         except Exception as e:
             log.exception("processing failed for %s: %s", l.display_address, e)
 
+    counts["delisted"] = check_still_listed(store, cfg)
     mark_stale(store, cfg)
     active = [l for l in store.listings.values() if l.status == "active"]
     store.meta.update({"last_run": now_iso(), "last_counts": counts, "active": len(active)})

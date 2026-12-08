@@ -77,6 +77,14 @@ sources:
     trulia: true
     zumper: false
 
+still_listed:
+  # Each run, ask the listing pages of active homes whether they're still for rent (at most every
+  # recheck_hours per home). Homes whose page says rented/off market/deleted drop off the dashboard.
+  enabled: true
+  recheck_hours: 12
+  max_per_run: 60
+  sites: [realtor, zillow, trulia, craigslist]   # HotPads pages carry no status; Redfin/Zumper block us
+
 scoring:
   extract_model: claude-haiku-5-5     # parsing alert emails into listings
   score_model: claude-sonnet-5-5      # rating kitchen/quality/yard/dog-friendliness from text + photos

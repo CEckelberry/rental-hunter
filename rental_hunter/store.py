@@ -295,8 +295,9 @@ class Store:
                 lst.price = price
                 lst.price_history.append({"date": ts[:10], "price": price, "source": source})
         lst.last_seen = ts
-        if lst.status == "stale":
-            lst.status = "active"
+        if lst.status in ("stale", "delisted"):
+            # A new alert for it: maybe re-listed. Back to active; its pages get asked again this run.
+            lst.status, lst.filter_reason, lst.listed_checked_at = "active", "", ""
         if _addressed(lst):
             absorbed = self._absorb_addressless(lst)
             if absorbed is not None:

@@ -184,7 +184,7 @@ function card(l){
   const photos=l.photos||[];
   const ph = photos.length ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(photos[0])}" data-i="0" onerror="this.remove()">` : "";
   const nav = photos.length>1 ? `<div class="nav"><button data-p="-1">‹</button><button data-p="1">›</button></div>` : "";
-  const st = l.status!=="active" ? `<div class="status">${esc(l.status==="filtered"?"Filtered: "+l.filter_reason:"Maybe gone")}</div>` : (l.first_seen||"").slice(0,10)===today?`<div class="status">New</div>`:"";
+  const st = l.status!=="active" ? `<div class="status">${esc(l.status==="filtered"?"Filtered: "+l.filter_reason:l.status==="delisted"?"No longer listed":"Maybe gone")}</div>` : (l.first_seen||"").slice(0,10)===today?`<div class="status">New</div>`:"";
   const facts = [l.price?`<span class="price">${money(l.price)}/mo</span>`:"", l.beds!=null?`${l.beds} bd`:"", l.baths!=null?`${l.baths} ba`:"", l.sqft?`${l.sqft.toLocaleString()} sq ft`:"", TYPES[l.property_type]||"", l.available_date?`avail ${esc(l.available_date)}`:""].filter(Boolean).join("<span>·</span>");
   const bd = Object.entries(DATA.weights).map(([k,w])=>{
     const v=(l.breakdown||{})[k]||0; return `<div>${LABELS[k]||k}</div><div class="track"><div class="fill" style="width:${Math.round(100*v/w)}%"></div></div><div class="n">${v}/${w}</div>`}).join("")

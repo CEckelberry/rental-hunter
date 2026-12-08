@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from rental_hunter import digest, main, scoring  # noqa: E402
 from rental_hunter.config import load_config  # noqa: E402
-from rental_hunter.enrich import geocode, osm, walkscore  # noqa: E402
+from rental_hunter.enrich import details, geocode, osm, walkscore  # noqa: E402
 from rental_hunter.sources import craigslist, email_alerts  # noqa: E402
 
 
@@ -73,6 +73,9 @@ def run_demo(out_dir: str, send: bool = False) -> str:
     coords = iter([(37.3610, -122.0560), (37.3860, -122.0830), (37.4750, -122.2400), (37.4190, -122.1340), (37.4520, -122.1820)])
     geocode.geocode = lambda a, c, z="": (*next(coords), z)
     geocode.incorporated_place = lambda lat, lon: None
+    # Offline: no listing-page reads or still-listed checks (sample URLs aren't real pages).
+    details.page_details = lambda url: {}
+    details.listing_status = lambda src, url: ("unknown", "")
 
     current = {}
 

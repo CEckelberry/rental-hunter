@@ -6,6 +6,7 @@ import json
 import logging
 import re
 
+import requests
 from bs4 import BeautifulSoup
 
 from .. import http
@@ -148,3 +149,65 @@ def embedded_listing(soup: BeautifulSoup) -> dict:
         photos.append((rank, i, re.sub(r"s\.jpg$", "od-w1024_h768.jpg", href)))
     out["photos"] = [h for _, _, h in sorted(photos)]
     return out
+
+
+# ---------------- is it still listed? ----------------
+
+STATUS_SITES = ("realtor", "zillow", "trulia", "craigslist")   # sites whose pages say whether a rental is live
+_CL_GONE = re.compile(r"This posting has (been deleted|expired|been flagged)", re.I)
+
+
+def page_status(src: str, html: str) -> tuple[str, str]:
+    """("open" | "closed" | "unknown", short reason) for one listing page, from the site's own status field."""
+    if src == "craigslist":
+        if _CL_GONE.search(html):
+            return "closed", "Craigslist post deleted or expired"
+        return ("open", "") if 'id="postingbody"' in html else ("unknown", "")
+    if src == "trulia":
+        off = re.search(r'"isOffMarket":(true|false)', html)
+        rent = re.search(r'"isActiveForRent":(true|false)', html)
+        if off and off.group(1) == "true" or rent and rent.group(1) == "false":
+            return "closed", "Trulia: off market"
+        return ("open", "") if rent else ("unknown", "")
+    soup = BeautifulSoup(html, "lxml")
+    tag = soup.find("script", id="__NEXT_DATA__")
+    try:
+        data = json.loads(tag.string or "") if tag else None
+    except Exception:
+        data = None
+    if not data:
+        return "unknown", ""
+    if src == "realtor":
+        home = _find_listing(data) or {}
+        st = home.get("status")
+        if not st:
+            return "unknown", ""
+        return ("open", "") if st == "for_rent" else ("closed", "Realtor: " + ("rented" if st == "sold" else "off market"))
+    if src == "zillow":
+        cache = (data.get("props", {}).get("pageProps", {}).get("componentProps", {}) or {}).get("gdpClientCache")
+        try:
+            cache = json.loads(cache) if isinstance(cache, str) else cache or {}
+        except Exception:
+            cache = {}
+        for v in cache.values():
+            prop = isinstance(v, dict) and v.get("property") or {}
+            st = prop.get("homeStatus")
+            if st:
+                return ("open", "") if st == "FOR_RENT" else ("closed", "Zillow: " + ("rented" if "SOLD" in st else "off market"))
+    return "unknown", ""
+
+
+def listing_status(src: str, url: str) -> tuple[str, str]:
+    """Fetch one listing page and say whether the rental is still up. A removed page (404/410) is closed;
+    a block, timeout or unreadable page is "unknown", never closed."""
+    try:
+        r = http.get(url, polite_delay=2)
+    except http.Blocked:
+        return "unknown", ""
+    except requests.HTTPError as e:
+        code = e.response.status_code if e.response is not None else 0
+        return ("closed", f"{src.title()}: page removed") if code in (404, 410) else ("unknown", "")
+    except Exception as e:
+        log.info("status check failed %s: %s", url, e)
+        return "unknown", ""
+    return page_status(src, r.text)
