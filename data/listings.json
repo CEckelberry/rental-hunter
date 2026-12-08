@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-08T20:19:02+00:00",
+  "last_run": "2026-12-08T23:20:07+00:00",
   "last_counts": {
-   "raw": 21,
-   "new": 6,
-   "updated": 7,
-   "delisted": 1
+   "raw": 10,
+   "new": 3,
+   "updated": 3,
+   "delisted": 0
   },
-  "active": 23
+  "active": 25
  },
  "listings": [
   {
@@ -169,6 +169,145 @@
     "size": 4.0
    },
    "scored_price": 5895,
+   "notified": true
+  },
+  {
+   "key": "901 blazingwood ave||cupertino",
+   "address": "901 Blazingwood Ave",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 4795,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1417,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Must see to appreciate this charming 3 Bedroom 2 Bath single family home in Cupertino! Kitchen includes electric glass cooktop, over-the-range microwave, dishwasher, wall oven, and bottom freezer refrigerator, brick backsplash, and sit in dining area! Other features include hardwood flooring in the kitchen, living room, hallway, and bedrooms, primary bedroom is carpeted with a skylight above the vanity and a walk-in closet, central heating/AC, a 2-car garage, washer and dryer in a separate laundry closet, spacious covered backyard patio- great for outdoor dining! Assigned Schools are in the Cupertino Union School District*: -John Muir Elementary School -Sam H. Lawson Middle School -Cupertino High School -Tenant pays for all utilities- water, gas/electricity, and garbage services and must have renter's insurance -Landscaping service provided by Landlord *School information provided is deemed reliable but is not guaranteed and should be independently verified.",
+   "photos": [
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2631648254od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m3383541257od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2434252808od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m720362996od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m3392295491od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m1141429065od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2394604248od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2335521069od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m173207221od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m26103103od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m786978781od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2586417379od-w1024_h768.jpg"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2h6xcz0ejy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7bd766fd-017d-4717-8b33-04c397732351&mid=cfcea742-3788-4395-8618-7af99f2a8f44&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-08T13%3A06%3A57Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612081400:6b0ca2745060756ffc0587e4:1/4cc8526d?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY3MzkzNTIsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjE4MGU4OGJlMGZkMDVjMTIwNWI0MWUiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzkwMS1CbGF6aW5nd29vZC1BdmVfQ3VwZXJ0aW5vX0NBXzk1MDE0X00yNTM5Mi04MDAzMj9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjA4MTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=pBAzZZcCkS0fzKgDpwtFLoa_lHxakRp5pShXbt7wriU#app"
+   },
+   "sources": [
+    "zumper",
+    "realtor"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.312011993846,
+   "lon": -122.016815568915,
+   "first_seen": "2026-12-08T14:19:23+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 4795,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.13,
+    "freeway_name": "CA 85",
+    "arterial_meters": 1210,
+    "arterial_name": "Stevens Creek Boulevard",
+    "rail_meters": 800,
+    "street_name": "Blazingwood Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
+   "listed_checked_at": "2026-12-08T14:20:02+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
+    "overall_quality": 6,
+    "quality_notes": "Well-kept interior with nice hardwood floors, a brick fireplace with built-in shelves, a ceiling fan, and big sliding doors that bring in good light. Finishes are dated (1970s style), but the home looks clean and maintained, with a newer covered patio and landlord-provided landscaping. Only the kitchen, living room and yard are shown; bedrooms and baths are not pictured.",
+    "yard": 8,
+    "yard_type": "small_yard",
+    "dog_friendliness": 7,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3 bed/2 bath, 1,417 sq ft single-family home in Cupertino with a fenced backyard, covered patio, hardwood floors and a 2-car garage. It suits Cole, Mia and Willy well on price and yard, as long as they can accept a dated kitchen.",
+    "pros": [
+     "Dogs reported OK, with no weight limit stated",
+     "Fully fenced backyard with lawn, a covered patio and a shed",
+     "Rent of $4,795 is well under the $7,000 budget",
+     "Single-family home with 3 bed/2 bath and 1,417 sq ft",
+     "Hardwood floors, a fireplace and good natural light",
+     "2-car garage, in-unit washer/dryer and central heating/AC",
+     "Landlord provides landscaping",
+     "Quiet-looking residential street in Cupertino with good schools"
+    ],
+    "cons": [
+     "Kitchen is dated, with laminate counters and a fluorescent light box",
+     "Tenant pays all utilities",
+     "Availability date not given",
+     "Bedrooms and bathrooms are not shown in photos",
+     "Walkability is unknown"
+    ],
+    "red_flags": [],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is the home available for move-in around Feb 1, 2027, and what lease length is offered?",
+     "Are there any dog restrictions (breed, weight) or a pet deposit/pet rent for a ~50 lb dog?",
+     "Is the backyard fully fenced and secure, with gates in good repair?",
+     "How busy is the street, and is there any traffic or freeway noise?",
+     "What is the security deposit, and can we see the home before applying?",
+     "What are typical monthly utility costs?",
+     "Is the washer/dryer included, and is there any yard maintenance expected from tenants?"
+    ],
+    "v": 3
+   },
+   "score": 78.2,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 2.9
+   },
+   "scored_price": 4795,
    "notified": true
   },
   {
@@ -462,134 +601,6 @@
     "size": 3.6
    },
    "scored_price": 5000,
-   "notified": true
-  },
-  {
-   "key": "901 blazingwood ave||cupertino",
-   "address": "901 Blazingwood Ave",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "95014",
-   "price": 4795,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1417,
-   "property_type": "single_family",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "Must see to appreciate this charming 3 Bedroom 2 Bath single family home in Cupertino! Kitchen includes electric glass cooktop, over-the-range microwave, dishwasher, wall oven, and bottom freezer refrigerator, brick backsplash, and sit in dining area! Other features include hardwood flooring in the kitchen, living room, hallway, and bedrooms, primary bedroom is carpeted with a skylight above the vanity and a walk-in closet, central heating/AC, a 2-car garage, washer and dryer in a separate laundry closet, spacious covered backyard patio- great for outdoor dining! Assigned Schools are in the Cupertino Union School District*: -John Muir Elementary School -Sam H. Lawson Middle School -Cupertino High School -Tenant pays for all utilities- water, gas/electricity, and garbage services and must have renter's insurance -Landscaping service provided by Landlord *School information provided is deemed reliable but is not guaranteed and should be independently verified.",
-   "photos": [
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2631648254od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m3383541257od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2434252808od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m720362996od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m3392295491od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m1141429065od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2394604248od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2335521069od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m173207221od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m26103103od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m786978781od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/abf2e632d555284b823d0625dca39192l-m2586417379od-w1024_h768.jpg"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2h6xcz0ejy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7bd766fd-017d-4717-8b33-04c397732351&mid=cfcea742-3788-4395-8618-7af99f2a8f44&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-08T13%3A06%3A57Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
-    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612081400:6b0ca2745060756ffc0587e4:1/4cc8526d?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY3MzkzNTIsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjE4MGU4OGJlMGZkMDVjMTIwNWI0MWUiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzkwMS1CbGF6aW5nd29vZC1BdmVfQ3VwZXJ0aW5vX0NBXzk1MDE0X00yNTM5Mi04MDAzMj9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjA4MTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=pBAzZZcCkS0fzKgDpwtFLoa_lHxakRp5pShXbt7wriU#app"
-   },
-   "sources": [
-    "zumper",
-    "realtor"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": 37.312011993846,
-   "lon": -122.016815568915,
-   "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "price": 4795,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "realtor"
-   ],
-   "listed_checked_at": "2026-12-08T14:20:02+00:00",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
-    "overall_quality": 6,
-    "quality_notes": "Well-kept interior with nice hardwood floors, a brick fireplace with built-in shelves, a ceiling fan, and big sliding doors that bring in good light. Finishes are dated (1970s style), but the home looks clean and maintained, with a newer covered patio and landlord-provided landscaping. Only the kitchen, living room and yard are shown; bedrooms and baths are not pictured.",
-    "yard": 8,
-    "yard_type": "small_yard",
-    "dog_friendliness": 7,
-    "pets_policy": "dogs_ok",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3 bed/2 bath, 1,417 sq ft single-family home in Cupertino with a fenced backyard, covered patio, hardwood floors and a 2-car garage. It suits Cole, Mia and Willy well on price and yard, as long as they can accept a dated kitchen.",
-    "pros": [
-     "Dogs reported OK, with no weight limit stated",
-     "Fully fenced backyard with lawn, a covered patio and a shed",
-     "Rent of $4,795 is well under the $7,000 budget",
-     "Single-family home with 3 bed/2 bath and 1,417 sq ft",
-     "Hardwood floors, a fireplace and good natural light",
-     "2-car garage, in-unit washer/dryer and central heating/AC",
-     "Landlord provides landscaping",
-     "Quiet-looking residential street in Cupertino with good schools"
-    ],
-    "cons": [
-     "Kitchen is dated, with laminate counters and a fluorescent light box",
-     "Tenant pays all utilities",
-     "Availability date not given",
-     "Bedrooms and bathrooms are not shown in photos",
-     "Walkability is unknown"
-    ],
-    "red_flags": [],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is the home available for move-in around Feb 1, 2027, and what lease length is offered?",
-     "Are there any dog restrictions (breed, weight) or a pet deposit/pet rent for a ~50 lb dog?",
-     "Is the backyard fully fenced and secure, with gates in good repair?",
-     "How busy is the street, and is there any traffic or freeway noise?",
-     "What is the security deposit, and can we see the home before applying?",
-     "What are typical monthly utility costs?",
-     "Is the washer/dryer included, and is there any yard maintenance expected from tenants?"
-    ],
-    "v": 3
-   },
-   "score": 75.8,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 7.2,
-    "home_type": 10.0,
-    "yard": 8.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 4.2,
-    "layout": 6.0,
-    "size": 2.9
-   },
-   "scored_price": 4795,
    "notified": true
   },
   {
@@ -2212,6 +2223,136 @@
    "notified": true
   },
   {
+   "key": "972 echo dr||los altos",
+   "address": "972 Echo Dr",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 6695,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/935940259/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/BTXZcZbvKTkqYl8qlYorzw~~/AAPDZhA~/SAy9Ps5a2a7bf2OkIfDDdPb5i8typMtip9xxVl-hvX42uCpQ5OJOwk0JItfFtZxXGYzEPHkq7X2Ch39Dgg9q-VybQUginYAHjXFnnedGisrMqWMlz-q-jG9IXrbllNtIVyVGhaCm-673sqO_fgBEuXxKi1h7rtvPJKRIZMzafbzZ2ctEotJXs87KjB3axXaJJVDZRiy_f0_Tmk7IbmoYKWUMCudyqZ_2G5o5F2nV61DLXf06MNu6gzEMcKG5O1GNTPb6t6i8sZymgoRTNUuSCy3eOrQqJGjKy6i5k6AQ9BxSokQLaxlsdLnGd4UM8UQHZ36MnYHg1BJ2YpW42MR4vV1FOtMVMwFCKsnICVT0BecBnoAG_TcAqv2e7vBDCjCi"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.365589171356,
+   "lon": -122.100832876667,
+   "first_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 6695,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.92,
+    "freeway_name": "I 280",
+    "arterial_meters": 207,
+    "arterial_name": "Foothill Expressway",
+    "rail_meters": 800,
+    "street_name": "Echo Drive",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and no description, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The home looks well kept, with a tidy lawn, brick and painted facade, and a newer-looking driveway, but that says little about the interior. Capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba single-story ranch-style house on a residential street in Los Altos, listed at $6,695/mo with just one exterior photo and no description. It could suit Cole and Mia on paper, but almost nothing about the interior, yard, or pet policy is confirmed.",
+    "pros": [
+     "Single-family ranch home that looks well kept from the street",
+     "3bd/2ba matches the wish list",
+     "Rent of $6,695 is within the normal Los Altos range and under the $7,000 budget",
+     "Residential street, not a cul-de-sac, with the nearest arterial (Foothill Expressway) about 207 m away",
+     "Front lawn and a side gate suggest there may be a back yard",
+     "Two-car garage and driveway"
+    ],
+    "cons": [
+     "Square footage not listed",
+     "No interior photos, so kitchen and condition are unknown",
+     "Pet policy not stated",
+     "Foothill Expressway is about 207 m away, so some traffic noise is possible",
+     "I-280 is about 0.9 miles away",
+     "Not a cul-de-sac",
+     "Availability date not given",
+     "Back yard not shown, so size and fencing are unknown"
+    ],
+    "red_flags": [
+     "Listing has no description and only one photo, so the key facts (pets, sqft, availability, yard) are unverified"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction? Willy is about 50 lb.",
+     "What is the pet deposit or pet rent?",
+     "What is the square footage?",
+     "Is there a fenced back yard, and how big is it?",
+     "Can you share photos of the kitchen and interior, or arrange a viewing?",
+     "Is the home available around Feb 1, 2027, and what lease terms are offered?",
+     "How much traffic noise is there from Foothill Expressway?",
+     "Which utilities are included, and is there a gardener or landscaping service?"
+    ],
+    "v": 3
+   },
+   "score": 60.9,
+   "breakdown": {
+    "quiet_location": 18.1,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 6.4,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6695,
+   "notified": true
+  },
+  {
    "key": "1020 ticonderoga dr||sunnyvale",
    "address": "1020 Ticonderoga Dr",
    "unit": "",
@@ -2489,6 +2630,141 @@
    },
    "scored_price": 7240,
    "notified": false
+  },
+  {
+   "key": "1662 hollenbeck ave||sunnyvale",
+   "address": "1662 Hollenbeck Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 4495,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1350,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3 Bed 2 Bath Townhome In Sunnyvale - In Unit Laundry!!",
+   "photos": [
+    "https://img.zumpercdn.com/937921360/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/937921360/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v92469cy0c4l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.3400003,
+   "lon": -122.0415986,
+   "first_seen": "2026-12-03T20:48:57+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "price": 4695,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4495,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.39,
+    "freeway_name": "I 280",
+    "arterial_meters": 811,
+    "arterial_name": "Sunnyvale-Saratoga Road",
+    "rail_meters": 800,
+    "street_name": "Hollenbeck Avenue",
+    "street_class": "tertiary",
+    "street_lanes": "1",
+    "street_maxspeed": "30 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photos show a remodeled open kitchen with white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, electric range, microwave and a glass island hood. Peninsula counter with drawers adds storage. Looks modern and clean, though not huge.",
+    "overall_quality": 7,
+    "quality_notes": "Only two photos, both of the kitchen and living area. They show new-looking luxury vinyl plank flooring, recessed lighting, fresh paint and a modern stair railing. Bedrooms, bathrooms and the exterior are not shown, so quality elsewhere is unknown.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A renovated 3 bed/2 bath, 1350 sq ft Sunnyvale townhome with an updated open kitchen and in-unit laundry, listed at $4,495. It suits a couple wanting a modern interior on a quiet side street, if the pet policy and outdoor space work out.",
+    "pros": [
+     "3 bed/2 bath, 1350 sq ft meets the size requirement",
+     "Updated kitchen with stainless appliances and good counter space",
+     "Modern flooring and recessed lighting",
+     "In-unit laundry",
+     "Rent of $4,495 is well under the $7,000 budget",
+     "Quiet tertiary street, 30 mph, single lane, not a through arterial",
+     "Nearest arterial is 811 m away"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "No yard or patio shown or mentioned",
+     "I-280 is about 0.39 mi away, so some freeway noise is possible",
+     "Not a cul-de-sac",
+     "Walk score not available",
+     "Availability date not given",
+     "Only two photos, both interior; no bedrooms, baths or exterior"
+    ],
+    "red_flags": [
+     "Pet policy unknown; townhome communities often restrict dogs or set weight limits, so confirm a 50 lb dog is OK"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a 50 lb dog? What are the pet deposit and pet rent?",
+     "Is there a private yard, patio or balcony? Is it fenced?",
+     "Is the unit available around Feb 1, and is a 12-month lease offered?",
+     "Is there an HOA with its own pet rules?",
+     "How much freeway noise from I-280 is audible inside and out?",
+     "What parking is included (garage or carport)?",
+     "Can we tour in person and see the bedrooms and bathrooms?"
+    ],
+    "v": 3
+   },
+   "score": 57.7,
+   "breakdown": {
+    "quiet_location": 9.3,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 6.5,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.5,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 4495,
+   "notified": true
   },
   {
    "key": "10010 bret ave||cupertino",
@@ -6150,119 +6426,6 @@
    "notified": false
   },
   {
-   "key": "1662 hollenbeck ave||sunnyvale",
-   "address": "1662 Hollenbeck Ave",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 4495,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1350,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/937921360/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v92469cy0c4l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": 37.3400003,
-   "lon": -122.0415986,
-   "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-08T14:19:23+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "price": 4695,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-08",
-     "price": 4495,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.39,
-    "freeway_name": "I 280",
-    "arterial_meters": 811,
-    "arterial_name": "Sunnyvale-Saratoga Road",
-    "rail_meters": 800,
-    "street_name": "Hollenbeck Avenue",
-    "street_class": "tertiary",
-    "street_lanes": "1",
-    "street_maxspeed": "30 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 8,
-    "kitchen_notes": "Photo shows a recently updated kitchen: white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, range, microwave, and a glass island-style range hood over a peninsula. Layout is open to the living area with decent cabinet storage. Only one angle is shown, so pantry and total storage are unclear.",
-    "overall_quality": 7,
-    "quality_notes": "The single photo shows fresh paint, recessed lighting, new-looking wood-look flooring, and a metal-railing staircase. It looks clean and updated with an open main floor. Only the kitchen and living area are visible, so bedrooms, bathrooms, and natural light elsewhere are unverified. A staircase suggests a multi-level townhome-style unit.",
-    "yard": 5,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A 3bd/2ba, 1350 sq ft updated two-level home in Sunnyvale, likely a townhouse or condo, listed at $4,695, well under budget. It could suit Cole and Mia if the pet policy, yard, and street noise check out, but the listing gives almost no detail.",
-    "pros": [
-     "Rent of $4,695 is well under the $7,000 budget",
-     "3 bed/2 bath at 1350 sq ft meets the size requirement",
-     "Updated kitchen with stainless appliances and white cabinets",
-     "Fresh finishes, recessed lighting, and an open layout",
-     "Sunnyvale location fits the Silicon Valley search"
-    ],
-    "cons": [
-     "No description, so pet policy, yard, and availability date are unknown",
-     "Only one photo, of the kitchen and living area",
-     "Property type is not confirmed and could be a unit in a larger complex",
-     "No walk score or street information to judge quiet or freeway proximity",
-     "No evidence of a yard; the front door opens directly into the living space"
-    ],
-    "red_flags": [
-     "Pet policy is unknown. Confirm dogs are allowed and check for weight limits before a 50 lb dog is considered",
-     "Listing is completely blank on description and availability, so it is hard to verify",
-     "Rent is somewhat low for a 3bd/2ba in Sunnyvale, though not extreme enough to be a clear scam signal. Verify the listing and landlord, and never wire money before a viewing",
-     "Could be part of a multi-unit or complex setting, which conflicts with the no-apartment-complex preference"
-    ],
-    "scam_risk": "medium",
-    "questions_for_landlord": [
-     "Are dogs allowed, and are there any breed or weight limits or pet deposits for a ~50 lb dog?",
-     "Is this a townhouse, condo, or part of a larger apartment complex?",
-     "Is there a private yard, patio, or only shared outdoor space?",
-     "What is the available move-in date, and can we tour in person before any deposit?",
-     "Is the street quiet, and how close is it to major roads or freeways?",
-     "Is there in-unit laundry and assigned parking?",
-     "Who owns or manages the property, and what are the lease terms and deposit?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 4695,
-   "notified": true
-  },
-  {
    "key": "1088 wood duck ave||santa clara",
    "address": "1088 Wood Duck Ave",
    "unit": "",
@@ -8603,73 +8766,6 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "14 forest glen st||mountain view",
-   "address": "14 Forest Glen St",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 4880,
-   "beds": 2,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "Show up and start living from day one in Mountain View with this cozy two bedroom Blueground house. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Mountain View home. (ID #SFO841)\n\nThe advertised rate of $4,880/month is the lowest available price, based on a 11 month(s) and 14 day(s) stay with a move-in date of February 7, 2028.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom house. Ideally located in Mountain View, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This house also offers in-house laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom house include an on-site:\n - Dryer\n - Swimming pool\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire house is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nIdeally Located\n\nThis furnished home is located in Mountain View, in Santa Clara County. It is named for the unbeatable views of the Santa Cruz Mountains. Situated in the southern end of the San Francisco Bay Area, residents enjoy the many parks, specifically Shoreline Park, which is the largest in Mountain View and includes an amphitheater and golf course. Go for a walk or run on the San Francisco Bay Trail. In addition, Stevens Creek goes through Mountain View and empties in Shoreline. A paved path for pedestrians and bikes runs alongside the creek, which is ideal for nature lovers. The nearby cities of Palo Alto, Los Altos and Sunnyvale are all easily connected by bus and rail service.\n\nOther things to note\n\nBuilding amenities may have an extra cost.\nThis Blueground house has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-cc_ft_1152.jpg",
-    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-rentals_large_1200_1200.webp",
-    "https://photos.zillowstatic.com/fp/7a46849dfd2d4add4b5a0d2015a051d8-rentals_large_1200_1200.webp",
-    "https://photos.zillowstatic.com/fp/54c3f1724ba615af9aecaf187e48ddd8-rentals_large_1200_1200.webp",
-    "https://photos.zillowstatic.com/fp/da760ba670643b0fcdafe207e01de4ce-rentals_large_1200_1200.webp",
-    "https://photos.zillowstatic.com/fp/4d7cb99d2d4b6442b447163a557fe384-rentals_large_1200_1200.webp"
-   ],
-   "urls": {
-    "hotpads": "https://hotpads.com/14-forest-glen-st-mountain-view-ca-94043-txwa2y/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
-   },
-   "sources": [
-    "hotpads"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 4870,
-     "source": "hotpads"
-    },
-    {
-     "date": "2026-12-03",
-     "price": 5150,
-     "source": "hotpads"
-    },
-    {
-     "date": "2026-12-08",
-     "price": 4880,
-     "source": "hotpads"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [
-    "hotpads"
-   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -12582,36 +12678,59 @@
    "address": "14 Forest Glen St",
    "unit": "841",
    "city": "Mountain View",
-   "zip": "",
-   "price": 4870,
+   "zip": "94043",
+   "price": 4880,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "$4,870 \u00b7 2 Beds | 2 Baths 14 Forest Glen St #841, Mountain View. Call (844) 326-5877 ext. 3298",
+   "description": "Show up and start living from day one in Mountain View with this cozy two bedroom Blueground house. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Mountain View home. (ID #SFO841)\n\nThe advertised rate of $4,880/month is the lowest available price, based on a 11 month(s) and 14 day(s) stay with a move-in date of February 7, 2028.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom house. Ideally located in Mountain View, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This house also offers in-house laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom house include an on-site:\n - Dryer\n - Swimming pool\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire house is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nIdeally Located\n\nThis furnished home is located in Mountain View, in Santa Clara County. It is named for the unbeatable views of the Santa Cruz Mountains. Situated in the southern end of the San Francisco Bay Area, residents enjoy the many parks, specifically Shoreline Park, which is the largest in Mountain View and includes an amphitheater and golf course. Go for a walk or run on the San Francisco Bay Trail. In addition, Stevens Creek goes through Mountain View and empties in Shoreline. A paved path for pedestrians and bikes runs alongside the creek, which is ideal for nature lovers. The nearby cities of Palo Alto, Los Altos and Sunnyvale are all easily connected by bus and rail service.\n\nOther things to note\n\nBuilding amenities may have an extra cost.\nThis Blueground house has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
    "photos": [
-    "https://img.zumpercdn.com/760811530/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/760811530/1280x960?fit=crop&h=592&w=888",
+    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/b7a9b4714e902771acacf145feb0550b-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/7a46849dfd2d4add4b5a0d2015a051d8-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/54c3f1724ba615af9aecaf187e48ddd8-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/da760ba670643b0fcdafe207e01de4ce-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4d7cb99d2d4b6442b447163a557fe384-rentals_large_1200_1200.webp"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/lYxugTo-HgW9swaJ46vpRQ~~/AAPDZhA~/t8u3gDDIt5LDgkZ1eDlx2lbCUlYKDq5cP9jjPptM6_KF9vmV5pBGQaMpIqJ6kGDR9wEWHsFJY0JPtu2I3CDugNRDOz9BNZYV9xXGEevBsP5mnnNaxa_JwSYen3w0ES4GNWAteDeyztpQifc6NojOx0zfQx8nZuh4mr8EHWy8B5sA1MmY7yrRfF-AVqqs_h2mJ3hHtC0Vy2Vr7h87q_fuVbzT-EX7KUoEBo0VFW4cknx7e3zuCrhJ8JI__H4Il4lSRpLNo1XBbaId6Rq-hHcIn-gsaVgq475o91YD921-VOTCDfsE4M7N9pU_jyW5JnD-1dM9JUKyxVWGYpnX7g_qgMlwzzIVN0EJMToqKZbWgdCX0BDiXs6mUUWm95oyAUdw"
+    "zumper": "https://clicks.zumper.com/f/a/lYxugTo-HgW9swaJ46vpRQ~~/AAPDZhA~/t8u3gDDIt5LDgkZ1eDlx2lbCUlYKDq5cP9jjPptM6_KF9vmV5pBGQaMpIqJ6kGDR9wEWHsFJY0JPtu2I3CDugNRDOz9BNZYV9xXGEevBsP5mnnNaxa_JwSYen3w0ES4GNWAteDeyztpQifc6NojOx0zfQx8nZuh4mr8EHWy8B5sA1MmY7yrRfF-AVqqs_h2mJ3hHtC0Vy2Vr7h87q_fuVbzT-EX7KUoEBo0VFW4cknx7e3zuCrhJ8JI__H4Il4lSRpLNo1XBbaId6Rq-hHcIn-gsaVgq475o91YD921-VOTCDfsE4M7N9pU_jyW5JnD-1dM9JUKyxVWGYpnX7g_qgMlwzzIVN0EJMToqKZbWgdCX0BDiXs6mUUWm95oyAUdw",
+    "hotpads": "https://hotpads.com/14-forest-glen-st-mountain-view-ca-94043-txwa2y/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
     "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "first_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-08T20:18:40+00:00",
    "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 4870,
+     "source": "hotpads"
+    },
     {
      "date": "2026-12-01",
      "price": 4870,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5150,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4880,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -15003,7 +15122,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-02T02:41:54+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -21750,7 +21869,8 @@
    "photos": [
     "https://photos.zillowstatic.com/fp/a10a3ce316b89787184487862e336773-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/a10a3ce316b89787184487862e336773-p_d.jpg",
-    "https://img.zumpercdn.com/502994187/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/502994187/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/502994187/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/Qwyubc4HILw54Z4qqQ-gug~~/AAAAARA~/U_5uBKjNEgGfBDU6QkvsI1a43_ODmLUsIw41fRN-zfcSrjo0I0o-lyuV2sFXOsc4d2cnzovxuiPkz-G6kq1NtJ75iO2x7NrROXv7TgEEOYQQ5C52sCAAHqW5dFi8wVQ-GZEZ_pNovkJExCJWAS2-PQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F19606197_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1796344805411.G5E_fiwJPLWUinI6CIDhMg.cvVLVz9ENJWwQBSVcZlZgg.XQElmA43SNxk71U4e8Q-LDxaay9fbr52J-enTJBmPyU%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261204-4ed48b19-063c-46ac-b6e1-2264c411e98d%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
@@ -21767,7 +21887,7 @@
    "lat": 37.307266323529,
    "lon": -121.963390891524,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-08T14:19:23+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -23644,15 +23764,22 @@
    "unit": "40",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5062,
+   "price": 5200,
    "beds": 2,
    "baths": null,
    "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
+   "property_type": "apartment",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New! 2 beds 20 Willow Rd #40 Menlo Park, CA 94025 $5,062/mo. Matched saved search: Los Altos Hills 2 Beds Up to $7300.",
-   "photos": [],
+   "description": "Located in the highly sought-after Linfield Oaks neighborhood, this sun-filled, top floor unit boasts extra high vaulted ceilings and an open floor plan. Large living area features a fireplace and sliding door leads to a private balcony with space for a BBQ. Bright kitchen complete with granite countertops, breakfast bar seating and opens to a separate dining area with beautiful wood cabinets. Well-proportioned bedrooms, w/ mirrored his and hers closets in the master bedroom.\n\nSecondary bedroom is spacious and ideal as a home office. Washer/Dryer conveniently located inside unit. Walking distance to downtown Menlo Park & downtown Palo Alto, Burgess Park, library, Stanford University, Stanford Mall, hospital, CalTrain station, close to freeways, shopping, restaurants and major tech companies. \n\nBeautiful complex includes: gated pool, spa, exercise room, library/game room, bike storage rooms, two (2) parking spots for the unit and 5x5 storage room. Additional storage units available in building.\n\n12 and 24 month lease terms available. 1 dog allowed under 25lb.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/595f484aaa97cc961a2508c4405c81be-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/595f484aaa97cc961a2508c4405c81be-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/a1b8072bb32ba0e1d4d9ad212cbabf3e-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/0d2f141e22a532048fc092815364721f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/5a8db546caba229d5d63f0f43ee17d55-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/74383012a0a900bb16de46e2e64d8906-rentals_large_1200_1200.webp"
+   ],
    "urls": {
     "hotpads": "https://hotpads.com/20-willow-rd-menlo-park-ca-94025-snr5dd/40/pad?nid=594b4e5d-f060-11f1-b592-16ceaf4be4b5&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
@@ -23662,28 +23789,88 @@
    "alert_kinds": [
     "search"
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 37.449908740952,
+   "lon": -122.171995585152,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-05T15:16:43+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 5062,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5200,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "apartment complex",
    "flags": [],
-   "geo": {},
+   "geo": {
+    "place_checked": true
+   },
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
-   "ai": {},
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Description cites granite counters, breakfast bar, and wood cabinets, and the photos show glass-front wood cabinets and a bar pass-through. The cabinetry looks older and no appliances are visible, so it is decent but not clearly updated.",
+    "overall_quality": 7,
+    "quality_notes": "The living room photos show bright, staged space with high vaulted ceilings, fresh neutral carpet, a fireplace, and lots of light from tree-view windows. No bedrooms, bathrooms, or full kitchen are shown, so the rating is capped there.",
+    "yard": 3,
+    "yard_type": "balcony",
+    "dog_friendliness": 2,
+    "pets_policy": "dogs_ok",
+    "property_type": "condo",
+    "is_apartment_complex": true,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": 25,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A top-floor 2-bedroom condo-style unit in a gated complex in Menlo Park's Linfield Oaks, with vaulted ceilings, a balcony, in-unit laundry, and a walkable location. It suits a couple without a large dog, but it falls short for Cole and Mia on bedroom count and the dog weight limit.",
+    "pros": [
+     "Bright, open living area with vaulted ceilings and a fireplace",
+     "In-unit washer/dryer",
+     "Two parking spots and a 5x5 storage room",
+     "Very walkable to downtown Menlo Park, Burgess Park, Caltrain and Stanford",
+     "Rent of $5,200 is within the normal range for the area",
+     "12 or 24 month lease options",
+     "Community amenities include a pool, spa, and gym"
+    ],
+    "cons": [
+     "Only 2 bedrooms, but they want 3",
+     "Part of a large complex, which they want to avoid",
+     "No yard, only a balcony",
+     "Sqft and bathroom count are not stated",
+     "Described as close to freeways, which may mean noise",
+     "Availability date is not given"
+    ],
+    "red_flags": [
+     "Dog weight limit of 25 lb, and Willy is about 50 lb, which is a deal-killer",
+     "Only 1 dog allowed",
+     "Only 2 bedrooms, while they need 3",
+     "Apartment-complex style building, which they want to avoid"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is there any flexibility on the 25 lb dog limit for a well-behaved 50 lb dog?",
+     "What is the move-in date, and can it be Feb 1?",
+     "What is the square footage and number of bathrooms?",
+     "What are the pet deposit and pet rent?",
+     "How close is the unit to the freeway or Willow Road, and how loud is it?",
+     "Are HOA fees, utilities, or other costs included in the rent?"
+    ],
+    "v": 3
+   },
    "score": null,
    "breakdown": {},
-   "scored_price": null,
+   "scored_price": 5200,
    "notified": false
   },
   {
@@ -24323,30 +24510,34 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 5520,
+   "price": 5500,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1120,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
    "description": "NEW CONSTRUCTION. 2 Beds | 2 Baths. Lorien, Santa Clara. Call (510) 890-3816",
    "photos": [
-    "https://img.zumpercdn.com/786078783/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/786078783/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00404_lH5CNadySV5_0x20m1_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/v22v69cs0w7g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+    "zumper": "https://links.zumper.com/z/v22v69cs0w7g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60",
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-charming-home-just/qLSbBNVVyhoQeGvtWBEczr"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24357,10 +24548,15 @@
      "date": "2026-12-05",
      "price": 5520,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5500,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "1120 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -24928,7 +25124,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -28767,6 +28963,152 @@
    "score": null,
    "breakdown": {},
    "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "118 merritt ct||los altos",
+   "address": "118 Merritt Ct",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "",
+   "price": 3995,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/940670216/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/FtecsGF_LyDuBBRwmp1MnQ~~/AAPDZhA~/pNRCZwcVeQA-XM-OyQbttiegYRFu_EQmvtb6N6ZBDgc6soUxR4Quykka2qhPIbGLCSHNUZ4r9GuDSs61e3ihYRIoiFqHiCJpCJnvR3L62tUB-wnQ4CLFNWNvn903u8h0q07DkhFRqtUMYci75RPaxVbJka4JcKJC3Uz-BCcpS-Rfn0-lZGUBilv09TLbpQ5y69FNaaoTsKLD7CcSxrPIBucR7QZMiijn61dMvLdOSu-TKQ0ULdpmmEyJnP7tlr-t6YrtgFVRz11V-34vCdh9H4BsSP1p8FqBGGVgx8lJQ_vy6QorIFojqwQQFUueIvetehvKudcBoDOTF2jZjN0J2xOBdy31maTO5l3mSr3wZqC7l1eVdwKigLWJQavN0RSApWQ0Xn_pBVnQmpX44ocGkQ~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 3995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "905 w middlefield rd|951|mountain view",
+   "address": "905 W Middlefield Rd",
+   "unit": "951",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/K96qdy4oWMUGFUsO0O_7aw~~/AAPDZhA~/OVIs2-NSFn5zZGpJDcnSob6rzgp8k3TAH2NSzsUTVb8LUxOhtYBKkTm0MDPepBdTz7UUBoUxRjlSoCO0Rotg165PTRNGBwTt05meStsoV1iftYixb57Zr-yXSGBLNDelUEL8HOq8GGQ62SfIVDKW0QQXVjDjQgLmFiHeplyOiSewPOQ_e6hv7tY-t3SmdLXN39FtCuJdvrO3tcIzAEUEiUybT0zgP_v3Yy4ExmLKMmFDP7tgzLJTCMp9lh3_qKTNWigOPKYreu5i2F9Ob_5kHMxt6htdj3bQkdHrKu1EDAtsCRyceH9PIfp_4BiWwc1oTXqVcAld7S9HelBmr7SFvHQO6fr2y-rES7a4tlsXHTTcnN5iywTSqlQ-cEEl_NYd4XgYAJuxnkIVW_nbAZXxxA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.405425145418,
+   "lon": -122.076845673841,
+   "first_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-08T23:16:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 4200,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No photos or description show the kitchen, so there is no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "No description or photos provided, so condition, finishes and light cannot be judged.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 3bd/2ba unit with a unit number (#951) at 905 W Middlefield Rd in Mountain View, listed at $4,200 with no description, photos or square footage. The numbered unit on a major road suggests a large apartment complex, so it is unlikely to suit Cole and Mia, who want a single-family home with a yard on a quiet street.",
+    "pros": [
+     "Rent of $4,200 is well under the $7,000 budget",
+     "3 bed / 2 bath matches the requested layout",
+     "Mountain View location is in a desired area"
+    ],
+    "cons": [
+     "Unit number #951 suggests a large apartment complex, which they want to avoid",
+     "W Middlefield Rd is a busy arterial road near Highway 101 and Central Expressway, not a quiet street",
+     "No evidence of a yard",
+     "Pet policy not stated",
+     "No square footage, description or photos"
+    ],
+    "red_flags": [
+     "Listing is essentially empty (no description, no square footage, no availability date), so nothing can be verified",
+     "Likely an apartment complex unit on a busy road, conflicting with core requirements",
+     "Pet policy and any dog weight limit unknown"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this an apartment complex or a standalone home/townhome?",
+     "What is the square footage?",
+     "Are dogs allowed, and is there a weight limit or breed restriction? What are the pet deposit and rent?",
+     "Is there a private yard, patio or balcony?",
+     "What is the available move-in date, and are 12-month leases offered?",
+     "How much noise is there from Middlefield Rd, and which direction does the unit face?",
+     "Can I see photos of the kitchen and interior, or schedule a tour?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 4200,
    "notified": false
   }
  ]
