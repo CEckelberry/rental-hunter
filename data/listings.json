@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-08T01:14:16+00:00",
+  "last_run": "2026-12-08T02:22:29+00:00",
   "last_counts": {
-   "raw": 26,
+   "raw": 2,
    "new": 1,
-   "updated": 3,
-   "delisted": 6
+   "updated": 0,
+   "delisted": 0
   },
   "active": 20
  },
@@ -16100,7 +16100,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-02T02:41:54+00:00",
+   "last_seen": "2026-12-08T02:22:29+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -27413,6 +27413,56 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-home-ready-for-rent/egvMD4Sf5XGDsfd1KSC6AG",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3600,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1300,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Home ready for rent",
+   "photos": [
+    "https://images.craigslist.org/00U0U_ixuFpPh3gV3_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-home-ready-for-rent/egvMD4Sf5XGDsfd1KSC6AG"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-08T02:22:29+00:00",
+   "last_seen": "2026-12-08T02:22:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 3600,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
