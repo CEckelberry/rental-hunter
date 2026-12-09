@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-09T02:24:10+00:00",
+  "last_run": "2026-12-09T05:21:12+00:00",
   "last_counts": {
-   "raw": 40,
-   "new": 5,
-   "updated": 7,
+   "raw": 5,
+   "new": 2,
+   "updated": 0,
    "delisted": 0
   },
   "active": 25
@@ -15096,7 +15096,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-09T05:21:06+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -15870,56 +15870,6 @@
     {
      "date": "2026-12-02",
      "price": 4053,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/vm2167cd0v5304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=aa3ad552-eed4-47d8-84a6-28a4a32b8fde&mid=1e921c81-9a1f-4232-a7a4-6237c1745ec3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-12-01T23%3A40%3A20Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4069,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Mountain View, Mountain View. Call (650) 935-7255",
-   "photos": [
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vm2167cd0v5304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=aa3ad552-eed4-47d8-84a6-28a4a32b8fde&mid=1e921c81-9a1f-4232-a7a4-6237c1745ec3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-12-01T23%3A40%3A20Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-02T02:41:54+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "price": 4069,
      "source": "zumper"
     }
    ],
@@ -22929,7 +22879,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "$3,750 - 2br - 750ft 2 - North Los Altos Cottage (los altos)",
+   "description": "New rental matching saved search 'Los Altos Hills 2 Beds Up to $7300'. $3,750/mo, 2 beds, Santa Rita Ave, Los Altos, CA 94022.",
    "photos": [
     "https://images.craigslist.org/00505_dqno2EJsYNN_0ak07K_300x300.jpg"
    ],
@@ -22947,7 +22897,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-09T05:21:06+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -23773,7 +23723,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-07T05:19:48+00:00",
+   "last_seen": "2026-12-09T05:21:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -29221,9 +29171,10 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments. SPECIALS",
+   "description": "Avalon Mountain View, Mountain View. Call (650) 935-7255",
    "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vt2u6kcq0l0e04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4435470d-e43e-48ac-8387-cbbc8d4ae402&mid=2ad9f3c0-68c6-4715-b716-c29213b3d58b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-08T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -29236,9 +29187,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-09T02:23:37+00:00",
+   "first_seen": "2026-12-02T02:41:54+00:00",
    "last_seen": "2026-12-09T02:23:37+00:00",
    "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 4069,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-09",
      "price": 4101,
@@ -29351,6 +29307,116 @@
    ],
    "status": "filtered",
    "filter_reason": "950 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2091 san luis ave|7|mountain view",
+   "address": "2091 San Luis Ave",
+   "unit": "7",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4950,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Beautiful Remodeled Townhouse in Mountain View with 2 Master Suites!\n\nThis beautiful townhouse features upgrades, spacious interiors, and exceptional convenience.\nwith 1,233 square feet with two master suites and 2.5 bathrooms, offering an ideal layout for comfortable living, roommates, or guests.\n\nProperty Features:\nCompletely remodeled throughout\n1,233 square feet of living space\n2 spacious master suites\n2.5 bathrooms\nAll-new stainless steel kitchen appliances\nNew washer and dryer\nAir conditioning\nCozy gas fireplace\n1-car garage\n1 additional reserved outdoor parking space\nPrivate patio area\n\nMonthly Rent: $4,950\nSecurity Deposit: $4,950\nAvailability: NOW\nSchedule your private showing today. This beautiful home is a must-see!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/7c41f36d63504b17d9b9542c2d217e89-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/7c41f36d63504b17d9b9542c2d217e89-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/84724c8e4807da144d1da821b6b85202-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4d072407c6684b092736ab7dec3c1971-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/7cca9345bd21810932a934e8f01c91fa-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/e29e0e63c48ae6f4026286936b0e2ad5-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/2091-san-luis-ave-mountain-view-ca-94043-swyasv/7/pad?nid=9b96cec4-f379-11f1-b708-dae74fa03110&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T05:21:06+00:00",
+   "last_seen": "2026-12-09T05:21:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 4950,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "300 w washington ave|320-206|sunnyvale",
+   "address": "300 W Washington Ave",
+   "unit": "320-206",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 7008,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1528,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to The Flats at CityLine, Sunnyvale's premier luxury living experience. The Flats offers 1, 2 and 3 bedroom apartments that feature tasteful design touches, inspired by a mix of both industrial and organic materials. Its centralized location and impressive list of high-end amenities make The Flats an easy place to live, and one you'll never want to leave. Schedule a tour today and see your next beautiful home.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/20f9fcf3ce85d5aac94e68e0a20c82ef-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/20f9fcf3ce85d5aac94e68e0a20c82ef-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/8f8R8sPdfllTT3ihoBHI3g~~/AAAAARA~/ZJIlnNh9gUL-xZIaFl4FN3c3LRlAcfdG7nvM_Ooac0k_VLwTYV9SH87VGw6NhojuZr_P46ClVixzkQNG6pLC3xangEHydPwmIoY9hW6eYbVYcpYU6y7WLsZd4vgg-TeVFePTx-BAO6amT_Pm3Zi7fw~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsunnyvale-ca%2Fthe-flats%2FChDF5t%2F%3Fz%26rtoken%3D6f40fbc2-a1d2-4d70-942d-9bf216234413%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612090503536e52ba4acafd594b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T05:21:06+00:00",
+   "last_seen": "2026-12-09T05:21:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 7008,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
