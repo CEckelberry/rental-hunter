@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-09T05:21:12+00:00",
+  "last_run": "2026-12-09T14:22:40+00:00",
   "last_counts": {
-   "raw": 5,
-   "new": 2,
-   "updated": 0,
+   "raw": 21,
+   "new": 7,
+   "updated": 2,
    "delisted": 0
   },
   "active": 25
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -2648,7 +2648,8 @@
    "description": "3 Bed 2 Bath Townhome In Sunnyvale - In Unit Laundry!!",
    "photos": [
     "https://img.zumpercdn.com/937921360/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/937921360/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/937921360/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v92469cy0c4l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
@@ -2663,7 +2664,7 @@
    "lat": 37.3400003,
    "lon": -122.0415986,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -3229,7 +3230,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-08T20:18:57+00:00",
+   "listed_checked_at": "2026-12-09T14:22:38+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description only says 'updated' in general terms. There is no evidence about the kitchen, so it gets a neutral 5.",
@@ -4709,7 +4710,8 @@
    "photos": [
     "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/940274837/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/939529444/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/939529444/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/769866280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -4723,7 +4725,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -6218,7 +6220,8 @@
    "photos": [
     "https://img.zumpercdn.com/827865850/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/827865850/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932008647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vp2g65cq01sp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b40f7439-cf41-406d-b97b-120c9e08c8a4&mid=395bd69b-e14d-484b-a71c-91aa1e701979&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-04T13%3A26%3A01Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -6232,7 +6235,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -13046,7 +13049,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -15231,7 +15234,8 @@
    "description": "$4,810 \u00b7 3 Beds | 3 Baths 922 Magnolia Ter #1734, Sunnyvale. Call (844) 310-9827 ext. 2847",
    "photos": [
     "https://img.zumpercdn.com/769866280/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/769866280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/769866280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938498728/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/i7jShyYwuvfylDfjaMAujA~~/AAPDZhA~/C-98x_3b8oe69RLje0r-ThhS2OLqi6EWC2XkDUIynrNYvgeTCNSElLfcTHCUqZ5S2E3U6OmJxuDL_LfjuSiAznpVLoFcLlhuZLxhdU2ePIxlC8iuMl0lJR7t_AdeVXL9BJRVPP9JtxYYAdm5O1dVcLp_7jLGVQDUwqNVi8Kkx8xuL8OygjS4v6hWjDg19GU7iBeXbU2bjTobK26VGVdlZInvOZJBwjNVzwW1gHxirj7D8IvwaDuYySGSXnSqQaFlqZ_YgZTheC0bW0ICWVd4sh-A6xYgKhU-hvVuui8k2mL7TMjQEbwfU-ud7pRfdo84stb0j6YzboweCwlMa75b6U7ZEo4O_qCSRUMcTlWUOkuDf3VDMNIxHPj5P5xCyVOnC5349uXbx_D_eCZIR5PxPw~~"
@@ -15246,7 +15250,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-08T14:19:24+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -16956,7 +16960,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "New rental matches your saved search Los Altos Hills 2 Beds Up to $7300. $3,999/mo 2 beds 2210 Lincoln St #D East Palo Alto, CA 94303",
+   "description": "New Rental Matches in your saved search: Los Altos Hills 2 Beds Up to $7300. $3,999/mo, 2 beds, 2210 Lincoln St #D, East Palo Alto, CA 94303.",
    "photos": [],
    "urls": {
     "hotpads": "https://hotpads.com/2210-lincoln-st-east-palo-alto-ca-94303-25b2gru/d/pad?nid=7372fdea-ee0c-11f1-9b6e-822c59738852&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
@@ -16970,7 +16974,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -18514,7 +18518,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 5970,
+   "price": 6190,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -18538,7 +18542,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-08T14:19:24+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -18553,6 +18557,11 @@
     {
      "date": "2026-12-05",
      "price": 5970,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-09",
+     "price": 6190,
      "source": "zumper"
     }
    ],
@@ -21872,7 +21881,7 @@
    "lat": 37.307266323529,
    "lon": -121.963390891524,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -23512,7 +23521,8 @@
    "description": "Listed as neighborhood 'Bollinger, San Jose'; no street address given.",
    "photos": [
     "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vv2w6zc50vfu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c28dd17e-029d-449e-a843-a8a5fda1a868&mid=e631d2e6-9153-44c8-a1e8-1101184320e0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-05T00%3A24%3A52Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -23526,7 +23536,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -26251,7 +26261,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -28560,7 +28570,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vr2m6ocf0baf04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7bd766fd-017d-4717-8b33-04c397732351&mid=cfcea742-3788-4395-8618-7af99f2a8f44&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-08T13%3A06%3A57Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -28574,7 +28585,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-08T14:19:23+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -28610,7 +28621,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vb2j6wc90qv704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a1a0ca81-c82f-4d70-a4aa-9fe0cddff577&mid=febdaef0-9895-42f3-a83e-9f7f8aa12cf1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-07T13%3A28%3A39Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -28624,7 +28636,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T14:19:37+00:00",
-   "last_seen": "2026-12-08T14:19:24+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -29328,9 +29340,9 @@
    "zip": "94043",
    "price": 4950,
    "beds": 2,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
+   "baths": 2.5,
+   "sqft": 1233,
+   "property_type": "townhouse",
    "pets": "dogs_ok",
    "available_date": "",
    "description": "Beautiful Remodeled Townhouse in Mountain View with 2 Master Suites!\n\nThis beautiful townhouse features upgrades, spacious interiors, and exceptional convenience.\nwith 1,233 square feet with two master suites and 2.5 bathrooms, offering an ideal layout for comfortable living, roommates, or guests.\n\nProperty Features:\nCompletely remodeled throughout\n1,233 square feet of living space\n2 spacious master suites\n2.5 bathrooms\nAll-new stainless steel kitchen appliances\nNew washer and dryer\nAir conditioning\nCozy gas fireplace\n1-car garage\n1 additional reserved outdoor parking space\nPrivate patio area\n\nMonthly Rent: $4,950\nSecurity Deposit: $4,950\nAvailability: NOW\nSchedule your private showing today. This beautiful home is a must-see!",
@@ -29340,13 +29352,16 @@
     "https://photos.zillowstatic.com/fp/84724c8e4807da144d1da821b6b85202-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/4d072407c6684b092736ab7dec3c1971-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/7cca9345bd21810932a934e8f01c91fa-rentals_large_1200_1200.webp",
-    "https://photos.zillowstatic.com/fp/e29e0e63c48ae6f4026286936b0e2ad5-rentals_large_1200_1200.webp"
+    "https://photos.zillowstatic.com/fp/e29e0e63c48ae6f4026286936b0e2ad5-rentals_large_1200_1200.webp",
+    "https://ssl.cdn-redfin.com/photo/rent/01369fe0-4dd7-4c6a-8962-67219190098b/ruphoto/genRu.0_2.jpg"
    ],
    "urls": {
-    "hotpads": "https://hotpads.com/2091-san-luis-ave-mountain-view-ca-94043-swyasv/7/pad?nid=9b96cec4-f379-11f1-b708-dae74fa03110&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/2091-san-luis-ave-mountain-view-ca-94043-swyasv/7/pad?nid=9b96cec4-f379-11f1-b708-dae74fa03110&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1Cp9bTuKr15FomuXOgR75r2pmzC4xI4l3AvjXDZJWDoOXyNwn2rJr3vASV_FnPr5L1XXRyRb7KzVy4y_FtfqejPd9qjVSYA-maqpoaBDJtipd-Tmen8teI0DUYSP3jF1urwM_-HKVnUqiO8z-cYcdHUver1OVU9YW-8ajBNrnxkaaiyBKNL2Za3kPLa_r2cDYz0JwKLSvicBA24X7sSdB61pCtYErumrklrXRPkg5neWXnWt3JRZAP4phU3Tv6WiO2v3xu_T7ncZMNf7grWpsWfbCTgqXi7derNhKhYjryeLsXWdtGfjd22XCEJEciWReZM_STOXZHbjJEZg1XKCim3Vw2a9XXoBO8xh6JJHW2aB-jmgXz_IJPfK7FToOXz6eR2pTV_P-l11EUgPRjNSztH6fb-faA2R_F7m-k1ytasm8ou1ibY1JPK9IqI54IGLT8iBkfQNCiCsuOQbQ3t4LbOeK5tlQFbpZ47wSXwYswk8nl62xum1pMGuhVGh2vFd3fATs0nYCY92FAGmcRlIBZjvjJ-WhZj7SybyFmrjgL2RMziHr0NH3Jzb1T-OWIiSafizZ21vad-osHIJx3drPLqRh2MPekw3PWebeKDtv1b-0nwHoVCk922E3-04TZF2q"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "redfin"
    ],
    "alert_kinds": [
     "search"
@@ -29354,7 +29369,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T05:21:06+00:00",
-   "last_seen": "2026-12-09T05:21:06+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -29417,6 +29432,349 @@
    ],
    "status": "filtered",
    "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:0:2450:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 2450,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "All Single Story Apartment Community, 0-1 Beds, 1 Bath, 330-521 Sq. Ft., $2,450-$2,850/mo",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1j8HzL_igrwmysy8EWFTIkJKTYTwNLVPkd6vG9yDjsVP0xbQuCpoxWJZsX1Wh-4olfiX7DMXrP-2UpxR3wD_fBYodTRXql-Zd0CXfBIEEPAXtefVf9pM71sshaeb8cJPTeRv3I5A7T8Q-uApAsovMT9i-RtK9gYi2xhMDunOTbOJx9h5fQkJkXJBoMxjTKlEmgAeW3bCKwvcZq7x1_wLC17bhKYp4_7S8lhf62S6YlZkOM1UnJW9JN7BDzBOIAylYon-G5lQEiEHq6IGwM5tkLgX4Ri3NjIdHEl0PxSDyeuY9bk9Y52WsfGA15P5-dyJUhkwk23rh7TxkWEGpAF7HZ-wFE_Ocg7XQU1vLcLRzmJU9DTRkCp6rp8u-TYOfI1VSzNQqNn3qobKiVp54CEwHECJJcH1_cwzlcweKC6p3BOwRujkIVN1XNtPZirJZajOKjEX8yNfYzhYoxVqX7Ly_XrqAvt_Q-FOwedWoNvU8bcOUJZg3qrCL5YZf50o5up5RYPaA6qW6OBl8VGdZILgA0GRBIJfEL0gIFdtRauB3kc7uzzQgdh5mn0xIFpf8LRDItrMkHLdRrrrXP9gfeqxRIfUfo7ClbHM-NhFq30GXqagNjDGVTFS5URIms1atYiHXBqHVABgYu5mwr0koGRWWjDidKoHjzSG7SE3OCx59UCM%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 2450,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "0 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:0:2250:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 2250,
+   "beds": 0,
+   "baths": 1,
+   "sqft": 550,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Washington Square, 0 Beds, 1 Bath, 550 Sq. Ft., $2,250/mo",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/1a468e00-883b-42a9-9c2f-bd53c4e607fd/ruphoto/genRu.0_4.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG17gtuiL0pX7yvufvZnFoQjMbuqc27HMYdafUQs4o-WLajukcsKnqBFBEVWYHLokXbynlfqiZjk54x3wQ7YcSf_Wabr2mxY6desRAuaLyOI223_D8flH1l3dNeI1JWSPZDzuZSKIip0wfjosuN_UgRL52lEXahEjdA0E34T-OyhHp934T0Aciryia7-3rP_u3gOemQMfddCFBRCeig372n7YFPIBJXbCUti7SLBH5X6it2qYMIBueQpE31b07eJCj-mzZJA9kqY-CqrAJh0-VP-ADI3V3N0si-AZpk7RvW3BoSKBemWnGTc3z_qSuyEewHqYglczJH0qIVcOa6M-yV5ldwtDGbfyKoGxAtO-URKqZ7JBn51Nm95uS_g4vZR3Nxx7dGE-z2O3yKndNFoeSlWCTr0_4c4qhh8qqb17VqJ-bVOt3DqaICgEPIKisHu2piLIsQn87NMtrIZ6D22O_zy9rKZVux2N4PKUe-riTET5yiVK-gdA63nbQFY0ika0dZbJYNsnLJ9tY3CGlYtPE3RaK8mN3PtCtuAgtJfPHxL09kjYHhOexHD_oaBImXrPVK4lPLQghb708zPoXjGtpqhXTIFy4KGr6Ho9MaSJpAtZvBt3JQyOE-anLsd6ZXs_5W"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 2250,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "550 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:3195:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 3195,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 706,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Somerset Place, 2 Beds, 1 Bath, 706 Sq. Ft., $3,195/mo",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/21ca8d99-7375-415b-b002-38982823f446/ruphoto/genRu.0_8.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1s3D-nLZPK2WcOe2PCjmR_qkUtclod8ud_7Dw5DhjWMWCJ341o6H5pdUZlX_rTpziQcqv4kdvfnFp4wcw8s8bbSa01ITLbxJe-jqgYOXUp9ZSwuZ5d5gn-YJmOhprfOXzZq67yWJgj2BiC6yXM_QYDTYi0rhZiwDAX-7iDr3tnfzdKIXWnnQvEfdJMsjk7JO1D6lnCz9EJVIggq7AHnn6-CP6hC-kWCbpOGhjY8F_JTCecMomG7HGbmjROZC7pdt0hH6YpSjRgkOzxh9rY5EuExBxCsDTc1agMktRwCoTEA3k5K2uMLMxOJQ4ZJqVbPL8sJxMHQgl1Hd_piFcv2cCF54PArcaslBh9Udje9zUICTxyZCShUos7sCXzghgvzeWyAjO-aZZ8pYrrZRKLEZnQBvDy8n14ZEiEq8ToZ3FnKG_GhBx7CZ0wVkaYKGYJ0jQZ69hitK-bB5h_RFf0qbk0_EALZmYi_whAwcoT50jWDq1H2EAis1AABbajfgiGMYEAdw3cipYZcPeUVf0lCHpNooZONf06Es48II1sQKlceh6Wpdn98vNpbTV413805DQDFSOK7hlS3zQoR3A6bqibBZG2BqmvIJ2WAJNzaSrvqdxGVoY-PN3_vyyrlvl-n3N"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 3195,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "706 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1DzUVYw-WBtNdH-cvBV78PscGjh03ANKBXT0cfZ0w5NdGbnSt-QB7KylYAhiIuD1R7oy8lG_IuUaOBnOJWqPl1Nw7FF7xsjL9FcxIy6j0PisR2rYw9VBGoCrSj4E5W2FiJKSa9hgYN1E8akf-lVGYCXaCBvzFOUbDbzxJrnrTFEaH1mIQBiIX29Cj1KrNypHgL6XAJlYVQT_TOOfzCsFDP_c7CDMbEwLOJdKeHRUNrV9NnYwbUpGJayGiW5wbk0B82lKGJRVYtGykyM4lVgCBuxB2O48AflXar0BTHaQSjhuv7nTfEtPcdKSKBhbn0JWTPqDCgv5XdrAdDVweGxaM7tzbLZV0T18tYW626_OshgH8bKQ_NJR5rkbV_wITBCvzLgvAVt0cuhf-ccuJT3q2ee0rLw9NeJsZtg3AxLj5OSxgNw68_g6sLe0766q-20s2SI4efmhI9lVE2v7Rnvx38Y4a76ec5OUqVeLii5d2Oe6q2Jr0uhUmY0M8mKEKYE14LSJm_AJIQgSnGjqurNXcDzZ9__fRXRkiX1bbWRg-LjDwKjNNaOzFdpL9ucUc3UO_Tkqkhp2Ja7aeLBcu2nmCDxWh6vNwMyy9iVFjAoHFvz3hy7OGeJsJFoMQv6XoyJivzGW2x4vtnA9TGAzwlE0_0g%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Colony Street Apts, 1-2 Beds, 1 Bath, 540-840 Sq. Ft., Contact for Price",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/d940cd2f-8fd2-41a4-84bb-b03b30a3fef1/ruphoto/genRu.0_4.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1DzUVYw-WBtNdH-cvBV78PscGjh03ANKBXT0cfZ0w5NdGbnSt-QB7KylYAhiIuD1R7oy8lG_IuUaOBnOJWqPl1Nw7FF7xsjL9FcxIy6j0PisR2rYw9VBGoCrSj4E5W2FiJKSa9hgYN1E8akf-lVGYCXaCBvzFOUbDbzxJrnrTFEaH1mIQBiIX29Cj1KrNypHgL6XAJlYVQT_TOOfzCsFDP_c7CDMbEwLOJdKeHRUNrV9NnYwbUpGJayGiW5wbk0B82lKGJRVYtGykyM4lVgCBuxB2O48AflXar0BTHaQSjhuv7nTfEtPcdKSKBhbn0JWTPqDCgv5XdrAdDVweGxaM7tzbLZV0T18tYW626_OshgH8bKQ_NJR5rkbV_wITBCvzLgvAVt0cuhf-ccuJT3q2ee0rLw9NeJsZtg3AxLj5OSxgNw68_g6sLe0766q-20s2SI4efmhI9lVE2v7Rnvx38Y4a76ec5OUqVeLii5d2Oe6q2Jr0uhUmY0M8mKEKYE14LSJm_AJIQgSnGjqurNXcDzZ9__fRXRkiX1bbWRg-LjDwKjNNaOzFdpL9ucUc3UO_Tkqkhp2Ja7aeLBcu2nmCDxWh6vNwMyy9iVFjAoHFvz3hy7OGeJsJFoMQv6XoyJivzGW2x4vtnA9TGAzwlE0_0g%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:1:2650:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 2650,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 456,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Laurel at Mountain View, 1 Bed, 1 Bath, 456 Sq. Ft., $2,650/mo",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/2d6f82a2-3ce6-4fd0-b44d-650c9377491d/ruphoto/genRu.0_7.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1MLYaxcd7NJHW7lj6xthdeoMhT3PwMuuPkbysYkyoxyjpPycr4lnymd8OqPQJMREy3c_fgtKoJVHFWJkf-oznS0eL3RjLsFgXvTDVzwrFzjI_N_AFQDeuwMF12B3SEdwIeBXW_Z8VsB47dNPpEvnjBtmzUNidVqDk95TgrExOgdJaC-bkxCbWmFbHZiqCZ2XBknjxmr3kS_Cvz86bef0zrkf4GrcQvQrFpgfpi0sN5syy-ZcTv-9oqpWfNpREtH7pauptUcOvjM6zmJv-D1T36Gc3aCc-BsHNer_HlsGAWwVaEjpddiLFBuGpbZz8_GuQbxpd4EXCWf1w8wBqB3BBJVXhNc02ELxQ4fJGd3DL9KGltZx7dGkA4ZIF1T6kfqIwCjk_rdRnFKJHnYGOdk1PYdv2nz2x_VnaUpsKc3e-PdBkTjMcC4d_iFZbDQFb1WszoJGt2ppOcs_CPvXuCYoSpJrf3V5geHP3IenYbXv1tW9k9rnpAQs70hOwSgjXcRlXX3DJ0qjLAXHA8bIz3VkWVnOb6qY8d2aFz8qUaK1y8Yp8yx_CjNPzj6U71TNh3IkZ4MlOx_kqfkNoKeyxkfgBHyKGuZvhbhoXV1vYHWji_WnsDa-NOMS2bL1mR1EQJnxDDpZAzbq2tZEuA0eQCCBOSg%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 2650,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "456 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:1:2515:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 2515,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 560,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Arbors at Mountain View Apartments, 1-2 Beds, 1-2 Baths, 560-790 Sq. Ft., DEAL $2,515-$3,275/mo",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1rD6gDcuor_W-Gs2F9vb4SthF4z725oAEjjU2sOnEFYudJwtdiBOElFMGmcAOUSMe9KVR_WILU9uesdHYBOY8jtBkAbeZW0jWGMum_6j-gQTsFtESAx9IU-1J-YhVNd-pS3feSO_iKK26S6QzD1SYfXUDNUu-S_iqB85mmhxJ371a7BrC2KquCjZMOxAz8gSluShnyI0h0_VH0m_MICGIF7WlxwXk6R3VQ_wi-0uIPIeeD8hJuCRiGrYgngmSYBneFBu1218UDJKuBRjpN5TUbishF_spO-dE6YWtVbAUNW3y8AEO7A-he2TjLHqMJVF3NGnd-2j0RlbQUg3iZFv8z0_Oa23JdZacrvkwo4_pc-pml_RFCFeEfYDE7FG_cj_Q6yTMKI2-grRIZB3SKc5Z_42b-4REh6lG4xq1vF7lY9zWc9XDRLmCLzYp2L_-EaCf7K6bXYjVmYp3VAjAuEEcuhJSVKn3m3ah1ID5-dCQehKld3ehBRlHItHb8bfojJvkHRgxQrp66K269E6IcLK5WXsGbQ_XKiqjcnXBNamcYzzApAT_hMSKpejBibNuCjAIOUztB5Q55uYaZkvME0ZaGoscjBjLuZ09iejvXTR7p50K11LPKXh49nXMoCsbIYmxYJ4cAOXtb4na9yFNNkWJVEk8GeCG7W30yiEeFBH2Xn8%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 2515,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "560 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39800 fremont blvd|130|fremont",
+   "address": "39800 Fremont Blvd",
+   "unit": "130",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3575,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Bidwell Park Fremont apartment community at 39800 Fremont Blvd Fremont CA, offers units from 830 - 1100 sqft, a Pet-friendly, In-unit dryer, and In-unit washer. Explore availability.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/KAeJyiFR_9jENLCd894OZw~~/AAAAARA~/VJTserWtwtG_nutcTI34PGbTRBHjztcMGGrfgIYkfpSvZDKS9C0FIyhLDDfPJKn5KHZ6_NGpZ03kpAYhx99PFtT_Y6P1AnpqtklA1YQSjEoCSuSPbQ0GVZ1Gt_-kA3wWxt1-8N2L5YtIMJJQxONSMQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fbidwell-park-fremont%2F5XjRbJ%2F%3Fz%26rtoken%3Dc86bc462-ac02-4d53-a42d-23d6f6d3215c%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261209141141d9280c0a0a8ea049%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T14:22:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 3575,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
