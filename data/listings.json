@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-09T20:20:49+00:00",
+  "last_run": "2026-12-09T23:17:40+00:00",
   "last_counts": {
-   "raw": 20,
-   "new": 5,
-   "updated": 11,
+   "raw": 6,
+   "new": 4,
+   "updated": 2,
    "delisted": 0
   },
-  "active": 25
+  "active": 24
  },
  "listings": [
   {
@@ -3720,7 +3720,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -28833,7 +28833,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3297,
+   "price": 3327,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -28842,7 +28842,8 @@
    "available_date": "",
    "description": "Your next chapter starts now: Perfect 2 BR, 2.5 BA spaces.",
    "photos": [
-    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg",
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-your-next-chapter-starts-now/bQjg4pKBbUdfpY4sLYF43d"
@@ -28856,11 +28857,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T20:18:40+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
      "price": 3297,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-09",
+     "price": 3327,
      "source": "craigslist"
     }
    ],
@@ -29423,15 +29429,18 @@
     "https://photos.zillowstatic.com/fp/4d072407c6684b092736ab7dec3c1971-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/7cca9345bd21810932a934e8f01c91fa-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/e29e0e63c48ae6f4026286936b0e2ad5-rentals_large_1200_1200.webp",
-    "https://ssl.cdn-redfin.com/photo/rent/01369fe0-4dd7-4c6a-8962-67219190098b/ruphoto/genRu.0_2.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/01369fe0-4dd7-4c6a-8962-67219190098b/ruphoto/genRu.0_2.jpg",
+    "https://img.zumpercdn.com/940900747/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "hotpads": "https://hotpads.com/2091-san-luis-ave-mountain-view-ca-94043-swyasv/7/pad?nid=9b96cec4-f379-11f1-b708-dae74fa03110&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
-    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1Cp9bTuKr15FomuXOgR75r2pmzC4xI4l3AvjXDZJWDoOXyNwn2rJr3vASV_FnPr5L1XXRyRb7KzVy4y_FtfqejPd9qjVSYA-maqpoaBDJtipd-Tmen8teI0DUYSP3jF1urwM_-HKVnUqiO8z-cYcdHUver1OVU9YW-8ajBNrnxkaaiyBKNL2Za3kPLa_r2cDYz0JwKLSvicBA24X7sSdB61pCtYErumrklrXRPkg5neWXnWt3JRZAP4phU3Tv6WiO2v3xu_T7ncZMNf7grWpsWfbCTgqXi7derNhKhYjryeLsXWdtGfjd22XCEJEciWReZM_STOXZHbjJEZg1XKCim3Vw2a9XXoBO8xh6JJHW2aB-jmgXz_IJPfK7FToOXz6eR2pTV_P-l11EUgPRjNSztH6fb-faA2R_F7m-k1ytasm8ou1ibY1JPK9IqI54IGLT8iBkfQNCiCsuOQbQ3t4LbOeK5tlQFbpZ47wSXwYswk8nl62xum1pMGuhVGh2vFd3fATs0nYCY92FAGmcRlIBZjvjJ-WhZj7SybyFmrjgL2RMziHr0NH3Jzb1T-OWIiSafizZ21vad-osHIJx3drPLqRh2MPekw3PWebeKDtv1b-0nwHoVCk922E3-04TZF2q"
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=619c8d944082411ba6d6508108570af5&_e=uQFDypXSgtdvbtNnZmZTuBx1CbbYhBWn0SKYAyubEIz3bq_VrrmCimU5DvQuplG1Cp9bTuKr15FomuXOgR75r2pmzC4xI4l3AvjXDZJWDoOXyNwn2rJr3vASV_FnPr5L1XXRyRb7KzVy4y_FtfqejPd9qjVSYA-maqpoaBDJtipd-Tmen8teI0DUYSP3jF1urwM_-HKVnUqiO8z-cYcdHUver1OVU9YW-8ajBNrnxkaaiyBKNL2Za3kPLa_r2cDYz0JwKLSvicBA24X7sSdB61pCtYErumrklrXRPkg5neWXnWt3JRZAP4phU3Tv6WiO2v3xu_T7ncZMNf7grWpsWfbCTgqXi7derNhKhYjryeLsXWdtGfjd22XCEJEciWReZM_STOXZHbjJEZg1XKCim3Vw2a9XXoBO8xh6JJHW2aB-jmgXz_IJPfK7FToOXz6eR2pTV_P-l11EUgPRjNSztH6fb-faA2R_F7m-k1ytasm8ou1ibY1JPK9IqI54IGLT8iBkfQNCiCsuOQbQ3t4LbOeK5tlQFbpZ47wSXwYswk8nl62xum1pMGuhVGh2vFd3fATs0nYCY92FAGmcRlIBZjvjJ-WhZj7SybyFmrjgL2RMziHr0NH3Jzb1T-OWIiSafizZ21vad-osHIJx3drPLqRh2MPekw3PWebeKDtv1b-0nwHoVCk922E3-04TZF2q",
+    "zumper": "https://clicks.zumper.com/f/a/6iJKx73EpGqLJkfRTKUjgA~~/AAPDZhA~/wXnm0k2Ccdy0nR7nNFL4SMifhQS-dXDRCU5zP0IMMlVZVlN7tOXBtsn-Vf1uPTCa9x8SciZBMu0Htqsz6AAOF9M3vxF0J5ggJP9BelrJVTVyMN0OXvRWfxhp6d4QGnado85gh3CRYGMYqBqwEHO9Z1QCy61CMnNmrI3QissF9rYU7KXT_IIZNBZgc3hCH9QXaXtR1DAmLm-HTTZvMNAuZ7qPQvgMsg5u_0z8WYrxMDRm8HPCn0tnA4ZjvCSmDVm5NQKNayItHhE48WeOfQa9x5xnyP7Bfv8glwB3IECiRxeyMcpW1HtP9j5tcGSb1FWDCxi3mcmrJVz3q9QkHA7F0ewQm6i3mDkBzKOGKeEVtQV2coEEZWX1KOi6AHhNUpOU"
    },
    "sources": [
     "hotpads",
-    "redfin"
+    "redfin",
+    "zumper"
    ],
    "alert_kinds": [
     "search"
@@ -29439,7 +29448,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T05:21:06+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -30106,6 +30115,212 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "250 w el camino real|6-6103|sunnyvale",
+   "address": "250 W El Camino Real",
+   "unit": "6-6103",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 7265,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1479,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Self-Guided Tours Only. Appointment Required.\nEnjoy complete convenience at Cherry Orchard, with walkable access to Cherry Orchard Shopping Center and close to historic Murphy Avenue. Spacious, light-filled layouts feature gourmet kitchens and work-from-home essentials like fiber internet.\n\nRental rates, availability, lease terms, deposits, apartment features, amenities, and specials are subject to change without notice. Floor plans and square footages displayed are approximations, may be based on stud-to-stud measurements, and may vary between individual units. Quoted prices are for base rent only and do not include other fees such as application fee (one-time, $45), security deposit (one-time, refundable, amount varies), utility billing fee (not to exceed $5.55/month, Conservice), and utilities (monthly, cost varies). Deposits may fluctuate based on credit, rental history, income, and/or other qualifying standards. Residents are required to obtain and maintain renters insurance (certain exceptions apply). Pricing valid for new residents only, and may vary based on move-in date and lease term. Minimum lease terms and occupancy guidelines may apply. Leasing subject to credit approval, a satisfactory rental application and execution of a lease agreement.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/5ec6500ec7cf04ae5ac528ebb35e52da-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/5ec6500ec7cf04ae5ac528ebb35e52da-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/7QxHCG026IboKM0DiyykWg~~/AAAAARA~/fbd4Sqg6wVVOp1FTAPzB-WTXzKYN5GW2HrGgok6QQJdNOl8qCCDoWwNgo7nbRiiqYwcQZSU68uNgkyzlzS6ysTITIXinziyzrMThDB_0thn0BO6PLs874AWAVPQ9RpytrKYjsgw8iO1q5vDkNYRfrw~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsunnyvale-ca%2Fcherry-orchard-apartment-homes%2F5XjNZ4%2F%3Fz%26rtoken%3Dfd6ce047-5583-460a-a314-f706180558ff%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026120921181256a831d0e55fcab3%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T23:17:35+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 7265,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "250 w el camino real|6-6112|sunnyvale",
+   "address": "250 W El Camino Real",
+   "unit": "6-6112",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 7265,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1479,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Self-Guided Tours Only. Appointment Required.\nEnjoy complete convenience at Cherry Orchard, with walkable access to Cherry Orchard Shopping Center and close to historic Murphy Avenue. Spacious, light-filled layouts feature gourmet kitchens and work-from-home essentials like fiber internet.\n\nRental rates, availability, lease terms, deposits, apartment features, amenities, and specials are subject to change without notice. Floor plans and square footages displayed are approximations, may be based on stud-to-stud measurements, and may vary between individual units. Quoted prices are for base rent only and do not include other fees such as application fee (one-time, $45), security deposit (one-time, refundable, amount varies), utility billing fee (not to exceed $5.55/month, Conservice), and utilities (monthly, cost varies). Deposits may fluctuate based on credit, rental history, income, and/or other qualifying standards. Residents are required to obtain and maintain renters insurance (certain exceptions apply). Pricing valid for new residents only, and may vary based on move-in date and lease term. Minimum lease terms and occupancy guidelines may apply. Leasing subject to credit approval, a satisfactory rental application and execution of a lease agreement.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/5ec6500ec7cf04ae5ac528ebb35e52da-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/5ec6500ec7cf04ae5ac528ebb35e52da-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/yMJhTf9FB0Mr17TGEydwlg~~/AAAAARA~/T0vlRiWVwhzl6ggDYXlSDWUAtbphBUcnAUycj3Lk4p8sNMPU_rcngrYyU3xdopH7DyV8U8n20DuVoCWSa19CI2ilRgHfoXXbz0ObuR-oC7Qvvvfp64RvYYYuED6iphrtZ1fJKBJGG4L3COVQBSIz_w~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsunnyvale-ca%2Fcherry-orchard-apartment-homes%2F5XjNZ4%2F%3Fz%26rtoken%3D2520aa1c-2400-4149-8cc0-9db572a8c2a9%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026120921182273c8b703f692bc7e%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T23:17:35+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 7265,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-your-pets-are-like-family/a4LpZAyA92N3A2Q5WvxAro",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 4000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1160,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Your Pets are like Family Here! We love dogs and cats! 2Bed, 1Bath home!",
+   "photos": [
+    "https://images.craigslist.org/00n0n_eQdFa9dVewD_0CI0oB_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-your-pets-are-like-family/a4LpZAyA92N3A2Q5WvxAro"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T23:17:35+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 4000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1160 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:1:1200:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 1200,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Furnished private room with shared bath in cupertino",
+   "photos": [
+    "https://img.zumpercdn.com/912715208/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/e9_5gk9QN_ffV_tE1gXM8w~~/AAPDZhA~/hNU7ehAYz3IZ9SRP-qtLz7Hj-KI4izQwrJG4acEJSiAUifcYezWEBkUxDjPovFVsSM6QdzHNbXjtaSb_jrg348HL6c0qUNZcIVhHTyU__ryPI3ROye1T0zlcUOE30jjzCFy7VIeZlsVf2A6xQ3x964p7C-kgveGar1nlVfOYBt1RmUkbhQpspG3WalqKVR3YOOcVtPDQ_ksZu0xpvoBsqYPzCJ2H3iINzKUbTNFRDnHi8W8MdBBA6SSZQN96tLORNWcnzwOM49hTPfnxxrj5xqn4SAH7ByCw8HoTjii6cdD5YzGef2FCrw03uwpKhxifl11cgepTyudlmm-cMF2TGz8USlms1wfkZGDsnYG7VIGG1despk5dPlEc3VdD73-6MSAFqXQ0aqNh0xN2GnSfqg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-09T23:17:35+00:00",
+   "last_seen": "2026-12-09T23:17:35+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 1200,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
    "flags": [],
    "geo": {},
    "walk": {},
