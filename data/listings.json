@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-09T23:17:40+00:00",
+  "last_run": "2026-12-10T02:31:12+00:00",
   "last_counts": {
-   "raw": 6,
-   "new": 4,
-   "updated": 2,
+   "raw": 36,
+   "new": 6,
+   "updated": 5,
    "delisted": 0
   },
   "active": 24
@@ -55,7 +55,7 @@
    "lat": 37.315952694113,
    "lon": -122.027693384424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -790,7 +790,7 @@
    "lat": 37.390633238392,
    "lon": -122.017746503562,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1191,7 +1191,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -2384,7 +2384,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -3230,7 +3230,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-09T14:22:38+00:00",
+   "listed_checked_at": "2026-12-10T02:31:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description only says 'updated' in general terms. There is no evidence about the kitchen, so it gets a neutral 5.",
@@ -4725,7 +4725,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -6235,7 +6235,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -9122,7 +9122,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -9924,7 +9924,7 @@
    "lat": 37.342385457763,
    "lon": -121.952498679268,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -13049,7 +13049,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -13343,7 +13343,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 4780,
+   "price": 6240,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -13366,7 +13366,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -13386,6 +13386,11 @@
     {
      "date": "2026-12-09",
      "price": 4780,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 6240,
      "source": "zumper"
     }
    ],
@@ -17442,7 +17447,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -18538,7 +18543,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 4380,
+   "price": 6250,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -18562,7 +18567,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -18587,6 +18592,11 @@
     {
      "date": "2026-12-09",
      "price": 4380,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 6250,
      "source": "zumper"
     }
    ],
@@ -18771,56 +18781,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/v42j6oc00epm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=19df4d19-843c-4ab6-8f5d-df7775bb3262&mid=7ae291fd-d76b-4938-b4c4-5c3a9a50ff39&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-02T23%3A49%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3815,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v42j6oc00epm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=19df4d19-843c-4ab6-8f5d-df7775bb3262&mid=7ae291fd-d76b-4938-b4c4-5c3a9a50ff39&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-02T23%3A49%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-03T02:42:15+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "price": 3815,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "zumper:https://links.zumper.com/z/v32j6hc90djm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=19df4d19-843c-4ab6-8f5d-df7775bb3262&mid=7ae291fd-d76b-4938-b4c4-5c3a9a50ff39&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-02T23%3A49%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
    "address": "",
    "unit": "",
@@ -18833,7 +18793,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Noel Oaks Apartments, Menlo Park. Call (650) 732-3266",
    "photos": [
     "https://img.zumpercdn.com/677679857/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -18849,7 +18809,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-03T02:42:15+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -19049,7 +19009,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "New! 2 beds 2260 Clarke Ave East Palo Alto, CA 94303 $3,900/mo. Matches saved search: Los Altos Hills 2 Beds Up to $7300.",
+   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $3,900/mo 2 beds 2260 Clarke Ave East Palo Alto, CA 94303",
    "photos": [],
    "urls": {
     "hotpads": "https://hotpads.com/2260-clarke-ave-east-palo-alto-ca-94303-1m7hxnx/pad?nid=85ce35ab-eeae-11f1-9087-7ac2ff8f8903&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
@@ -19063,7 +19023,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -19113,7 +19073,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21302,12 +21262,13 @@
     "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.319691822678,
    "lon": -121.94517823306,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-06T20:43:34+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -21503,7 +21464,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-04T02:33:09+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -23243,7 +23204,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 3930,
+   "price": 3860,
    "beds": 3,
    "baths": 2,
    "sqft": 950,
@@ -23266,7 +23227,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -23276,6 +23237,11 @@
     {
      "date": "2026-12-09",
      "price": 3930,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3860,
      "source": "zumper"
     }
    ],
@@ -23578,7 +23544,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -23653,7 +23619,7 @@
    "lat": 37.3328909,
    "lon": -122.0215841,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -25594,7 +25560,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-06T20:43:34+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -28889,7 +28855,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4579,
+   "price": 4577,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -28913,7 +28879,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T20:18:40+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -28923,6 +28889,11 @@
     {
      "date": "2026-12-08",
      "price": 4579,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4577,
      "source": "zumper"
     }
    ],
@@ -29385,7 +29356,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T02:23:37+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -30325,6 +30296,385 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "445 encinal ave|b|menlo park",
+   "address": "445 Encinal Ave",
+   "unit": "B",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 3650,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Welcome to our Encinal Oaks Apartments! \nWe welcome you to visit our charming community located at 445 Encinal Ave, Menlo Park, CA\n\nFEATURES \nBedrooms: 2\nBathrooms: 1.5\nLocated on Floor #: 1\n\nAMENITIES \n Spacious layout\n Assigned parking space\n On-site management\n Off street parking\n On site maintenance\n Patio\n\nPRICING DETAILS \nAvailable Date: 12/21/2026\nMonthly Rent: $3,650\nDeposit: $500 on approved credit\nLease Term: 12 Month lease options only\nRenter is responsible for PG&E and other utilities\n\nCall the office for details on pet policies \n\nNearby: Encinal Elementary school, Nativity School, Menlo Atherton High School, Downtown Menlo Park, Menlo park Caltrain, Trader Joes, Safeway, Menlo College",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0c24da29f80d78f0b2c62f7541e790e5-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/0c24da29f80d78f0b2c62f7541e790e5-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/e2c4bea9ef18e19a41d656a9c6db411d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/0292aecab35aefd3c344f0e533f43cd0-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/445-encinal-ave-menlo-park-ca-94025-sm5kw3/b/pad?nid=f3efce5d-f426-11f1-a53b-02126607d45f&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.458810463812,
+   "lon": -122.189584309215,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 3650,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 179,
+    "arterial_name": "El Camino Real",
+    "rail_meters": 48,
+    "street_name": "Encinal Avenue",
+    "street_class": "tertiary",
+    "street_lanes": "2",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No interior photos and the description doesn't describe the kitchen, so there is no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "Only exterior photos of a tidy, well-kept complex with landscaped courtyard and pool. Nothing shows the interior condition, so capped at 5.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 2-bed, 1.5-bath ground-floor unit in the Encinal Oaks apartment complex in Menlo Park, with a patio and assigned parking. It suits someone wanting a cheaper, walkable apartment near Caltrain and downtown, but it doesn't fit Cole and Mia's no-apartment-complex, 3-bed requirement.",
+    "pros": [
+     "Rent of $3,650 is well within budget",
+     "Ground-floor unit with a patio",
+     "Walkable to downtown Menlo Park, Caltrain, Trader Joe's and Safeway",
+     "Complex looks well maintained with landscaped courtyard and pool",
+     "Available 12/21/2026, so it is open by early February",
+     "12-month lease available",
+     "Located on Encinal Avenue, a tertiary two-lane street"
+    ],
+    "cons": [
+     "It is an apartment complex, which the couple wants to avoid",
+     "Only 2 bedrooms, not 3",
+     "1.5 bathrooms, not 2",
+     "No square footage stated, and likely under 1,200 sq ft",
+     "Patio only, no private yard",
+     "Railway is about 48 m away, so train noise is likely",
+     "El Camino Real is about 179 m away",
+     "No interior photos",
+     "Pet policy is not stated; the description says to call for details"
+    ],
+    "red_flags": [
+     "Pet policy is not stated in the listing (the 'dogs_ok' tag is not confirmed in the text), so a weight limit or breed restriction is possible",
+     "Rail line about 48 m away, so expect train noise",
+     "Rent of $3,650 is low for Menlo Park but normal for a 2-bed apartment, so not a scam signal"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "What is the pet policy, including weight or breed limits, pet deposit and monthly pet rent?",
+     "What is the unit's square footage?",
+     "How much train noise is there in the unit, and are the windows double-paned?",
+     "Are there any 3-bedroom units available?",
+     "Is the patio private and fenced, and can the dog use it?",
+     "Can you share interior photos or arrange a viewing?",
+     "What are the typical monthly utility costs?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 3650,
+   "notified": false
+  },
+  {
+   "key": "9 forest glen st||mountain view",
+   "address": "9 Forest Glen St",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5630,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1225,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2z6ec106wk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 5630,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:3696:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 3696,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Americana Apartments, Mountain View. SPECIALS",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 3696,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "111 n rengstorff ave||mountain view",
+   "address": "111 North Rengstorff Avenue",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 3790,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v32j6hc90djm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-03T02:42:15+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "price": 3815,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3790,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:los altos:3:5500:marshall",
+   "address": "MARSHALL COURT 1729 A & B",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/936696794/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2y6tc90e0t04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=df70e061-ca62-4a5f-9cd6-ac5f71085a12&mid=f3c9fba1-ae60-4f58-b54f-a36e2cbff7ac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-10T00%3A06%3A48Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "801 middlefield rd|1-id1946|palo alto",
+   "address": "801 Middlefield Rd",
+   "unit": "1-ID1946",
+   "city": "Palo Alto",
+   "zip": "94301",
+   "price": 6150,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Feel at home wherever you choose to live with Blueground. You'll love this beautiful Crescent Park furnished two bedroom apartment with its modern decor, fully equipped kitchen, and bright living room. Ideally located, you're close to all the best that Palo Alto has to offer! (ID #SFO1946)\n\nThe advertised rate of $6,150/month is the lowest available price, based on a 0 month(s) and 30 day(s) stay with a move-in date of December 10, 2026. If you're looking for a 1-year stay, the rate is $7,300/month.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nAs with any Blueground apartment, you'll find a thoughtfully designed space complete with beautiful furniture and a fully equipped kitchen in this two bedroom property. And, thanks to our superior quality mattresses, fully stocked linens, and towels, you can relax knowing you'll always feel comfortably at home. When you're ready for some fun, you can take in the Palo Alto vibes or bring the entertainment to you with the premium wireless speaker or smart TV. \n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer in building\n - Washing machine in building\n - Parking\n - Pets allowed\n - Rooftop\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/19f9d7905e9742be27350a4b225f7cd5-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/19f9d7905e9742be27350a4b225f7cd5-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/aa0aa935258cfe2dbf0ffaa48f158b17-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/6ba9aa4d9665bd298c8b9024d89ad3b5-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/9f00530ba16ea3c2073436248d84ac8d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/3d7a4a238157317ff5c22b44f4be855e-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/801-middlefield-rd-palo-alto-ca-94301-1m7htz1/1-id1946/pad?nid=949a1661-f43b-11f1-850a-22219da6517f&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T02:30:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 6150,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
