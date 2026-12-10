@@ -1,131 +1,15 @@
 {
  "meta": {
-  "last_run": "2026-12-10T14:24:24+00:00",
+  "last_run": "2026-12-10T17:21:45+00:00",
   "last_counts": {
-   "raw": 19,
-   "new": 7,
-   "updated": 3,
+   "raw": 3,
+   "new": 3,
+   "updated": 0,
    "delisted": 0
   },
   "active": 25
  },
  "listings": [
-  {
-   "key": "985 las palmas dr||santa clara",
-   "address": "985 Las Palmas Dr",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 4900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1370,
-   "property_type": "single_family",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "This property is available. Please inquire on this site to schedule a showing. \n\nWelcome to 985 Las Palmas Drive, a beautifully maintained and stylish home located in the heart of Santa Clara, CA 95051. This charming property greets you with striking curb appeal featuring lush landscaping, a vibrant red front door, and an expansive attached garage. Inside, you will find a bright and spacious open-concept living area highlighted by vaulted beam ceilings, rich wood-style flooring, and a classic white-brick fireplace. The adjacent kitchen is a chef's dream, boasting sleek white cabinetry, gorgeous marble-patterned countertops, stainless steel appliances, and abundant natural light pouring through skylights and large windows. \nBeyond the main living spaces, this home offers comfortable bedrooms, including a serene primary suite designed for ultimate relaxation, alongside pristine, modern bathrooms featuring elegant fixtures and glass-enclosed showers. Additional interior highlights include a versatile sunroom bathed in sunlight, perfect for quiet mornings or entertaining, as well as a spacious indoor laundry area and ample storage options throughout. Step outside into the fully fenced backyard oasis, which showcases a lovely patio space, meticulous hardscaping, a detached storage shed, and plenty of room to unwind or host outdoor gatherings in the pleasant California climate.\n\nAvailable: 12/11/2026\nHeating: ForcedAir\nCooling: Central\nAppliances: Refrigerator, Range Oven, Dishwasher\nLaundry: In Unit\nParking: Attached Garage, 4 spaces\nPets: Dogs Allowed, Cats Allowed\n\nSecurity deposit: $4,900.00\nIncluded Utilities: None\n\nAdditional Deposit/Pet: $500.00\n\nThis property has a home security system.\n\nDisclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.\n\nThis property is listed by Ziprent on behalf of the property owner for tenant placement services only.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-p_d.jpg"
-   ],
-   "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/ask8orSLixJR-14v93GmMA~~/AAAAARA~/UE6IrS7Div8ceP7TPW_yzXUoK_cz95ecl34ofPeNNXsrgq_8C2A1-uQRa9eRMpSBUcBs8_zGmIIBGlMRMXqQlWF3ZQxwsGRRemQMHuQWiWedfcTxoHQQrAzQPcSMoXdwzx40CNPB0JplCCBter9B1w~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19595612_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95dfda10-d78e-4e4f-8932-f062cce14846%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210091339eb4bd95e734f2e2a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.343530827123,
-   "lon": -121.970597640038,
-   "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 4900,
-     "source": "zillow"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-10T14:24:18+00:00",
-   "ai": {
-    "kitchen": 8,
-    "kitchen_notes": "Description says sleek white cabinetry, marble-patterned countertops, stainless steel appliances, skylights and lots of natural light. No interior photos to confirm, so this rests on text alone.",
-    "overall_quality": 7,
-    "quality_notes": "Text describes a well-maintained, stylish home with vaulted beam ceilings, wood-style floors, skylights, modern bathrooms and a sunroom. The only photos are exterior, showing a tidy mid-century facade with drought-tolerant landscaping. Interior quality is unverified by photos.",
-    "yard": 8,
-    "yard_type": "large_yard",
-    "dog_friendliness": 8,
-    "pets_policy": "dogs_ok",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "yes",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba, 1370 sq ft single-family home in Santa Clara with a fully fenced backyard, patio, 2-car garage and an updated-sounding kitchen, listed at $4,900. It suits Cole, Mia and Willy well on paper, though the interior needs to be verified at a showing.",
-    "pros": [
-     "Dogs explicitly allowed with no weight limit stated",
-     "Fully fenced backyard with patio and storage shed",
-     "Rent of $4,900 is within the normal range and well under budget",
-     "3bd/2ba, 1370 sq ft meets size requirements",
-     "Kitchen described with stainless appliances, marble-look counters and skylights",
-     "In-unit laundry, central AC, and an attached garage with parking",
-     "Street looks like a quiet residential street",
-     "Pet deposit is modest at $500"
-    ],
-    "cons": [
-     "No interior photos, so the described finishes can't be confirmed",
-     "Available 12/11/2026, so it may be taken or need a vacancy overlap before early February",
-     "Utilities not included",
-     "Walkability unknown, no walk score given"
-    ],
-    "red_flags": [
-     "Showing is by inquiry only through the site, so confirm you can see it in person before paying anything",
-     "Listed through Ziprent as agent for the owner; verify the owner and agent are legitimate"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Can the move-in date be pushed to around Feb 1, 2027, given the 12/11/2026 availability?",
-     "Are there any dog breed or weight restrictions, and is the $500 pet deposit refundable?",
-     "Can we see the interior in person or get interior photos?",
-     "Is the backyard fully fenced and secure for a ~50 lb dog?",
-     "What is the lease term and are 12 months available?",
-     "How busy is the street, and is it a through street?",
-     "Which utilities do tenants pay, and what are the typical monthly costs?"
-    ],
-    "v": 3
-   },
-   "score": 78.9,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 9.6,
-    "overall_quality": 8.4,
-    "home_type": 10.0,
-    "yard": 8.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 4.8,
-    "layout": 6.0,
-    "size": 2.6,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 4900,
-   "notified": true
-  },
   {
    "key": "20234 pacifica dr||cupertino",
    "address": "20234 Pacifica Dr",
@@ -1008,6 +892,133 @@
     "size": 3.2
    },
    "scored_price": 5300,
+   "notified": true
+  },
+  {
+   "key": "985 las palmas dr||santa clara",
+   "address": "985 Las Palmas Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 4900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1370,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This property is available. Please inquire on this site to schedule a showing. \n\nWelcome to 985 Las Palmas Drive, a beautifully maintained and stylish home located in the heart of Santa Clara, CA 95051. This charming property greets you with striking curb appeal featuring lush landscaping, a vibrant red front door, and an expansive attached garage. Inside, you will find a bright and spacious open-concept living area highlighted by vaulted beam ceilings, rich wood-style flooring, and a classic white-brick fireplace. The adjacent kitchen is a chef's dream, boasting sleek white cabinetry, gorgeous marble-patterned countertops, stainless steel appliances, and abundant natural light pouring through skylights and large windows. \nBeyond the main living spaces, this home offers comfortable bedrooms, including a serene primary suite designed for ultimate relaxation, alongside pristine, modern bathrooms featuring elegant fixtures and glass-enclosed showers. Additional interior highlights include a versatile sunroom bathed in sunlight, perfect for quiet mornings or entertaining, as well as a spacious indoor laundry area and ample storage options throughout. Step outside into the fully fenced backyard oasis, which showcases a lovely patio space, meticulous hardscaping, a detached storage shed, and plenty of room to unwind or host outdoor gatherings in the pleasant California climate.\n\nAvailable: 12/11/2026\nHeating: ForcedAir\nCooling: Central\nAppliances: Refrigerator, Range Oven, Dishwasher\nLaundry: In Unit\nParking: Attached Garage, 4 spaces\nPets: Dogs Allowed, Cats Allowed\n\nSecurity deposit: $4,900.00\nIncluded Utilities: None\n\nAdditional Deposit/Pet: $500.00\n\nThis property has a home security system.\n\nDisclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.\n\nThis property is listed by Ziprent on behalf of the property owner for tenant placement services only.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ask8orSLixJR-14v93GmMA~~/AAAAARA~/UE6IrS7Div8ceP7TPW_yzXUoK_cz95ecl34ofPeNNXsrgq_8C2A1-uQRa9eRMpSBUcBs8_zGmIIBGlMRMXqQlWF3ZQxwsGRRemQMHuQWiWedfcTxoHQQrAzQPcSMoXdwzx40CNPB0JplCCBter9B1w~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19595612_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95dfda10-d78e-4e4f-8932-f062cce14846%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210091339eb4bd95e734f2e2a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.343530827123,
+   "lon": -121.970597640038,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4900,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 41,
+    "arterial_name": "San Tomas Expressway",
+    "rail_meters": 800,
+    "street_name": "Las Palmas Drive",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-10T14:24:18+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Description says sleek white cabinetry, marble-patterned countertops, stainless steel appliances, skylights and lots of natural light. No interior photos to confirm, so this rests on text alone.",
+    "overall_quality": 7,
+    "quality_notes": "Text describes a well-maintained, stylish home with vaulted beam ceilings, wood-style floors, skylights, modern bathrooms and a sunroom. The only photos are exterior, showing a tidy mid-century facade with drought-tolerant landscaping. Interior quality is unverified by photos.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba, 1370 sq ft single-family home in Santa Clara with a fully fenced backyard, patio, 2-car garage and an updated-sounding kitchen, listed at $4,900. It suits Cole, Mia and Willy well on paper, though the interior needs to be verified at a showing.",
+    "pros": [
+     "Dogs explicitly allowed with no weight limit stated",
+     "Fully fenced backyard with patio and storage shed",
+     "Rent of $4,900 is within the normal range and well under budget",
+     "3bd/2ba, 1370 sq ft meets size requirements",
+     "Kitchen described with stainless appliances, marble-look counters and skylights",
+     "In-unit laundry, central AC, and an attached garage with parking",
+     "Street looks like a quiet residential street",
+     "Pet deposit is modest at $500"
+    ],
+    "cons": [
+     "No interior photos, so the described finishes can't be confirmed",
+     "Available 12/11/2026, so it may be taken or need a vacancy overlap before early February",
+     "Utilities not included",
+     "Walkability unknown, no walk score given"
+    ],
+    "red_flags": [
+     "Showing is by inquiry only through the site, so confirm you can see it in person before paying anything",
+     "Listed through Ziprent as agent for the owner; verify the owner and agent are legitimate"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Can the move-in date be pushed to around Feb 1, 2027, given the 12/11/2026 availability?",
+     "Are there any dog breed or weight restrictions, and is the $500 pet deposit refundable?",
+     "Can we see the interior in person or get interior photos?",
+     "Is the backyard fully fenced and secure for a ~50 lb dog?",
+     "What is the lease term and are 12 months available?",
+     "How busy is the street, and is it a through street?",
+     "Which utilities do tenants pay, and what are the typical monthly costs?"
+    ],
+    "v": 3
+   },
+   "score": 72.4,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 2.6,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 4900,
    "notified": true
   },
   {
@@ -3492,7 +3503,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T02:31:10+00:00",
+   "listed_checked_at": "2026-12-10T17:21:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description only says 'updated' in general terms. There is no evidence about the kitchen, so it gets a neutral 5.",
@@ -20082,105 +20093,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/vj2g61cb0nsv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146",
-   "address": "The Pointe at Cupertino",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4537,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino, Cupertino",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vj2g61cb0nsv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": 37.3328909,
-   "lon": -122.0215841,
-   "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-03T20:48:57+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 4537,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-03",
-     "price": 4537,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "The only photo is the community pool and exterior of two-story buildings. The exterior looks reasonably maintained, but there is no information on the unit interior, finishes, light or layout.",
-    "yard": 0,
-    "yard_type": "shared",
-    "dog_friendliness": 4,
-    "pets_policy": "unknown",
-    "property_type": "apartment",
-    "is_apartment_complex": true,
-    "evidence": "very_little",
-    "summary": "This is a 3bd/2ba unit in a managed multi-building apartment community (The Pointe at Cupertino) with a shared pool, listed with almost no details. It suits renters who are fine with a complex and a lower price, but it does not meet Cole and Mia's no-apartment-complex and private-yard criteria.",
-    "pros": [
-     "Rent of $4,537 is well under the $7,000 budget",
-     "3bd/2ba layout matches the bedroom and bath count",
-     "Cupertino location in Silicon Valley",
-     "Community amenities such as a pool are visible"
-    ],
-    "cons": [
-     "It is an apartment complex, which the couple wants to avoid",
-     "No private yard; only shared common areas and a pool",
-     "No square footage, so 1200+ sq ft is unverified",
-     "No pet policy stated, so Willy's eligibility is unknown",
-     "No interior photos, kitchen info, or availability date",
-     "Street noise, freeway proximity and walkability cannot be assessed"
-    ],
-    "red_flags": [
-     "Pet policy unknown; apartment complexes often have breed and weight limits and pet rent that could affect a ~50 lb dog",
-     "Listing has no description, sqft or availability date, so the details are unverifiable",
-     "Type is not stated, but the photo and name show a multi-unit complex",
-     "Rent for a 3bd in Cupertino is low-ish, which is plausible for an older complex but should be confirmed against the property's own site"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is a 3bd/2ba unit actually available for early February, and what is the exact square footage?",
-     "Are dogs allowed, and what are the breed and weight restrictions, pet deposit and monthly pet rent for a ~50 lb mixed breed?",
-     "Does any unit have a private patio, yard or ground-floor access?",
-     "What is the unit's layout, and has the kitchen been renovated (appliances, counters, storage)?",
-     "Which buildings are away from busy roads and freeways, and how noisy is the area?",
-     "What are the lease terms, deposit, fees and utilities included?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 4537,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/newark-story-bedrooms-baths-home/gp7D7Tmtc9rNSXsvksWQGm",
    "address": "",
    "unit": "",
@@ -31187,7 +31099,7 @@
   },
   {
    "key": "fp:cupertino:3:4537:",
-   "address": "",
+   "address": "The Pointe at Cupertino",
    "unit": "",
    "city": "Cupertino",
    "zip": "",
@@ -31195,11 +31107,13 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "The Pointe at Cupertino. Call (408) 317-4196. 3D TOURS badge shown.",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=5208d4d7-db24-40e9-8354-28a666b20000&mid=af668433-a2bb-4b97-acaf-179ee5c69876&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-10T13%3A20%3A17Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
    },
@@ -31209,11 +31123,21 @@
    "alert_kinds": [
     "recommendation"
    ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T14:22:52+00:00",
+   "lat": 37.3328909,
+   "lon": -122.0215841,
+   "first_seen": "2026-11-30T20:45:54+00:00",
    "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4537,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4537,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-10",
      "price": 4537,
@@ -31221,16 +31145,60 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
-   "geo": {},
+   "geo": {
+    "place_checked": true
+   },
    "walk": {},
    "details_checked": [],
    "listed_checked_at": "",
-   "ai": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "The only photo is the community pool and exterior of two-story buildings. The exterior looks reasonably maintained, but there is no information on the unit interior, finishes, light or layout.",
+    "yard": 0,
+    "yard_type": "shared",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "summary": "This is a 3bd/2ba unit in a managed multi-building apartment community (The Pointe at Cupertino) with a shared pool, listed with almost no details. It suits renters who are fine with a complex and a lower price, but it does not meet Cole and Mia's no-apartment-complex and private-yard criteria.",
+    "pros": [
+     "Rent of $4,537 is well under the $7,000 budget",
+     "3bd/2ba layout matches the bedroom and bath count",
+     "Cupertino location in Silicon Valley",
+     "Community amenities such as a pool are visible"
+    ],
+    "cons": [
+     "It is an apartment complex, which the couple wants to avoid",
+     "No private yard; only shared common areas and a pool",
+     "No square footage, so 1200+ sq ft is unverified",
+     "No pet policy stated, so Willy's eligibility is unknown",
+     "No interior photos, kitchen info, or availability date",
+     "Street noise, freeway proximity and walkability cannot be assessed"
+    ],
+    "red_flags": [
+     "Pet policy unknown; apartment complexes often have breed and weight limits and pet rent that could affect a ~50 lb dog",
+     "Listing has no description, sqft or availability date, so the details are unverifiable",
+     "Type is not stated, but the photo and name show a multi-unit complex",
+     "Rent for a 3bd in Cupertino is low-ish, which is plausible for an older complex but should be confirmed against the property's own site"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is a 3bd/2ba unit actually available for early February, and what is the exact square footage?",
+     "Are dogs allowed, and what are the breed and weight restrictions, pet deposit and monthly pet rent for a ~50 lb mixed breed?",
+     "Does any unit have a private patio, yard or ground-floor access?",
+     "What is the unit's layout, and has the kitchen been renovated (appliances, counters, storage)?",
+     "Which buildings are away from busy roads and freeways, and how noisy is the area?",
+     "What are the lease terms, deposit, fees and utilities included?"
+    ]
+   },
    "score": null,
    "breakdown": {},
-   "scored_price": null,
+   "scored_price": 4537,
    "notified": false
   },
   {
@@ -31270,6 +31238,162 @@
    ],
    "status": "filtered",
    "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3400 country dr|452|fremont",
+   "address": "3400 Country Dr",
+   "unit": "452",
+   "city": "Fremont",
+   "zip": "",
+   "price": 4067,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1430,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Located in Fremont, The Rexford welcomes you to your ideal East Bay home. It is optimally located and provides residents with a commuter- and pedestrian-friendly community in the heart of the Bay Area. With various one-, two-, and three-bedroom apartments, plus select two-story townhome-style residences, you're sure to find the right home for you. Each spacious apartment home includes open-concept floor plans accented by luxurious finishing touches such as quartz countertops, stainless-steel appliances, and wood-style floors. Additional amenities include an in-unit washer and dryer, ceiling fans, and a private balcony or patio to complete each space. Our pet-friendly community includes access to unrivaled amenities, including a top-of-the-line fitness center with cardio and weight machines, two swimming pools with surrounding barbecue and picnic areas, a community bike storage room, package lockers, and lushly landscaped walking paths throughout the community. For families, our community also offers an on-site Montessori school through grade three. Within 30 minutes or less, residents of The Rexford can access jobs and lifestyle amenities in San Jose, Palo Alto, Oakland, and other nearby cities. BART, The Dumbarton Bridge, and major interstates 880 and 680 are nearby to quickly whisk you off to the rest of the Bay Area. If you prefer to stay closer to home, AC Transit stops are just outside our community. Just minutes away from The Rexford you'll find a robust selection of schools, the Fremont Hub, where you will find an abundance of retail options, or if you are looking for a physical challenge, hiking at Mission Peak is less than 20 minutes away. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/ad601a4034f8e4bd55034c7907c91830-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/ad601a4034f8e4bd55034c7907c91830-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/mq37U8RPLA9HpGaH87Y-Aw~~/AAAAARA~/bnIScGpMsFHaDzBYsgqT5t3DNYLXkKO1AT9eebFeakKhzchIC5U04u-Wz7IjB_1jQMdeTtu-QEIDrk1UIhb0GjE6LYLpcFgg18QwLSXWDLBem6EjTlfXbF_y48stH7OpvyZY4V3cJxozi36GQHC9aA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fthe-rexford%2F5XjSr7%2F%3Fz%26rtoken%3Da8d15a3e-859d-471d-bf5a-a1243b3a47ab%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210143452f6ff7ab5b0bba6e2%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T17:20:12+00:00",
+   "last_seen": "2026-12-10T17:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4067,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "600 epic way|3-441|san jose",
+   "address": "600 Epic Way",
+   "unit": "3-441",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5127,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1213,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Looking for stress-free living at a tech-central location enhanced by an array of deluxe amenities? Look no further than Epic apartments in San Jose, CA for the inspired modern lifestyle you desire. Our pet-friendly and GreenPoint-rated community welcomes you home with spacious floor plans and stylish interiors. Each studio, one-, two-, and three-bedroom apartment home features efficient layouts with lofty ceilings, air conditioning, and an in-unit washer and dryer. Sleek cabinetry, stainless steel appliances, and wood-style flooring finish each kitchen, while wide windows illuminate each residence with ample natural light. Just outside your door is a world of seemingly endless amenities. Get fit at your choice of fitness center or pool, unwind at the spa, in the library, or on the putting green, or lavish your loyal companion at the dog park or pet spa. Quality time with friends and neighbors is best spent in the barbecue area, game room, or while enjoying a film in the theater. All of this, without ever leaving our community. Whether staying close to home or commuting out across the Bay Area, getting around is easy via the nearby VTA Light Rail. Major commute routes are also easily accessible to take you to Silicon Valley's major tech employers or south to the surf and sun of Santa Cruz. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f3d5729fc337a07f38f1f003b0a25268-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/f3d5729fc337a07f38f1f003b0a25268-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/_ZWoL1JWevjnWoHV0NECgw~~/AAAAARA~/uKdqtSIQeZXLHugcEBqmnMdT-eb2Uk5YHvwN16rMpjF4NlaSW3RsZtlG-12dD70sHEJZMHuUZHyZ_beo53LqhapnkTYx-eOwmuI7ZPnIwhIJj5JieiKFY8v3-YxpoJifpK3t3vBx8w7hyulYz4kPxQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fepic%2F5Xn9bZ%2F%3Fz%26rtoken%3D73a6bc2c-b199-40cd-abbc-3b420a4b2f58%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210144125eb5f94e15142035e%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T17:20:12+00:00",
+   "last_seen": "2026-12-10T17:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 5127,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/milpitas-fully-remodel-bedroom-house-in/8qeKkLz08RGbr6yQd2pFwQ",
+   "address": "",
+   "unit": "",
+   "city": "Milpitas",
+   "zip": "",
+   "price": 4800,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1705,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Fully remodel 3-bedroom house in Milpitas!",
+   "photos": [
+    "https://images.craigslist.org/00000_9dJo1lMMKLd_0lM0h8_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/milpitas-fully-remodel-bedroom-house-in/8qeKkLz08RGbr6yQd2pFwQ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T17:20:12+00:00",
+   "last_seen": "2026-12-10T17:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
    "flags": [],
    "geo": {},
    "walk": {},
