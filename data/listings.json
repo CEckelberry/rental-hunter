@@ -1,15 +1,131 @@
 {
  "meta": {
-  "last_run": "2026-12-10T05:22:28+00:00",
+  "last_run": "2026-12-10T14:24:24+00:00",
   "last_counts": {
-   "raw": 3,
-   "new": 1,
-   "updated": 1,
-   "delisted": 1
+   "raw": 19,
+   "new": 7,
+   "updated": 3,
+   "delisted": 0
   },
-  "active": 23
+  "active": 25
  },
  "listings": [
+  {
+   "key": "985 las palmas dr||santa clara",
+   "address": "985 Las Palmas Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 4900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1370,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This property is available. Please inquire on this site to schedule a showing. \n\nWelcome to 985 Las Palmas Drive, a beautifully maintained and stylish home located in the heart of Santa Clara, CA 95051. This charming property greets you with striking curb appeal featuring lush landscaping, a vibrant red front door, and an expansive attached garage. Inside, you will find a bright and spacious open-concept living area highlighted by vaulted beam ceilings, rich wood-style flooring, and a classic white-brick fireplace. The adjacent kitchen is a chef's dream, boasting sleek white cabinetry, gorgeous marble-patterned countertops, stainless steel appliances, and abundant natural light pouring through skylights and large windows. \nBeyond the main living spaces, this home offers comfortable bedrooms, including a serene primary suite designed for ultimate relaxation, alongside pristine, modern bathrooms featuring elegant fixtures and glass-enclosed showers. Additional interior highlights include a versatile sunroom bathed in sunlight, perfect for quiet mornings or entertaining, as well as a spacious indoor laundry area and ample storage options throughout. Step outside into the fully fenced backyard oasis, which showcases a lovely patio space, meticulous hardscaping, a detached storage shed, and plenty of room to unwind or host outdoor gatherings in the pleasant California climate.\n\nAvailable: 12/11/2026\nHeating: ForcedAir\nCooling: Central\nAppliances: Refrigerator, Range Oven, Dishwasher\nLaundry: In Unit\nParking: Attached Garage, 4 spaces\nPets: Dogs Allowed, Cats Allowed\n\nSecurity deposit: $4,900.00\nIncluded Utilities: None\n\nAdditional Deposit/Pet: $500.00\n\nThis property has a home security system.\n\nDisclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.\n\nThis property is listed by Ziprent on behalf of the property owner for tenant placement services only.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ask8orSLixJR-14v93GmMA~~/AAAAARA~/UE6IrS7Div8ceP7TPW_yzXUoK_cz95ecl34ofPeNNXsrgq_8C2A1-uQRa9eRMpSBUcBs8_zGmIIBGlMRMXqQlWF3ZQxwsGRRemQMHuQWiWedfcTxoHQQrAzQPcSMoXdwzx40CNPB0JplCCBter9B1w~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19595612_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95dfda10-d78e-4e4f-8932-f062cce14846%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210091339eb4bd95e734f2e2a%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.343530827123,
+   "lon": -121.970597640038,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4900,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-10T14:24:18+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Description says sleek white cabinetry, marble-patterned countertops, stainless steel appliances, skylights and lots of natural light. No interior photos to confirm, so this rests on text alone.",
+    "overall_quality": 7,
+    "quality_notes": "Text describes a well-maintained, stylish home with vaulted beam ceilings, wood-style floors, skylights, modern bathrooms and a sunroom. The only photos are exterior, showing a tidy mid-century facade with drought-tolerant landscaping. Interior quality is unverified by photos.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba, 1370 sq ft single-family home in Santa Clara with a fully fenced backyard, patio, 2-car garage and an updated-sounding kitchen, listed at $4,900. It suits Cole, Mia and Willy well on paper, though the interior needs to be verified at a showing.",
+    "pros": [
+     "Dogs explicitly allowed with no weight limit stated",
+     "Fully fenced backyard with patio and storage shed",
+     "Rent of $4,900 is within the normal range and well under budget",
+     "3bd/2ba, 1370 sq ft meets size requirements",
+     "Kitchen described with stainless appliances, marble-look counters and skylights",
+     "In-unit laundry, central AC, and an attached garage with parking",
+     "Street looks like a quiet residential street",
+     "Pet deposit is modest at $500"
+    ],
+    "cons": [
+     "No interior photos, so the described finishes can't be confirmed",
+     "Available 12/11/2026, so it may be taken or need a vacancy overlap before early February",
+     "Utilities not included",
+     "Walkability unknown, no walk score given"
+    ],
+    "red_flags": [
+     "Showing is by inquiry only through the site, so confirm you can see it in person before paying anything",
+     "Listed through Ziprent as agent for the owner; verify the owner and agent are legitimate"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Can the move-in date be pushed to around Feb 1, 2027, given the 12/11/2026 availability?",
+     "Are there any dog breed or weight restrictions, and is the $500 pet deposit refundable?",
+     "Can we see the interior in person or get interior photos?",
+     "Is the backyard fully fenced and secure for a ~50 lb dog?",
+     "What is the lease term and are 12 months available?",
+     "How busy is the street, and is it a through street?",
+     "Which utilities do tenants pay, and what are the typical monthly costs?"
+    ],
+    "v": 3
+   },
+   "score": 78.9,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 2.6,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 4900,
+   "notified": true
+  },
   {
    "key": "20234 pacifica dr||cupertino",
    "address": "20234 Pacifica Dr",
@@ -214,7 +330,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -2227,6 +2343,152 @@
    "notified": true
   },
   {
+   "key": "1121 s stelling rd||cupertino",
+   "address": "1121 S Stelling Rd",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 6350,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1602,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This single-family home is located at 1121 S  Stelling Rd, Cupertino, CA. 1121 S  Stelling Rd is in the Monta Vista South neighborhood in Cupertino, CA and in ZIP code 95014. This property has 4 bedrooms, 2 bathrooms and approximately 1,602 sqft of floor space.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/63d070716b183f32c60f73ce470d8b38-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/63d070716b183f32c60f73ce470d8b38-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/63d070716b183f32c60f73ce470d8b38-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/63d070716b183f32c60f73ce470d8b38-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9b66b3bea6a250c395bae710bf12c5d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/af75f6f6144adabc378014102c90ad0b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2faa4e35ae3dc9e7ce4441fdadb0c2c5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d8f96300fe1c3a83c274304d5352c44e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4088e9167e56c4ac3da37f570fa4e911-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d9ee212233c262bdaa1474d290e8c928-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ac592df6abbf71d055873f755fc02614-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5b2cb2d22c868ec8cfa441fe45e02e30-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e5b5073a77d4d99a812ffb3d0f07bb83-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/832dc91932dec4d5648632c91fbdf6c9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/63d070716b183f32c60f73ce470d8b38-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/_E96RM_tgaOf_RJ9xrqfZA~~/AAAAARA~/iNSa3xTqqmoYZmM7Pevw2EFdetLfwrOjsZo4ryLuw1D_bS0rhfoXBop6HUXl129Aks4ibhr_tzLouvKCl5C4kg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%26alrt%3Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1121-s-stelling-rd-cupertino-ca-95014-19636632%253Falat%253De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%2526alrt%253Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1796881255704",
+    "zillow": "https://click.mail.zillow.com/f/a/GmNVosGvSsq8H7a3Ed0u3Q~~/AAAAARA~/uBlVBM2tVV8AOu3V3JUpChZ3rh1GFH_f5dULUCX-Rrn2pFe3C1CfDVQL_IC4cVXv5nmKLBpKuM6cTBlsxin-WdnCQ21ZKaFYieYmyMursvoxMJkN8FkJx16G3nDbyTATzZANrHcKjCP-px3O97TB6Q~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19636632_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dc6365c2a-61d5-4388-8a1f-30101ced154d%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612100540552584b1a690b62efa%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.304793830487,
+   "lon": -122.041513408211,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 6350,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.19,
+    "freeway_name": "CA 85",
+    "arterial_meters": 811,
+    "arterial_name": "South De Anza Boulevard",
+    "rail_meters": 800,
+    "street_name": "South Stelling Road",
+    "street_class": "secondary",
+    "street_lanes": "2",
+    "street_maxspeed": "35 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-10T14:24:18+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "Photo shows an open kitchen with wood shaker cabinets, stainless fridge and dishwasher, granite-style counters, tile backsplash and recessed lighting. It looks updated and reasonably spacious, though the cabinets are a bit dated in tone and the range isn't visible.",
+    "overall_quality": 7,
+    "quality_notes": "Interior photos show hardwood floors, fresh gray paint, recessed lights, ceiling fans, a gas fireplace and an open kitchen/dining/living layout with good light. Rooms are staged, so true condition is unclear, but it looks well kept. No exterior or yard photos.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 4-bed, 2-bath, 1,602 sq ft single-family home in Cupertino's Monta Vista South with an updated open kitchen, hardwood floors and a fireplace. It suits Cole and Mia if the pet policy and yard check out, but it sits close to CA-85.",
+    "pros": [
+     "4 bedrooms, 1,602 sq ft, exceeds their space needs",
+     "Single-family home with a $6,350 rent that is within budget and normal for Cupertino",
+     "Updated open kitchen with stainless appliances",
+     "Hardwood floors, recessed lighting, fresh paint and good natural light",
+     "Extra bedroom works as a home office for two software engineers",
+     "Street is a 2-lane, 35 mph secondary road, not an arterial; the nearest arterial is about 800 m away"
+    ],
+    "cons": [
+     "About 0.19 miles from CA-85, so freeway noise is possible",
+     "Not on a cul-de-sac",
+     "No photos of the yard or exterior, so yard status is unknown",
+     "Pet policy not stated",
+     "Availability date not stated",
+     "Description is generic boilerplate with no real details",
+     "Photos appear staged"
+    ],
+    "red_flags": [
+     "Pet policy not stated; dogs may not be allowed or may carry a weight limit for a 50 lb dog",
+     "Freeway CA-85 is only about 0.19 miles away, so noise could be an issue",
+     "Description is generic and uninformative; no yard info"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? Any pet deposit or pet rent?",
+     "Is there a private, fenced yard? How big is it?",
+     "How much freeway noise from CA-85 is audible inside and in the yard?",
+     "Is the home available around Feb 1, and what lease terms are offered?",
+     "Which utilities are included, and who handles yard maintenance?",
+     "Is there a garage or covered parking, and in-unit laundry?",
+     "Can we tour in person before applying?"
+    ],
+    "v": 3
+   },
+   "score": 61.7,
+   "breakdown": {
+    "quiet_location": 5.0,
+    "kitchen": 8.4,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.5,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 6350,
+   "notified": true
+  },
+  {
    "key": "1266 fernside st||redwood city",
    "address": "1266 Fernside St",
    "unit": "",
@@ -2664,7 +2926,7 @@
    "lat": 37.3400003,
    "lon": -122.0415986,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -5408,7 +5670,7 @@
    "lat": 37.357648543435,
    "lon": -121.992589399971,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -11277,7 +11539,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-11-30T20:45:54+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -12969,7 +13231,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95050",
-   "price": 4250,
+   "price": 4100,
    "beds": 3,
    "baths": 2,
    "sqft": 1250,
@@ -12989,16 +13251,22 @@
     "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.34918269981,
    "lon": -121.961632417968,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-03T15:23:28+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
      "price": 4250,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4100,
      "source": "zumper"
     }
    ],
@@ -15664,7 +15932,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "95117",
-   "price": 6250,
+   "price": 5999,
    "beds": 3,
    "baths": 2,
    "sqft": 1491,
@@ -15687,16 +15955,21 @@
    "lat": 37.3174555,
    "lon": -121.9532931,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-03T02:42:15+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 6250,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5999,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "outside search area (San Jose)",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {
     "place_checked": true
@@ -18567,7 +18840,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21879,7 +22152,7 @@
    "lat": 37.307266323529,
    "lon": -121.963390891524,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -23544,7 +23817,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -28621,7 +28894,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -28672,7 +28945,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T14:19:37+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -30740,6 +31013,267 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2579 fordham st||east palo alto",
+   "address": "2579 Fordham St",
+   "unit": "",
+   "city": "East Palo Alto",
+   "zip": "94303",
+   "price": 4400,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Fully furnished, single-level 2BR/1BA home in East Palo Alto with its own private entrance and a private fenced backyard, available for stays of 30 days or longer. Move-in ready for relocations, home remodels, work assignments, travel nurses, insurance stays and families between homes.\n\nSearching for an unfurnished rental? This home is ready from day one: no furniture to buy or move, no utility accounts to open and no internet to set up. Bring your suitcase and start living.\n\nWHY THIS HOME\n- 5 minutes to Meta HQ, 15 minutes to Stanford Hospital\n- A sit-stand desk with an external monitor in both bedrooms\n- Private fenced backyard with a covered patio, for this home only\n- Jack Farrell Park directly across the street\n- Pet friendly\n- Local team that responds within an hour\n\nTHE HOME\nVaulted ceiling with a full wall of glass onto the patio, wall-mounted smart TV, wood-look flooring, ceiling fans and central heating. Fresh linens, extra pillows and blankets, towels and starter supplies are ready when you arrive.\n\nKITCHEN\nGas range and oven, dishwasher, refrigerator with freezer, microwave, toaster, blender, rice cooker, pressure cooker, electric kettle and drip coffee maker, with coffee and tea provided. Cookware, knives, dishes, glassware and utensils stocked for real cooking. Dining table that seats four.\n\nBEDROOMS\nBedroom 1: king bed, dresser and a sit-stand desk with monitor at the window.\nBedroom 2: queen bed, two nightstands, closet and a second sit-stand desk with monitor.\nTwo people can take calls at the same time in separate rooms. Room-darkening blinds in both.\n\nBATHROOM\nOne full bathroom with bathtub. Shampoo, conditioner, body soap and a hair dryer provided.\n\nBACKYARD\nFenced and gated, used only by this home. Covered patio with seating and outdoor dining, mature trees and room for a pet to be outside.\n\nLOCATION\nQuiet residential street, park directly across.\n5 min to Meta HQ | 12 min to Google | 13 min to Stanford University\n8 min to downtown Palo Alto | 11 min to Caltrain\nKaiser Redwood City 11 min | Lucile Packard 14 min | Stanford Hospital 15 min | Sequoia Hospital 16 min | VA Palo Alto 20 min\nSJC 24 min | SFO 26 min\n\nCHECK-IN AND LOCAL SUPPORT\n- Keypad self check-in, so you arrive on your own schedule\n- Repair requests answered within an hour by our local team\n\nRENTAL DETAILS\n- $4,400 per month, based on a 3 month stay. Actual rent may be higher or lower depending on length of stay, season and move-in date. Message us your dates for an exact quote\n- 30 day minimum\n- $1,000 security deposit\n- Utilities included: electricity, gas, water, trash and WiFi\n- One off-street parking space in the driveway\n- Pet friendly, one pet, $140 per month pet fee (please tell us about your pet)\n- Deposit and pet fee are negotiable\n- Washer and dryer on site, shared with the studio at the front\n- No smoking anywhere on the property, no parties or events\n- In-person and live video tours available by appointment. Message us to schedule\n\nIMPORTANT PROPERTY INFORMATION\n- A separate studio at the front of the property is rented independently, with its own entrance and no shared indoor space. The washer and dryer are the only shared item.\n- Central heating, no air conditioning.\n- The brick fireplace is decorative and not for use.\n- Shoes-off home. Quiet hours 9 PM to 8 AM.\n- Exterior security cameras on the property; smoke and carbon monoxide alarms inside.\n\nYOUR NEXT HOME IN EAST PALO ALTO\nRelocation companies, insurance adjusters, corporate housing coordinators and brokers are welcome to reach out.\nMessage us with your move-in date, length of stay, number of people and any pets, and our local team will get back to you within the hour.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/dd2b30073e7572893e1a02724a96c16d-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/dd2b30073e7572893e1a02724a96c16d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/65083d242b37f94384ad0de2d12c99d3-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/aa4c5ba24bf89ec747ed3f7fe538186d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4fd869b50ed86736d29d98e98418a04f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/48f327276172ce7767dc030c730ecad9-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/2579-fordham-st-east-palo-alto-ca-94303-1m7hypk/pad?nid=a2e36cb4-f46a-11f1-850a-22219da6517f&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4400,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "19920 olivewood st|1716d|cupertino",
+   "address": "19920 Olivewood St",
+   "unit": "1716D",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4537,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1212,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. The Pointe at Cupertino in Cupertino, CA invites you to discover elegant townhome-style apartment homes situated in a vibrant and welcoming community. Our two- and three-bedroom floor plans offer the perfect foundation to design a home that suits your specific needs. Each apartment home for rent includes wood-style flooring, designer kitchen cabinetry, quartz countertops, stainless steel appliances, and a washer and dryer. Within our pet-friendly community, enjoy amenities that make you feel at home. Take a swim in the pool, get fit in our on-site fitness center, and enjoy some fresh air on our community playground. Some of the world's most innovative minds are proud to call Cupertino home, and it won't take long for you to understand why. Around Cupertino you will find convenient shopping, arts and culture, plus a variety of parks and recreation. This community offers a unique \"small-town vibe\" demonstrated by our many year-round community events at Main St Cupertino. Our location is also close to highways 280 and 101, inviting you to explore all of the Bay Area. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/fa0dfd2aeff01be48a7a94657b228aca-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/fa0dfd2aeff01be48a7a94657b228aca-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/fFsy3tLnIirBMkvodi5jag~~/AAAAARA~/nT1Gh6hcCZ1MDdwf3yU0KSlg4lajFDD9jEQHNk3w9QQqPBiQ8f2hVk35_1YTAJPwogfHYgBayCeZH89TA1xKJ0isJzWVTTFhCG-fOeDGZj4ha6IMn3If9x8abX03qUDj60zceDb-ZZOhQO7u01YX7w~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fcupertino-ca%2Fthe-pointe-at-cupertino%2F5XjTzR%2F%3Fz%26rtoken%3D45a70174-9190-418e-a6bd-f201bb1a0e24%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210073839ef20c58a0442386e%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4537,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "24405 calaveras rd||hayward",
+   "address": "24405 Calaveras Rd",
+   "unit": "",
+   "city": "Hayward",
+   "zip": "94545",
+   "price": 4685,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2264,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Welcome to 24405 Calaveras Rd, a bright, beautifully kept 4-bed, 2-bath Shapell-built home in Hayward's quiet College Park neighborhood. Vaulted ceilings, abundant natural light, pristine fresh paint, LVP flooring and central heating and cooling set the tone. Relax by the cozy fireplace in spacious living and dining rooms, and cook in a kitchen with granite counters, ample cabinets and a sunny breakfast nook. Two bedrooms and a full bath downstairs are ideal for multi-generational living, guests or a home office. Upstairs offers a generous primary suite plus a large fourth bedroom/bonus room with wet bar. \n\nThe highlight is your own backyard orchard: avocado, orange, fig, cherry, pomegranate, olive and pear trees, framed by blooming roses and a patio for outdoor dining. Indoor laundry, 2-car attached garage and generous storage. \n\nQuick access to the San Mateo Bridge, I-880 and Hwy 92, with shopping and dining nearby. Meticulously maintained and move-in ready!\n\nLease Terms and Disclosures\nAvailable for a lease start date of January 1, 2027 (flexible). Offered with a one-year lease. The home will be leased to the best-qualified applicant based on credit score, credit history, income-to-debt ratio, lease start date, and offer price. Application fee is $49 per adult. We accept Zillow rental applications. Screening includes credit, background, rental reference, employment, income and identity verification. Minimum credit score is 650 FICO. Gross income must be at least 3x the monthly rent. Security deposit equals one month's rent. Residents pay all utilities and handle landscaping and yard care, including the fruit trees. Renter's insurance with at least $100,000 in personal liability coverage is required.\n\nSmoking: Smoking is permitted outdoors only, at least 15 feet from doors and windows. Indoor smoking, including vaping and cannabis, is strictly prohibited. Residents must use covered, non-flammable ashtrays and fully extinguish all smoking materials. Residents are responsible for all cleaning, odor removal and damage caused by smoking.\n\nPets: Pet-friendly. $75 monthly pet rent per pet, two-pet maximum, $500 pet deposit per pet. No breed or weight restrictions.\n\nFireplace: Wood-burning fireplace available for resident use. Use a screen, burn only seasoned firewood, never leave a fire unattended, and follow Bay Area \"Spare the Air\" no-burn days. Working smoke and carbon monoxide detectors are provided and must not be disabled.\n\nParking: 2-car attached garage, fully available to residents. \nPhotos are representative and furnishings shown are for staging only. Leased as-is with no upgrades or alterations implied.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f87b5c83770ffbc8e9d74beb0ec2d66a-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/f87b5c83770ffbc8e9d74beb0ec2d66a-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/37r-MIjgduRdwxbBgC-3qg~~/AAAAARA~/5FyzLUVBOgR90dYakO2HxNgPMRdOxSejhX03GwjgrZ1ab8gZdoWf4FyvHaxRMG4bOWnCrh7Sx59HipKeIvroqpaEQvgVO0NK04S84fDo3n0T3ddmhvd6RMa_du9FjwnnNHczGIl0O8rxSS1KUPdibg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F24978082_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D6dadc8af-94a4-4a46-9c93-6439d7a32ad6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210074155a844de522f03886b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.649089209009,
+   "lon": -122.108683520829,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4685,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Hayward)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4537:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4537,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Pointe at Cupertino. Call (408) 317-4196. 3D TOURS badge shown.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=5208d4d7-db24-40e9-8354-28a666b20000&mid=af668433-a2bb-4b97-acaf-179ee5c69876&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-10T13%3A20%3A17Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4537,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "517 hope ter||sunnyvale",
+   "address": "517 Hope Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4250,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v72a66cn0zgn04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=5208d4d7-db24-40e9-8354-28a666b20000&mid=af668433-a2bb-4b97-acaf-179ee5c69876&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-10T13%3A20%3A17Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-10T14:22:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4250,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
