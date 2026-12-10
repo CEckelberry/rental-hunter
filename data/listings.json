@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-10T02:31:12+00:00",
+  "last_run": "2026-12-10T05:22:28+00:00",
   "last_counts": {
-   "raw": 36,
-   "new": 6,
-   "updated": 5,
-   "delisted": 0
+   "raw": 3,
+   "new": 1,
+   "updated": 1,
+   "delisted": 1
   },
-  "active": 24
+  "active": 23
  },
  "listings": [
   {
@@ -78,8 +78,8 @@
      "source": "redfin"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Realtor: off market)",
    "flags": [
     "confirm Feb 1 availability"
    ],
@@ -101,7 +101,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show an open kitchen with a large center island with sink, granite counters, black granite backsplash, wall oven, electric cooktop, skylight, recessed and pendant lighting, and plenty of white cabinets. The cabinets and island look original, painted white and green, so it is spacious and functional rather than fully modern.",
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -677,7 +677,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully renovated galley-style kitchen with white raised-panel cabinets, quartz counters, glass tile backsplash, stainless gas range with hood, farmhouse sink, pot filler, stainless fridge, and a peninsula with seating. Storage looks plentiful. It is somewhat narrow, but very nicely updated.",
@@ -819,7 +819,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a bright, functional kitchen with stainless appliances (gas range, French-door fridge, dishwasher, microwave), recessed lights, under-cabinet lighting and plenty of oak cabinets. However, the oak cabinets and tile countertops are dated, so it is clean and well equipped but not a high-end update.",
@@ -1236,7 +1236,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "Photo shows a U-shaped kitchen with a peninsula, a lot of counter space, a white electric range, dishwasher and a hood. It is clearly dated: dark brown cabinets, laminate counters, and old-style outlets. Functional and roomy but not updated.",
@@ -1362,7 +1362,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -1896,7 +1896,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a refreshed kitchen with a new stainless fridge, wall oven, microwave, dishwasher and cooktop. Plenty of cabinets and counter space, plus a skylight and tile floors. The cabinets and laminate-style counters are dated, so it is clean and functional rather than high-end.",
@@ -2554,7 +2554,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -2837,7 +2837,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen; only exterior photos and a one-line description. Rated neutral at 5.",
@@ -4244,7 +4244,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-09T17:17:10+00:00",
+   "listed_checked_at": "2026-12-10T05:22:01+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -25171,7 +25171,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3297,
+   "price": 3327,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -25195,11 +25195,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-06T15:16:26+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-10T05:21:57+00:00",
    "price_history": [
     {
      "date": "2026-12-06",
      "price": 3297,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3327,
      "source": "craigslist"
     }
    ],
@@ -26848,7 +26853,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-10T05:21:57+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -30674,6 +30679,66 @@
    "walk": {},
    "details_checked": [
     "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "932 september dr||cupertino",
+   "address": "932 September Dr",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 7500,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1977,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Move-in ready single story Cupertino home. This residence combines classic warmth with modern updates and flexible living space. Updated kitchen with stainless steel appliances and professionally painted cabinetry paired with renovated bathrooms. Hardwood floors and LVT throughout the home. Venting skylights for natural light and fresh air.\n\nOwner pays electricity and pays gardening service. Tenant responsible for water, gas. Furnace only gas appliance.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f271725029f9ef83c12d7b767b5a747a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f271725029f9ef83c12d7b767b5a747a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d1752f457205a08fa1be5d6792e134fb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58da14111791ae753f050481ee344b16-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/803f893d496427705c6228d707952a41-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a01b6d80b2b6a03532f047cc70a15ec3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/633ca2e816d519e55877718061dd80c9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f46e5932fbab793a1a9e30217e170617-full.jpg",
+    "https://z.trulia.com/routing/email/trulia-prop-img/t-279_src/19636342_zpid/p_l_idt/1796870389_ts/"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/UEygwbUaSijEKuwezpz0iA~~/AAAAARA~/S3FYnOCVF-t4Z_4ZpGGu0NS8JiEGQQZ7n42_tsEaJMo6M_-fCW87wxMolchsF7TSnjjjAZtR1rotJxy7b9g_qw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%26alrt%3Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F932-september-dr-cupertino-ca-95014-19636342%253Falat%253De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%2526alrt%253Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1796870390092"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T05:21:57+00:00",
+   "last_seen": "2026-12-10T05:21:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 7500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "rent $7,500 > $7,300",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
