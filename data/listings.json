@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-11T17:20:29+00:00",
+  "last_run": "2026-12-11T20:20:30+00:00",
   "last_counts": {
-   "raw": 15,
-   "new": 3,
-   "updated": 2,
-   "delisted": 1
+   "raw": 9,
+   "new": 2,
+   "updated": 4,
+   "delisted": 0
   },
   "active": 27
  },
@@ -8530,7 +8530,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3156,
+   "price": 3176,
    "beds": 2,
    "baths": null,
    "sqft": 1004,
@@ -8539,7 +8539,8 @@
    "available_date": "",
    "description": "$3,156 - 2br - 1004ft 2 - Dream Bigger, Live Better: Move in Today! (Fremont)",
    "photos": [
-    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
+    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg",
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3tnHwbpLZutEuy7iV6QHc7"
@@ -8553,11 +8554,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
      "price": 3156,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3176,
      "source": "craigslist"
     }
    ],
@@ -9375,7 +9381,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -9615,7 +9621,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-03T15:23:28+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -13196,15 +13202,22 @@
    "unit": "2-ID1498",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5710,
+   "price": 5650,
    "beds": 2,
    "baths": null,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New rental at 743 Roble Ave #2-ID1498 in Los Altos Hills (from $5.71K). $5,710/mo, 2 beds, 743 Roble Ave #2-ID1498, Menlo Park, CA 94025. Matches saved search: Los Altos Hills 2 Beds Up to $7300.",
-   "photos": [],
+   "description": "Show up and start living from day one in Menlo Park with this sophisticated two bedroom Blueground apartment. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Downtown Menlo Park home. (ID #SFO1498)\n\nThe advertised rate of $5,650/month is the lowest available price, based on a 10 month(s) and 17 day(s) stay with a move-in date of June 4, 2027.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom apartment. Ideally located in Menlo Park, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This apartment also offers in-apartment laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.\nAlso note\n\nThere are stairs leading up to the entrance of this apartment, but no elevator",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/5c6c53a7d2d520083beeb8cb85db4165-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5c6c53a7d2d520083beeb8cb85db4165-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/5f6a546d2d22cdba9103fb18d5e4368d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/16a145cf73ca5c3f5728e1b9e392c706-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/84e6853f890532ab023f17814fe2fece-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/8e67579b78380bfef48a36b6d8bcf634-rentals_large_1200_1200.webp"
+   ],
    "urls": {
     "hotpads": "https://hotpads.com/743-roble-ave-menlo-park-ca-94025-ttv4s7/2-id1498/pad?nid=222ee48b-ecff-11f1-8583-f2d1cd8ed1e1&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
@@ -13217,11 +13230,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
      "price": 5710,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5650,
      "source": "hotpads"
     }
    ],
@@ -13230,7 +13248,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -20084,15 +20104,21 @@
    "unit": "2-ID1866",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5280,
+   "price": 5220,
    "beds": 2,
    "baths": 1,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "",
+   "description": "Discover the best of Menlo Park, with this two bedroom apartment in Downtown Menlo Park. It'll be easy to simply show up and start living in this furnished apartment with its fully equipped kitchen, living room, and our dedicated, on-the-ground support. (ID #SFO1866)\n\nThe advertised rate of $5,220/month is the lowest available price, based on a 11 month(s) and 14 day(s) stay with a move-in date of June 24, 2027.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom apartment. Ideally located in Menlo Park, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This apartment also offers in-apartment laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
    "photos": [
+    "https://photos.zillowstatic.com/fp/4b05c384c3b2cbdec41f840de54b3431-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4b05c384c3b2cbdec41f840de54b3431-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4ea578a2b2c9cdace428e61740280f9f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/4a8120508f76cac5e3023d0eb1ebb464-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/5f7b55c88448fbb1d3fb5ff2b002381e-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/bb6ffb3365a3925c4847eadb55554b42-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/911886478/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
@@ -20110,7 +20136,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T15:23:28+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -20121,6 +20147,11 @@
      "date": "2026-12-05",
      "price": 5280,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5220,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -20128,7 +20159,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -29107,7 +29140,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-08T14:19:23+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -32244,7 +32277,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3207,
+   "price": 3176,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -32253,7 +32286,8 @@
    "available_date": "",
    "description": "Public transportation close by! Great commuter location. 2 bed, 2.5 ba",
    "photos": [
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-public-transportation-close-by/qX1TuMsbaqbgwgEHa5N5S1"
@@ -32267,11 +32301,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T23:19:54+00:00",
-   "last_seen": "2026-12-10T23:19:54+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
      "price": 3207,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3176,
      "source": "craigslist"
     }
    ],
@@ -33422,6 +33461,109 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "777 hamilton ave|c303|menlo park",
+   "address": "777 Hamilton Ave",
+   "unit": "C303",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 6297,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1448,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Upscale living and community convenience go hand in hand at 777 Hamilton apartments in Menlo Park, CA. Select your new home from our 7 diverse floor plans including one-, two-, and three-bedroom apartments for rent. Each home is finished in ultra-modern style with sleek cabinetry, quartz countertops, and wood-style flooring. Convenient features such as an in-home washer and dryer and energy efficient stainless steel appliances round out each home. Our pet friendly community boasts an incredible array of amenities for you to enjoy. Relax in our resort-style spa or hang out in the barbecue area complete with bar seating and a large-screen TV. Your canine companion will have plenty of room to play in our community dog park, and you can keep fit in our 24-hour fitness center. Just outside our community, you'll find endless entertainment at your disposalfrom outdoor adventures like hiking the Stanford Dish to culinary experiences at the many fantastic restaurants on the Peninsula. For commuters, 777 Hamilton is the ideal destination for Bay Area living with quick access to Highway 84 taking you to the East Bay, Highway 101 for travel throughout the Peninsula, and Caltrain for car-free commuting. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6b08d889ba98e501edadd0fd88d7ec9b-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/6b08d889ba98e501edadd0fd88d7ec9b-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/X7SIJcJRY0LYaO8FPvb8rQ~~/AAAAARA~/o6e2LCYbrtsuuIFdFhGftBsPJDxrakHB7u86nlfyHHBAr69pXfCAj0sOA4ibItai0FeIwjuTD03AJDXRHnI3YmzvJE_u4geYzAMpiXWPHGeUnCnS9jweXqHjPoCsVI4QYNx2KmMkRTf09-ico8WVLA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fmenlo-park-ca%2F777-hamilton%2FChRS2c%2F%3Fz%26rtoken%3Dcedc0cf5-b041-4db0-9309-cfafe039d793%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261211174326d128f9c2f6db3f59%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T20:20:22+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 6297,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/f7Rvrm6VSEAkahXqpvPPsN",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 4999,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1105,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Fully updated Westside 2-bed+office, 2-bath home, washer/dryer, yard!",
+   "photos": [
+    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/f7Rvrm6VSEAkahXqpvPPsN"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T20:20:22+00:00",
+   "last_seen": "2026-12-11T20:20:22+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4999,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1105 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
