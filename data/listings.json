@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-11T02:29:45+00:00",
+  "last_run": "2026-12-11T05:21:20+00:00",
   "last_counts": {
-   "raw": 38,
-   "new": 6,
-   "updated": 6,
-   "delisted": 1
+   "raw": 1,
+   "new": 1,
+   "updated": 0,
+   "delisted": 0
   },
   "active": 27
  },
@@ -28237,70 +28237,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:3610:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3610,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "2BR in the heart of Mountain View (mountain view)",
-   "photos": [
-    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://images.craigslist.org/00T0T_hjDP18yFdj8_0aJ077_300x300.jpg"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vr2m6zca0xok04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e40b9386-d509-418e-9223-7790534c835e&mid=77bb669a-65b7-431f-bc54-12a64587be68&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-07T23%3A43%3A15Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-    "craigslist": "https://www.craigslist.org/view/d/mountain-view-2br-in-the-heart-of/bbpM4WYMh41aXtJKxmgigc"
-   },
-   "sources": [
-    "zumper",
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-07T23:51:43+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "price": 3590,
-     "source": "craigslist"
-    },
-    {
-     "date": "2026-12-04",
-     "price": 3595,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-07",
-     "price": 3610,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:3744:",
    "address": "",
    "unit": "",
@@ -32492,24 +32428,44 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "2BR in the heart of Mountain View (mountain view)",
    "photos": [
-    "https://img.zumpercdn.com/783514871/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/783514871/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00T0T_hjDP18yFdj8_0aJ077_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/va206rcz04mo04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e21a9cfe-490e-4bc8-a0f7-22a0fef5c0a3&mid=c0f83011-fb71-4034-bf6b-c5b384f434f1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-10T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/va206rcz04mo04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e21a9cfe-490e-4bc8-a0f7-22a0fef5c0a3&mid=c0f83011-fb71-4034-bf6b-c5b384f434f1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-10T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-2br-in-the-heart-of/bbpM4WYMh41aXtJKxmgigc"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-11T02:28:38+00:00",
+   "first_seen": "2026-12-02T15:22:30+00:00",
    "last_seen": "2026-12-11T02:28:38+00:00",
    "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 3590,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3595,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3610,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-11",
      "price": 3595,
@@ -32696,6 +32652,56 @@
    "score": null,
    "breakdown": {},
    "scored_price": 5595,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/3tnHwbpLZutEuy7iV6QHc7",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3207,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Central Fremont beckons! Secure this 2 bed, 2.5 bath now!",
+   "photos": [
+    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/3tnHwbpLZutEuy7iV6QHc7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T05:21:20+00:00",
+   "last_seen": "2026-12-11T05:21:20+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3207,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
    "notified": false
   }
  ]
