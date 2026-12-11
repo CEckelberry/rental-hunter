@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-11T05:21:20+00:00",
+  "last_run": "2026-12-11T14:24:10+00:00",
   "last_counts": {
-   "raw": 1,
-   "new": 1,
-   "updated": 0,
-   "delisted": 0
+   "raw": 24,
+   "new": 8,
+   "updated": 3,
+   "delisted": 2
   },
   "active": 27
  },
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -677,7 +677,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully renovated galley-style kitchen with white raised-panel cabinets, quartz counters, glass tile backsplash, stainless gas range with hood, farmhouse sink, pot filler, stainless fridge, and a peninsula with seating. Storage looks plentiful. It is somewhat narrow, but very nicely updated.",
@@ -798,8 +798,8 @@
      "source": "realtor"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Realtor: off market)",
    "flags": [],
    "geo": {
     "place_checked": true,
@@ -819,7 +819,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a bright, functional kitchen with stainless appliances (gas range, French-door fridge, dishwasher, microwave), recessed lights, under-cabinet lighting and plenty of oak cabinets. However, the oak cabinets and tile countertops are dated, so it is clean and well equipped but not a high-end update.",
@@ -1023,6 +1023,142 @@
     "size": 4.0
    },
    "scored_price": 6495,
+   "notified": true
+  },
+  {
+   "key": "513 granger ter|1|sunnyvale",
+   "address": "513 Granger Ter",
+   "unit": "1",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 4800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1530,
+   "property_type": "townhouse",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This property is available. Please inquire on this site to schedule a showing. Welcome to 513 Granger Terrace, a charming multi-level residence located in the heart of Sunnyvale, CA 94087. This delightful home features a bright and spacious open-concept layout with wood-style flooring, a cozy brick fireplace in the living area, and large windows that fill the space with natural light. The well-appointed kitchen comes fully equipped with sleek dark countertops, white cabinetry, a dual sink, and modern appliances, flowing seamlessly into the adjacent dining area and out toward a private, fenced concrete patio ideal for relaxing outdoors. Additional conveniences include an attached garage, dedicated parking spaces, and an in-home washer and dryer setup. Upstairs, the comfortable living quarters offer generous natural lighting, ample closet space with mirrored sliding doors, and pristine neutral interiors ready for your personal touch. The primary suite serves as a peaceful retreat featuring abundant space, soft lighting, and direct access to a well-maintained bathroom with a tiled walk-in shower and vanity storage. Situated in a prime Silicon Valley neighborhood, this property offers convenient access to local parks, major tech campuses, shopping, and dining, making it an exceptional place to call home. Available: NOW Heating: ForcedAir Cooling: Wall Appliances: Refrigerator, Range Oven, Dishwasher Laundry: In Unit Parking: Detached Garage, 2 spaces Pets: Dogs Allowed, Small Dogs Allowed, Large Dogs Allowed, Cats Allowed Security deposit: $4,800.00 Included Utilities: Water, Garbage, Sewage, Landscaping Additional Deposit/Pet: $500.00 Disclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.",
+   "photos": [
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m907949898od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2870432791od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2922942481od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m576837144od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1119883485od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3888112659od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m362920240od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2647300323od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3831541910od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1130202199od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3292557148od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m607135551od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m907949898od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vx2e6xcr0jvc04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612111400:6b0ca2745060756ffc0587e4:1/b1ca72f3?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY5OTgwNDEsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjFjMDJmMzZjNGQzOTJjY2IwN2U5N2UiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzUxMy1HcmFuZ2VyLVRlci1BcHQtMV9TdW5ueXZhbGVfQ0FfOTQwODdfTTk0MjM5LTkxODEzP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMTExNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=1JJTMvFukebnSuA2fM1Euh2xx1AaBIAzvMJG5COCWM0#app"
+   },
+   "sources": [
+    "zumper",
+    "realtor"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.342188357755,
+   "lon": -122.033500255465,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4800,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
+    "overall_quality": 6,
+    "quality_notes": "Interior photos show only the kitchen and dining area, which are clean, freshly painted and have wood-style flooring. The exterior is well kept with a nice lawn and landscaping. The bedrooms, bathrooms and living room have no photos, so the rest is based on the description (neutral interiors, brick fireplace, natural light). Wall AC and a ceiling light fixture suggest a modest, older build.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba, 1,530 sq ft multi-level townhome-style unit in a Sunnyvale complex, with a fenced concrete patio, a garage and in-unit laundry. It suits Cole, Mia and Willy well on price, size and pet policy, but the yard is only a patio and the HOA-style complex setting is a trade-off.",
+    "pros": [
+     "Rent of $4,800 is well within the $7,000 budget",
+     "1,530 sq ft, 3bd/2ba meets size needs",
+     "Explicitly allows dogs, including large dogs, with no weight limit stated",
+     "Fenced private patio for Willy",
+     "Attached or detached garage with 2 parking spaces",
+     "In-unit washer and dryer",
+     "Clean, bright kitchen with a dishwasher, wall oven and big fridge",
+     "Available now, so a Feb 1 move-in works",
+     "Water, garbage, sewage and landscaping are included",
+     "Quiet-looking interior-of-complex street, with parks and tech campuses nearby"
+    ],
+    "cons": [
+     "Yard is only a concrete patio, with no grass",
+     "Part of a multi-unit complex or HOA community with shared walls, and #1 suggests a unit in a fourplex-style building",
+     "Wall AC only, with no central cooling",
+     "Dated fluorescent kitchen lighting and basic counters",
+     "No photos of bedrooms, bathrooms or living room",
+     "Walkability is unknown",
+     "Fire-lane curbs and shared parking areas suggest a dense complex, not a cul-de-sac house"
+    ],
+    "red_flags": [
+     "Listing says 'Please inquire on this site to schedule a showing', which is normal for Zumper/Ziprent but confirm a real in-person tour",
+     "Description says both 'Detached Garage' and 'attached garage', so clarify",
+     "Unit type is unlisted; it looks like a townhome or attached unit in a complex, not a detached house"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this an attached townhome or one unit in a multi-unit building? Is there an HOA, and do its rules affect dogs?",
+     "Is the garage attached or detached, and is it usable for parking?",
+     "Is there a breed or size restriction on dogs, and is the $500 pet deposit refundable? Is there pet rent?",
+     "How large is the fenced patio, and is any grass or soil space available?",
+     "What is the lease length, and is move-in around Feb 1 flexible?",
+     "Can we see the bedrooms and bathrooms in photos or a tour?",
+     "How loud are the neighbors and the nearby roads?",
+     "What are the electricity and gas costs, and does the wall AC cool the whole unit?"
+    ],
+    "v": 3
+   },
+   "score": 69.8,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 3.6
+   },
+   "scored_price": 4800,
    "notified": true
   },
   {
@@ -1236,7 +1372,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "Photo shows a U-shaped kitchen with a peninsula, a lot of counter space, a white electric range, dishwasher and a hood. It is clearly dated: dark brown cabinets, laminate counters, and old-style outlets. Functional and roomy but not updated.",
@@ -1339,7 +1475,7 @@
    "lat": 37.343530827123,
    "lon": -121.970597640038,
    "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -1503,7 +1639,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -1607,7 +1743,7 @@
    "lat": 37.357648543435,
    "lon": -121.992589399971,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-10T23:19:54+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -2168,7 +2304,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a refreshed kitchen with a new stainless fridge, wall oven, microwave, dishwasher and cooktop. Plenty of cabinets and counter space, plus a skylight and tile floors. The cabinets and laminate-style counters are dated, so it is clean and functional rather than high-end.",
@@ -2972,7 +3108,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -3232,8 +3368,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "very little info in the listing",
@@ -3255,7 +3391,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen; only exterior photos and a one-line description. Rated neutral at 5.",
@@ -3523,7 +3659,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T17:21:43+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description only says 'updated' in general terms. There is no evidence about the kitchen, so it gets a neutral 5.",
@@ -4025,7 +4161,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral score.",
@@ -4654,7 +4790,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T20:20:16+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -4844,6 +4980,125 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-fairly-rental/sfq8zHca6PcR9YWHeyauMR",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3200,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1370,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "FAIRLY RENTAL",
+   "photos": [
+    "https://images.craigslist.org/00y0y_iBik4eE8Igp_0CI0tp_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-fairly-rental/sfq8zHca6PcR9YWHeyauMR"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "bath count not listed",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No interior photos and no description of the kitchen, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The facade looks well kept, with fresh landscaping, wood accents and a garage, but that says little about the inside. Capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A mid-century style single-story house in Santa Clara, listed as 3 bed and 1370 sq ft with a two-car garage. It could suit Cole, Mia and Willy if it is real, but the listing has almost no detail and the rent is far below market.",
+    "pros": [
+     "Looks like a single-family home on a quiet residential street",
+     "1370 sq ft and 3 bedrooms meet the size and bedroom needs",
+     "Attached garage and driveway",
+     "Rent of $3,200 is well under the $7,000 budget",
+     "Side gate suggests a fenced yard, though that is unconfirmed"
+    ],
+    "cons": [
+     "Description is just \"FAIRLY RENTAL\" with no useful detail",
+     "Only one exterior photo, nothing of the interior or backyard",
+     "Bathroom count, pet policy and availability date are not stated",
+     "No street address, only \"Santa Clara\"",
+     "Walkability is unknown"
+    ],
+    "red_flags": [
+     "Rent of $3,200 is more than 25% below the normal ~$4,500-$7,000 range for a 3-bed house in Santa Clara, which is a classic too-good-to-be-true sign",
+     "Craigslist listing with a vague, oddly worded description and no address",
+     "The photo looks like a professional real-estate shot, so it could be copied from a sale listing; do a reverse image search",
+     "Never send a deposit or payment before seeing the home in person and verifying the owner"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour it in person before any payment?",
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "How many bathrooms does it have, and is the kitchen updated?",
+     "Is the backyard fenced and private?",
+     "Is it available around Feb 1, and what lease terms are offered (12 months)?",
+     "Can you confirm you own or manage the property?",
+     "Is the rent really $3,200, and what are the deposit and utilities?"
+    ],
+    "v": 3
+   },
+   "score": 39.5,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 4.5,
+    "size": 2.6,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 3200,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-affordable-rental/2aqZHmxoV4W2tWdgptNkH1",
    "address": "",
    "unit": "",
@@ -4894,7 +5149,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-10T23:20:42+00:00",
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "The one photo shows a galley kitchen with white cabinets, stone-look counters and backsplash, a stainless gas range and hood, and a hardwood-style floor. It looks updated and clean. The space is narrow, and storage and size can't be judged from one photo.",
@@ -8388,7 +8643,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -8488,7 +8743,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-04T15:19:37+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -13534,7 +13789,7 @@
    "lat": 37.34918269981,
    "lon": -121.961632417968,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16237,7 +16492,7 @@
    "lat": 37.3174555,
    "lon": -121.9532931,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -19137,7 +19392,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -22308,7 +22563,7 @@
    "lat": 37.307266323529,
    "lon": -121.963390891524,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -30216,7 +30471,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T14:22:35+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -31018,7 +31273,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -31296,7 +31551,7 @@
    "lat": 37.649089209009,
    "lon": -122.108683520829,
    "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -31452,7 +31707,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -31892,7 +32147,7 @@
    "price": 4350,
    "beds": 2,
    "baths": 1,
-   "sqft": null,
+   "sqft": 1078,
    "property_type": "apartment",
    "pets": "dogs_ok",
    "available_date": "",
@@ -31905,15 +32160,18 @@
     "https://photos.zillowstatic.com/fp/d7c45a8adf1dd4d89c62414b6d3cdc51-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/02d8321f82a4cfafa223c6947f6fdba4-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://ssl.cdn-redfin.com/photo/rent/05839c13-de94-46a9-b3fb-1acb3db5ef60/ruphoto/genRu.0_2.jpg"
    ],
    "urls": {
     "hotpads": "https://hotpads.com/2071-plymouth-st-mountain-view-ca-94043-sm0dxx/h/pad?nid=50e63a4e-f4d6-11f1-b792-da57b1cb9684&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
-    "zumper": "https://links.zumper.com/z/vx2k6vc70qip04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=19df4d19-843c-4ab6-8f5d-df7775bb3262&mid=7ae291fd-d76b-4938-b4c4-5c3a9a50ff39&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-02T23%3A49%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vx2k6vc70qip04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=19df4d19-843c-4ab6-8f5d-df7775bb3262&mid=7ae291fd-d76b-4938-b4c4-5c3a9a50ff39&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-02T23%3A49%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=49b80c3ced194b71a123cd5c25bf4ec5&_e=yIWVpSu9V0BtHKevyTPZBr7IU33Xb1hqUy1YwsfIudCkgjTLOcq0ZUZu0Y-Zp5RBMX79K-qN3wRUroyPpRM8ud1u-mfy0vqdfzbq7Tv5oolbz2FnHps8rbuVs4mMkQOe1347vmLKWaeGvPZBDzS5ErLk6TnWPuQrol_qSVez0IH3p_jURK9lgX7yScki02aTS2EjHbUdiB38YKmBIXDlfNf7c6PKXPRxs-XPiMiVIfyXa5NAlsTxlaMdMsvPirtcWPBHNFW3mmpRL-QhmUOYqFYXoN2zTrzAHprtzN23FtyGyZpOswoCkIFhxI8cXIcuEQEunb2LK9njHp4Laq6A9g9H2roOd88DH1ntb3hinFoZTM9Xk3f351WfNV5TYljn3lu67b6cgq4-3nSq4vl-5BZG8X18CK51zJqjF7D1Jus3n0Vr0XGWHg1NaVquIKyoc6xVg_g70hVwPKnHdHr5j67dTetlimnOlfPyL7Dc2sZv9JVIY9LsLF7Ocilq_WMqQ1ljvVxokchoiZfuDvnqJ-DkolpHb5tq5-DxRT0QvocUx6fdTwu4VD-bgCfW5oRCHiH3t6H2nc119wRsVXYxtUOelTDZDHhqbqD-7iSiJMOkj1JNHqU4kl9NBXK2OzPnD2JQ9phOy9myrw69O3JOBgkivgqz0Xv_0NfNDLn0Hww%3D"
    },
    "sources": [
     "hotpads",
-    "zumper"
+    "zumper",
+    "redfin"
    ],
    "alert_kinds": [
     "search",
@@ -31922,7 +32180,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -31941,7 +32199,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "apartment complex",
+   "filter_reason": "1078 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -32167,23 +32425,38 @@
    "address": "607 Arcadia Ter",
    "unit": "302",
    "city": "Sunnyvale",
-   "zip": "",
+   "zip": "94085",
    "price": 3995,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1160,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "",
+   "description": "- Highly desirable top floor location - 2 bedroom & 2 bathroom - Spacious 1,160 sq.ft. of living space - Central AC & heating - Kitchen w/ granite counter and stainless steel appliances - Inside laundry (washer & dryer included) - Laundry room with lots of extra storage space - Beautiful balcony overlooking the beautiful pool and tree-tops - 1 assigned carport parking + 1 additional parking - Water & garbage included with the rent - Up to 2 cats or small dogs maybe considered - see below for more information -------------------------- -------------------------------------------------------- This property is presented by Action Properties Inc. Visit our website to explore more rental listings and discover your next home. The following are the qualification criteria for all of our rental properties: - Every person of 18 years or older must complete and submit an application - $48 application fee per applicant - Applications will not be considered until the applicant has viewed the property. Please note, application fees are non-refundable for those who apply without a property viewing - Applicants must have no prior eviction history - A minimum credit score of 700 is required - Applicants must have a gross monthly income of at least three times the rent - We are a fair housing provider, and all applicants are subject to the same screening requirements - Please have your ID and proof of income ready when submitting your application. We can only begin processing once the application is fully completed and all supporting documents are provided - All applicants are required to complete the pet screening process, regardless of whether or not you own a pet - All renters are required to enroll in the Resident Benefit Package (RBP) - $45.95/month for HVAC properties and $40.95/month for non-HVAC properties. This package includes optional renters insurance, HVAC air filter delivery (where applicable), credit-building through on-time rent payments, $1M identity protection, move-in concierge service, a top-tier resident rewards program, and more! - If property allows pet(s), No additional security deposit for pet(s). - If property allows pet(s), Max of 2 pets may be considered. There will be a one-time pet processing fee and monthly pet rent as low as $45/month (rates depending on pets' assessed risk factor). Dangerous breeds will not be accepted - No Smoking Property (Smoking is not permitted on the premise) - Virtual Tour is available on request - Additional terms and conditions apply. Full details will be provided upon approval of your application - In the event of any discrepancies, the terms outlined in the signed lease agreement shall prevail over any marketing descriptions or information listed on websites, which may contain errors - Listing and marketing information is believed to be reliable and accurate, but is not guaranteed - Professionally managed by Action Properties, Inc. (DRE #01877646) We look forward to assisting you in finding your next home!",
    "photos": [
-    "https://img.zumpercdn.com/941235217/1280x960?fit=crop&h=592&w=888"
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m3636621090od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m878342649od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m1825763094od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m3701833239od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m2400984417od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m828037216od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m2125461529od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m3407107824od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m2833284624od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m2059784967od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m2536411602od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m925691399od-w1024_h768.jpg",
+    "https://img.zumpercdn.com/941235217/1280x960?fit=crop&h=592&w=888",
+    "https://ap.rdcpix.com/9365da810ad94027b6e743b2c60532b6l-m3636621090od-r4_w560_h300.jpg"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/RwTUZEzF7HnAWBLm3S9iIg~~/AAPDZhA~/nliTTbI2uPKduMo1-BdTEau3vqE40tk9bswtyH6I3GSEphsMDzGGS2ShpS8-pzm17qgeOKS8UEpkMTj1SmKdVdzJ7PkvpK2qN9qtfFqh3_0O5w22_aeAng8lpwHMBwXV18W-GPeW47yNyvVZX7ruEgRbqqAoxpbA0ihNCsRcc-unVX4mZajg_IXJYPVofO1sCqJr18Jtm_f3ydfpljk2WZALue5BiVGTlDfZ2WXhfd5sPleQ_PcKrh0_TAqHSC0gJvdj_WuBrjFm1fP7gZSayKMJgRqpxcF7JuATgeO1IsjhHd4NFypZYeyoD9eTy6TD7c6GQjCyu1or64h55IInpDKUXTL2vf2iNgFHEjZnwE2KLPNwC6CYfXhDo7AqMIS0"
+    "zumper": "https://clicks.zumper.com/f/a/RwTUZEzF7HnAWBLm3S9iIg~~/AAPDZhA~/nliTTbI2uPKduMo1-BdTEau3vqE40tk9bswtyH6I3GSEphsMDzGGS2ShpS8-pzm17qgeOKS8UEpkMTj1SmKdVdzJ7PkvpK2qN9qtfFqh3_0O5w22_aeAng8lpwHMBwXV18W-GPeW47yNyvVZX7ruEgRbqqAoxpbA0ihNCsRcc-unVX4mZajg_IXJYPVofO1sCqJr18Jtm_f3ydfpljk2WZALue5BiVGTlDfZ2WXhfd5sPleQ_PcKrh0_TAqHSC0gJvdj_WuBrjFm1fP7gZSayKMJgRqpxcF7JuATgeO1IsjhHd4NFypZYeyoD9eTy6TD7c6GQjCyu1or64h55IInpDKUXTL2vf2iNgFHEjZnwE2KLPNwC6CYfXhDo7AqMIS0",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612111400:6b0ca2745060756ffc0587e4:1/e1c5caa7?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY5OTgwNDEsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjFjMDJmMjNiMWEyNTM0YjgwYmZhMjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzYwNy1BcmNhZGlhLVRlci1Vbml0LTMwMl9TdW5ueXZhbGVfQ0FfOTQwODVfTTI3NDY1LTc1OTQ5P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMTExNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=wXN9COrTGCdC2r1CngaXAjno-xbIxgHNsBzsHu3HqDU#app"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "realtor"
    ],
    "alert_kinds": [
     "search"
@@ -32191,7 +32464,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T23:19:54+00:00",
-   "last_seen": "2026-12-10T23:19:54+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -32200,11 +32473,13 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "1160 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "realtor"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -32697,6 +32972,318 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "231 pinehurst ave||los gatos",
+   "address": "231 Pinehurst Ave",
+   "unit": "",
+   "city": "Los Gatos",
+   "zip": "95032",
+   "price": 5995,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2056,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This spacious 3-bedroom, 3-bathroom property spans 1.5 stories and features a large bonus room/ den, perfect for a playroom, entertainment area, or home office. \n\nEnjoy a generous backyard with multiple decks and low-maintenance artificial grass, ideal for outdoor entertaining, relaxing, and everyday enjoyment. The property also features a large front yard and an attached two-car garage. Both electric and RV hookups are already installed, offering added convenience for electrical vehicle and RV owners. \n\nCats and dogs are OK.\n\nRequirements: +700 credit score, verifiable income of 3x monthly rent, no prior evictions, and +2 years positive rental history \nSituated on a corner lot in a quiet, desirable Los Gatos neighborhood, this home offers the best of Los Gatos living. Enjoy nearby parks, scenic hiking trails, and all the wonderful shops and restaurants downtown Los Gatos has to offer. The home is also in a highly rated school district and has easy access to Highways 17 and 85 for a convenient commute through the Bay Area!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/518b6aa4abf8a3837b5ab3268bf67036-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/518b6aa4abf8a3837b5ab3268bf67036-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/rjkAvk-z6b7Spa5GL1ncMQ~~/AAAAARA~/FvkN0Y_1FS4JLLrNd2rRz1hIQhdk38AbhOIQZ246zPvXfOy5SelgnK9EX90MaSenCLZY3BA-wsfoZE16Pp-MaL9apMxWQTlcpqgKLMhqdreaBzgClASgWogjDXD0pTv8dQCYYPjXhDlJ3EnAZs3Z_A~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19746908_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D41289618-fea9-4aab-89b9-3c66242be9a4%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612110555138e7fbe31505be2a0%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.237598623517,
+   "lon": -121.933342138796,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 5995,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Los Gatos)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1102 s abel st|204|milpitas",
+   "address": "1102 S Abel St",
+   "unit": "204",
+   "city": "Milpitas",
+   "zip": "",
+   "price": 4629,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1423,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Experience the peak of luxury living at Apex apartments in Milpitas, CA, where chic, sophisticated living meets comfort and convenience. Select from a variety of studio, one-, two-, and three-bedroom floor plans to find one that's just right for you. Each of our apartments for rent features conveniences like central heating and air conditioning, plus designer touches like granite or quartz countertops, stainless steel appliances, and a combination of wood-style flooring and carpeting. Around our pet-friendly community, you will find your living experience is enhanced by a host of community amenities such as a resort-style pool and spa, state-of-the-art fitness center, barbecue and picnic area, community entertainment area, and billiards room. When it's time to head outside our community, you will find getting around the area is a breeze. Truly convenient for commuting, our South Bay location is perfectly positioned to easily commute to the Peninsula or the East Bay, and all of the Bay Area is within easy reach. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/2c91f22687ae7ee312173fc030e44376-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/2c91f22687ae7ee312173fc030e44376-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/cVq-7aGIAdHXd6jRhDRlTg~~/AAAAARA~/r-eHizp0aHm5dVcGQQsApnS0U3Cbv1dysFz0jT1lfwiscFjjLlZW389IhvK6DO_JnQ-5h1jcYO3yVhNRsoCs818yHim1kQpNBb0KMD6CkM_RnXgFlzRmmcog-5s74Gng9Xmsdh1UI_N_SoVemSzwuA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fmilpitas-ca%2Fapex%2F5Xnqtg%2F%3Fz%26rtoken%3Dcac226b7-86cf-44e0-9f46-3cbe2b2185a8%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612110736194b6afdb4d05f08a1%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4629,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "45377 tom blalock st|205|fremont",
+   "address": "45377 Tom Blalock St",
+   "unit": "205",
+   "city": "Fremont",
+   "zip": "94539",
+   "price": 3300,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2109,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Fremont, CA - Apartment - $3,300.00 Available September 2026\nBrand New one story living in luxurious Metro Crossing Community in South Fremont. The community is directly across the street from the brand new South Fremont BART. This is the most spacious three bedroom two and a half bathrooms at over 2,100 sq. ft.. With 10-ft. high ceiling in the Great Room, You will live and entertain in style in this home with generously size gourmet kitchen featuring cool white Bianco cabinets, quartz counters, professional chef appliances, and extended kitchen top cabinets. The home offers open floorplan, luxury laminate flooring throughout entire living area. Separate Laundry room, 3 spacious bedrooms. Master bedroom with luxury bath and walk-in closet. Large patio balcony sliding door that fully opens to combine indoor and outdoor living space. Refrigerator, dishwasher, washer/dryer, microwave/built-in over, and gas cooktop all included",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/407f2bfc4a2179be002c5d691399563f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/407f2bfc4a2179be002c5d691399563f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ELCWANfp4A5k1cPLSG3FnA~~/AAAAARA~/95caUBSCW7XVk9wXezOV4zZuhRVWWZj43ErHvlwArm007qX-Nv2UQGZkwvHE1KhqFx5ndPqz_wGFySHMDOgQLj7OXKA0Ia6_XkYCzZxJpDFPlro_peQpQbNLoUlcMCfeNc6MUqH4tgfJojJpSgVIFw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F467038705_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D905d1ae8-5a5e-4eae-8b83-7b5f830e7d88%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612110736247a363cfe9e5d734f%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.5040475,
+   "lon": -121.9359133,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2793 newhall st||santa clara",
+   "address": "2793 Newhall St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3750,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1412,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2r6nc808vj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3750,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4649:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4649,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Pointe at Cupertino",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4649,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39800 fremont blvd|187|fremont",
+   "address": "39800 Fremont Blvd",
+   "unit": "187",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3645,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Bidwell Park Fremont apartment community at 39800 Fremont Blvd Fremont CA, offers units from 830 - 1040 sqft, a Pet-friendly, In-unit dryer, and In-unit washer. Explore availability.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/T0FRwbg7Ab3sdOZO6lqC3A~~/AAAAARA~/orKcnCfTqNZqEQAQ_kCdlDyaKAqS4iPe4Lq6Hk3JsDK1_ZoRWKlpmkCIZMJOSPbKxx6at2to6yXXJ8YMyKpOkvdsUuGg4AKxlIV37LgFVpw7OwB5xDld0_2vdQ55Cn4vecR1E21E6LqQje8jH3OJmQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fbidwell-park-fremont%2F5XjRbJ%2F%3Fz%26rtoken%3D81df500d-a8c1-4a0f-9ca9-e353cdadab09%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612111403221b2a898d4a0a66a5%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T14:22:48+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3645,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
