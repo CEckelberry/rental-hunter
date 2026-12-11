@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-11T20:20:30+00:00",
+  "last_run": "2026-12-11T23:20:21+00:00",
   "last_counts": {
    "raw": 9,
-   "new": 2,
-   "updated": 4,
+   "new": 6,
+   "updated": 1,
    "delisted": 0
   },
-  "active": 27
+  "active": 29
  },
  "listings": [
   {
@@ -2142,7 +2142,7 @@
    "lat": 37.342188357755,
    "lon": -122.033500255465,
    "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -3870,6 +3870,122 @@
    "notified": true
   },
   {
+   "key": "1919 newbury dr||mountain view",
+   "address": "1919 Newbury Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941311781/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/pSWOHKhp8xpp6SnU0_C6CA~~/AAPDZhA~/9BOQZGt62QTBz7THKqLUx0Y6FFSqgiIVICSi_S_veXNRmbMQb6nL1KG-LVlneGIksbkqRG6Fo_FYSedjxUjXUIT7rurw3ctb2MCELWVv3g7Q5ZcyHfIVEgL6XzB7413aOYfNN9uZvb7G5TnBMBSgq_KchF3ZfPgIgW9GAx1sNF-AKvzb6HLQF3M-hEiHnc2-ali_b113wTe6wTuIuqHYLen7kFP1nWkiyUMLtn56MKozs4IHcwi7Vp98kKcjHXaxk8VfbW14zhuTzMkgIYgK9GQoBNZMjqj3RIvkfkNBhlMp3cSPRcCVTO2DvkK_AkFQSeccZLu-0O2B47madQTGp7ZS4fkZphRe2Lt9s02QgtRWEkH-oBLkGfGCCH2j3158"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.415964934599,
+   "lon": -122.088067084746,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 6700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo: a well-kept porch, trimmed hedges and newer-looking siding. That says little about the interior, so capped at 5.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba attached home in Mountain View, likely a newer townhome-style unit in a planned community, with a covered front porch and landscaped entry. The listing has almost no detail, so it suits Cole and Mia only if a call confirms dogs, size, yard and the kitchen.",
+    "pros": [
+     "3 bed / 2 bath matches the target",
+     "$6,700 is within the normal Mountain View range for a 3-bed",
+     "Covered front porch with tidy landscaping",
+     "Looks like a townhome or attached home, not a large apartment complex",
+     "Residential street with attached garages visible nearby"
+    ],
+    "cons": [
+     "No description, square footage or interior photos",
+     "Pet policy not stated",
+     "No private yard visible, only a front entry and landscaping",
+     "Rent is near the top of the budget",
+     "Availability date not given",
+     "Tightly packed units suggest an HOA-style community with possible pet rules"
+    ],
+    "red_flags": [
+     "Listing is almost empty, so nothing can be verified about size, interior, pets or availability"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
+     "What is the square footage?",
+     "Is there a private yard, patio or fenced space for the dog?",
+     "Is it available around Feb 1, and what lease terms are offered?",
+     "Can we see interior photos or tour it, especially the kitchen?",
+     "Is this part of an HOA with pet rules, and what is the street like for traffic and noise?",
+     "Which utilities are included, and how many garage or parking spaces come with it?"
+    ],
+    "v": 3
+   },
+   "score": 53.8,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 6.4,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6700,
+   "notified": false
+  },
+  {
    "key": "13126 diericx dr||mountain view",
    "address": "13126 Diericx Dr",
    "unit": "",
@@ -4237,6 +4353,133 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 3542,
+   "notified": false
+  },
+  {
+   "key": "3505 pruneridge ave||santa clara",
+   "address": "3505 Pruneridge Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 4450,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/846455967/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/v_SGwPW1vmfC34X3rnVa0A~~/AAPDZhA~/1Gf_NJOEV5xD6w7kfa8wsceyo03oAYc6VrSX8QETLJraRY2RIfTpf8xMrV2C71fmm9x3Bzg_LDNS5dl3FKNMR3bisUMRMttKwr5ZOmtgHIVtG7QO2P0aSyc740sAL4S-eijvRljP0klwKTnQcWBWaqNTYYTKA_LRroy1AqEZS7XszmahlMDFJWPz8cnXyFQu5GXpdKi30NwTZA8n4GRfGqegfKKmYAK5xhrLZUL3MmWbdwvhcaCNINTTF3PQwGBZtoZNAy8QWxus3EOthuO736cvAVXdcl9aUx71ija2VWkAKjVzJoXmB86daULnE1KZg6gZBmIGiPaO403NiQtrNlAKHCL1vwHZKUjjf8jL3lo6jaLGWfARd929K2mmh1EX"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.331349109187,
+   "lon": -121.995109434484,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4450,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.61,
+    "freeway_name": "I 280",
+    "arterial_meters": 28,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Pruneridge Avenue",
+    "street_class": "secondary",
+    "street_lanes": "6",
+    "street_maxspeed": "35 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen is shown in the photo and there is no description, so there is no evidence. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The only photo is a bright, tidy living room with crown molding, light laminate floors and a large window. It is staged and looks well kept. A wall-mounted AC unit suggests older systems. One room is not enough to rate the whole home, so it stays near neutral.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 3bd/2ba place in Santa Clara at $4,450/mo with almost no information beyond one attractive living room photo. It could suit Cole and Mia on price and bedroom count, but the location is on a busy corridor and most key details are unverified.",
+    "pros": [
+     "Rent of $4,450 is well within the $7,000 budget and normal for Santa Clara",
+     "3 bed / 2 bath matches the target",
+     "Living room looks bright, clean and well kept",
+     "A sliding door and window appear to overlook a fenced outdoor area, possibly a yard or patio"
+    ],
+    "cons": [
+     "Pruneridge Ave is a 6-lane secondary street, and Lawrence Expressway is only about 28 m away, so noise and traffic are likely",
+     "I-280 is about 0.6 miles away",
+     "Not a cul-de-sac",
+     "Pet policy is not stated",
+     "Square footage, property type, kitchen and yard are all unknown",
+     "Wall AC unit suggests dated heating and cooling"
+    ],
+    "red_flags": [
+     "Location is on or near a busy 6-lane street and Lawrence Expressway, which conflicts with the quiet-street requirement",
+     "Listing has no description, a single photo and no stated pet policy"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "Is this a single-family home, townhouse, condo or part of a complex?",
+     "What is the square footage?",
+     "Is there a private, fenced yard or patio, and is it usable for a dog?",
+     "Can you share photos of the kitchen, bathrooms and bedrooms?",
+     "How much road noise is there from Pruneridge and Lawrence Expressway?",
+     "Is the unit available around Feb 1, and what lease terms are offered?",
+     "What heating and cooling does the home have besides the wall AC unit?"
+    ],
+    "v": 3
+   },
+   "score": 50.6,
+   "breakdown": {
+    "quiet_location": 8.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 4450,
    "notified": false
   },
   {
@@ -32164,7 +32407,8 @@
     "https://photos.zillowstatic.com/fp/02d8321f82a4cfafa223c6947f6fdba4-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://ssl.cdn-redfin.com/photo/rent/05839c13-de94-46a9-b3fb-1acb3db5ef60/ruphoto/genRu.0_2.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/05839c13-de94-46a9-b3fb-1acb3db5ef60/ruphoto/genRu.0_2.jpg",
+    "https://img.zumpercdn.com/941273521/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "hotpads": "https://hotpads.com/2071-plymouth-st-mountain-view-ca-94043-sm0dxx/h/pad?nid=50e63a4e-f4d6-11f1-b792-da57b1cb9684&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
@@ -32183,7 +32427,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -33564,6 +33808,229 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/vtZKPvaxvFs6Wnt6CeK1WW",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3176,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Check out our amazing location! 2 bed, 2.5 bath. Located in Fremont.",
+   "photos": [
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/vtZKPvaxvFs6Wnt6CeK1WW"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3176,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "6632 rainbow dr||san jose",
+   "address": "6632 Rainbow Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95129",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941433331/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/4CQTKKKhq7f8mTPzlNLuzg~~/AAPDZhA~/BRRHd9hyR3ha1QjBcK9uDHnRBPpGaQ7HveghXaCouxqgp-xlcFp51ncAtvhQVjyr6-3cBcLbue-mhWDdu50YmXp2Dazi5F3hjUSI2WAFhCXmKGpnq77gCeKnDS542QJ-WRP_5xlxWOUjKU5G46DlicgubbHO8h2ieDX0KzFUhGoSR0v-nKJUgiLjoNgxfZaOgcvvyMwUbncMYU98tAB6kbbqlkdFn3oi-rYx-6Nfvv6a9ClrrteGSA6nFO0yFZPXxqVplsF3HOzDkNxgIuBUN2Czkc5C9MYUX_9Pv1OfMrO6bQM1SA34UYHp6mIamExgigHBKEu2PbzDGfPtGSaSA6R6YhfPtbiUmBhbVZQFUT1GWul-OIJZvV835MgbE8xO"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.301110228697,
+   "lon": -122.02034540274,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 5000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1893 stardust ct||santa clara",
+   "address": "1893 Stardust Ct",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3600,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/806138433/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/6oA18lTFXka1s1DpSTynDg~~/AAPDZhA~/1Gf_NJOEV5xD6w7kfa8wsceyo03oAYc6VrSX8QETLJryCW-bKYlwy62zkRt2UI7t-H0wa_HApDXMzni_8VOd3k1wEnab93ceA_QFp5-KH-K8guJ15vTODz0k7xRKbMLPklvd236BsYdjzsTLFMiB_CX-V_8apWDNon1fnx99CnTzC8NXGrF2C9-AZJOeXSHSzU-iMhAksgBdx8I2xZeK_W_7dnHWAzqNjes1ExaPqqaUk5VAIZ7PniS65hjWHxM2_cRrVGaa2OAxbDBcSFXd-CQchYaNfMPn5CsVtxrHChRPWAQyPxzhoMLwYX0hkgn6ZyNggcmw-JPzDRGe_Obisl2qOolOjEQrs4EU4Wrkot1Ol4ycbbebE3vzhpkFXstY"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 3600,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "5962 friar ct||san jose",
+   "address": "5962 Friar Ct",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95129",
+   "price": 4950,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1296,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to 5962 Friar Court, a charming 3-bedroom, 2-bathroom home nestled on a cul-de-sac in San Jose with access to Cupertino schools. This inviting home features a formal entryway, spacious living room with beautiful hardwood floors, recessed lighting, abundant natural light, and a cozy brick fireplace. The kitchen offers updated appliances, a gas range, ample cabinetry, and generous counter space. A separate family room provides additional space for relaxing or entertaining.\n\nThe primary suite features a private bathroom with dual sinks. Enjoy a spacious backyard with fruit trees and plenty of room for outdoor dining and entertaining. Additional amenities include a two-car garage, forced-air heating, air conditioning, and an included washer and dryer.\n\nConveniently located near Dilworth Elementary, Miller Middle, and Lynbrook High School. Tenants to verify school eligibility.\n\nRent: $4,950/month\nOpen House: Sunday, December 13 | 2:30 4:30 PM",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/4ee9f4f1945d2335d91f8ef5bd2d0160-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4ee9f4f1945d2335d91f8ef5bd2d0160-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/faf16486e075ba82e0d81385c5ce698e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f840ae58878450736d84a9822728409d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f8c7e79d0bd0f8364d0c5f6a62612648-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/63aeb1e24038a2b78f3268c434c021db-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9eb3e667d0f610b92e6a8888fa7e12e5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1f1ce8e681853922e0b2863d67a0874c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/95ddd362f9533f031f9b1e8a695d8885-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ed2512bc66b8b9fee3e7314c41b96a17-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/de65b7b8551f0d26662baccc7379d8a9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d7441201de873072bf776ef2aab4a96b-full.jpg",
+    "https://photos.zillowstatic.com/fp/4ee9f4f1945d2335d91f8ef5bd2d0160-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/4ee9f4f1945d2335d91f8ef5bd2d0160-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/4ee9f4f1945d2335d91f8ef5bd2d0160-full.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/nQAhjtbjuB7L-D-YYXB74Q~~/AAAAARA~/ZTYnh3TzPPIRrsKV0iQb5cx1OEBHgHTKkAD9WPuWTRXCZXRdaQBPkCxw8gb_3-XFsVrtw8R2RaENXfmjnpM5FGFjORF6WopBBHGVA7TrqnG46pOlScuoY6m_AifREu1JrEyQlUAPJ4C7-PHtaRyGyw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19646126_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D981ebe12-a446-4f29-83cf-14bddd811e6f%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121122410590c3e55fec68bf01%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "trulia": "https://click.alerts.trulia.com/f/trulia/5tusW8D0aBz2b1oiDz4e1Q~~/AAAAARA~/j3uKXFQn2h3f8yNRL4KNnU259-8DHkTwpongKskkHUYZv4ZNRQT-8n_yLvtmT-04qIwZ1DKqujJ8f3X2PvrOLg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%26alrt%3Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F5962-friar-ct-san-jose-ca-95129-19646126%253Falat%253De4b4cfc0c24c29fedd97bc67e9c0d1985ea8bd94cc6c03a97a6908eeed925b58%2526alrt%253Deccbda8841df1cbe659b83a6401303dbfa65b8a33807aa9ba15462f3e4412d60%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797029750666"
+   },
+   "sources": [
+    "zillow",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.305120776582,
+   "lon": -122.007859741425,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4950,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow",
+    "trulia"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
