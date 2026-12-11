@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-11T14:24:10+00:00",
+  "last_run": "2026-12-11T17:20:29+00:00",
   "last_counts": {
-   "raw": 24,
-   "new": 8,
-   "updated": 3,
-   "delisted": 2
+   "raw": 15,
+   "new": 3,
+   "updated": 2,
+   "delisted": 1
   },
   "active": 27
  },
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -790,7 +790,7 @@
    "lat": 37.390633238392,
    "lon": -122.017746503562,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -819,7 +819,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-11T14:23:35+00:00",
+   "listed_checked_at": "2026-12-11T17:20:20+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a bright, functional kitchen with stainless appliances (gas range, French-door fridge, dishwasher, microwave), recessed lights, under-cabinet lighting and plenty of oak cabinets. However, the oak cabinets and tile countertops are dated, so it is clean and well equipped but not a high-end update.",
@@ -1023,142 +1023,6 @@
     "size": 4.0
    },
    "scored_price": 6495,
-   "notified": true
-  },
-  {
-   "key": "513 granger ter|1|sunnyvale",
-   "address": "513 Granger Ter",
-   "unit": "1",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 4800,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1530,
-   "property_type": "townhouse",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "This property is available. Please inquire on this site to schedule a showing. Welcome to 513 Granger Terrace, a charming multi-level residence located in the heart of Sunnyvale, CA 94087. This delightful home features a bright and spacious open-concept layout with wood-style flooring, a cozy brick fireplace in the living area, and large windows that fill the space with natural light. The well-appointed kitchen comes fully equipped with sleek dark countertops, white cabinetry, a dual sink, and modern appliances, flowing seamlessly into the adjacent dining area and out toward a private, fenced concrete patio ideal for relaxing outdoors. Additional conveniences include an attached garage, dedicated parking spaces, and an in-home washer and dryer setup. Upstairs, the comfortable living quarters offer generous natural lighting, ample closet space with mirrored sliding doors, and pristine neutral interiors ready for your personal touch. The primary suite serves as a peaceful retreat featuring abundant space, soft lighting, and direct access to a well-maintained bathroom with a tiled walk-in shower and vanity storage. Situated in a prime Silicon Valley neighborhood, this property offers convenient access to local parks, major tech campuses, shopping, and dining, making it an exceptional place to call home. Available: NOW Heating: ForcedAir Cooling: Wall Appliances: Refrigerator, Range Oven, Dishwasher Laundry: In Unit Parking: Detached Garage, 2 spaces Pets: Dogs Allowed, Small Dogs Allowed, Large Dogs Allowed, Cats Allowed Security deposit: $4,800.00 Included Utilities: Water, Garbage, Sewage, Landscaping Additional Deposit/Pet: $500.00 Disclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.",
-   "photos": [
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m907949898od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2870432791od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2922942481od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m576837144od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1119883485od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3888112659od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m362920240od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2647300323od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3831541910od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1130202199od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3292557148od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m607135551od-w1024_h768.jpg",
-    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m907949898od-r4_w560_h300.jpg"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vx2e6xcr0jvc04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
-    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612111400:6b0ca2745060756ffc0587e4:1/b1ca72f3?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY5OTgwNDEsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjFjMDJmMzZjNGQzOTJjY2IwN2U5N2UiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzUxMy1HcmFuZ2VyLVRlci1BcHQtMV9TdW5ueXZhbGVfQ0FfOTQwODdfTTk0MjM5LTkxODEzP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMTExNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=1JJTMvFukebnSuA2fM1Euh2xx1AaBIAzvMJG5COCWM0#app"
-   },
-   "sources": [
-    "zumper",
-    "realtor"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": 37.342188357755,
-   "lon": -122.033500255465,
-   "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 4800,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "realtor"
-   ],
-   "listed_checked_at": "2026-12-11T14:23:35+00:00",
-   "ai": {
-    "kitchen": 6,
-    "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
-    "overall_quality": 6,
-    "quality_notes": "Interior photos show only the kitchen and dining area, which are clean, freshly painted and have wood-style flooring. The exterior is well kept with a nice lawn and landscaping. The bedrooms, bathrooms and living room have no photos, so the rest is based on the description (neutral interiors, brick fireplace, natural light). Wall AC and a ceiling light fixture suggest a modest, older build.",
-    "yard": 3,
-    "yard_type": "patio",
-    "dog_friendliness": 8,
-    "pets_policy": "dogs_ok",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "yes",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba, 1,530 sq ft multi-level townhome-style unit in a Sunnyvale complex, with a fenced concrete patio, a garage and in-unit laundry. It suits Cole, Mia and Willy well on price, size and pet policy, but the yard is only a patio and the HOA-style complex setting is a trade-off.",
-    "pros": [
-     "Rent of $4,800 is well within the $7,000 budget",
-     "1,530 sq ft, 3bd/2ba meets size needs",
-     "Explicitly allows dogs, including large dogs, with no weight limit stated",
-     "Fenced private patio for Willy",
-     "Attached or detached garage with 2 parking spaces",
-     "In-unit washer and dryer",
-     "Clean, bright kitchen with a dishwasher, wall oven and big fridge",
-     "Available now, so a Feb 1 move-in works",
-     "Water, garbage, sewage and landscaping are included",
-     "Quiet-looking interior-of-complex street, with parks and tech campuses nearby"
-    ],
-    "cons": [
-     "Yard is only a concrete patio, with no grass",
-     "Part of a multi-unit complex or HOA community with shared walls, and #1 suggests a unit in a fourplex-style building",
-     "Wall AC only, with no central cooling",
-     "Dated fluorescent kitchen lighting and basic counters",
-     "No photos of bedrooms, bathrooms or living room",
-     "Walkability is unknown",
-     "Fire-lane curbs and shared parking areas suggest a dense complex, not a cul-de-sac house"
-    ],
-    "red_flags": [
-     "Listing says 'Please inquire on this site to schedule a showing', which is normal for Zumper/Ziprent but confirm a real in-person tour",
-     "Description says both 'Detached Garage' and 'attached garage', so clarify",
-     "Unit type is unlisted; it looks like a townhome or attached unit in a complex, not a detached house"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is this an attached townhome or one unit in a multi-unit building? Is there an HOA, and do its rules affect dogs?",
-     "Is the garage attached or detached, and is it usable for parking?",
-     "Is there a breed or size restriction on dogs, and is the $500 pet deposit refundable? Is there pet rent?",
-     "How large is the fenced patio, and is any grass or soil space available?",
-     "What is the lease length, and is move-in around Feb 1 flexible?",
-     "Can we see the bedrooms and bathrooms in photos or a tour?",
-     "How loud are the neighbors and the nearby roads?",
-     "What are the electricity and gas costs, and does the wall AC cool the whole unit?"
-    ],
-    "v": 3
-   },
-   "score": 69.8,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 7.2,
-    "overall_quality": 7.2,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 4.8,
-    "layout": 6.0,
-    "size": 3.6
-   },
-   "scored_price": 4800,
    "notified": true
   },
   {
@@ -1458,7 +1322,8 @@
     "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/57f87631f5ae82fe06a442528c1ea0cf-p_d.jpg",
     "https://img.zumpercdn.com/941176508/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/941176508/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/941176508/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/941176509/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/ask8orSLixJR-14v93GmMA~~/AAAAARA~/UE6IrS7Div8ceP7TPW_yzXUoK_cz95ecl34ofPeNNXsrgq_8C2A1-uQRa9eRMpSBUcBs8_zGmIIBGlMRMXqQlWF3ZQxwsGRRemQMHuQWiWedfcTxoHQQrAzQPcSMoXdwzx40CNPB0JplCCBter9B1w~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19595612_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95dfda10-d78e-4e4f-8932-f062cce14846%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261210091339eb4bd95e734f2e2a%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
@@ -1475,7 +1340,7 @@
    "lat": 37.343530827123,
    "lon": -121.970597640038,
    "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -1511,7 +1376,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-11T02:29:36+00:00",
+   "listed_checked_at": "2026-12-11T17:20:20+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -1743,7 +1608,7 @@
    "lat": 37.357648543435,
    "lon": -121.992589399971,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -2235,6 +2100,151 @@
    "notified": false
   },
   {
+   "key": "513 granger ter|1|sunnyvale",
+   "address": "513 Granger Ter",
+   "unit": "1",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 4800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1530,
+   "property_type": "townhouse",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This property is available. Please inquire on this site to schedule a showing. Welcome to 513 Granger Terrace, a charming multi-level residence located in the heart of Sunnyvale, CA 94087. This delightful home features a bright and spacious open-concept layout with wood-style flooring, a cozy brick fireplace in the living area, and large windows that fill the space with natural light. The well-appointed kitchen comes fully equipped with sleek dark countertops, white cabinetry, a dual sink, and modern appliances, flowing seamlessly into the adjacent dining area and out toward a private, fenced concrete patio ideal for relaxing outdoors. Additional conveniences include an attached garage, dedicated parking spaces, and an in-home washer and dryer setup. Upstairs, the comfortable living quarters offer generous natural lighting, ample closet space with mirrored sliding doors, and pristine neutral interiors ready for your personal touch. The primary suite serves as a peaceful retreat featuring abundant space, soft lighting, and direct access to a well-maintained bathroom with a tiled walk-in shower and vanity storage. Situated in a prime Silicon Valley neighborhood, this property offers convenient access to local parks, major tech campuses, shopping, and dining, making it an exceptional place to call home. Available: NOW Heating: ForcedAir Cooling: Wall Appliances: Refrigerator, Range Oven, Dishwasher Laundry: In Unit Parking: Detached Garage, 2 spaces Pets: Dogs Allowed, Small Dogs Allowed, Large Dogs Allowed, Cats Allowed Security deposit: $4,800.00 Included Utilities: Water, Garbage, Sewage, Landscaping Additional Deposit/Pet: $500.00 Disclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.",
+   "photos": [
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m907949898od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2870432791od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2922942481od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m576837144od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1119883485od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3888112659od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m362920240od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m2647300323od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3831541910od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m1130202199od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m3292557148od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a413648b6edd40107472619fce67cf34l-m607135551od-w1024_h768.jpg"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vx2e6xcr0jvc04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612111400:6b0ca2745060756ffc0587e4:1/b1ca72f3?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTY5OTgwNDEsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjFjMDJmMzZjNGQzOTJjY2IwN2U5N2UiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzUxMy1HcmFuZ2VyLVRlci1BcHQtMV9TdW5ueXZhbGVfQ0FfOTQwODdfTTk0MjM5LTkxODEzP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMTExNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=1JJTMvFukebnSuA2fM1Euh2xx1AaBIAzvMJG5COCWM0#app"
+   },
+   "sources": [
+    "zumper",
+    "realtor"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.342188357755,
+   "lon": -122.033500255465,
+   "first_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4800,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.53,
+    "freeway_name": "I 280",
+    "arterial_meters": 93,
+    "arterial_name": "Sunnyvale-Saratoga Road",
+    "rail_meters": 800,
+    "street_name": "",
+    "street_class": "unknown",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
+   "listed_checked_at": "2026-12-11T14:23:35+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
+    "overall_quality": 6,
+    "quality_notes": "Interior photos show only the kitchen and dining area, which are clean, freshly painted and have wood-style flooring. The exterior is well kept with a nice lawn and landscaping. The bedrooms, bathrooms and living room have no photos, so the rest is based on the description (neutral interiors, brick fireplace, natural light). Wall AC and a ceiling light fixture suggest a modest, older build.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba, 1,530 sq ft multi-level townhome-style unit in a Sunnyvale complex, with a fenced concrete patio, a garage and in-unit laundry. It suits Cole, Mia and Willy well on price, size and pet policy, but the yard is only a patio and the HOA-style complex setting is a trade-off.",
+    "pros": [
+     "Rent of $4,800 is well within the $7,000 budget",
+     "1,530 sq ft, 3bd/2ba meets size needs",
+     "Explicitly allows dogs, including large dogs, with no weight limit stated",
+     "Fenced private patio for Willy",
+     "Attached or detached garage with 2 parking spaces",
+     "In-unit washer and dryer",
+     "Clean, bright kitchen with a dishwasher, wall oven and big fridge",
+     "Available now, so a Feb 1 move-in works",
+     "Water, garbage, sewage and landscaping are included",
+     "Quiet-looking interior-of-complex street, with parks and tech campuses nearby"
+    ],
+    "cons": [
+     "Yard is only a concrete patio, with no grass",
+     "Part of a multi-unit complex or HOA community with shared walls, and #1 suggests a unit in a fourplex-style building",
+     "Wall AC only, with no central cooling",
+     "Dated fluorescent kitchen lighting and basic counters",
+     "No photos of bedrooms, bathrooms or living room",
+     "Walkability is unknown",
+     "Fire-lane curbs and shared parking areas suggest a dense complex, not a cul-de-sac house"
+    ],
+    "red_flags": [
+     "Listing says 'Please inquire on this site to schedule a showing', which is normal for Zumper/Ziprent but confirm a real in-person tour",
+     "Description says both 'Detached Garage' and 'attached garage', so clarify",
+     "Unit type is unlisted; it looks like a townhome or attached unit in a complex, not a detached house"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this an attached townhome or one unit in a multi-unit building? Is there an HOA, and do its rules affect dogs?",
+     "Is the garage attached or detached, and is it usable for parking?",
+     "Is there a breed or size restriction on dogs, and is the $500 pet deposit refundable? Is there pet rent?",
+     "How large is the fenced patio, and is any grass or soil space available?",
+     "What is the lease length, and is move-in around Feb 1 flexible?",
+     "Can we see the bedrooms and bathrooms in photos or a tour?",
+     "How loud are the neighbors and the nearby roads?",
+     "What are the electricity and gas costs, and does the wall AC cool the whole unit?"
+    ],
+    "v": 3
+   },
+   "score": 63.3,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 3.6
+   },
+   "scored_price": 4800,
+   "notified": true
+  },
+  {
    "key": "1124 carlos privada||mountain view",
    "address": "1124 Carlos Privada",
    "unit": "",
@@ -2711,7 +2721,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-11T02:29:36+00:00",
+   "listed_checked_at": "2026-12-11T17:20:20+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an open kitchen with wood shaker cabinets, stainless fridge and dishwasher, granite-style counters, tile backsplash and recessed lighting. It looks updated and reasonably spacious, though the cabinets are a bit dated in tone and the range isn't visible.",
@@ -3218,7 +3228,7 @@
    "lat": 37.3400003,
    "lon": -122.0415986,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -16054,7 +16064,7 @@
    "unit": "1734",
    "city": "Sunnyvale",
    "zip": "94088",
-   "price": 4840,
+   "price": 4780,
    "beds": 3,
    "baths": 3,
    "sqft": 2010,
@@ -16080,7 +16090,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -16095,6 +16105,11 @@
     {
      "date": "2026-12-05",
      "price": 4840,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4780,
      "source": "zumper"
     }
    ],
@@ -24228,7 +24243,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -26263,7 +26278,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -29231,7 +29246,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4480,
+   "price": 4440,
    "beds": 3,
    "baths": 1,
    "sqft": 1420,
@@ -29255,11 +29270,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
      "price": 4480,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4440,
      "source": "zumper"
     }
    ],
@@ -31273,7 +31293,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -31923,56 +31943,6 @@
    ],
    "status": "filtered",
    "filter_reason": "1004 sq ft < 1200",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:cupertino:3:4657:",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4657,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32d6icv04gi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7f74c026-3702-4d90-a93f-d35677d08d1b&mid=419906a4-d6dc-4f12-bf20-e4a3ffc4626d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-10T18%3A23%3A27Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 4657,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -33203,8 +33173,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Pointe at Cupertino",
-   "photos": [],
+   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
    },
@@ -33216,9 +33188,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "first_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
    "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4657,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-11",
      "price": 4649,
@@ -33278,6 +33255,167 @@
    ],
    "status": "filtered",
    "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1331 lakeshore cir|26-1798|san jose",
+   "address": "1331 Lakeshore Cir",
+   "unit": "26-1798",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4837,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1303,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Immerse yourself in beauty and style at Willow Lake apartment homes in San Jose, CA. Our incredible lakeside landscape is conveniently located in the heart of Silicon Valley, offering a unique mix of outdoor scenery and indoor luxury. Our apartments for rent come in five unique floor plans featuring one-, two-, and three-bedroom options. Inside you'll find traditional designs with wood-style flooring, sleek finishes, large closets, and an in-unit washer and dryer. Select residences also feature stainless steel appliances, granite countertops, and lake views. Our garden-style community contains open park areas with lovely landscaping. You'll find endless opportunities for relaxation as you explore our lakeside sundeck area, swimming pool, spa, fitness center, and clubhouse. If you choose to venture beyond our grounds, you'll find all the essentials are just minutes away, including a plethora of shopping, dining, and cafe options. Living in North San Jose will place you near some of Silicon Valley's largest tech giants, as well as some of the city's best attractions. Commute easily with access to highways 87, 101, 237, 680, and 880. After work, visit downtown San Jose, play a round of golf at the San Jose Municipal Golf Course, or check out historic San Pedro Square. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/1b60ea07d1934662d31738b8e144bb54-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/1b60ea07d1934662d31738b8e144bb54-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/IZDiDnPYLtH6QihsIjEmFg~~/AAAAARA~/JseKdDTe6fseqyETH9JwT6RJDCj4HsC84lYbqq-EVFiidUELsBQu1KcPsDKfBQFBXkXQIJ_FiqOa0FwNAhkQnrglCquCn4wYxfj7cTuf9FcZjVKd1LIkwYA5r-sSc7WoR-zrPhFH-YPh0uRiOZcwVA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fwillow-lake%2F5hJhkd%2F%3Fz%26rtoken%3Dca6b9a1e-83d9-4bfd-a66b-5cdb5c55bab7%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261211143734d945e8939934fb57%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4837,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex (listing text)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "600 epic way|3-251|san jose",
+   "address": "600 Epic Way",
+   "unit": "3-251",
+   "city": "San Jose",
+   "zip": "95134",
+   "price": 5277,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1213,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Looking for stress-free living at a tech-central location enhanced by an array of deluxe amenities? Look no further than Epic apartments in San Jose, CA for the inspired modern lifestyle you desire. Our pet-friendly and GreenPoint-rated community welcomes you home with spacious floor plans and stylish interiors. Each studio, one-, two-, and three-bedroom apartment home features efficient layouts with lofty ceilings, air conditioning, and an in-unit washer and dryer. Sleek cabinetry, stainless steel appliances, and wood-style flooring finish each kitchen, while wide windows illuminate each residence with ample natural light. Just outside your door is a world of seemingly endless amenities. Get fit at your choice of fitness center or pool, unwind at the spa, in the library, or on the putting green, or lavish your loyal companion at the dog park or pet spa. Quality time with friends and neighbors is best spent in the barbecue area, game room, or while enjoying a film in the theater. All of this, without ever leaving our community. Whether staying close to home or commuting out across the Bay Area, getting around is easy via the nearby VTA Light Rail. Major commute routes are also easily accessible to take you to Silicon Valley's major tech employers or south to the surf and sun of Santa Cruz. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f3d5729fc337a07f38f1f003b0a25268-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/f3d5729fc337a07f38f1f003b0a25268-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/AbhGVZxyCWFTPBQV-2Jw2g~~/AAAAARA~/tpAmBS-546XXg_9ulC00qWVKATLEqsnMu0dlM4kwKBmguPo7YCEY2Ts7R4me9D1fwfXgF4JlgeTBbJjTjUonndXw8rRE1wwSg7M9t6RZ7gqI1uIZOIdsHEvZxsFQCEr5W6h7cnZ1Zq7G8ORI7NG68A~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fepic%2F5Xn9bZ%2F%3Fz%26rtoken%3D300ee90a-74c5-4714-aeb0-52bbcc9cbe14%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261211143935558928c11c2eb9d5%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.398223937875,
+   "lon": -121.920829490994,
+   "first_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 5277,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3400 country dr|565|fremont",
+   "address": "3400 Country Dr",
+   "unit": "565",
+   "city": "Fremont",
+   "zip": "",
+   "price": 4079,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1320,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "We offer Self-Guided Tours by Appointment Only. Located in Fremont, The Rexford welcomes you to your ideal East Bay home. It is optimally located and provides residents with a commuter- and pedestrian-friendly community in the heart of the Bay Area. With various one-, two-, and three-bedroom apartments, plus select two-story townhome-style residences, you're sure to find the right home for you. Each spacious apartment home includes open-concept floor plans accented by luxurious finishing touches such as quartz countertops, stainless-steel appliances, and wood-style floors. Additional amenities include an in-unit washer and dryer, ceiling fans, and a private balcony or patio to complete each space. Our pet-friendly community includes access to unrivaled amenities, including a top-of-the-line fitness center with cardio and weight machines, two swimming pools with surrounding barbecue and picnic areas, a community bike storage room, package lockers, and lushly landscaped walking paths throughout the community. For families, our community also offers an on-site Montessori school through grade three. Within 30 minutes or less, residents of The Rexford can access jobs and lifestyle amenities in San Jose, Palo Alto, Oakland, and other nearby cities. BART, The Dumbarton Bridge, and major interstates 880 and 680 are nearby to quickly whisk you off to the rest of the Bay Area. If you prefer to stay closer to home, AC Transit stops are just outside our community. Just minutes away from The Rexford you'll find a robust selection of schools, the Fremont Hub, where you will find an abundance of retail options, or if you are looking for a physical challenge, hiking at Mission Peak is less than 20 minutes away. Price reflected is base rent and does not include mandatory or optional fees. Detailed fee information and fee schedules can be found on the community's Leasing Info page on our Essex website.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/ad601a4034f8e4bd55034c7907c91830-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/ad601a4034f8e4bd55034c7907c91830-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/sQs6X1lkKGb6F6M18qNZmw~~/AAAAARA~/o6MzpUQgHqeexfBUa-WRHoQxdawlOYEuiLFUvxSB-fM9O6boQXrzBqobkvzCSa-ZBjypDf_sqdRr05v7ijwP2gVaZsZNkOxuGMrcmfGq7XHB8rpLQx-MaigJVuuEPvXPGJSEY7keRlfXbt0W4R0O1w~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fthe-rexford%2F5XjSr7%2F%3Fz%26rtoken%3D3bb54e5b-abba-4d2b-a216-c1a9d9175814%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612111631023ef7ac4aac31f597%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-11T17:19:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4079,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
