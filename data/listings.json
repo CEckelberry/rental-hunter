@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-12T02:28:20+00:00",
+  "last_run": "2026-12-12T05:20:29+00:00",
   "last_counts": {
-   "raw": 44,
-   "new": 11,
-   "updated": 9,
-   "delisted": 5
+   "raw": 2,
+   "new": 1,
+   "updated": 0,
+   "delisted": 0
   },
   "active": 24
  },
@@ -1376,7 +1376,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-11T17:20:20+00:00",
+   "listed_checked_at": "2026-12-12T05:20:22+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2723,7 +2723,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-11T17:20:20+00:00",
+   "listed_checked_at": "2026-12-12T05:20:22+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an open kitchen with wood shaker cabinets, stainless fridge and dishwasher, granite-style counters, tile backsplash and recessed lighting. It looks updated and reasonably spacious, though the cabinets are a bit dated in tone and the range isn't visible.",
@@ -3872,122 +3872,6 @@
    "notified": true
   },
   {
-   "key": "1919 newbury dr||mountain view",
-   "address": "1919 Newbury Dr",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 6700,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/941311781/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/pSWOHKhp8xpp6SnU0_C6CA~~/AAPDZhA~/9BOQZGt62QTBz7THKqLUx0Y6FFSqgiIVICSi_S_veXNRmbMQb6nL1KG-LVlneGIksbkqRG6Fo_FYSedjxUjXUIT7rurw3ctb2MCELWVv3g7Q5ZcyHfIVEgL6XzB7413aOYfNN9uZvb7G5TnBMBSgq_KchF3ZfPgIgW9GAx1sNF-AKvzb6HLQF3M-hEiHnc2-ali_b113wTe6wTuIuqHYLen7kFP1nWkiyUMLtn56MKozs4IHcwi7Vp98kKcjHXaxk8VfbW14zhuTzMkgIYgK9GQoBNZMjqj3RIvkfkNBhlMp3cSPRcCVTO2DvkK_AkFQSeccZLu-0O2B47madQTGp7ZS4fkZphRe2Lt9s02QgtRWEkH-oBLkGfGCCH2j3158"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.415964934599,
-   "lon": -122.088067084746,
-   "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-11T23:19:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 6700,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo: a well-kept porch, trimmed hedges and newer-looking siding. That says little about the interior, so capped at 5.",
-    "yard": 3,
-    "yard_type": "patio",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba attached home in Mountain View, likely a newer townhome-style unit in a planned community, with a covered front porch and landscaped entry. The listing has almost no detail, so it suits Cole and Mia only if a call confirms dogs, size, yard and the kitchen.",
-    "pros": [
-     "3 bed / 2 bath matches the target",
-     "$6,700 is within the normal Mountain View range for a 3-bed",
-     "Covered front porch with tidy landscaping",
-     "Looks like a townhome or attached home, not a large apartment complex",
-     "Residential street with attached garages visible nearby"
-    ],
-    "cons": [
-     "No description, square footage or interior photos",
-     "Pet policy not stated",
-     "No private yard visible, only a front entry and landscaping",
-     "Rent is near the top of the budget",
-     "Availability date not given",
-     "Tightly packed units suggest an HOA-style community with possible pet rules"
-    ],
-    "red_flags": [
-     "Listing is almost empty, so nothing can be verified about size, interior, pets or availability"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
-     "What is the square footage?",
-     "Is there a private yard, patio or fenced space for the dog?",
-     "Is it available around Feb 1, and what lease terms are offered?",
-     "Can we see interior photos or tour it, especially the kitchen?",
-     "Is this part of an HOA with pet rules, and what is the street like for traffic and noise?",
-     "Which utilities are included, and how many garage or parking spaces come with it?"
-    ],
-    "v": 3
-   },
-   "score": 53.8,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 6.4,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 2.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6700,
-   "notified": false
-  },
-  {
    "key": "13126 diericx dr||mountain view",
    "address": "13126 Diericx Dr",
    "unit": "",
@@ -4987,6 +4871,132 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 5900,
+   "notified": false
+  },
+  {
+   "key": "1919 newbury dr||mountain view",
+   "address": "1919 Newbury Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941311781/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/pSWOHKhp8xpp6SnU0_C6CA~~/AAPDZhA~/9BOQZGt62QTBz7THKqLUx0Y6FFSqgiIVICSi_S_veXNRmbMQb6nL1KG-LVlneGIksbkqRG6Fo_FYSedjxUjXUIT7rurw3ctb2MCELWVv3g7Q5ZcyHfIVEgL6XzB7413aOYfNN9uZvb7G5TnBMBSgq_KchF3ZfPgIgW9GAx1sNF-AKvzb6HLQF3M-hEiHnc2-ali_b113wTe6wTuIuqHYLen7kFP1nWkiyUMLtn56MKozs4IHcwi7Vp98kKcjHXaxk8VfbW14zhuTzMkgIYgK9GQoBNZMjqj3RIvkfkNBhlMp3cSPRcCVTO2DvkK_AkFQSeccZLu-0O2B47madQTGp7ZS4fkZphRe2Lt9s02QgtRWEkH-oBLkGfGCCH2j3158"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.415964934599,
+   "lon": -122.088067084746,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-11T23:19:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 6700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.09,
+    "freeway_name": "US 101",
+    "arterial_meters": 918,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 800,
+    "street_name": "Colony Street",
+    "street_class": "tertiary",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo: a well-kept porch, trimmed hedges and newer-looking siding. That says little about the interior, so capped at 5.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3bd/2ba attached home in Mountain View, likely a newer townhome-style unit in a planned community, with a covered front porch and landscaped entry. The listing has almost no detail, so it suits Cole and Mia only if a call confirms dogs, size, yard and the kitchen.",
+    "pros": [
+     "3 bed / 2 bath matches the target",
+     "$6,700 is within the normal Mountain View range for a 3-bed",
+     "Covered front porch with tidy landscaping",
+     "Looks like a townhome or attached home, not a large apartment complex",
+     "Residential street with attached garages visible nearby"
+    ],
+    "cons": [
+     "No description, square footage or interior photos",
+     "Pet policy not stated",
+     "No private yard visible, only a front entry and landscaping",
+     "Rent is near the top of the budget",
+     "Availability date not given",
+     "Tightly packed units suggest an HOA-style community with possible pet rules"
+    ],
+    "red_flags": [
+     "Listing is almost empty, so nothing can be verified about size, interior, pets or availability"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
+     "What is the square footage?",
+     "Is there a private yard, patio or fenced space for the dog?",
+     "Is it available around Feb 1, and what lease terms are offered?",
+     "Can we see interior photos or tour it, especially the kitchen?",
+     "Is this part of an HOA with pet rules, and what is the street like for traffic and noise?",
+     "Which utilities are included, and how many garage or parking spaces come with it?"
+    ],
+    "v": 3
+   },
+   "score": 44.1,
+   "breakdown": {
+    "quiet_location": 6.8,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 6.4,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6700,
    "notified": false
   },
   {
@@ -27838,33 +27848,41 @@
    "unit": "33",
    "city": "Mountain View",
    "zip": "94040",
-   "price": 3690,
+   "price": 3709,
    "beds": 2,
-   "baths": null,
+   "baths": 1,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "New! Total price 2 beds 938 Clark Ave #33 Mountain View, CA 94040",
+   "description": "Central Park at Whisman Station, Mountain View. Total monthly price.",
    "photos": [],
    "urls": {
-    "hotpads": "https://hotpads.com/938-clark-ave-mountain-view-ca-94040-sngsv1/33/pad?nid=3985782d-f1e1-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/938-clark-ave-mountain-view-ca-94040-sngsv1/33/pad?nid=3985782d-f1e1-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "zumper": "https://links.zumper.com/z/vn2l6xcv08xl04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c44f98a-a505-4eb7-b660-0da8e96a80d6&mid=7a796b33-482e-4863-812d-7eeca7696f9d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-11T23%3A51%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-10T05:21:57+00:00",
+   "last_seen": "2026-12-12T02:27:33+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
      "price": 3690,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3709,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -27872,7 +27890,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -33401,61 +33421,6 @@
    "notified": false
   },
   {
-   "key": "fp:cupertino:3:4649:",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4649,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 4657,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-11",
-     "price": 4649,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "39800 fremont blvd|187|fremont",
    "address": "39800 Fremont Blvd",
    "unit": "187",
@@ -33787,7 +33752,8 @@
    "available_date": "",
    "description": "Check out our amazing location! 2 bed, 2.5 bath. Located in Fremont.",
    "photos": [
-    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg",
+    "https://images.craigslist.org/00H0H_3eJQthkxdMc_0kU0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/vtZKPvaxvFs6Wnt6CeK1WW"
@@ -33801,7 +33767,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-12T05:19:41+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -34265,54 +34231,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:3709:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3709,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. Total monthly price.",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vn2l6xcv08xl04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c44f98a-a505-4eb7-b660-0da8e96a80d6&mid=7a796b33-482e-4863-812d-7eeca7696f9d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-11T23%3A51%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-12",
-     "price": 3709,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "44829 challenge cmn|1008|fremont",
    "address": "44829 Challenge Cmn",
    "unit": "1008",
@@ -34490,7 +34408,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. Call (408) 317-4196",
+   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -34505,9 +34423,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-12T02:27:33+00:00",
+   "first_seen": "2026-12-10T20:19:58+00:00",
    "last_seen": "2026-12-12T02:27:33+00:00",
    "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4657,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4649,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-12",
      "price": 4639,
@@ -34566,6 +34494,56 @@
    ],
    "status": "filtered",
    "filter_reason": "750 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-furnished-available-feb-2027/uI9Jh9_18RGVa5l9HuAJOg",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4200,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1320,
+   "property_type": "condo",
+   "pets": "unknown",
+   "available_date": "Feb 2027",
+   "description": "Executive 2BR/2BA Furnished Condo | Downt",
+   "photos": [
+    "https://images.craigslist.org/00J0J_4MxsbMlg3iL_0x20iA_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-furnished-available-feb-2027/uI9Jh9_18RGVa5l9HuAJOg"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T05:19:41+00:00",
+   "last_seen": "2026-12-12T05:19:41+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 4200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
