@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-12T05:20:29+00:00",
+  "last_run": "2026-12-12T14:19:03+00:00",
   "last_counts": {
-   "raw": 2,
-   "new": 1,
-   "updated": 0,
+   "raw": 18,
+   "new": 5,
+   "updated": 2,
    "delisted": 0
   },
   "active": 24
@@ -1340,7 +1340,7 @@
    "lat": 37.343530827123,
    "lon": -121.970597640038,
    "first_seen": "2026-12-10T14:22:52+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -1608,7 +1608,7 @@
    "lat": 37.357648543435,
    "lon": -121.992589399971,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -2144,7 +2144,7 @@
    "lat": 37.342188357755,
    "lon": -122.033500255465,
    "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -5387,7 +5387,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -16360,7 +16360,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -16505,19 +16505,22 @@
    "price": 4200,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
+   "sqft": 1320,
+   "property_type": "condo",
    "pets": "unknown",
-   "available_date": "",
+   "available_date": "Feb 2027",
    "description": "$4,200 \u00b7 2 Beds | 2 Baths 1033 Scotia Ter #202, Sunnyvale",
    "photos": [
-    "https://img.zumpercdn.com/939294193/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/939294193/1280x960?fit=crop&h=592&w=888",
+    "https://images.craigslist.org/00J0J_4MxsbMlg3iL_0x20iA_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/gH9C1kCVZGEqOe7YKrfZ9w~~/AAPDZhA~/voUn3xIz2x-hmbMzanoRynq1Bqd_KwpPcd30OZ_jvN-oTSV2Hwg14hGt9smUctnknyaq1GD1mXi7akzDV0qmVmdT-i3HXqtcMGAu3ujkkOlxysUbAocAo4vBW1mNgyvOtceKi9BlN5g9R7udtzB7i5AiSYjE6QN26H61KEOtMlKwEEGRsjidN-Fws6-DQURN0fNu8QjoPOXc9T1Hpj8NDzuhEc7tLgZ2v6UzN4qV821dxWyVVmnraX9P-hrNlt8_8uAyodhDvBLifoMQiGGyuE8T876Z0C9Md3eKba-_7wu4VxK3Ymml47NhIyAQEbH5ShHn_0YRncvZGUCxH2t_M9PXkozGpnVLIDBoGy4RAk67TCXqNq67--RVma5w0va89yGeFLj_XdJwo5MGJ_cddw~~"
+    "zumper": "https://clicks.zumper.com/f/a/gH9C1kCVZGEqOe7YKrfZ9w~~/AAPDZhA~/voUn3xIz2x-hmbMzanoRynq1Bqd_KwpPcd30OZ_jvN-oTSV2Hwg14hGt9smUctnknyaq1GD1mXi7akzDV0qmVmdT-i3HXqtcMGAu3ujkkOlxysUbAocAo4vBW1mNgyvOtceKi9BlN5g9R7udtzB7i5AiSYjE6QN26H61KEOtMlKwEEGRsjidN-Fws6-DQURN0fNu8QjoPOXc9T1Hpj8NDzuhEc7tLgZ2v6UzN4qV821dxWyVVmnraX9P-hrNlt8_8uAyodhDvBLifoMQiGGyuE8T876Z0C9Md3eKba-_7wu4VxK3Ymml47NhIyAQEbH5ShHn_0YRncvZGUCxH2t_M9PXkozGpnVLIDBoGy4RAk67TCXqNq67--RVma5w0va89yGeFLj_XdJwo5MGJ_cddw~~",
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-furnished-available-feb-2027/uI9Jh9_18RGVa5l9HuAJOg"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
     "search"
@@ -16525,12 +16528,17 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-02T02:41:54+00:00",
+   "last_seen": "2026-12-12T05:19:41+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 4200,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4200,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -16777,7 +16785,7 @@
    "lat": 37.3174555,
    "lon": -121.9532931,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -19661,7 +19669,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 6250,
+   "price": 6110,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -19685,7 +19693,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -19715,6 +19723,11 @@
     {
      "date": "2026-12-10",
      "price": 6250,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 6110,
      "source": "zumper"
     }
    ],
@@ -24809,7 +24822,7 @@
    "lat": 37.449908740952,
    "lon": -122.171995585152,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -30372,7 +30385,7 @@
    "unit": "7",
    "city": "Mountain View",
    "zip": "94043",
-   "price": 4971,
+   "price": 4950,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1233,
@@ -30408,7 +30421,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T05:21:06+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -30419,6 +30432,11 @@
      "date": "2026-12-11",
      "price": 4971,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4950,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -31616,7 +31634,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -33386,7 +33404,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/756463938/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vy2r6nc808vj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6cc8265c-3da0-4aa1-b22d-707106bee4b2&mid=43fc8981-03bb-4fdf-a6ef-b6251c3d8223&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-11T13%3A19%3A23Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
    },
@@ -33399,7 +33419,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-11T14:22:48+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -33819,7 +33839,7 @@
    "lat": 37.301110228697,
    "lon": -122.02034540274,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -34424,7 +34444,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -34506,48 +34526,270 @@
    "notified": false
   },
   {
-   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-furnished-available-feb-2027/uI9Jh9_18RGVa5l9HuAJOg",
-   "address": "",
+   "key": "2062 leon dr||san jose",
+   "address": "2062 Leon Dr",
    "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4200,
-   "beds": 2,
+   "city": "San Jose",
+   "zip": "95128",
+   "price": 7000,
+   "beds": 3,
    "baths": 2,
-   "sqft": 1320,
-   "property_type": "condo",
+   "sqft": 1567,
+   "property_type": "unknown",
    "pets": "unknown",
-   "available_date": "Feb 2027",
-   "description": "Executive 2BR/2BA Furnished Condo | Downt",
+   "available_date": "",
+   "description": "This is a fully furnished rental with brand new appliances. Property will become vacant and available to tour on 01/03. \n\nParking: Attached two car Garage & Driveway\nLease Term: Negotiable, Month-to-month is welcome\nUtilities: Negotiable based on lease term\nLandscaping: Covered\nPets Policy: Negotiable\nNo smoking\nNo sublease/Airbnb.\nRenters Insurance Required\n\nFirst month rent & deposit will be required after signing the lease.\n\nThis unit comes fully furnished!",
    "photos": [
-    "https://images.craigslist.org/00J0J_4MxsbMlg3iL_0x20iA_300x300.jpg"
+    "https://photos.zillowstatic.com/fp/a44daf32981a8efa7c2fd4abc74a4edd-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/a44daf32981a8efa7c2fd4abc74a4edd-p_d.jpg"
    ],
    "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-furnished-available-feb-2027/uI9Jh9_18RGVa5l9HuAJOg"
+    "zillow": "https://click.mail.zillow.com/f/a/uvCDDTWH0QJA2EtPBHucYg~~/AAAAARA~/bJs_VDlObInSEH600sDMwWA7XjqM9V9pBl0JDHvV1GOUXU1zLBiIbJAyM8vnDGXFgcvfZWqEoTFpwF7DpC7v40W8f27v5TGWiX3yyDPayY7FPKLIhY4ybW734vAM6luOSj3kCIIBVn-Vi_eEaj4dpA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19589700_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D865cff34-b11e-4d98-880f-31fca0572800%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612120535551bfa0cbcf25d37df%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
    },
    "sources": [
-    "craigslist"
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.306117306796,
+   "lon": -121.928676908976,
+   "first_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 7000,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3164 emerson st||palo alto",
+   "address": "3164 Emerson St",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 3109,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1125,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Amazing 3 bedroom, 1 bathroom House in Palo Alto. Amenities included: wheelchair accessible, central air, central heat, dishwasher, hardwood floors, washer dryer, brick fireplace, attached two-car...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/7e6853df-1dab-4150-a8c9-92bf919f4bcb/ruphoto/genRu.0_2.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=84dc439f486546838722fe9cfc2eff3a&_e=uKkGE3HPy7iRIU6cvj8pDlC2-voxvyAJPtLJe7j-hLT4KKE5fLBEDrqqEuGz5Q_T59QUtTnvCL0zWm-Kt-Dr_UGjs3NttEwbcJAPTI83_KCSupH56kOaiE5E2T0Q2Bn9egROTjWMlg2R3-f26RgW7VFvAyb8Xg2oAu72qRojicXGkj8cNGLUDgu7U2lImFkgq2rtCyYkLd62Wmko8eXPHUl_ZOjVA9gq_uX3GW4II5P9L2R9spBTyAvdSW7ljLYIgT65GpI9twRlpIYeDQ2psKcs_oZNwodUKMaFatv92wt4ieWHtYjPOcQVOWAhWRmgw_yKZwHYq1jDVBkGrmqvL6u4F7knqj4PGzbMFceo8qnRclPT0BIyE_AVj_MHTOqpUBu8rxTjDEnyRg3pTDgLoErWq7F7AVVS2Cl_hnbf6vybRvAGvMFiHM7JGjaXfdMLD-EJTWqRwGQ4YJsemwsZShpR_Qb4sHhfRkdtWCNsrsNvHWFno6ct2PtaJaMowlFz4GX0RJhz-hgDMmM4kXFfnp2kN94_i26ohHYXTK9tdrZTcwa_jyCISA7jFEZBQp6tdMq6hTn4HoenEHpPOuJQIooZZByvupy9Kq_Gw2QPp5NTyTBXH8t-ZnuNFBsWZcLv9k9Z8hSs45fybtFrCpKcPOA0tb15S3rCufBuGl9u9ZAc9nH1WcDC8sgeYF9gG87J"
+   },
+   "sources": [
+    "redfin"
    ],
    "alert_kinds": [
     "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-12T05:19:41+00:00",
-   "last_seen": "2026-12-12T05:19:41+00:00",
+   "first_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
-     "price": 4200,
-     "source": "craigslist"
+     "price": 3109,
+     "source": "redfin"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "1125 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1031 walnut ave|n-2408|fremont",
+   "address": "1031 Walnut Ave",
+   "unit": "N-2408",
+   "city": "Fremont",
+   "zip": "",
+   "price": 5115,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1312,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Timeless style meets refreshingly approachable living at The Asherthe first luxury residential community of its kind in Fremont, CA. With modern new 1, 2-, and 3-bedroom apartment homes and close to 100,000 sq. ft. of sprawling outdoor amenity space that includes, six distinct courtyards and a signature Linear Green. The Asher is where undeniable urban energy meets endless moments to engage, retreat or relax. We invite you to view our community galleries, schedule a tour or apply online. Contact the leasing office to schedule your tour today. Greystar California, Inc. dba Greystar Corp. License No. 1525765 Broker: Gerard S. Donohue License No. 01265072\n\nFloor plans are artist's rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/5795ace6c2b0ca27ded3edc0a29ead1f-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/5795ace6c2b0ca27ded3edc0a29ead1f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/td6sQXF3wS9_VTwUydBS2g~~/AAAAARA~/tmeqCNcb-fBwDtxj6foT489H4s7LnCt0cKXpBZ29Gdz1eNqQQrQUt3EWLxbei48Y435yY8rRG0ZOM0jhTZcOW4d3_Fgnd9kfDgsbleXQG77dGuqtGySwDjMao-CGD11frsXIpUrvHtEdUKJNWNpT1w~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fthe-asher%2FChtTJ5%2F%3Fz%26rtoken%3D3423d36d-72d9-49c1-b518-ef9f75e8cc29%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261212130600e5c593387d471c27%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 5115,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4225 borina dr||san jose",
+   "address": "4225 Borina Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4495,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1350,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/885393807/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/ve2j69cz0kah04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8a148e4d-6a4e-494f-8841-172abe135a1a&mid=01266f27-a31b-4d54-80e7-12fdfbb4d9c5&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-12T13%3A20%3A34Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 4495,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3075 emerson st|1|palo alto",
+   "address": "3075 Emerson St",
+   "unit": "1",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 3109,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1125,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Amazing 3 bedroom, 1 bathroom House in Palo Alto. Amenities included: wheelchair accessible, central air, central heat, dishwasher, hardwood floors, washer dryer, brick fireplace, attached two-car garage, spacious tree-lined backyard, tiled countertops and backsplashes, updated light fixtures, built-in shelving, paver stone patio, dishwasher, dryer, oven, refrigerator, washer, heating wall furnace, flooring hardwood, tile, flooring hardwood, tile, and patio. Utilities included: heat and air conditioning. Is pet friendly. Date Available: Dec 17th 2026. $3,109/month rent. $3,109 security deposit required. Please submit the form on this page or contact Michael P Randone to learn more. This property is managed by a responsible landlord using Avail landlord software.",
+   "photos": [
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m1662015456od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m485023085od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m3133986172od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m2523940910od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m2920897610od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m29817601od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m2312457075od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m1835162831od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m1866959315od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m2946169208od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m405133504od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m589078722od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/216b6bc3f724aa610e03e2b27f7f5e29l-m1662015456od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612121400:6b0ca2745060756ffc0587e4:1/5909ff9f?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTcwODQ0OTEsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjFkNTQ3Mjg3MGNiOWY3ZWQwNGFlZTAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzMwNzUtRW1lcnNvbi1TdC0xX1BhbG8tQWx0b19DQV85NDMwNl9NOTU5MDAtNzMzMTg_Y2lkPWVtbF9fMTk0Njo2YTI1YjlhYzlmNDYxNDFjYmI4OGViMDI6cm0yMDI2MTIxMjE0MDBfQWxlcnRzX1JlbnRlcl9EYWlseV9TYXZlZFNlYXJjaF9hbGVydERhaWx5UmVudGVyTmV3TGlzdGluZ3MmZGVlcGxpbmtJZGVudGl0eUlkPTAyZmFjZGZhLTYwMDQtNGM1NC1iNmZiLTQwMTcwNGRkN2FjMyJ9&jwtS=5GSD9xSRnXJj6TVulH0E-57v2y8bB5rl9yol5Ms2NCc#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T14:18:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 3109,
+     "source": "realtor"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1125 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
