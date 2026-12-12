@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-12T17:17:43+00:00",
+  "last_run": "2026-12-12T20:20:40+00:00",
   "last_counts": {
-   "raw": 5,
-   "new": 5,
-   "updated": 0,
+   "raw": 27,
+   "new": 8,
+   "updated": 7,
    "delisted": 0
   },
   "active": 26
@@ -1376,7 +1376,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-12T05:20:22+00:00",
+   "listed_checked_at": "2026-12-12T20:20:34+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2723,7 +2723,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-12T05:20:22+00:00",
+   "listed_checked_at": "2026-12-12T20:20:34+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an open kitchen with wood shaker cabinets, stainless fridge and dishwasher, granite-style counters, tile backsplash and recessed lighting. It looks updated and reasonably spacious, though the cabinets are a bit dated in tone and the range isn't visible.",
@@ -5629,7 +5629,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8672,7 +8672,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3156,
+   "price": 3176,
    "beds": 2,
    "baths": null,
    "sqft": 1004,
@@ -8681,7 +8681,8 @@
    "available_date": "",
    "description": "$3,156 - 2br - 1004ft 2 - Bright Days, Cozy Nights: Your Perfect Home Base! (Fremont)",
    "photos": [
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-bright-days-cozy-nights-your/qX1TuMsbaqbgwgEHa5N5S1"
@@ -8695,11 +8696,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
      "price": 3156,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3176,
      "source": "craigslist"
     }
    ],
@@ -16022,7 +16028,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16128,7 +16134,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16243,7 +16249,7 @@
    "lat": 37.3191414,
    "lon": -121.8843635,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -18352,7 +18358,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-09T14:22:35+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -19304,7 +19310,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 5890,
+   "price": 5770,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -19327,7 +19333,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -19337,6 +19343,11 @@
     {
      "date": "2026-12-10",
      "price": 5890,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5770,
      "source": "zumper"
     }
    ],
@@ -21435,17 +21446,19 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4640,
+   "price": 4590,
    "beds": 2,
    "baths": 2,
    "sqft": 1063,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. 2 Beds | 2 Baths. Windsor Ridge, Sunnyvale. Call (408) 317-4136",
+   "description": "Bristol Commons (community name, street address not given); 3D TOURS; Call (408) 317-4236",
    "photos": [
     "https://img.zumpercdn.com/751685379/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vf246cce0iqe04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3d313571-5e9c-4628-bce6-955f4635551a&mid=b9969b28-c961-4661-985a-95b3469b9e9a&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-03T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -21459,7 +21472,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21479,6 +21492,36 @@
     {
      "date": "2026-12-07",
      "price": 4640,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4580,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4579,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4577,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4589,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4567,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4590,
      "source": "zumper"
     }
    ],
@@ -21777,7 +21820,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4480,
+   "price": 4490,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -21801,7 +21844,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21821,6 +21864,11 @@
     {
      "date": "2026-12-10",
      "price": 4480,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4490,
      "source": "zumper"
     }
    ],
@@ -24038,7 +24086,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 6210,
+   "price": 5950,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -24061,7 +24109,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T20:44:09+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -24071,6 +24119,11 @@
     {
      "date": "2026-12-08",
      "price": 6210,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5950,
      "source": "zumper"
     }
    ],
@@ -24148,7 +24201,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "New rental matching saved search 'Los Altos Hills 2 Beds Up to $7300'. $3,750/mo, 2 beds, Santa Rita Ave, Los Altos, CA 94022.",
+   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $3,750/mo 2 beds Santa Rita Ave Los Altos, CA 94022.",
    "photos": [
     "https://images.craigslist.org/00505_dqno2EJsYNN_0ak07K_300x300.jpg"
    ],
@@ -24166,7 +24219,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-09T05:21:06+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -25717,7 +25770,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4720,
+   "price": 5010,
    "beds": 2,
    "baths": 2,
    "sqft": 1336,
@@ -25744,7 +25797,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -25764,6 +25817,11 @@
     {
      "date": "2026-12-08",
      "price": 4720,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5010,
      "source": "zumper"
     }
    ],
@@ -25813,7 +25871,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -30082,77 +30140,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4580:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4567,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Bristol Commons (community name, street address not given); 3D TOURS; Call (408) 317-4236",
-   "photos": [
-    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2b6dcn06az04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b5f31576-3a86-4588-b898-f5d99deb8b5a&mid=02bc599f-3fd8-4203-aa33-5b4a3de9e4d2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-08T18%3A36%3A34Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-08T20:18:40+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "price": 4580,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-08",
-     "price": 4579,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-10",
-     "price": 4577,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-10",
-     "price": 4589,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-11",
-     "price": 4567,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:cupertino:2:5029:",
    "address": "",
    "unit": "",
@@ -31122,7 +31109,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -31175,7 +31162,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -31228,7 +31215,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -32568,7 +32555,7 @@
    "lat": 37.297235128948,
    "lon": -121.988569826909,
    "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-10T23:19:54+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -34231,15 +34218,17 @@
    "unit": "",
    "city": "Los Altos",
    "zip": "",
-   "price": 4547,
+   "price": 4537,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Brookside Oaks, Los Altos. 3D tours.",
-   "photos": [],
+   "description": "Brookside Oaks. 3D TOURS. Call (408) 317-1685",
+   "photos": [
+    "https://img.zumpercdn.com/932198590/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v4256jc4020e04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c44f98a-a505-4eb7-b660-0da8e96a80d6&mid=7a796b33-482e-4863-812d-7eeca7696f9d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-11T23%3A51%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
    },
@@ -34252,11 +34241,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
      "price": 4547,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4537,
      "source": "zumper"
     }
    ],
@@ -34954,7 +34948,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T14:18:53+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -35281,6 +35275,414 @@
    "score": null,
    "breakdown": {},
    "scored_price": 1225,
+   "notified": false
+  },
+  {
+   "key": "595 minor ave||san jose",
+   "address": "595 Minor Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95125",
+   "price": 3300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1500,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Victorian charm with modern living where old meets new. Live like a king & queen in this beautiful place. 3 bedrooms/ 2 baths available in clean and modern amenities. Our homes are designed for families. We believe you should experience what it's like to live like a local. \n\nHome Features:\nUpdated Kitchen\nLiving Room \n3 Bedrooms\n2 Full Bath\nHeating & cooling\nOne car parking on the driveway\n\nTENANT QUALIFICATIONS:\nGROSS COMBINED HOUSEHOLD INCOME MUST EQUATE $10,500 OR MORE\nMINIMUM FICO SCORE OF 700\n\nLEASE TERMS ARE:\nPETS ALLOWED WITH FEE\nNO SMOKING\nRENTERS INSURANCE REQUIRED\n\nThe owner pays for utilities (including water, electricity, Gas, internet, and gardening). Pets are allowed with a pet fee. The car parking is free on street and there is one assigned parking spot in the drive way.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/9afd998cac9dbd86581e4009b801b724-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/9afd998cac9dbd86581e4009b801b724-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/aGZ6Bdsfpa_xeVuEKmZcmw~~/AAAAARA~/nAAmFj4wX5HE7f-yeJr644DJzUn9--B42503jIQpTyP3vE4_w8eSkfRuMJxJrlQbIoTH4OZACXV_xrxx-mFLz-KZokloZv6liLnfFY2cGwN63KTBEycAsihsKoyvIXX1YbdqbnzkYheBVVnHNA-EZA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19576759_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Da48d387d-0133-4009-ad71-5bbf3dc35a1a%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612121733064fc223018d6d31d0%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.321663752458,
+   "lon": -121.894064819336,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 3300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-charming-bedroom-bathroom/m7rtiEf68fXXioAC96Zxnf",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1148,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 3 Bedroom, 2 Bathroom Home",
+   "photos": [
+    "https://images.craigslist.org/00606_4GLyZCmlotl_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-charming-bedroom-bathroom/m7rtiEf68fXXioAC96Zxnf"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 1500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1148 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-open-concept-kitchen-with/5xk5XwsuqyGcUgD2ZGT59t",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 850,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Open concept kitchen with good natural light",
+   "photos": [
+    "https://images.craigslist.org/00n0n_dtyE3moNZUY_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-open-concept-kitchen-with/5xk5XwsuqyGcUgD2ZGT59t"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 850,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "19700 vallco pkwy||cupertino",
+   "address": "19700 Vallco Pkwy",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 5362,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1250,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/896468892/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/ve2p69c90s5v04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=474dc358-6ed4-4da9-90d8-ff76bb612455&mid=c2a85de4-b7fa-4778-89d2-9f85f1a20a2c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-12T18%3A23%3A27Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 5362,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-remodeled-old-mountain/8SZXZBv7p3mZQVkovh59c9",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1998,
+   "beds": 2,
+   "baths": null,
+   "sqft": 800,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Remodeled Old Mountain View Cottage \u00e2\u00a2 Heart of Downtown",
+   "photos": [
+    "https://images.craigslist.org/01515_ixhfQY7tUIQ_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-remodeled-old-mountain/8SZXZBv7p3mZQVkovh59c9"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 1998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "800 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-elegant-bedroom-bathroom/wgVvubkowp6De6T4VnzbqS",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 1290,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 700,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Elegant 2 Bedroom 1 Bathroom Apartment with a Spacious Living Area",
+   "photos": [
+    "https://images.craigslist.org/00A0A_flcAu9OeiYW_06c04E_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-elegant-bedroom-bathroom/wgVvubkowp6De6T4VnzbqS"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 1290,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "700 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39800 fremont blvd|141|fremont",
+   "address": "39800 Fremont Blvd",
+   "unit": "141",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3575,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Bidwell Park Fremont apartment community at 39800 Fremont Blvd Fremont CA, offers units from 830 - 1100 sqft, a Pet-friendly, In-unit dryer, and In-unit washer. Explore availability.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/PcyMpR8OWAmEhMaOxPPytA~~/AAAAARA~/vF-2_yU5ZHhW5J-I0P_p_8ZT97cgG-XJbY__7KRWod3FxISLE87bweHgMTHNo9dTa0GSAX_lYpjwdUbz2PBHvs82XpWhK3YfOyv6mTrN3wkIdwU_Y5mg5wVbOd4be4pCmCiDSsiPioC3ZzLJCgzMlw~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fbidwell-park-fremont%2F5XjRbJ%2F%3Fz%26rtoken%3Df47f6996-d225-4806-9441-fbc57d937185%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261212200108da5eb5f2bad61799%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 3575,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-2b2b-townhome-courtyard-view/2xyFxp5DYuyapnm6ZhRiBs",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4810,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1336,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2B2B Townhome COURTYARD VIEW - $1,000 Special!",
+   "photos": [
+    "https://images.craigslist.org/00C0C_1Hd5rw6Stb0_0kz0qC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-2b2b-townhome-courtyard-view/2xyFxp5DYuyapnm6ZhRiBs"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-12T20:20:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 4810,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
    "notified": false
   }
  ]
