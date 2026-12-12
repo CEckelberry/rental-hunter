@@ -8,7 +8,7 @@ search:
   min_sqft: 1200            # HARD: listings that state < 1200 sq ft are dropped (unknown sq ft is kept + flagged)
   min_beds_hard: 2          # 2 bd is kept only if the listing mentions an office/den, then -8 pts
   ideal_beds: 3
-  ideal_baths: 2
+  ideal_baths: 1           # 1 bath is fine (was 2); any 3-bed with this many baths gets full layout points
   dogs_required: true       # HARD: "no dogs" / "cats only" is dropped (unstated policy is kept + flagged)
   exclude_apartment_complexes: true
   allowed_types: [single_family, townhouse, condo, duplex]
@@ -49,7 +49,7 @@ weights:
   walkability: 10      # Walk Score API (code)
   price: 10            # (code)
   dog_friendliness: 6  # explicit dogs OK, fenced yard, size limits (Claude)
-  layout: 6            # beds/baths vs 3/2 (code)
+  layout: 6            # beds/baths vs 3bd / 1+ ba (code)
   size: 4              # sq ft (code)
 
 sources:

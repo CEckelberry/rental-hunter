@@ -1,6 +1,6 @@
 # Rental Hunter 🏡🐕
 
-A personal rental search for Cole, Mia and Willy: Silicon Valley, 3bd/2ba house (townhome/condo OK), move-in around Feb 1 2027.
+A personal rental search for Cole, Mia and Willy: Silicon Valley, 3-bed house, 1 bath is fine (townhome/condo OK), move-in around Feb 1 2027.
 
 Six times a day a GitHub Action pulls new listings, merges duplicates across sites, drops dealbreakers, works out how quiet the street is, has Claude rate the kitchen, quality, yard and dog-friendliness from the photos and text, and scores every home out of 100. Results go to a dashboard on GitHub Pages, and anything new scoring 60+ is emailed to both of you.
 
@@ -66,7 +66,7 @@ Rental Hunter only sees what these alerts send it, so a wide funnel matters more
 | Area | Draw one boundary on the map covering **Redwood City → Menlo Park → Atherton → Palo Alto → Mountain View → Los Altos → Cupertino → Sunnyvale → west Santa Clara** (stop around San Tomas Expressway). If a site has no draw tool, add the 9 cities one by one. | One search instead of nine. A bit of overlap into Los Altos Hills or San Carlos is fine: the app drops anything outside your cities |
 | Home type | **Houses, Townhomes, Condos**. Untick Apartments | Apartment complexes are dropped anyway, so leaving them in is just noise |
 | Beds | **3+** | Optional second search with **2+** if you want 2bd+office candidates (plain 2-beds get dropped) |
-| Baths | **2+** | |
+| Baths | **1+** (or Any) | 1 bath is fine. If a site's lowest option is "1+", pick that |
 | Max rent | **$7,300** | $7,000–7,300 shows up with a price penalty instead of disappearing |
 | Min rent | Leave blank | |
 | Pets | **Dogs allowed** (pick "large dogs" when the site splits by size, since Willy is ~50 lb) | |
@@ -85,7 +85,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 **Zillow** (zillow.com)
 1. Search "Palo Alto, CA", switch the toggle to **For Rent**.
 2. **Price:** max $7,300 (make sure it's monthly rent).
-3. **Beds & Baths:** 3+ / 2+.
+3. **Beds & Baths:** 3+ / 1+ (or Any).
 4. **Home Type:** tick Houses, Townhomes, Condos/Co-ops. Untick Apartments.
 5. **More:** under Pets, tick **Allows large dogs**. Leave everything else alone.
 6. Map: use **Draw** to outline the area (or zoom out to cover it).
@@ -93,7 +93,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 
 **Redfin** (redfin.com)
 1. Search "Palo Alto, CA", choose **For rent**.
-2. **Price** max $7,300. **Beds** 3+, **Baths** 2+.
+2. **Price** max $7,300. **Beds** 3+, **Baths** 1+ (or Any).
 3. **Home type:** House, Townhouse, Condo.
 4. **All filters:** set Pets to **Dog friendly**.
 5. Draw the area with **Draw** on the map.
@@ -101,7 +101,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 
 **Realtor.com**
 1. Go to the **Rent** tab and search "Palo Alto, CA".
-2. Price max $7,300, Beds 3+, Baths 2+.
+2. Price max $7,300, Beds 3+, Baths 1+ (or Any).
 3. Home type: Single family, Townhome, Condo.
 4. **More filters:** **Dogs allowed** / pet-friendly for dogs.
 5. Draw or widen the map to cover the area.
@@ -109,7 +109,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 
 **HotPads** (hotpads.com)
 1. Search the area, set **Rent** max $7,300.
-2. **Beds** 3+, **Baths** 2+.
+2. **Beds** 3+, **Baths** 1+ (or Any).
 3. **Property type:** Houses, Townhomes, Condos (untick Apartments).
 4. **Pets:** **Dogs**.
 5. Draw the area on the map.
@@ -117,7 +117,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 
 **Apartments.com** (despite the name, it lists houses too)
 1. Search "Palo Alto, CA".
-2. Price max $7,300. Beds 3+, Baths 2+.
+2. Price max $7,300. Beds 3+, Baths 1+ (or Any).
 3. **Property type / Home type:** Houses, Condos, Townhomes only.
 4. **Pets:** **Dog friendly**.
 5. Draw or widen the map.
@@ -125,13 +125,13 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 
 **Trulia** (trulia.com)
 1. Switch to **Rent**, search the area.
-2. Price max $7,300, Beds 3+, Baths 2+.
+2. Price max $7,300, Beds 3+, Baths 1+ (or Any).
 3. Home type: Houses, Townhomes, Condos.
 4. **Pets:** **Dogs allowed** (large if offered).
 5. **Save search** → alerts instant/daily.
 
 **Zumper** (zumper.com, also covers PadMapper)
-1. Search the area, max $7,300, Beds 3+, Baths 2+.
+1. Search the area, max $7,300, Beds 3+, Baths 1+ (or Any).
 2. **Property type:** House, Townhouse, Condo.
 3. **Pets:** **Dogs**.
 4. **Save search** (or "Get alerts") → email on.
@@ -139,7 +139,7 @@ Sites rename their filter menus now and then. If a label below doesn't match exa
 **Craigslist** (sfbay.craigslist.org). This is the backup in case the RSS feed gets blocked from GitHub's servers.
 1. Make a free Craigslist account with the alerts Gmail and log in.
 2. Go to **housing → apts/housing for rent**, choose **peninsula** (do a second search for **south bay**).
-3. Set max price **7300**, min bedrooms **3**, bathrooms **2+**.
+3. Set max price **7300**, min bedrooms **3**, bathrooms **any**.
 4. Housing type: tick **house, townhouse, condo, duplex**.
 5. Tick **dogs ok**. Leave sq ft blank.
 6. Click **save search** at the top, then in your account's **searches** tab turn on **alerts**.
@@ -212,7 +212,7 @@ It then runs on its own six times a day, at about 6:10am, 9:10am, 12:10pm, 3:10p
 | Walkability | 10 | Walk Score: 35 → 0 pts, 85+ → full |
 | Price | 10 | ≤$5,500 full, $7,000 = 5.5, $7,300 = 0. A 3-bed under $4,200 gets 7 and a "verify" flag: that's more often a room, a typo or a scam |
 | Dog-friendliness | 6 | Claude: explicit dogs OK, weight limits, fenced yard. A stated "dogs OK" gets at least 4.2; no policy stated gets 2.4 |
-| Beds / baths | 6 | 3bd/2ba full |
+| Beds / baths | 6 | Any 3-bed full (1 bath is fine) |
 | Size | 4 | 1,200 → 1.6 pts, 1,600+ → full |
 | Penalties | | 2bd+office −8 · scam risk "medium" −10 · thin listing (Claude: very little info) −6, text only −2 · clearly not available around Feb 1 −6 |
 
@@ -220,7 +220,7 @@ It then runs on its own six times a day, at about 6:10am, 9:10am, 12:10pm, 3:10p
 
 **Portal recommendation emails:** besides your saved-search alerts, Zumper (and sometimes Redfin and Zillow) send marketing mail like "recommended for you", "new this week" or "similar to homes you viewed". Those emails ignore your Dogs filter, and many of their homes are no-pets. Rental Hunter records which kind of email each home came from. A home seen *only* in recommendation emails, with no pet policy stated anywhere, is dropped as "pet policy unverified". If it later shows up in a real saved-search alert, it's re-evaluated and kept.
 
-**Kept but flagged:** sq ft not listed, pet policy not stated, bath count not listed, no street address, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top. Claude's kitchen and quality ratings stay at 5 unless photos or text actually show the kitchen and interior. The code scores unknown baths on a 3-bed at 4.5/6, and gives listings with no street address (common on Craigslist) 7/20 for quiet location, since the street can't be checked.
+**Kept but flagged:** sq ft not listed, pet policy not stated, no street address, no photos. When there's no evidence for a factor, Claude is told to give a neutral 5/10 instead of guessing, so thin listings sit in the middle rather than the top. Claude's kitchen and quality ratings stay at 5 unless photos or text actually show the kitchen and interior. The code scores unknown baths on a 3-bed at 4.5/6, and gives listings with no street address (common on Craigslist) 7/20 for quiet location, since the street can't be checked.
 
 Every card has a "Why 82?" breakdown, Claude's summary, pros and cons, red flags, and questions to ask the landlord.
 

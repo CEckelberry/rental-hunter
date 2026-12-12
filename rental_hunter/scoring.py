@@ -40,13 +40,13 @@ def s_home_type(t: str) -> float:
     return {"single_family": 1.0, "duplex": 0.75, "townhouse": 0.65, "condo": 0.45}.get(t, 0.5)
 
 
-def s_layout(beds, baths, desc: str) -> float:
+def s_layout(beds, baths, desc: str, ideal_baths: float = 1) -> float:
     if beds is None:
         return 0.5
     if beds >= 3:
-        if baths is None:
-            return 0.75   # unknown baths: between 2 ba (1.0) and 1.5 ba (0.7)
-        return 1.0 if baths >= 2 else (0.7 if baths >= 1.5 else 0.45)
+        if baths is None or baths >= ideal_baths:
+            return 1.0    # every 3-bed has at least one bath, so unknown counts as meeting a 1-bath bar
+        return 0.7 if baths >= ideal_baths - 0.5 else 0.45
     if beds >= 2 and re.search(r"\b(office|den|bonus room|flex room)\b", desc or "", re.I):
         return 0.4
     return 0.15
@@ -125,7 +125,7 @@ RATE_TOOL = {
 }
 
 SYSTEM = """You help a couple (Cole and Mia, both software engineers) and their ~50 lb mixed-breed dog Willy pick a rental in Silicon Valley for early February.
-They want: 3bd/2ba single-family home (townhome/condo OK, no apartment complexes), 1200+ sq ft, quiet street away from freeways and busy roads (cul-de-sac ideal), a yard even if small, dogs allowed, a nice kitchen, good overall quality, decent walkability, <= $7,000/mo.
+They want: 3-bedroom single-family home (1 bath is fine) (townhome/condo OK, no apartment complexes), 1200+ sq ft, quiet street away from freeways and busy roads (cul-de-sac ideal), a yard even if small, dogs allowed, a nice kitchen, good overall quality, decent walkability, <= $7,000/mo.
 Rate only from evidence in the listing text and photos. When there is no evidence for a factor, give 5 and say so in the notes; do not guess high.
 Kitchen: give 5 unless a photo or the description actually shows the kitchen. Overall quality: with only exterior photos, at most 5 (a nice facade says little about the inside). Dog-friendliness: 5 means the policy isn't stated; above 5 needs an explicit "dogs OK" without a weight limit under 50 lb, and a fenced yard or nearby park adds to it.
 Watch for rental scams and say so in red_flags. Local market for reference (late 2026): a 3-bed house or townhome in Sunnyvale, Santa Clara, Mountain View, Redwood City or Cupertino normally rents for about $4,500-$7,000/mo, and about $5,500-$8,500 in Palo Alto, Los Altos or Menlo Park; condos run a little lower. A price inside that range is normal and is NOT a scam signal.
@@ -194,7 +194,7 @@ def combine(l: Listing, cfg: dict) -> tuple[float, dict[str, float]]:
         "walkability": s_walk(l.walk, cfg),
         "price": s_price(l.price, cfg),
         "dog_friendliness": dog,
-        "layout": s_layout(l.beds, l.baths, l.description),
+        "layout": s_layout(l.beds, l.baths, l.description, cfg["search"].get("ideal_baths", 1)),
         "size": s_size(l.sqft),
     }
     if l.price and l.price < LOW_PRICE and (l.beds or 0) >= 3:

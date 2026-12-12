@@ -173,7 +173,8 @@ def test_thin_listing_gets_no_free_points():
                    ai={"kitchen": 5, "overall_quality": 5, "yard": 5, "dog_friendliness": 3, "pets_policy": "unknown"})
     _, b = scoring.combine(thin, CFG)
     assert b["quiet_location"] == pytest.approx(0.35 * CFG["weights"]["quiet_location"], abs=0.1)
-    assert b["layout"] == pytest.approx(0.75 * CFG["weights"]["layout"], abs=0.1)
+    # every 3-bed has at least one bath, so an unlisted bath count meets the 1-bath bar
+    assert b["layout"] == pytest.approx(CFG["weights"]["layout"], abs=0.1)
     assert b["dog_friendliness"] == pytest.approx(0.4 * CFG["weights"]["dog_friendliness"], abs=0.1)
     assert "scam_penalty" not in b
 
@@ -599,3 +600,11 @@ def test_still_listed_check_delists_only_on_clear_evidence(monkeypatch, tmp_path
     l.status, l.filter_reason, l.listed_checked_at = "delisted", "no longer listed (x)", "2026-12-07T00:00:00+00:00"
     l2, _ = s2.upsert({"address": "12 Oak Ct", "city": "Sunnyvale", "price": 5000, "url": "https://realtor/12"}, "realtor")
     assert l2 is l and (l.status, l.filter_reason, l.listed_checked_at) == ("active", "", "")
+
+
+def test_three_bed_one_bath_is_a_full_match():
+    assert CFG["search"]["ideal_baths"] == 1
+    one = Listing(key="1b", price=5800, beds=3, baths=1, sqft=1300, property_type="single_family", pets="dogs_ok")
+    two = Listing(key="2b", price=5800, beds=3, baths=2, sqft=1300, property_type="single_family", pets="dogs_ok")
+    assert scoring.combine(one, CFG)[1]["layout"] == scoring.combine(two, CFG)[1]["layout"] == CFG["weights"]["layout"]
+    assert not any("ba" in f.split() for f in filters.soft_flags(one))

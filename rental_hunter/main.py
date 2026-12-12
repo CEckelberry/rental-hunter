@@ -220,6 +220,13 @@ def run(cfg: dict, data_path: str = DATA, docs_dir: str = DOCS, send_digest: boo
         except Exception as e:
             log.exception("processing failed for %s: %s", l.display_address, e)
 
+    # Re-apply the current scoring code and config.yaml weights to every other active home
+    # (no network, no Claude), so a criteria change reaches listings already stored.
+    for l in store.listings.values():
+        if l.status == "active" and l.key not in touched:
+            l.flags = filters.soft_flags(l)
+            l.score, l.breakdown = scoring.combine(l, cfg)
+
     counts["delisted"] = check_still_listed(store, cfg)
     mark_stale(store, cfg)
     active = [l for l in store.listings.values() if l.status == "active"]
