@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-13T02:27:48+00:00",
+  "last_run": "2026-12-13T05:19:43+00:00",
   "last_counts": {
-   "raw": 33,
-   "new": 10,
-   "updated": 1,
-   "delisted": 0
+   "raw": 2,
+   "new": 1,
+   "updated": 0,
+   "delisted": 2
   },
-  "active": 30
+  "active": 28
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -677,7 +677,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully renovated galley-style kitchen with white raised-panel cabinets, quartz counters, glass tile backsplash, stainless gas range with hood, farmhouse sink, pot filler, stainless fridge, and a peninsula with seating. Storage looks plentiful. It is somewhat narrow, but very nicely updated.",
@@ -1236,7 +1236,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "Photo shows a U-shaped kitchen with a peninsula, a lot of counter space, a white electric range, dishwasher and a hood. It is clearly dated: dark brown cabinets, laminate counters, and old-style outlets. Functional and roomy but not updated.",
@@ -1504,7 +1504,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -2172,7 +2172,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
@@ -2316,7 +2316,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a refreshed kitchen with a new stainless fridge, wall oven, microwave, dishwasher and cooktop. Plenty of cabinets and counter space, plus a skylight and tile floors. The cabinets and laminate-style counters are dated, so it is clean and functional rather than high-end.",
@@ -3121,7 +3121,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -4904,7 +4904,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -5740,8 +5740,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "sq ft not listed",
     "pet policy not stated, ask about Willy",
@@ -5753,7 +5753,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so neutral 5.",
@@ -5859,8 +5859,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "sq ft not listed",
     "pet policy not stated, ask about Willy",
@@ -5872,7 +5872,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-12T17:17:18+00:00",
+   "listed_checked_at": "2026-12-13T05:19:17+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description. The listing says 'remodeled' but gives no details, so there is no evidence to rate it above 5.",
@@ -9161,7 +9161,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-13T05:19:17+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -35102,66 +35102,6 @@
    "notified": false
   },
   {
-   "key": "fp:cupertino:3:4639:pointe",
-   "address": "The Pointe at Cupertino",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4639,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vu2b6lcf0h5l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9d5d5996-cf23-48e5-a97b-1662da6818bd&mid=10ca17a7-eb30-42bb-a4f3-90aab08fd1ac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-12T00%3A48%3A15Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 4657,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-11",
-     "price": 4649,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-12",
-     "price": 4639,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-los-altos-private-secure/1iDGNeXWyeF2YFGMtitPbJ",
    "address": "",
    "unit": "",
@@ -36755,7 +36695,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. Call (408) 317-4196",
+   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -36770,9 +36710,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-13T02:27:42+00:00",
+   "first_seen": "2026-12-10T20:19:58+00:00",
    "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4657,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4649,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4639,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-13",
      "price": 4629,
@@ -36884,6 +36839,56 @@
    ],
    "status": "filtered",
    "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2408 aram ave||san jose",
+   "address": "2408 Aram Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1950,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1525,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome home 2bd 2bth",
+   "photos": [
+    "https://images.craigslist.org/01212_9I2rXmLY2L0_0aJ077_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-welcome-home-2bd-2bth/cVrfphptXYvdcka6y5xfAJ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T05:19:17+00:00",
+   "last_seen": "2026-12-13T05:19:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 1950,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
