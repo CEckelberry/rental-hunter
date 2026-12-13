@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-12T23:18:30+00:00",
+  "last_run": "2026-12-13T02:27:48+00:00",
   "last_counts": {
-   "raw": 13,
+   "raw": 33,
    "new": 10,
-   "updated": 2,
+   "updated": 1,
    "delisted": 0
   },
   "active": 30
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -1191,7 +1191,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -2935,7 +2935,8 @@
    "description": "3 Beds | 2 Baths | 1450 sqft. 1020 Ticonderoga Dr, Sunnyvale",
    "photos": [
     "https://img.zumpercdn.com/769781311/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/940331033/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/940331033/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v42i61cq0obt04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e1eda30-74b3-41d8-bf77-e28728ec9284&mid=89969b98-aa68-478f-87a2-0ddcb8e1f0c0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-02T22%3A41%3A03Z&T=email&C=welcome-day-5-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=456&bsft_lx=68"
@@ -2950,7 +2951,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -6093,7 +6094,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -6597,7 +6598,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -7993,7 +7994,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -10894,7 +10895,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -14841,7 +14842,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16713,7 +16714,7 @@
    "lat": 37.3191414,
    "lon": -121.8843635,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -17900,7 +17901,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 4933,
+   "price": 4939,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -17910,7 +17911,8 @@
    "description": "Central Park at Whisman Station. $4,933 Total Monthly Price",
    "photos": [
     "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vs2f61cc0hdl04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f42d20c6-0832-4c75-afd8-153d77003139&mid=9ffdfbba-8e53-45d7-8212-c76944bbfc61&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-02T00%3A13%3A53Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -17924,7 +17926,7 @@
    "lat": 37.398023,
    "lon": -122.0869352,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -17934,6 +17936,11 @@
     {
      "date": "2026-12-07",
      "price": 4933,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4939,
      "source": "zumper"
     }
    ],
@@ -18408,7 +18415,8 @@
    "description": "$3,895 - 2br - 2 bedroom/1.5 bath Townhouse AVAILABLE NOW! (sunnyvale)",
    "photos": [
     "https://images.craigslist.org/00000_bU95n9l4Au_0t20CI_300x300.jpg",
-    "https://images.craigslist.org/00I0I_5SPY7rwSUUv_0CI0t2_300x300.jpg"
+    "https://images.craigslist.org/00I0I_5SPY7rwSUUv_0CI0t2_300x300.jpg",
+    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/sunnyvale-bedroom-15-bath-townhouse/wL3McK22ofaxikPVLTLZ9L",
@@ -18425,7 +18433,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -19280,7 +19288,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -19580,7 +19588,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/769781311/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v32k64ce0xy804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ec19282a-752e-4c05-9219-f26df2e64103&mid=6d5032e5-2716-4784-bf4d-d30d0771ca52&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-02T16%3A19%3A30Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
    },
@@ -19593,7 +19603,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -20864,7 +20874,8 @@
    "available_date": "",
    "description": "3 Beds | 2 Baths | 1188 sqft",
    "photos": [
-    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vk2665cn08pt04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9a77d3d5-7fc5-4cc8-88ef-dc20943e0f2e&mid=6fca6db4-8627-4d74-8415-1c8e57368701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-03T00%3A31%3A02Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
@@ -20878,7 +20889,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -25261,7 +25272,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -30338,7 +30349,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -32286,7 +32297,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/936696794/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/936696794/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/933296699/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2y6tc90e0t04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=df70e061-ca62-4a5f-9cd6-ac5f71085a12&mid=f3c9fba1-ae60-4f58-b54f-a36e2cbff7ac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-10T00%3A06%3A48Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -32300,7 +32312,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -34490,7 +34502,8 @@
    "description": "",
    "photos": [
     "https://img.zumpercdn.com/941433331/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938498728/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/4CQTKKKhq7f8mTPzlNLuzg~~/AAPDZhA~/BRRHd9hyR3ha1QjBcK9uDHnRBPpGaQ7HveghXaCouxqgp-xlcFp51ncAtvhQVjyr6-3cBcLbue-mhWDdu50YmXp2Dazi5F3hjUSI2WAFhCXmKGpnq77gCeKnDS542QJ-WRP_5xlxWOUjKU5G46DlicgubbHO8h2ieDX0KzFUhGoSR0v-nKJUgiLjoNgxfZaOgcvvyMwUbncMYU98tAB6kbbqlkdFn3oi-rYx-6Nfvv6a9ClrrteGSA6nFO0yFZPXxqVplsF3HOzDkNxgIuBUN2Czkc5C9MYUX_9Pv1OfMrO6bQM1SA34UYHp6mIamExgigHBKEu2PbzDGfPtGSaSA6R6YhfPtbiUmBhbVZQFUT1GWul-OIJZvV835MgbE8xO"
@@ -34505,7 +34518,7 @@
    "lat": 37.301110228697,
    "lon": -122.02034540274,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -35387,7 +35400,7 @@
    "lat": 37.309963918307,
    "lon": -121.977799418168,
    "first_seen": "2026-12-12T14:18:53+00:00",
-   "last_seen": "2026-12-12T23:17:52+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -36365,6 +36378,512 @@
    ],
    "status": "filtered",
    "filter_reason": "rent $7,750 > $7,300",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4677:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4677,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS | Bristol Commons, Sunnyvale | Call (408) 317-4236",
+   "photos": [
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v42q6dcr0u5v04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=364a7590-4366-47ea-8b40-b81f3702e006&mid=b4a242fa-34aa-4af6-ba7c-88afbc918314&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-12T23%3A34%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4677,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:3534:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 3534,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Total Monthly Price | Central Park at Whisman Station, Mountain View",
+   "photos": [
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2l6xcv08xl04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=364a7590-4366-47ea-8b40-b81f3702e006&mid=b4a242fa-34aa-4af6-ba7c-88afbc918314&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-12T23%3A34%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 3534,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4000:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS | eaves Mountain View at Middlefield, Mountain View | Call (669) 721-1201",
+   "photos": [
+    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=364a7590-4366-47ea-8b40-b81f3702e006&mid=b4a242fa-34aa-4af6-ba7c-88afbc918314&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-12T23%3A34%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:menlo park:2:4429:",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 4429,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS | 3D TOURS | 777 Hamilton, Menlo Park | Call (650) 420-1763",
+   "photos": [
+    "https://img.zumpercdn.com/932197534/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v72667cv06c004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=364a7590-4366-47ea-8b40-b81f3702e006&mid=b4a242fa-34aa-4af6-ba7c-88afbc918314&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-12T23%3A34%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4429,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "18921 barnhart ave||cupertino",
+   "address": "18921 Barnhart Ave",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 5900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1700,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/732701873/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v8216occ0em304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4902e79a-bb03-4045-a837-59da05e76e68&mid=9538088f-281b-4fb9-879f-21756df968e9&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-13T00%3A22%3A31Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 5900,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "725 san simeon st||sunnyvale",
+   "address": "725 San Simeon St",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5400,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1008,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/774628475/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vc2q6vcm0m9i04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4902e79a-bb03-4045-a837-59da05e76e68&mid=9538088f-281b-4fb9-879f-21756df968e9&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-13T00%3A22%3A31Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 5400,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1008 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "26609 gading rd|123|hayward",
+   "address": "26609 Gading Rd",
+   "unit": "123",
+   "city": "Hayward",
+   "zip": "",
+   "price": 3660,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 950,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Vivante Apartments | Spacious 2-4 Bedroom Apartments in Hayward, CA\n\nVivante Apartments delivers the space you want and the location you need in Hayward, CA. Here, you do not have to compromise on room to breathe. Vivante offers pet-friendly two-, three-, and four-bedroom apartment homes with generous floorplans and inviting layouts designed for real life, whether you are hosting friends, working from home, managing a busy household, or simply enjoying a quiet night in. Each apartment is set up to feel livable and functional from day one. They include modern kitchen finishes, wood-style flooring, private patios or balconies, and in-unit washer and dryer options in select units. Community amenities provide added convenience, with on-site laundry, outdoor spaces, and controlled access. Beyond your front door, Vivante delivers a community experience focused on comfort and ease. Enjoy amenities designed to support your routine, give you space to recharge, and help you make the most of your time at home. Just as important, the location keeps you close to the things you actually use: shopping, dining, and everyday essentials, with convenient access that helps reduce the stress of errands and commuting. If you are looking for a home that gives you more space, more flexibility, and a community that fits your lifestyle, Vivante Apartments is a strong choice. Schedule a tour today and see why Vivante is a great place to call home.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/30a865f4cd1555ac6102aa55e0f2eb35-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/30a865f4cd1555ac6102aa55e0f2eb35-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/39f_OVhHx0fLMZykW07TMA~~/AAAAARA~/wnRFHNeP1j67zTOfW47OXGUTimBRWnekC6_XFux0LNB6Ch6eWw31rbyoocdYb5E_IhT4HNZOTekzukkTrMrdnKySO4pxWeqxcF_2WQX66jrDRfHFZdKb0MsIJMLMFy8hRTRNMypqNDXHJeNs-XJqqw~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fhayward-ca%2Fvivante-apartments%2FCgLTrd%2F%3FaToken%3DatrProdV1.1797122184776.HFtaCFzdbcs7fk5bcWwQdw.JZmgLAxz7ZelCBSGwff9fQ.rqwEphGG4DWfuPtt78T5moXHLEH2buKXccVrO3TG758%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261213-eb7ea694-cf17-4e82-aa31-416d3e58592e%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 3660,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "950 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4629:pointe",
+   "address": "The Pointe at Cupertino",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4629,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS. Call (408) 317-4196",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2b6lcf0h5l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=167ac9cb-d689-4b5b-b047-894ea09804df&mid=20dfa630-33af-47f5-832b-7ce6fc88a3b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-13T00%3A46%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4629,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1939 rock st|1|mountain view",
+   "address": "1939 Rock St",
+   "unit": "1",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4850,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1064,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Large corner unit with a nice yard. Close to the Permanente Creek Bridge (easily walk or bike to Google).\n\nThe unit is currently occupied (though the end of August). Please do not disturb the tenants.\n\nAppointments: Please message directly to schedule an appointment; I don't use the Zillow scheduler.\n\nInterior\nBeautifully updated with a fully- appointed kitchen, granite countertops, and stainless steel appliances. Slate flooring throughout. Electric stove with microwave oven overhead and ventilator that exhausts to the outside. Master bedroom includes a full bath/shower. Washer and Dryer included in unit.\n\nTwo additional bedrooms, one with sliding mirror closet doors, one with a standard closet.\n\nAll electric unit with central forced air heat pump heating and air conditioning, installed within the last 10 years. \n\nExterior\nRear doors open into a nice fenced in back yard with a bar, decks and patio for hosting guests. The backyard also includes a hot tub with a gazebo and privacy screens. There are planting boxes for a vegetable garden. Motion sensor lights illuminate the back yard and walkways.\n\nGarage/parking\nAn enclosed single car garage with automatic door opener is included. If not used for parking, great for storage or workshop. Off street designated parking space also is included. Adjacent on street parking is also available on both Rock Street and Sierra Vista.\n\nPets\nPets allowed with $500 deposit. This is a cat friendly house, including a cat door that will identify your cat's RFID chip.\n\nSchools\nMonta Loma Elementary\nCrittenden Middle School (one block away)\nLos Altos High School\n\nTerms\nTenant pays gas and electric. Water included.\n\n1 year minimum\n\nTenant pays electric and gas\n\nWater included",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/365735e4d1351796b950c8a663dfcb7b-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/365735e4d1351796b950c8a663dfcb7b-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/4G--YbIZ8-W-sHEWOdBpqw~~/AAAAARA~/naO5YFoHYuNZ2iBe1xYlkOoPERCN50572X0yVlmRAueFO0Y36CQNmbwkZxfcy0nQDheA-7u9jOR1qkiXClki9reBXYDOs8fm32ktp5tjSAX4b5-x5Yc10DtbAXwIaenuJqK3FR733MJ6sxzhZyfKUg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F82962897_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D94a89881-6b4e-4635-a0fd-3b83eac8b48d%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612130101022a485d0c20bac8c3%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4850,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1064 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-updated-bedroom-25-bath/pxVpzu49a6HpHpaQBDUGgo",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 2500,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1385,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Updated 3 bedroom 2.5 bath townhouse tucked away in a desirable West!",
+   "photos": [
+    "https://images.craigslist.org/00d0d_2urWTc94pDA_0ne0hq_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-updated-bedroom-25-bath/pxVpzu49a6HpHpaQBDUGgo"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-13T02:27:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 2500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
    "flags": [],
    "geo": {},
    "walk": {},
