@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-13T20:24:44+00:00",
+  "last_run": "2026-12-13T23:18:38+00:00",
   "last_counts": {
-   "raw": 28,
-   "new": 7,
-   "updated": 7,
+   "raw": 7,
+   "new": 4,
+   "updated": 1,
    "delisted": 0
   },
   "active": 34
@@ -10343,7 +10343,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-11T20:20:22+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -22887,6 +22887,11 @@
      "date": "2026-12-12",
      "price": 4590,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4580,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -35375,7 +35380,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-12T05:19:41+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -38281,10 +38286,12 @@
     "https://photos.zillowstatic.com/fp/b836207dbf85d5b2151ed967ac7ee4c1-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://www.zillow.com/homedetails/19617883_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/19617883_zpid/",
+    "zumper": "https://clicks.zumper.com/f/a/pv1_TCbfrHLKA_1vLN9-8g~~/AAPDZhA~/zOq-5EWuG7qCL62p0IXpuJezr6UV1NaNG848fCJQk2NDRIGtQD_V2NX6LxnsmCWNwSBk9M98LjHAh9T2oYoZFUEObLzSWSwXYVnoUnFImaXLnG56suwLPVbjlY-3detiaK_YKDBVaGJ-Xrlzx-3f4zYBnrOs8LAB3FjME6yrfUbf2HPBoggC9xvxDJaMsvMayJoHZZkYhWYpI0i05-ndFsTuFn9QWjxEgs2jry3Ff1qJ4f0zjahJ5D7URHSfyPROuNL-sdWKxTdTQTaPEZQ1p2Hd6Nw5hUa1KH-ZyiwjgS4P2wLKyLVM_HZjZ2ud8Aw1c8_UzfMYtci0wti5VOAhWZIkCRCx9icYbGgEsQrBPXw-zlKFc4AN5UcqamAFgI2e"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "zumper"
    ],
    "alert_kinds": [
     "recommendation",
@@ -38293,7 +38300,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39450,56 +39457,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4580:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4580,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "6tenEast. Specials offered.",
-   "photos": [
-    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2b6dcn06az04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=305bbe29-2f0c-4ccb-8b19-b983bd53bdac&mid=44a60fb8-5fe0-4139-b721-cde8a75d264f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-13T18%3A08%3A15Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 4580,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:san jose:2:5613:",
    "address": "",
    "unit": "",
@@ -39591,6 +39548,213 @@
    "filter_reason": "no dogs",
    "flags": [],
    "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4057 crandall cir||santa clara",
+   "address": "4057 Crandall Cir",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95054",
+   "price": 4600,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/926413362/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/KKLrMCVfgadDoam9YzqO3Q~~/AAPDZhA~/pCz90Mn0ffvqYTFxzU_R5bMS31Uq8dVDg5LjfDYa_Gsr49wKrPJB1f8e1960hmPT6IArSZ9q9jxEBR8BA-2LNT9_oLbyWlAx0IPlJrkbU3re3KZjk2S53TYMSIrgl8H31F5Er0Rcopk1oCzlDv397Aq7hIrSwSMVZawPj4-K6Ejn5ZVjNIe9x5nWlTsrd1JJr5yXt6Gmrup1O_td8XYS8ilSG04fqT1X_D0TxUHhxwcDSJFezjWMgECsweBFmGPGlhI82s0j43d6E56f5WsSfiYdvYnqclcuCIcAzxmqFqWnQhalCiys4JVT2gyzSEqgBqtcsN0KcKP1LoTroQHHZ-_CgpEJk_b_vnsARtUn20yX11sPZ-IRWRf3y6ij9OdzvCMAL3W_nL0iOFXQWvFEk6kjmcUyCb2rTnB31pnTBP4~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.39723163028,
+   "lon": -121.945747126993,
+   "first_seen": "2026-12-13T23:18:33+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4600,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/LG8raIPuGb9x1ja-uaHxsQ~~/AAPDZhA~/yMP2THMOzp01Z1tD65xyCjC90lFLNTC1bHjzbzM0fAwILAItokZhMnkpV51cr9fmI-eh7V5BsRGX8yNmiprkw97y6EGAChB1NnkrxRSfTIzq0rfWe3B_rEeL4AdNcf15k7isPsCrG-HMaWZn504xSiFsKjWBwalaQcVZIkXKrUVcrv1i2G9g6nKrv4F2i-h49K_F25IHa2N6NhLJIZHcvvKXYgzKKj7LlD5aR-Qgsph7qtlmgSiQUjhAMUfcKwPSIjPbha2pj1e51lA4bF_Ir1huxXrhYTlGKA0WtjQC6Vjel9DmN9wWCVM9Cz8q9RlTP_wxA8LM9CkF1GAWgiSSNU2784SXN0ySclvy9bKPhq_25OYO6ruR1z75U4RGiZf38MMfC-CxhbbU0AJ_jwhBHg~~",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 2050,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "Ready to move in",
+   "description": "3 Beds | 2 Baths. Ready to move in.",
+   "photos": [
+    "https://img.zumpercdn.com/941626345/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/LG8raIPuGb9x1ja-uaHxsQ~~/AAPDZhA~/yMP2THMOzp01Z1tD65xyCjC90lFLNTC1bHjzbzM0fAwILAItokZhMnkpV51cr9fmI-eh7V5BsRGX8yNmiprkw97y6EGAChB1NnkrxRSfTIzq0rfWe3B_rEeL4AdNcf15k7isPsCrG-HMaWZn504xSiFsKjWBwalaQcVZIkXKrUVcrv1i2G9g6nKrv4F2i-h49K_F25IHa2N6NhLJIZHcvvKXYgzKKj7LlD5aR-Qgsph7qtlmgSiQUjhAMUfcKwPSIjPbha2pj1e51lA4bF_Ir1huxXrhYTlGKA0WtjQC6Vjel9DmN9wWCVM9Cz8q9RlTP_wxA8LM9CkF1GAWgiSSNU2784SXN0ySclvy9bKPhq_25OYO6ruR1z75U4RGiZf38MMfC-CxhbbU0AJ_jwhBHg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-13T23:18:33+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 2050,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (unknown city)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1034 polk ln||san jose",
+   "address": "1034 Polk Ln",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 3895,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3 Beds | 2 Baths",
+   "photos": [],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/YQP2nuH3JBfExE3J0_hcNw~~/AAPDZhA~/Kr8kENNfgNTFJgMZ1Y124wFEcQQRT6CGJdFnjRRAFwiIe6OErexjCIc2gq8jBd6q9035ZvKVIBgJk2gI6_z0e8V1Q0LUjNyqZmkNsufaiYt8qM5-5aHiiuyeB8EubrniXmk2d1dqzIxA2Rz47oXOae71pryLSqY7NVbEkwTVMA49CkQWj8KH6OpnOSLyjZk3yT35uKwgdumApHoRfpXQUbdJkuyUfP8mpNhhJyVqIThWkUcjWGlfFXhROMz3FVnHKIC0wTmn7rH0M5nA7xyedBdSTlfRHNKZ_smIXHKXZpSEYcePkYf39uPE3vbMxlxYYODKjNvlrP1bQbpWe6BHOOUNJYPWCh3eeDV3C3JM_2t4LuY25MH0QgNetp9wP8vN"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.307805064383,
+   "lon": -121.963290832767,
+   "first_seen": "2026-12-13T23:18:33+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 3895,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "43549 ocaso corte||fremont",
+   "address": "43549 Ocaso Corte",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94539",
+   "price": 3800,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2213,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious & Sun-Drenched Townhome in Desirable Mission San Jose / Antelope Hills\nWelcome to 43549 Ocaso Corte, a bright and expansive townhome offering over 2,200 sq. ft. of living space in one of Fremont's most sought-after neighborhoods. Surrounded by scenic greenery and nestled right next to the Sabercat Creek Trail, this home combines peaceful hillside living with unbeatable commuter convenience.\n\nProperty Highlights:\n Expansive Living Space: Over 2,200 sq. ft. featuring an open, airy layout, soaring ceilings, and oversized windows that fill the home with natural light.\n Private Outdoor Oasis: Step out onto your huge private patio/deck overlooking the serene Sabercat Creek Trail perfect for morning coffee, outdoor dining, or unwinding in nature.\n Well-Appointed Interior: Features a mix of warm hardwood and ceramic tile flooring, granite kitchen countertops, a cozy fireplace, and generous storage space.\n Appliances Included: Comes equipped with a refrigerator, oven/stove, and in-unit washer and dryer.\n Parking & Storage: Attached 2-car garage for secure, convenient parking and extra storage.\n Community Perks: Access to the Antelope Hills community pool and beautifully maintained grounds.\n\nPrime Location:\n Located within the top-rated Mission San Jose school attendance area.\n Minutes from I-680, I-880, BART, shopping centers, grocery stores, and local dining.\n Direct access to hiking and walking paths along Sabercat Creek.\n\nLease Terms & Qualifications:\n Lease Duration: 1-year minimum lease (yearly renewal preferred).\n Utilities: Tenant is responsible for all utilities.\n Pets: Dogs considered (subject to owner approval).\n\nContact us today to schedule a private showing!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/db71f600693f14f8f5afd2037d4c5ac4-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/db71f600693f14f8f5afd2037d4c5ac4-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/wA1_LsaLtZ9sbjbQCQKKWg~~/AAAAARA~/smnBU-QL3Xrw2EXTzIh9OClLuywq_HmQQ2l1J1CpzqNL4A7ZRLNHNmLkGXCrpeSf42oy9YB8gkvsoCMdHlr3v60euxcBRPmavOMy9TbysG0zUVDspaaVw3T4bysn7x6VXiYlLiFaMMhaR65QxLWQbA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F25023369_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D66eea379-eef6-489f-8931-6e58dc0d3d26%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261213231003f0f1f0ffdda75643%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.525241120399,
+   "lon": -121.930796854647,
+   "first_seen": "2026-12-13T23:18:33+00:00",
+   "last_seen": "2026-12-13T23:18:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 3800,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
    "walk": {},
    "details_checked": [
     "zillow"
