@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-14T05:23:02+00:00",
+  "last_run": "2026-12-14T14:25:15+00:00",
   "last_counts": {
-   "raw": 5,
-   "new": 4,
-   "updated": 0,
-   "delisted": 0
+   "raw": 39,
+   "new": 16,
+   "updated": 8,
+   "delisted": 2
   },
-  "active": 35
+  "active": 34
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -335,12 +335,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.349167289508,
    "lon": -121.984368605333,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -372,7 +373,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, quartz counters with full-height slab backsplash, new LG range, stainless hood, undermount sink, new flooring. The description adds a peninsula, recessed lighting and a walk-in pantry. Photo shows a gap where the dishwasher would go, and no dishwasher is mentioned. The hood and range still have install stickers and plastic on them.",
@@ -525,7 +526,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T20:24:41+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No kitchen photo. The description (a recycled 2018 sale listing) mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances, which is a good spec but 8 years old and unverified by photo.",
@@ -938,8 +939,8 @@
      "source": "zillow"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market; Trulia: off market)",
    "flags": [],
    "geo": {
     "place_checked": true,
@@ -959,7 +960,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully renovated galley-style kitchen with white raised-panel cabinets, quartz counters, glass tile backsplash, stainless gas range with hood, farmhouse sink, pot filler, stainless fridge, and a peninsula with seating. Storage looks plentiful. It is somewhat narrow, but very nicely updated.",
@@ -1207,7 +1208,7 @@
    "lat": 37.382529865048,
    "lon": -122.015246078506,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1796,7 +1797,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "Photo shows a U-shaped kitchen with a peninsula, a lot of counter space, a white electric range, dishwasher and a hood. It is clearly dated: dark brown cabinets, laminate counters, and old-style outlets. Functional and roomy but not updated.",
@@ -2064,7 +2065,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -3003,7 +3004,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
@@ -3147,7 +3148,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a refreshed kitchen with a new stainless fridge, wall oven, microwave, dishwasher and cooktop. Plenty of cabinets and counter space, plus a skylight and tile floors. The cabinets and laminate-style counters are dated, so it is clean and functional rather than high-end.",
@@ -3821,7 +3822,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -4238,7 +4239,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The photo shows an L-shaped kitchen with maple shaker cabinets, stainless dishwasher, microwave and gas range, solid-surface counters and a double sink. It is clean and functional with decent cabinet space and a door to the balcony, but the finishes look mid-2000s rather than recently updated, and the photo doesn't show the full room, pantry or storage.",
@@ -6694,6 +6695,120 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-walker-dr-bed-bathroom/j3aTi2hHkUyxEaR4LrjGzd",
+   "address": "Walker Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Walker Dr - 3 Bed 2 Bathroom Home",
+   "photos": [
+    "https://images.craigslist.org/00X0X_k87OZOqm9XQ_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-walker-dr-bed-bathroom/j3aTi2hHkUyxEaR4LrjGzd"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence; neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo shows a tidy single-story house with a garage and a front lawn. It says little about the interior, so capped at 5.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3 bed/2 bath house on Walker Dr in Mountain View, shown only by one exterior photo and a one-line description. The rent of $1,500 is far below market, so it is only worth pursuing if it checks out as real.",
+    "pros": [
+     "Looks like a detached single-family home with a garage",
+     "Front lawn visible, and a side gate suggests some yard space",
+     "3 bed/2 bath fits the search",
+     "Quiet residential look from the photo"
+    ],
+    "cons": [
+     "Almost no information: no square footage, pet policy, availability or interior photos",
+     "Backyard size and fencing not shown",
+     "Walkability unknown"
+    ],
+    "red_flags": [
+     "Rent of $1,500 is about 70% below the typical $4,500-$7,000 range for a 3-bed house in Mountain View",
+     "One-line description with a single exterior photo, typical of a bait listing on Craigslist",
+     "Pet policy not stated"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is the rent really $1,500/mo, or is that a typo?",
+     "Can we tour the home in person before sending any money?",
+     "Are dogs allowed, and is there a weight limit or pet deposit? Our dog is about 50 lb.",
+     "What is the square footage, and is the backyard fenced?",
+     "When is it available, and what lease term is offered?",
+     "Can you show photos of the kitchen and interior?",
+     "Who owns the property, and how do we verify that?"
+    ],
+    "v": 3
+   },
+   "score": 41.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 1500,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-fairly-rental/sfq8zHca6PcR9YWHeyauMR",
    "address": "",
    "unit": "",
@@ -7089,8 +7204,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "sq ft not listed",
     "pet policy not stated, ask about Willy",
@@ -7102,7 +7217,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "listed_checked_at": "2026-12-14T14:24:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence; neutral 5.",
@@ -7700,7 +7815,7 @@
    "lat": 37.381863094172,
    "lon": -122.094320241621,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -13643,7 +13758,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS 3D TOURS Call (408) 317-4530",
+   "description": "Marina Cove. Call (408) 317-4530. Specials.",
    "photos": [
     "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -13659,7 +13774,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T15:18:45+00:00",
-   "last_seen": "2026-11-30T15:18:45+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -20571,16 +20686,29 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "94041",
-   "price": 4230,
+   "price": 1100,
    "beds": 2,
    "baths": 1,
    "sqft": 1356,
    "property_type": "townhouse",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "Mountain View 2BR townhome with a calm, garden/foliage feel,",
+   "description": "Conveniently located near Downtown Mountain View with easy access to 101 and El Camino Real, this 2 bed, 1 bath home is approximately 1350 square feet and features the following: *Newer carpeting in the living room and bedrooms *Spacious kitchen with eat-in area (new flooring) *Laundry area off the back of the home that leads out onto a private patio *Jack and Jill style bathroom with tub/shower combination *Basement available for tenant storage *One parking spot provided along with access to a one car garage *Home sits on a large lot with two other smaller rental units Requirements: No pets, no smokers Owner pays all utilities - gas, electricity, water and trash 1 year lease Recent credit report, last two pay stubs Deposit of $4,250 in the form of a cashiers check",
    "photos": [
-    "https://images.craigslist.org/00707_hJy24LN7vAy_0ak07K_300x300.jpg"
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m1446467526od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m2680748747od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m2210309324od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m398952012od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m18509969od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m4040937863od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m1226498292od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m1918723306od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m1871934563od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m425281018od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m1940533276od-w1024_h768.jpg",
+    "https://ap.rdcpix.com/a29b96aa4c437d6e07ef88e6edd5361al-m3997814988od-w1024_h768.jpg",
+    "https://images.craigslist.org/00707_hJy24LN7vAy_0ak07K_300x300.jpg",
+    "https://images.craigslist.org/00606_7ZqjkLvaop8_0ak07K_300x300.jpg"
    ],
    "urls": {
     "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612021400:6b0ca2745060756ffc0587e4:1/2af2229e?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTYyMjA1NTgsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjEwMjU3Y2ZhZTJiZTIyM2QwMTc2MjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzYwNS1Nb3VudGFpbi1WaWV3LUF2ZV9Nb3VudGFpbi1WaWV3X0NBXzk0MDQxX00xMjgxNi01MTc1MD9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjAyMTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=jtgw7-rhQxGdb3UmFuWiHkU_Ez3ZItvQ0FIdWo6tzCI#app",
@@ -20596,7 +20724,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-07T02:24:31+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -20607,6 +20735,11 @@
      "date": "2026-12-07",
      "price": 4230,
      "source": "craigslist"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 1100,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -20614,7 +20747,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "realtor"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -23456,7 +23591,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -27559,7 +27694,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -37558,7 +37693,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4669,
+   "price": 4667,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -37581,7 +37716,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -37591,6 +37726,11 @@
     {
      "date": "2026-12-13",
      "price": 4669,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4667,
      "source": "zumper"
     }
    ],
@@ -38214,7 +38354,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38268,7 +38408,7 @@
    "lat": 37.364034987024,
    "lon": -122.108531514435,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38390,7 +38530,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38444,7 +38584,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38554,7 +38694,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38608,7 +38748,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38922,10 +39062,20 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
+     "price": 4117,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4102,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
      "price": 4117,
      "source": "zumper"
     }
@@ -38949,7 +39099,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 3277,
+   "price": 3259,
    "beds": 2,
    "baths": 1,
    "sqft": null,
@@ -38972,11 +39122,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 3277,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 3259,
      "source": "zumper"
     }
    ],
@@ -39357,7 +39512,7 @@
    "unit": "3233",
    "city": "San Jose",
    "zip": "",
-   "price": 5579,
+   "price": 5527,
    "beds": 3,
    "baths": 2,
    "sqft": 1430,
@@ -39381,11 +39536,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 5579,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5527,
      "source": "zillow"
     }
    ],
@@ -40585,6 +40745,851 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-stylish-bedroom-bathroom-home/fd3kXFTr3xiSscmX8LKoU2",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1200,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Stylish 2 bedroom, 1 bathroom Home.\n$1,200 - 2br - Stylish 2 bedroom, 1 bathroom Home. (Redwood City, CA)\n\nlisting title URL slug mentions menlo-park; location given as Redwood City, CA.\n\nproperty_type unknown; pets unknown.\n\nbeds 2; baths 1.\n\nsqft null.\n\navailable_date empty.\n\nzip empty.\n\nunit empty.\n\nThe listing URL is copied exactly.\n\nphoto URL copied exactly.\n\nnote: no street address given.\n\nprice is monthly rent in USD.\n\ndescription is the listing title text.\n\nsaved search alert from craigslist.\n\nsearch alert contains only one result.\n\nthe search is for apartments/housing for rent in the SF Bay Area.\n\nthe saved search link is included in the email.\n\nthe unsubscribe link is included in the email.\n\nthe edit link is included in the email.\n\nthe about search alerts link is included in the email.\n\nthe app download links are included in the email.\n\nno other listings are included in the email.",
+   "photos": [
+    "https://images.craigslist.org/00a0a_6v8h7n70ubO_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-stylish-bedroom-bathroom-home/fd3kXFTr3xiSscmX8LKoU2"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description of the kitchen, so there is no evidence either way. Neutral score.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The facade and lawn look well kept, but that says little about the interior, so the score is capped at 5.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 2-bedroom, 1-bath single-family-looking home in Redwood City (the URL slug mentions Menlo Park) with a nice front lawn, advertised at $1,200/mo. The price is far below market, and it has only 2 bedrooms, so it does not match the 3-bedroom requirement and the listing looks suspicious.",
+    "pros": [
+     "Photo shows a detached house with a lawn and a garage",
+     "Front yard is well kept",
+     "Looks like a quiet residential street"
+    ],
+    "cons": [
+     "Only 2 bedrooms, but they want 3",
+     "No street address, square footage, or availability date",
+     "Pet policy not stated",
+     "No interior photos",
+     "Location is inconsistent between Redwood City and Menlo Park"
+    ],
+    "red_flags": [
+     "$1,200/mo for a 2-bed house in Redwood City or Menlo Park is roughly 70-75% below the normal range, a classic bait price",
+     "Location is inconsistent: the title says Redwood City but the URL slug says Menlo Park",
+     "No street address is given",
+     "The photo may be copied from a for-sale listing; it looks like a professional real-estate photo",
+     "The description is generic, only a title and no real details"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour it in person before any payment?",
+     "Is the rent really $1,200/mo, and what is the lease term?",
+     "Is it Redwood City or Menlo Park?",
+     "Are dogs allowed, with any weight limit, for a ~50 lb dog, and what is the pet deposit?",
+     "Is the yard fenced, and is it private?",
+     "What is the square footage, and is there a third bedroom or office?",
+     "When is it available, and can we move in around Feb 1?",
+     "Who owns the property, and who will show it?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 1200,
+   "notified": false
+  },
+  {
+   "key": "828 san saba ct||sunnyvale",
+   "address": "828 San Saba Ct",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94085",
+   "price": 1300,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,300 - 3br - 828 San Saba Ct------------------Sunnyvale, CA (san jose downtown)",
+   "photos": [
+    "https://images.craigslist.org/00G0G_3ap8e3JYKAz_0gw0a5_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-828-san-saba-ct-sunnyvale-ca/dzsWUnWbyNsXBuLZiUhPRA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.391882347762,
+   "lon": -122.001793794428,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1300,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The house looks tidy with a fresh-looking facade and lawn, but that says little about the interior. Capped at 5.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3-bedroom house on a court (cul-de-sac) in Sunnyvale with a front lawn, a garage and a fenced side yard, shown in a single exterior photo. The $1,300 rent is far below market, so it only suits Cole and Mia if the listing proves legitimate.",
+    "pros": [
+     "Single-family house with a front lawn and fenced side yard visible",
+     "Located on a court, which is likely a quiet cul-de-sac",
+     "Has a garage and driveway",
+     "3 bedrooms in Sunnyvale"
+    ],
+    "cons": [
+     "Only one exterior photo and a one-line description",
+     "No stated square footage, bath count, pet policy or availability date",
+     "No interior or kitchen information"
+    ],
+    "red_flags": [
+     "Rent of $1,300 is about 70% below the $4,500-$7,000 range for a 3-bed house in Sunnyvale, a classic too-good-to-be-true scam price",
+     "Craigslist listing with no description, no details and a vague location tag ('san jose downtown')",
+     "Pet policy not stated"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "Is the rent really $1,300/mo? That is far below comparable Sunnyvale 3-bedroom homes.",
+     "Can we tour the home in person before sending any deposit or application fee?",
+     "Who owns the property, and can you verify ownership?",
+     "Are dogs allowed, and is there a weight limit? We have a ~50 lb dog.",
+     "What is the square footage, and how many bathrooms does it have?",
+     "Is the backyard fully fenced?",
+     "Is it available around Feb 1, and what lease length is offered?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 1300,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-available-now/dCvXwZpgQNqDTxNkBx8D2s",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1000,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "Available now",
+   "description": "$1,000 - 2br - AVAILABLE NOW!!! (sunnyvale)",
+   "photos": [
+    "https://images.craigslist.org/00606_dEzmdVYWz6r_0gw0b1_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-available-now/dCvXwZpgQNqDTxNkBx8D2s"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-welcome-to-this-charming/dNv4zUiSxFWyoqxiL8V2Vd",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 900,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to this charming 2-bedroom, 1.5-bath home",
+   "photos": [
+    "https://images.craigslist.org/00j0j_gpRNSSxHQke_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-welcome-to-this-charming/dNv4zUiSxFWyoqxiL8V2Vd"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 900,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "566 monterey ter||sunnyvale",
+   "address": "566 Monterey Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5200,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1663,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "OPEN HOUSE 12/13/26 12PM\n\nBeautifully updated single-story home in the heart of Silicon Valley! This spacious 4-bedroom, 2-bathroom home offers approximately 1,707 sq. ft. of living space on an expansive 9,750 sq. ft. lot.\n\nThe beautifully remodeled kitchen features modern white shaker cabinets, a stylish waterfall peninsula, a full-height backsplash, brand-new appliances, recessed lighting, and a walk-in pantry. Recent renovations also include a tastefully remodeled bathroom, adding to the home's fresh and modern appeal.\n\nThe inviting floor plan features a spacious family room and a generous dining room, both filled with abundant natural light. Newly installed flooring adds a fresh, modern touch to the living spaces.\n\nAdditional features include a newly installed air conditioning system, a water softener, and a dedicated indoor laundry room.\n\nEnjoy the expansive private backyard with new landscaping, fruit trees, and a brand-new storage shed, offering plenty of space for outdoor dining, gardening, entertaining, and relaxation.\n\nIdeally located near NVIDIA, Apple, and other major Silicon Valley employers, with convenient access to Highway 101, Lawrence Expressway, San Tomas Expressway, Central Expressway, and El Camino Real. Close to shopping centers, restaurants, grocery stores, parks, and everyday amenities.\n\nEnjoy the added benefit of Santa Clara's municipal utility services, with competitive water rates and lower electricity rates through Silicon Valley Power compared to neighboring cities served by PG&E.\n\nWith its thoughtful upgrades, spacious layout, and convenient location, this beautiful home is ready for you to make it your own!\n\nGardening service is included in the rent.\n\nTenant responsible for all utilities, including, but not limited to gas, electricity, water, garbage, pest control, cable/internet.\n\nNo smoking allowed on the property.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19594040_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-charming-2br-1ba-house-with/b2ca4eesvgqcXG4RDdJXZT",
+   "address": "",
+   "unit": "",
+   "city": "San Jose Downtown",
+   "zip": "",
+   "price": 1450,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1104,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 2BR/1BA House with Garage, Dishwasher & Private Yard!",
+   "photos": [
+    "https://images.craigslist.org/00r0r_jMNN6sEhEl8_0gw0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-charming-2br-1ba-house-with/b2ca4eesvgqcXG4RDdJXZT"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1450,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1104 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/union-city-discover-3bed-15bath-home/oV4tHpWsVSTWqLT6EfRmuA",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 1175,
+   "beds": 3,
+   "baths": 1.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Discover 3BED 1.5bath Home",
+   "photos": [
+    "https://images.craigslist.org/00t0t_6dfWu0Z9xK0_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/union-city-discover-3bed-15bath-home/oV4tHpWsVSTWqLT6EfRmuA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1175,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-welcome-to-this-well/32WCK3UjaKQFXEsiAdaASF",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 800,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to this well-maintained and recently remodeled 2-bed, 2-bath",
+   "photos": [
+    "https://images.craigslist.org/00m0m_h5l71mg5DGj_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-welcome-to-this-well/32WCK3UjaKQFXEsiAdaASF"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-this-updated-bedroom-25-bath/gmLYj1s8oDdH496P7DMveG",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1000,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This updated 3 bedroom 2.5 bath townhouse tucked away in a desirable",
+   "photos": [
+    "https://images.craigslist.org/00505_eDNXAk0AVyY_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-this-updated-bedroom-25-bath/gmLYj1s8oDdH496P7DMveG"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:3643:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3643,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Arbor Terrace",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2p67cm0z2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3643,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "988 e el camino real||sunnyvale",
+   "address": "988 East El Camino Real",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 2500,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vs2g6zc60h1z04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 2500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "665 kirkland dr||sunnyvale",
+   "address": "665 Kirkland Drive",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2m6hcg0yim04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4229:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4229,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Reed Square. Call (408) 317-4535.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4229,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:san jose:2:4234:",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4234,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "City Gate at Cupertino. Call (559) 282-2380.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy276pcx0ep704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4234,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1054 timbercrest dr||san jose",
+   "address": "1054 Timbercrest Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95120",
+   "price": 4700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1589,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to this beautiful single-story Spanish-style home. Located in the highly sought after Almaden Valley neighborhood with top rated schools. The skylight and plantation shutters let in plenty of natural sunlight into the living room. Spacious master bedroom offers a walk in closet and an en suite bath. The front yard offers a fenced in courtyard with a lawn perfect for kids or enjoying a sunny afternoon. Beautifully landscaped backyard is low maintenance and perfect for entertaining and relaxing. The peaceful neighborhood is conveniently located near shopping, restaurants, parks, and much more.\n\n-Furniture pictured is not included.\n-Solar power with 2 wall batteries.\n\nOwner pays for gardening.\nSolar is included.\nTenant pays rest of utilities.\nPets to be reviewed on per case basis.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/abad1b9ad4fa320039a749a36f86f17a-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/abad1b9ad4fa320039a749a36f86f17a-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/aucy7Fbjm2yoW6_1ECxi0g~~/AAAAARA~/3oW_8kL89s6rRsoan8JJrlvzjX8fJ-YxendYHA-5t8asd2V0IdYmL2fSufHAwD0xf1RGOdgbtCM-iEeKj_7XH2vmbj5HfBU8vPfhUZPehYKJvzzgIoqKjYOXHHr3NK6kZf0GAL8YDqHE79niY719Lw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19835362_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D60ee9100-9744-45ad-87c0-18662b03d8ee%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261214135817e4f8f87f15857dc9%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.22265114918,
+   "lon": -121.85935554593,
+   "first_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T14:23:52+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4700,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
