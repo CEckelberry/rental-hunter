@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-14T20:20:55+00:00",
+  "last_run": "2026-12-14T23:20:13+00:00",
   "last_counts": {
-   "raw": 32,
-   "new": 7,
-   "updated": 11,
-   "delisted": 0
+   "raw": 7,
+   "new": 6,
+   "updated": 0,
+   "delisted": 1
   },
-  "active": 34
+  "active": 36
  },
  "listings": [
   {
@@ -4037,6 +4037,121 @@
    "notified": true
   },
   {
+   "key": "1643 kentfield ave||redwood city",
+   "address": "1643 Kentfield Avenue",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938678244/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/vptIYnh5F_pW2FoEEh9DWQ~~/AAPDZhA~/ykV1z0VFZRYPl8nPYYDriSxV40PatiW5tgan171FSO8ziVdP9e4l3lqjW-lqIL6csMCmAlvjlN1v7YQYGdpRGIFnaotLQMQX46SIQYmQOxiydKprTVLIHJ04o_gGXIK-NUNPUr6Hgjmzs3bROtv720GSC2LuuSrjlMg2wylr0uodYaCKU3HR6mb6Pf8Ioq4H5R4CCRSCUCT--g8i5VBjF9J8amBjKMO0zAorSnnQwZYSSuWKKCerNAf4kWsg_kOUiXwAND7cnrFqXHiDiF5PdrFypi1HVum23nbrRVSkiCK0v-ALQj1D17NyN6k7yASVpnboHNij7nfvKGEexniG4WWGDRwY4GkFlqDXmRz-NvKTewuUr5Af9c0sSgzoYgADYI-tXhxkh4n_5XBmewo5zA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.464324851603,
+   "lon": -122.227324684282,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo, which shows a well-kept townhome row with garages in green siding. Interior condition, light and layout are unknown, so it is capped at 5.",
+    "yard": 3,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath attached townhome in a garage-fronted townhome community in Redwood City, listed at $5,500/mo with almost no detail. It could suit Cole and Mia on price and bedroom count, but nearly everything else needs to be confirmed.",
+    "pros": [
+     "3 bed / 2 bath meets the bedroom requirement",
+     "$5,500 is within the normal Redwood City range",
+     "Attached 2-car garage appears to be included",
+     "Exterior looks well maintained, and the setting is a quiet internal driveway rather than a main road"
+    ],
+    "cons": [
+     "No interior photos or description",
+     "Pet policy not stated",
+     "Square footage not listed",
+     "Yard or patio not shown; likely small or none",
+     "Availability date not given",
+     "Townhome complex may have HOA pet rules"
+    ],
+    "red_flags": [
+     "No stated pet policy, so confirm dogs are allowed and whether there is a weight limit for a 50 lb dog"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there any weight or breed limit for a ~50 lb dog? What are the pet deposit and rent?",
+     "Is there a private yard or patio, and is it fenced?",
+     "What is the square footage?",
+     "Is the unit available around Feb 1, and what lease terms are offered?",
+     "Can you share photos of the kitchen and interior, and can we tour in person?",
+     "Does the HOA restrict pets?",
+     "Is the community near a busy road, and how loud is it?"
+    ],
+    "v": 3
+   },
+   "score": 57.4,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
    "key": "10010 bret ave||cupertino",
    "address": "10010 Bret Ave",
    "unit": "",
@@ -5326,6 +5441,123 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 6499,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1640,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$6,499 - 3br - 1640ft 2 - ***Must See: Elegant, big, luxurious house in Cupertino/MontaVista*** (cupertino)",
+   "photos": [
+    "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-11-29T23:22:40+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 6499,
+     "source": "craigslist"
+    }
+   ],
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-14T23:20:11+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and the description doesn't mention the kitchen, so there is no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo of the front entry: double doors, brick accents, mature landscaping, tidy hedges. The facade says little about the interior, so capped at 5. 'Elegant, big, luxurious' is marketing language with no support.",
+    "yard": 4,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bedroom, 1640 sq ft single-family house in Cupertino's Monta Vista area, listed at $6,499 on Craigslist with one exterior photo and a one-line description. It could suit Cole, Mia and Willy on size, price and location, but almost nothing about the interior, yard or pet policy is confirmed.",
+    "pros": [
+     "Single-family house, reported 3 bedrooms",
+     "1640 sq ft is well above the 1200 sq ft minimum",
+     "$6,499 is under the $7,000 budget and normal for Cupertino",
+     "Monta Vista is a residential neighborhood, typically quiet",
+     "Mature landscaping at the front entry"
+    ],
+    "cons": [
+     "Only one exterior photo, no interior or yard shots",
+     "Bathroom count not stated, so 2 baths is unconfirmed",
+     "Pet policy not stated",
+     "Availability date not stated",
+     "No info on yard, kitchen or street type",
+     "Description is a single line of hype"
+    ],
+    "red_flags": [
+     "Very thin listing: one photo and a hype-only title",
+     "Bathroom count missing",
+     "Exact address not given, so street and busy-road exposure can't be checked"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "How many bathrooms does the house have?",
+     "Is there a fenced backyard, and how big is it?",
+     "Can you share photos of the kitchen, living areas and backyard?",
+     "What is the exact address, and is it on a quiet street or cul-de-sac?",
+     "When is it available, and is a 12-month lease possible starting around Feb 1?",
+     "What is the kitchen like (appliances, counters, updates)?",
+     "Can we tour in person before applying?"
+    ],
+    "v": 3
+   },
+   "score": 51.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 4.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6499,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-beautiful3-bedrm-bath/8sptnJqRKNDWAhwCbX2326",
    "address": "",
    "unit": "",
@@ -5577,124 +5809,6 @@
     "scam_penalty": -10.0
    },
    "scored_price": 5700,
-   "notified": false
-  },
-  {
-   "key": "craigslist:https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 6499,
-   "beds": 3,
-   "baths": null,
-   "sqft": 1640,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$6,499 - 3br - 1640ft 2 - ***Must See: Elegant, big, luxurious house in Cupertino/MontaVista*** (cupertino)",
-   "photos": [
-    "https://images.craigslist.org/01111_cjY4ZvxixXj_0Ba0oM_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/cupertino-must-see-elegant-big/8TscYyuDbZ298PXLi7uiNA"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-10T23:19:54+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 6499,
-     "source": "craigslist"
-    }
-   ],
-   "status": "delisted",
-   "filter_reason": "no longer listed (Craigslist: page removed)",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "bath count not listed",
-    "no street address, quiet-street check skipped",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "2026-12-10T23:20:42+00:00",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo and the description doesn't mention the kitchen, so there is no evidence. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo of the front entry: double doors, brick accents, mature landscaping, tidy hedges. The facade says little about the interior, so capped at 5. 'Elegant, big, luxurious' is marketing language with no support.",
-    "yard": 4,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3-bedroom, 1640 sq ft single-family house in Cupertino's Monta Vista area, listed at $6,499 on Craigslist with one exterior photo and a one-line description. It could suit Cole, Mia and Willy on size, price and location, but almost nothing about the interior, yard or pet policy is confirmed.",
-    "pros": [
-     "Single-family house, reported 3 bedrooms",
-     "1640 sq ft is well above the 1200 sq ft minimum",
-     "$6,499 is under the $7,000 budget and normal for Cupertino",
-     "Monta Vista is a residential neighborhood, typically quiet",
-     "Mature landscaping at the front entry"
-    ],
-    "cons": [
-     "Only one exterior photo, no interior or yard shots",
-     "Bathroom count not stated, so 2 baths is unconfirmed",
-     "Pet policy not stated",
-     "Availability date not stated",
-     "No info on yard, kitchen or street type",
-     "Description is a single line of hype"
-    ],
-    "red_flags": [
-     "Very thin listing: one photo and a hype-only title",
-     "Bathroom count missing",
-     "Exact address not given, so street and busy-road exposure can't be checked"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
-     "How many bathrooms does the house have?",
-     "Is there a fenced backyard, and how big is it?",
-     "Can you share photos of the kitchen, living areas and backyard?",
-     "What is the exact address, and is it on a quiet street or cul-de-sac?",
-     "When is it available, and is a 12-month lease possible starting around Feb 1?",
-     "What is the kitchen like (appliances, counters, updates)?",
-     "Can we tour in person before applying?"
-    ],
-    "v": 3
-   },
-   "score": 49.9,
-   "breakdown": {
-    "quiet_location": 7.0,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 4.0,
-    "walkability": 5.0,
-    "price": 7.0,
-    "dog_friendliness": 2.4,
-    "layout": 4.5,
-    "size": 4.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6499,
    "notified": false
   },
   {
@@ -6806,6 +6920,127 @@
     "scam_penalty": -10.0
    },
    "scored_price": 1500,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:3:3100:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3100,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Modern 3 Bedroom Retreat in the Heart of Santa Clara",
+   "photos": [
+    "https://img.zumpercdn.com/941708958/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/xpHBRO7diJQ7yxHdOQXcoA~~/AAPDZhA~/JixRnQ0mv4VGl5yDnwcWFdJrUTpx7k7yAq1pVMU9sihphGL3SyDLjRrKAVs38WYUN_RYg2UGNRtYl0pheDU5CO-t6_UVY-2mEN7uerLc1m882YVs7ytuvgd3D8u4VcW9JOuZDTiG4CiTokIh8cxRGCh34UQjYc1P_jZtAf1EMXyk0DcHsd4QtYfP7bqR7J1pORrAUIW7xuI1bNGmMtg6JYvz5IllzsOgzxVvvgVZLtBPSY8m40PIpoyFvyUSztrP5xtJwgI22qZCv09IqgioR_CcD329HK7pFIL7JP9TSGmGnQFpMunDm_5bcLfpTOwifx3QeLg1yXn-ZTf_j5Wru6NHtLq6VW7n4BUBLy93YEP_1q3Lzn_7x6YCpM6SkglU"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3100,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description of the kitchen, so there is no evidence either way. Neutral score.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The mid-century modern facade looks well kept, with fresh sod, new landscaping and a wood accent wall, but exterior alone says little about the interior, so capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3 bed, 2 bath single-story house in Santa Clara that looks like a mid-century modern with a front lawn, garage and side gate, listed at a very low $3,100. It could suit Cole and Mia if the listing is real and dogs are allowed, but there is almost no information to confirm that.",
+    "pros": [
+     "3 bed / 2 bath meets the bedroom requirement and exceeds the bath minimum",
+     "Looks like a single-family detached house with an attached garage",
+     "Front lawn and landscaping are well kept, and a side gate suggests a fenced side or back yard",
+     "Rent is far under the $7,000 budget",
+     "Street looks quiet and residential in the photo"
+    ],
+    "cons": [
+     "Only one exterior photo, no interior photos",
+     "Description is a single marketing line with no details",
+     "Square footage, pet policy, availability date and lease terms are not stated",
+     "Backyard size and fencing are not shown",
+     "Walkability is unknown"
+    ],
+    "red_flags": [
+     "Rent of $3,100 is roughly 30-45% below the normal $4,500-$7,000 range for a 3-bed house in Santa Clara, which is a possible scam sign",
+     "Address is only 'Santa Clara', with no street address or cross street to verify",
+     "Vague generic description with no specifics, which is typical of copied listings",
+     "Pet policy is not stated, so dogs are unconfirmed (no weight limit stated)"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is the rent really $3,100/mo, and what is the exact address?",
+     "Can we tour the home in person before sending any money or deposit?",
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit or rent?",
+     "Is the backyard fenced and private?",
+     "What is the square footage, and is the kitchen updated (appliances, counters)?",
+     "Is the home available around Feb 1, and what lease term is offered (12 months)?",
+     "Who is the owner or property manager, and can you verify ownership?",
+     "What utilities are included, and is there a washer/dryer or garage parking?",
+     "How busy is the street, and is it near a main road or freeway?"
+    ],
+    "v": 3
+   },
+   "score": 40.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 3100,
    "notified": false
   },
   {
@@ -42059,6 +42294,215 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "549 oakdale way||san jose",
+   "address": "549 Oakdale Way",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95117",
+   "price": 5395,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/721847797/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/IMPGm3x9dS8lvxCYXlkVow~~/AAPDZhA~/WgQlhhAtT7apcSuDuQh-nd4VSXu_DYiwJRmg-sWFP5v6jRYx4OH6DhLIp_MOpVk8Wg8FzjQmp5BlcHgJgEHAvhOl1l5O6VAr1NgEVPWbTXhkXXQKJN6OzaTOIwgYUL0F3ldbKKHngO2AJURtrYoB-IjaCqJ3M3a29Iv9FblNGMf9p9wEGO9kiF5NnL1RKeMIc_QWUSWdNvcx1fXN2TpCKC-mKBWh_zt8HGTeSNe_nfq-rZL596Ha8cxJ58bgLO6fJV_8GeZnCTko3z4RpQInMpy1r2393fpNCXPhXsMdBqK_NWxZQ3wQAwZ6VIQNRn4hKZYgXnrCgbjLZVWqvPDgyMhwWQ3p2WSIhtv55D5rS8pwhSCJJNE8jlcyuTm8TjVt"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.3182088,
+   "lon": -121.9549788,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5395,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "437 kent dr|1|",
+   "address": "437 Kent Drive",
+   "unit": "1",
+   "city": "Madera",
+   "zip": "93637",
+   "price": 6800,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/928862618/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/t5nUFbylc7Q0JOhWDTnoUw~~/AAPDZhA~/Qq3qNkSBM0wBHd7jgHYzoKnQ5Ddi1eMFO5-404R8bUYYvOmj7iWDQkQLMAC0WeBeta2OMbvjZ94-TMxxJcwXcKAM1TltLY3FOUGY9OhyddavvdrLu4Q1W8GfROMPVE00t1RqOED2C14B2dVxej-SbeExO5gzxAxi0TY1kjcGZu6UlNbZX1aiXWrtDofr_jX7u-qpzFfANa2KFmrTbYWiNpFD8JU4Z-jXKjlfNqh4gbgORj2FGN72LdNFy0PhuIBlotWnrCWon5-_fYX8O48WejKlCenhiryajnlG1wQ1RAImofFrqYh4Z15b4FjynBL971kJbH5q7R7RIZTEgDXuPKYzDoG1KgLHNAmOTFrhvEGOFfYA5X_buaXIQbrjCasIP7Ib1gmAatXSYYWTJRGG4Q~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 36.957619058574,
+   "lon": -120.104083222546,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 6800,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Madera)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "612 crescent ave||sunnyvale",
+   "address": "612 Crescent Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4250,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941788491/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/aG-NFOKvl_hkyUW0p6i3Ww~~/AAPDZhA~/f9mg_NGjUn_Et10X0yi4C6g9wYGQM0dFmHqsokRQOA1eyFnCJilv_1vu3azJjIvRqpMmBls8QwHuq5o48rvGb0rZVDRPmqRLBoPPMDDmn5Mbf_JFfOFaJX44ylstDBTJrokdacgdDQ1Ni6a7FCr0UDKTwA31oSjkMZx0_ygTGE0ObppJExhlMpFwdXXq5af0tAUO_GH-kCV9lP92KwT0XlCJzF6d-nmduSr6mjKrt29cW14HdvvLwYB7oXcwrQ6yMuw4k4FGw6zvnE5LTf4kRzA6TNkzEoWP5ZJhtxl3eMXoCW6a1SrfdFTtXNQQgZsO_OYmJJ_iHvwEyMmYYChO47mI3Uu6CdcUiGeCSWlmx-MMJvuSBGyPrmoblpVtjhNT"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4250,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "6153 potrero dr||newark",
+   "address": "6153 Potrero Dr",
+   "unit": "",
+   "city": "Newark",
+   "zip": "94560",
+   "price": 4210,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1627,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This beautiful 3-bedroom home in a quiet location is what you have been waiting for! Enjoy living in fantastic location minutes to Bew Park Mall, Pacific Commons, and tons of dining options. Public transportation, tech companies, highways, shops, and grocery stores nearby!\n\nWelcome to a functional floor plan basking in abundant natural light! Enjoy gleaming wooden floors, soaring ceilings, convenient like-new energy-efficient appliances, recessed lighting, smart switches, and an inviting wood-burning fireplace as you lounge indoors. Soak up the sun in the wrap-around yard, or fire up the grill and enjoy a quick BBQ! \n\nWell-appointed full kitchen with spacious granite countertops, generous cabinetry, and stainless steel appliances, ready for every feast. Enjoy indoor and alfresco dining - your dining area comes with a breakfast bar and access to the yard!\n\nTwo master suites with romantic high ceilings are available upstairs, each with gorgeous private ensuites. A third bedroom is available on the main floor, ideal for guests staying over. This home also highlights interiors with fresh coats of paint, a new roof, and access to a refreshing community pool! \n\nReady to plant roots? Your new home puts you close to everything you love, including Costco, Walmart, Fry's Electronics, Tesla, and Facebook offices in Fremont. Shuttle buses to Facebook, Google, and Apple from the neighborhood. Close to BART and freeways 680, 880, and 84!\n\nFireplace is for decorative use only and cannot be used without consent from Belong.\n\nOur homes come as-is with all essentials in working order. Want upgrades? Request it through the Belong app, and our trusted pros will take care of the rest.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f5c5445e84ac0c5fd1f5a8e10f61147f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/f5c5445e84ac0c5fd1f5a8e10f61147f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/2CWbqP6DGxvEQHJf40HZCg~~/AAAAARA~/2JV5T7t1MOxfgkN8I1AICrvVr3AH8b02UHffvAy53vwMp7_PWu41AkDl8ZR0AZtx0E6v6WnOWvYyBaL2PIq7VwAVNh_NXewN2MwJ3P1SuLk3H00DhSwhOUJkFD4dRzfLP8lT36s6Ve3mP1KIPD0tRA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F25060598_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D0785b8bf-49be-4f61-a176-59b275646352%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261214231822b571716388603a1b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.517611433771,
+   "lon": -121.996871336789,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4210,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Newark)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
