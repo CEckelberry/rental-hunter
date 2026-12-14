@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-14T02:35:14+00:00",
+  "last_run": "2026-12-14T05:23:02+00:00",
   "last_counts": {
-   "raw": 40,
-   "new": 9,
-   "updated": 2,
-   "delisted": 1
+   "raw": 5,
+   "new": 4,
+   "updated": 0,
+   "delisted": 0
   },
   "active": 35
  },
@@ -37658,56 +37658,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:4000:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4000,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS | eaves Mountain View at Middlefield, Mountain View | Call (669) 721-1201",
-   "photos": [
-    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=364a7590-4366-47ea-8b40-b81f3702e006&mid=b4a242fa-34aa-4af6-ba7c-88afbc918314&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-12T23%3A34%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 4000,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:menlo park:2:4429:",
    "address": "",
    "unit": "",
@@ -40133,9 +40083,10 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS. Americana Apartments, Mountain View. 2 Beds | 2 Baths.",
+   "description": "SPECIALS | eaves Mountain View at Middlefield, Mountain View | Call (669) 721-1201",
    "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e694411c-01c7-4741-8549-8d48e80afa0a&mid=e494a726-a6ee-4c7c-9155-2b596347da1c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-13T23%3A39%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -40148,9 +40099,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-14T02:29:54+00:00",
+   "first_seen": "2026-12-13T02:27:42+00:00",
    "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4000,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-14",
      "price": 4010,
@@ -40428,6 +40384,207 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-charming-bedroom1-bath-house/rn89n5yv9J4PW1d1xsEup8",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1150,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 2 bedroom,1 bath house (San Jose, CA)",
+   "photos": [
+    "https://images.craigslist.org/00b0b_dE0gAkCgiif_09G07g_300x300.jpg",
+    "https://images.craigslist.org/01010_4y9SV8wF0WT_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-charming-bedroom1-bath-house/rn89n5yv9J4PW1d1xsEup8"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T05:23:02+00:00",
+   "last_seen": "2026-12-14T05:23:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1150,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-for-rent-charming-bedroom1/hRX3DxT7K7Zj6AFR8zYbZi",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1100,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 2 bedroom,1 bath house (San Jose, CA)','beds':2,'baths':1,'property_type':'single_family','pets':'unknown'},{",
+   "photos": [
+    "https://images.craigslist.org/00Q0Q_jaRGeczOA0_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-for-rent-charming-bedroom1/hRX3DxT7K7Zj6AFR8zYbZi"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T05:23:02+00:00",
+   "last_seen": "2026-12-14T05:23:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1100,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-stylish-bedroom-bathroom-home/oNpYSevkLQDboBduBgCjmo",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1200,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,200 - 2br - Stylish 2 bedroom, 1 bathroom Home. (Redwood City, CA)",
+   "photos": [
+    "https://images.craigslist.org/00c0c_7MOJ9IMHvyQ_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-stylish-bedroom-bathroom-home/oNpYSevkLQDboBduBgCjmo"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T05:23:02+00:00",
+   "last_seen": "2026-12-14T05:23:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-stylish-bedroom-bathroom/3JkLBKEw24rS3pWvHEZ1uu",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1200,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,200 - 2br - Stylish 2 bedroom, 1 bathroom Home. (Redwood City, CA)",
+   "photos": [
+    "https://images.craigslist.org/00Y0Y_8mbOrK9QInz_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-stylish-bedroom-bathroom/3JkLBKEw24rS3pWvHEZ1uu"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T05:23:02+00:00",
+   "last_seen": "2026-12-14T05:23:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
