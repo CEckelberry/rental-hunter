@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-14T17:19:36+00:00",
+  "last_run": "2026-12-14T20:20:55+00:00",
   "last_counts": {
-   "raw": 2,
-   "new": 2,
-   "updated": 0,
+   "raw": 32,
+   "new": 7,
+   "updated": 11,
    "delisted": 0
   },
   "active": 34
@@ -2173,7 +2173,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -3652,7 +3652,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -6116,7 +6116,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -7815,7 +7815,7 @@
    "lat": 37.381863094172,
    "lon": -122.094320241621,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -8725,7 +8725,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 4590,
+   "price": 4560,
    "beds": 3,
    "baths": 2,
    "sqft": 1234,
@@ -8748,7 +8748,7 @@
    "lat": 37.425270332572,
    "lon": -122.201055087358,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -8758,6 +8758,11 @@
     {
      "date": "2026-12-05",
      "price": 4590,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4560,
      "source": "zumper"
     }
    ],
@@ -9548,7 +9553,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5830,
+   "price": 5980,
    "beds": 3,
    "baths": 2,
    "sqft": 1670,
@@ -9556,7 +9561,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/736225749/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vx2g6qbo02k304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2ba319cd-60b8-44ee-91ed-d7b7ca9ee17c&mid=66ab32c1-adfb-4bf0-becf-b69bb61a6058&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-11-30T23%3A48%3A19Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
    },
@@ -9569,11 +9576,16 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
      "price": 5830,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5980,
      "source": "zumper"
     }
    ],
@@ -17873,7 +17885,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95134",
-   "price": 5460,
+   "price": 5600,
    "beds": 3,
    "baths": 2,
    "sqft": 1345,
@@ -17896,7 +17908,7 @@
    "lat": 37.4031501,
    "lon": -121.9510397,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -17907,10 +17919,15 @@
      "date": "2026-12-02",
      "price": 5460,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5600,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "Santa Clara but east of cutoff",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {
     "place_checked": true
@@ -20870,7 +20887,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/769781311/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/769781311/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/739596701/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v32k64ce0xy804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ec19282a-752e-4c05-9219-f26df2e64103&mid=6d5032e5-2716-4784-bf4d-d30d0771ca52&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-02T16%3A19%3A30Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
@@ -20884,7 +20902,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -23349,7 +23367,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5567,
+   "price": 5579,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -23372,7 +23390,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -23382,6 +23400,11 @@
     {
      "date": "2026-12-10",
      "price": 5567,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5579,
      "source": "zumper"
     }
    ],
@@ -23519,15 +23542,18 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4350,
+   "price": 4980,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "2 Beds | 2 Baths",
-   "photos": [],
+   "description": "Nineteen800 Apartments (community name, street address not given); SPECIALS; Total Monthly Price",
+   "photos": [
+    "https://img.zumpercdn.com/787164909/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v5216lc10nxg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3d313571-5e9c-4628-bce6-955f4635551a&mid=b9969b28-c961-4661-985a-95b3469b9e9a&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-03T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -23540,11 +23566,21 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-04T02:33:09+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
      "price": 4350,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5029,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4980,
      "source": "zumper"
     }
    ],
@@ -27602,7 +27638,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 5520,
+   "price": 5500,
    "beds": 2,
    "baths": 2,
    "sqft": 1120,
@@ -27629,7 +27665,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -27650,6 +27686,11 @@
      "date": "2026-12-10",
      "price": 5520,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5500,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -27726,7 +27767,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4810,
+   "price": 4567,
    "beds": 2,
    "baths": 2,
    "sqft": 1336,
@@ -27755,7 +27796,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -27806,6 +27847,11 @@
      "date": "2026-12-12",
      "price": 4810,
      "source": "craigslist"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4567,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -30508,7 +30554,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -31671,7 +31717,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4440,
+   "price": 4530,
    "beds": 3,
    "baths": 1,
    "sqft": 1420,
@@ -31695,7 +31741,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -31705,6 +31751,11 @@
     {
      "date": "2026-12-11",
      "price": 4440,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4530,
      "source": "zumper"
     }
    ],
@@ -31922,56 +31973,6 @@
    ],
    "status": "filtered",
    "filter_reason": "1004 sq ft < 1200",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:cupertino:2:5029:",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 5029,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Nineteen800 Apartments (community name, street address not given); SPECIALS; Total Monthly Price",
-   "photos": [
-    "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v22n6oci0jfb04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b5f31576-3a86-4588-b898-f5d99deb8b5a&mid=02bc599f-3fd8-4203-aa33-5b4a3de9e4d2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-08T18%3A36%3A34Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-08T20:18:40+00:00",
-   "last_seen": "2026-12-08T20:18:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "price": 5029,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -32956,7 +32957,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -33465,7 +33466,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5630,
+   "price": 5570,
    "beds": 3,
    "baths": 2,
    "sqft": 1225,
@@ -33488,7 +33489,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -33503,6 +33504,11 @@
     {
      "date": "2026-12-12",
      "price": 5630,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5570,
      "source": "zumper"
     }
    ],
@@ -34384,7 +34390,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 6292,
+   "price": 6265,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -34407,11 +34413,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-10T20:19:58+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
      "price": 6292,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 6265,
      "source": "zumper"
     }
    ],
@@ -36127,7 +36138,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 4540,
+   "price": 4630,
    "beds": 3,
    "baths": 2,
    "sqft": 1396,
@@ -36150,11 +36161,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
      "price": 4540,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4630,
      "source": "zumper"
     }
    ],
@@ -37877,7 +37893,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -37928,7 +37944,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38530,7 +38546,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38694,7 +38710,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38748,7 +38764,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39544,7 +39560,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41689,6 +41705,356 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4790:avalon silicon valley",
+   "address": "Avalon Silicon Valley",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4790,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v9226vc400eg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4790,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4587:teneast",
+   "address": "6tenEast",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4587,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2b6dcn06az04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4587,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:4402:tuscany",
+   "address": "Tuscany",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4402,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/563125435/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v02v6wc90j1g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4402,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "812 university ave||palo alto",
+   "address": "812 University Ave",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 6000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1130,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941426872/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v62u6dc60b7p04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 6000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1130 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "926 webster st||palo alto",
+   "address": "926 Webster St",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 5210,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 880,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/787177935/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vv246oc608cu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5210,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "880 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "108 bryant st||mountain view",
+   "address": "108 Bryant St",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1381,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/760811568/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vl2v6vcr01q604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=974f81a5-41c3-4c73-b25c-2f83e0447a33&mid=0e824954-2a49-484b-bd8b-eafe7f51f4df&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-14T20%3A00%3A50Z&T=email&C=no-fee-listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=412&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5300,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "615 gilbert ave||menlo park",
+   "address": "615 Gilbert Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 5940,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1640,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/739597541/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vm2h6ic20n6104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=974f81a5-41c3-4c73-b25c-2f83e0447a33&mid=0e824954-2a49-484b-bd8b-eafe7f51f4df&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-14T20%3A00%3A50Z&T=email&C=no-fee-listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=412&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-14T20:20:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5940,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
