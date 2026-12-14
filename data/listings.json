@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-13T23:18:38+00:00",
+  "last_run": "2026-12-14T02:35:14+00:00",
   "last_counts": {
-   "raw": 7,
-   "new": 4,
-   "updated": 1,
-   "delisted": 0
+   "raw": 40,
+   "new": 9,
+   "updated": 2,
+   "delisted": 1
   },
-  "active": 34
+  "active": 35
  },
  "listings": [
   {
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -1239,7 +1239,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
@@ -1442,6 +1442,150 @@
    "notified": true
   },
   {
+   "key": "1833 redwood ave||redwood city",
+   "address": "1833 Redwood Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1438,
+   "property_type": "duplex",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The first open house is Tuesday, December 15th from 4:45pm to 5:15pm \n\nRecently remodeled two-story, three-bedroom, two-bathroom residence in a desirable Redwood City location. This duplex home features a beautifully updated kitchen with stainless steel appliances, a gas range, white shaker cabinetry, stone-style countertops and a striking herringbone backsplash. \n\nEnjoy tastefully remodeled bathrooms, wood-style flooring throughout and a versatile bonus area ideal for a home office or dining room. Additional conveniences include an in-unit washer and dryer and a private, enclosed one-car garage. \n\nConveniently located near vibrant downtown Redwood City, restaurants, cafes, shopping, parks and Caltrain, with easy access to major Peninsula commute routes and Silicon Valley employers. Water and garbage are included in the rent.\n\nPets permitted upon owner approval.\n\nWater & garbage included and paid by the owner. One year lease required. Pets permitted upon owner approval.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/cea993e8d911c51c275cb44cbaf493b3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cea993e8d911c51c275cb44cbaf493b3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/feec2b475aadcb471d48c617715038fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/773056f3bcdd746adbe79e9e4adba24e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/764a83ac60ca344b5935caee3fa77eef-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a8a6ace7d4aac1b836c78930ad3e7814-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/814a57399fea6c9d540bfab74022d938-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/161f7a0ca995a0e4bb83163925100157-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0b888fb395b8ad264dfe341897f2ab33-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/458861f8bea1f53007d55f3af365a7b5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a1f936251bcb981e4821cda94e89d96e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/67add1f9c717a5bef6288017f33689ae-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/cea993e8d911c51c275cb44cbaf493b3-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/0II-qVjlrwEMA59BmoNQaw~~/AAAAARA~/RobyEUcBU4E0VFNwTcq7HXfgroeanXvFur4suLsbXX4G46zdrdbBUiCKS3keq2QdD95qCzQJtlWpCCA2n4tX7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1833-redwood-ave-redwood-city-ca-94061-15576019%253Falat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797212450388"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.465691252146,
+   "lon": -122.236224947201,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5200,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 1024,
+    "arterial_name": "Woodside Road",
+    "rail_meters": 800,
+    "street_name": "Redwood Avenue",
+    "street_class": "unclassified",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photos show a fully remodeled kitchen: white shaker cabinets, quartz-style counters, herringbone black tile backsplash, gas range with hood, stainless dishwasher and undermount sink. Counter run looks modest and the layout is fairly compact, but it is clean and modern.",
+    "overall_quality": 7,
+    "quality_notes": "Recent remodel with new wood-style (likely vinyl plank) flooring, fresh paint, new baseboards, a modern ceiling fan and updated bathrooms per the description. Rooms look bright and clean. Finishes look like a budget flip rather than high-end, and the textured ceilings remain. Only a few interior photos, and no bathrooms or bedrooms beyond one are shown.",
+    "yard": 0,
+    "yard_type": "none",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "duplex",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A recently remodeled two-story 3-bed, 2-bath duplex unit (about 1,438 sq ft) in Redwood City near downtown and Caltrain, with a modern kitchen and in-unit laundry. It suits a couple wanting an updated, walkable home, but the lack of a yard is a drawback for a 50 lb dog.",
+    "pros": [
+     "Fully remodeled kitchen with gas range, dishwasher and quartz-style counters",
+     "3 bed / 2 bath, 1,438 sq ft meets the size requirement",
+     "In-unit washer/dryer",
+     "Rent $5,200 is within the normal Redwood City range",
+     "Water and garbage included",
+     "Near downtown Redwood City, restaurants, cafes and Caltrain, so good walkability",
+     "Not close to a freeway (about 1.25 mi) or a major arterial (about 1 km)",
+     "Fresh paint and flooring throughout, one-year lease offered"
+    ],
+    "cons": [
+     "No yard mentioned; the only outdoor space seen is the driveway, which is not usable for a dog",
+     "Duplex, so shared wall and neighbors",
+     "Pets only 'upon owner approval', with no stated policy or weight limit",
+     "Not a cul-de-sac; street is a through street, with rail about 800 m away (possible train noise)",
+     "Garage is described as one-car, yet the photo shows two garage doors, and the unit shares the building with 1833/1835 addresses",
+     "No availability date given; the open house date (Dec 15) suggests it may be rented before Feb",
+     "Few photos, with no bathrooms or bedrooms beyond one"
+    ],
+    "red_flags": [
+     "Pets are only allowed on owner approval; a 50 lb mixed-breed dog could be refused or hit with a size limit or extra deposit",
+     "Listing inconsistency: description says one-car garage while the building has two garage doors (likely one per duplex unit, but confirm)",
+     "No yard, which is a key requirement for the couple"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Will you approve a ~50 lb mixed-breed dog? Is there a weight or breed restriction, and what are the pet deposit and pet rent?",
+     "Is there any private or shared outdoor space or yard, such as a side yard or patio?",
+     "Is the unit still available for a move-in around Feb 1, and what is the actual availability date?",
+     "Which half of the duplex is this (1833 or 1835), and is the garage truly one-car and exclusive to this unit?",
+     "What is the sound insulation between the two units, and who lives in the other unit?",
+     "How much noise comes from the nearby Caltrain tracks and from Redwood Avenue traffic?",
+     "What are the security deposit and utilities not included (electric, gas, internet)?"
+    ],
+    "v": 3
+   },
+   "score": 69.8,
+   "breakdown": {
+    "quiet_location": 17.9,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 7.5,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 3.0
+   },
+   "scored_price": 5200,
+   "notified": true
+  },
+  {
    "key": "751 university ave||los altos",
    "address": "751 University Ave",
    "unit": "",
@@ -1607,7 +1751,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -1792,7 +1936,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2059,7 +2203,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
@@ -2129,6 +2273,139 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 6695,
+   "notified": true
+  },
+  {
+   "key": "3594 gibson ave||santa clara",
+   "address": "3594 Gibson Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1292,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Single family house. brand new totally remodeling interior. new appliances water softener. Indoor laundry hook up New paint exterior fenced Big yard. One block from Steven Creek Boulevard. Cross Lawrence expressway walking distance to Apply Campus. within Cupertino school district \ncontemporary Eikler style house with big backyard covered patio. two car detached garage over 1000 sqft stamping concrete front entry area.\n\nLow Santa Clara utility",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e2779dc909425088295029e1ae4af525-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e2779dc909425088295029e1ae4af525-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19602058_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress-homerec_3"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.325404559247,
+   "lon": -121.994856791192,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.28,
+    "freeway_name": "I 280",
+    "arterial_meters": 98,
+    "arterial_name": "Lawrence Expressway",
+    "rail_meters": 800,
+    "street_name": "Gibson Avenue",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "The photo shows a fully remodeled kitchen with white shaker cabinets, stone counters, a tile backsplash, stainless fridge, a range with hood, a peninsula with seating, and a big window over the sink. The range is a basic white electric one, but overall it is updated and spacious.",
+    "overall_quality": 7,
+    "quality_notes": "The description says the interior is brand new and fully remodeled, with new paint, new appliances and new flooring. The photo shows bright, clean finishes with vinyl plank floors and recessed lighting. Only the kitchen and living area are visible, so the rest of the home is unverified.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A remodeled 3 bed, 2 bath Eichler-style single-family house of about 1,292 sq ft in Santa Clara, with a big fenced backyard, a covered patio and a detached 2-car garage. It suits Cole and Mia on space, yard and kitchen, but the pet policy is unstated and noise from I-280 and Lawrence Expressway is a risk.",
+    "pros": [
+     "Single-family house with 3 bed, 2 bath and about 1,292 sq ft",
+     "Remodeled kitchen with stone counters and stainless fridge",
+     "Big fenced backyard and covered patio, good for Willy",
+     "Detached 2-car garage",
+     "Indoor laundry hookup and water softener",
+     "$5,500 is within the normal range for Santa Clara",
+     "Residential 25 mph two-lane street",
+     "Walkable to Stevens Creek Blvd shops and the Apple campus area",
+     "Cupertino school district"
+    ],
+    "cons": [
+     "I-280 is only about 0.28 miles away and Lawrence Expressway about 98 m, so noise is possible",
+     "Not a cul-de-sac",
+     "Pet policy is not stated",
+     "Availability date is not stated",
+     "Only one kitchen photo, so the bedrooms, bathrooms and yard are not shown",
+     "Laundry is only a hookup, not a washer/dryer"
+    ],
+    "red_flags": [
+     "Pet policy is not stated, so dogs need to be confirmed along with any weight limit and pet deposit"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "Is the move-in date flexible around Feb 1?",
+     "How loud is it from I-280 and Lawrence Expressway, both inside and in the backyard?",
+     "Is the backyard fully fenced and secure for a dog?",
+     "Can we see photos of the bedrooms, bathrooms and yard, and tour in person?",
+     "What is the lease term, deposit and typical utility cost?",
+     "Is the washer/dryer included, or only the hookup?",
+     "Is the garage included in the rent?"
+    ],
+    "v": 3
+   },
+   "score": 68.4,
+   "breakdown": {
+    "quiet_location": 8.8,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.2,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 5500,
    "notified": true
   },
   {
@@ -2946,130 +3223,6 @@
    "notified": true
   },
   {
-   "key": "3247 mckinley dr||santa clara",
-   "address": "3247 McKinley Dr",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 6500,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1900,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Three story, 2 bed, 2.5 bath townhouse in the Fusion community with attached 2 car tandem garage. In unit washer and dryer. Walkable to multiple parks and playgrounds. Community includes access to a clubhouse with kitchen, gym, and movie/media room.\n\n- HOA fee paid by owner and includes water and garbage\n\n- Tenant responsible for PG&E and internet",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/4677bc55062e31c260618775aa0efd9d-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/4677bc55062e31c260618775aa0efd9d-p_d.jpg"
-   ],
-   "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/xRSoQA2Gnmv2rOxQwjiZIw~~/AAAAARA~/e0fomC2r4XAKK7iSzG_C3-oYgseIrw4Du5tJBTHMtuFcndFu9TYge6w6DbwhLfcHnJtNIsxeDbpCGXr2dnlzSgA6TAoeP5fPxIJn0uSsv1RZUVW11n1wf5rhZMKGZxjHZgaKIEqL0DczS5Nf6vvvV7ubHUO0WU6W7MPD304pmQc~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F116156015_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95e289d8-3a3c-4dfe-a312-1dbe135e3264%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121314512057befc5ccb2d971f%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_5-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.324387284699,
-   "lon": -121.986704217701,
-   "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 6500,
-     "source": "zillow"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-13T17:23:49+00:00",
-   "ai": {
-    "kitchen": 6,
-    "kitchen_notes": "The photo shows an L-shaped kitchen with maple shaker cabinets, stainless dishwasher, microwave and gas range, solid-surface counters and a double sink. It is clean and functional with decent cabinet space and a door to the balcony, but the finishes look mid-2000s rather than recently updated, and the photo doesn't show the full room, pantry or storage.",
-    "overall_quality": 6,
-    "quality_notes": "The only interior photo shows dark hardwood floors, recessed lighting, good natural light and a well-kept kitchen. Nothing else is shown, so the bedrooms, bathrooms and living areas are unverified. The Fusion community appears to be newer construction (mid-2000s) with a clubhouse, gym and media room.",
-    "yard": 3,
-    "yard_type": "balcony",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A three-story townhouse in Santa Clara's Fusion community with a tandem 2-car garage, in-unit laundry and a balcony off the kitchen. The description says 2 bed, 2.5 bath, so it suits a couple wanting a walkable, amenity-rich community, but it falls short of the 3-bedroom and yard wishes.",
-    "pros": [
-     "Townhouse with an attached 2-car tandem garage",
-     "In-unit washer and dryer",
-     "Walkable to multiple parks and playgrounds, which is good for walking Willy",
-     "Community clubhouse with kitchen, gym and media room",
-     "Owner pays the HOA fee, which covers water and garbage",
-     "Kitchen has stainless appliances, a gas range and a balcony door",
-     "Rent of $6,500 is within the normal Santa Clara range"
-    ],
-    "cons": [
-     "Description says 2 bed, not the 3 bedrooms Cole and Mia want",
-     "No private yard, only a balcony",
-     "Pet policy is not stated",
-     "Street and traffic conditions are unknown, so a quiet street is unverified",
-     "Only one interior photo, of the kitchen",
-     "Tenant pays PG&E and internet",
-     "Tandem garage and three-story layout mean lots of stairs"
-    ],
-    "red_flags": [
-     "The listing data says 4 bed / 4 bath / 1900 sqft, but the description says 2 bed / 2.5 bath. This is a major inconsistency, so confirm the real bedroom count and square footage.",
-     "Pet policy is not stated, so dogs may not be allowed in this HOA community, and any breed or weight rules are unknown.",
-     "$6,500 would be high for a 2-bed townhouse, so the price only makes sense if it is really a larger unit."
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "How many bedrooms and bathrooms does the unit actually have, and what is the true square footage (2 bed/2.5 bath vs 4 bed/4 bath)?",
-     "Are dogs allowed? Are there any weight or breed limits for a ~50 lb dog, and what pet deposit or rent applies?",
-     "Does the HOA have any pet restrictions?",
-     "What is the available move-in date, and can it be around Feb 1?",
-     "What lease terms are offered (12 months or longer)?",
-     "Is the street quiet, and how close is the unit to major roads?",
-     "Can we see more photos or do a video tour of the bedrooms, bathrooms and living areas?",
-     "What are the typical monthly PG&E and internet costs?",
-     "Is the tandem garage usable for two cars, and is there guest parking?"
-    ],
-    "v": 3
-   },
-   "score": 62.8,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 7.2,
-    "overall_quality": 7.2,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 7.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 6500,
-   "notified": true
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-features-bedrooms-and/3npJ4z84gT3QYWdVeayb7b",
    "address": "Carroll St",
    "unit": "",
@@ -3246,8 +3399,8 @@
      "source": "trulia"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market; Trulia: off market)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "confirm Feb 1 availability"
@@ -3270,7 +3423,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an open kitchen with wood shaker cabinets, stainless fridge and dishwasher, granite-style counters, tile backsplash and recessed lighting. It looks updated and reasonably spacious, though the cabinets are a bit dated in tone and the range isn't visible.",
@@ -3498,7 +3651,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -4024,6 +4177,141 @@
    "notified": false
   },
   {
+   "key": "3247 mckinley dr||santa clara",
+   "address": "3247 McKinley Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 6500,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1900,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Three story, 2 bed, 2.5 bath townhouse in the Fusion community with attached 2 car tandem garage. In unit washer and dryer. Walkable to multiple parks and playgrounds. Community includes access to a clubhouse with kitchen, gym, and movie/media room.\n\n- HOA fee paid by owner and includes water and garbage\n\n- Tenant responsible for PG&E and internet",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/4677bc55062e31c260618775aa0efd9d-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/4677bc55062e31c260618775aa0efd9d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/xRSoQA2Gnmv2rOxQwjiZIw~~/AAAAARA~/e0fomC2r4XAKK7iSzG_C3-oYgseIrw4Du5tJBTHMtuFcndFu9TYge6w6DbwhLfcHnJtNIsxeDbpCGXr2dnlzSgA6TAoeP5fPxIJn0uSsv1RZUVW11n1wf5rhZMKGZxjHZgaKIEqL0DczS5Nf6vvvV7ubHUO0WU6W7MPD304pmQc~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F116156015_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D95e289d8-3a3c-4dfe-a312-1dbe135e3264%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121314512057befc5ccb2d971f%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_5-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.324387284699,
+   "lon": -121.986704217701,
+   "first_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-13T17:20:09+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 6500,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.43,
+    "freeway_name": "I 280",
+    "arterial_meters": 140,
+    "arterial_name": "Stevens Creek Boulevard",
+    "rail_meters": 800,
+    "street_name": "Mc Kinley Drive",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-13T17:23:49+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "The photo shows an L-shaped kitchen with maple shaker cabinets, stainless dishwasher, microwave and gas range, solid-surface counters and a double sink. It is clean and functional with decent cabinet space and a door to the balcony, but the finishes look mid-2000s rather than recently updated, and the photo doesn't show the full room, pantry or storage.",
+    "overall_quality": 6,
+    "quality_notes": "The only interior photo shows dark hardwood floors, recessed lighting, good natural light and a well-kept kitchen. Nothing else is shown, so the bedrooms, bathrooms and living areas are unverified. The Fusion community appears to be newer construction (mid-2000s) with a clubhouse, gym and media room.",
+    "yard": 3,
+    "yard_type": "balcony",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A three-story townhouse in Santa Clara's Fusion community with a tandem 2-car garage, in-unit laundry and a balcony off the kitchen. The description says 2 bed, 2.5 bath, so it suits a couple wanting a walkable, amenity-rich community, but it falls short of the 3-bedroom and yard wishes.",
+    "pros": [
+     "Townhouse with an attached 2-car tandem garage",
+     "In-unit washer and dryer",
+     "Walkable to multiple parks and playgrounds, which is good for walking Willy",
+     "Community clubhouse with kitchen, gym and media room",
+     "Owner pays the HOA fee, which covers water and garbage",
+     "Kitchen has stainless appliances, a gas range and a balcony door",
+     "Rent of $6,500 is within the normal Santa Clara range"
+    ],
+    "cons": [
+     "Description says 2 bed, not the 3 bedrooms Cole and Mia want",
+     "No private yard, only a balcony",
+     "Pet policy is not stated",
+     "Street and traffic conditions are unknown, so a quiet street is unverified",
+     "Only one interior photo, of the kitchen",
+     "Tenant pays PG&E and internet",
+     "Tandem garage and three-story layout mean lots of stairs"
+    ],
+    "red_flags": [
+     "The listing data says 4 bed / 4 bath / 1900 sqft, but the description says 2 bed / 2.5 bath. This is a major inconsistency, so confirm the real bedroom count and square footage.",
+     "Pet policy is not stated, so dogs may not be allowed in this HOA community, and any breed or weight rules are unknown.",
+     "$6,500 would be high for a 2-bed townhouse, so the price only makes sense if it is really a larger unit."
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "How many bedrooms and bathrooms does the unit actually have, and what is the true square footage (2 bed/2.5 bath vs 4 bed/4 bath)?",
+     "Are dogs allowed? Are there any weight or breed limits for a ~50 lb dog, and what pet deposit or rent applies?",
+     "Does the HOA have any pet restrictions?",
+     "What is the available move-in date, and can it be around Feb 1?",
+     "What lease terms are offered (12 months or longer)?",
+     "Is the street quiet, and how close is the unit to major roads?",
+     "Can we see more photos or do a video tour of the bedrooms, bathrooms and living areas?",
+     "What are the typical monthly PG&E and internet costs?",
+     "Is the tandem garage usable for two cars, and is there guest parking?"
+    ],
+    "v": 3
+   },
+   "score": 56.3,
+   "breakdown": {
+    "quiet_location": 10.0,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6500,
+   "notified": true
+  },
+  {
    "key": "34 starlite ct||mountain view",
    "address": "34 Starlite Ct",
    "unit": "",
@@ -4468,7 +4756,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -4586,7 +4874,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -5214,7 +5502,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -5827,7 +6115,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -5857,7 +6145,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-13T14:23:06+00:00",
+   "listed_checked_at": "2026-12-14T02:34:42+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -7033,7 +7321,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -7540,7 +7828,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -11490,18 +11778,19 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 4327,
+   "price": 4487,
    "beds": 3,
    "baths": 2,
    "sqft": null,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. 3 Beds | 2 Baths. 1000 Kiely, Santa Clara. Call (408) 317-4261",
+   "description": "3D TOURS, SPECIALS. 1000 Kiely, Santa Clara. 3 Beds | 2 Baths. Call (408) 317-4261.",
    "photos": [
     "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/897206207/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vm2m6ob50zpd04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -11515,7 +11804,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -11565,6 +11854,11 @@
     {
      "date": "2026-12-08",
      "price": 4327,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4487,
      "source": "zumper"
     }
    ],
@@ -11707,7 +12001,8 @@
    "available_date": "",
    "description": "3 Beds | 2 Baths | 1008 sqft",
    "photos": [
-    "https://img.zumpercdn.com/920539675/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/920539675/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vk2t68bc0bwi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -11721,7 +12016,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -14150,21 +14445,25 @@
    "available_date": "",
    "description": "Parker Palo Alto, Palo Alto, CA 94303. $3,995/mo. 2 Beds \u00b7 1 Bath \u00b7 770 Sq. Ft. 3D Walkthrough available.",
    "photos": [
-    "https://ssl.cdn-redfin.com/photo/rent/71a62cdd-29ef-4522-9942-05a0aa33ada5/ruphoto/genRu.0_4.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/71a62cdd-29ef-4522-9942-05a0aa33ada5/ruphoto/genRu.0_4.jpg",
+    "https://img.zumpercdn.com/351882121/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=c912a7d7a5414ef48baef1d2c9d4d363&_e=Nm_JSvbBVll9IDrBdKsETZLJZ75ZkXU1q_dU-4jPAsGf9wGGKSI-l18ecTpUVCzkgbEQLrBDSPUQ8iBzPxwV3s_tKKIla1U6HZEMKDY7q_brk6ayj5uK0mRCTDZBRV-w8toaDHrFNn9V1SCYSzt9mf_LG1pvEy7KQXF95QHecPCcf-n7LMFq7SSEQzVEGaHKtTKIHj6CTAvBpsM3If_FSdYNXhilHjE7TM7Zio4afwh9MGKLi4eFHbM_0dk3dJOU90ZiU93mVaswYE0MTUtThFdGkLnpiAVIyX9EDd-ubQJ3E5p7a_nIdFb1AgkkNPHhW1v0A26wdXBlouILBLv2HiGe_sqJP1wj_XHsuxkQuA3TI2X5TybzaoiCdQn2mLY1BIIsYqyPWBQrI2JyPIx4vnvu1KDoCTk95q5BZ1HkmPAa8bymVh0wIVW9Nx8ER8qw-P56hJCus2kxqKGS817nyJkDzw7lYuSRX_cc6me_m2SF6guRPXkFgb0DfNyLj2epgdrmqeTKesxF5KzE9Jan700N5o2iAEOIgyMk3BIXDKxk_hFH4QavcGkHTYfun8J2Y-5u35KrPjFvTfppXIKxPjXu7Kd_KAJbKpfOWka3-q4YZ1gDYXtkS6Rb1xqYpsx0kgjOJr_jxMcCAdtWhhvwYOKtT0DSdG3X0d46ixjhi7zLCzhpmEcJES_UFy4oQ0NiNdeFnd-yp1WJBNPusC6n3Q%3D%3D"
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=c912a7d7a5414ef48baef1d2c9d4d363&_e=Nm_JSvbBVll9IDrBdKsETZLJZ75ZkXU1q_dU-4jPAsGf9wGGKSI-l18ecTpUVCzkgbEQLrBDSPUQ8iBzPxwV3s_tKKIla1U6HZEMKDY7q_brk6ayj5uK0mRCTDZBRV-w8toaDHrFNn9V1SCYSzt9mf_LG1pvEy7KQXF95QHecPCcf-n7LMFq7SSEQzVEGaHKtTKIHj6CTAvBpsM3If_FSdYNXhilHjE7TM7Zio4afwh9MGKLi4eFHbM_0dk3dJOU90ZiU93mVaswYE0MTUtThFdGkLnpiAVIyX9EDd-ubQJ3E5p7a_nIdFb1AgkkNPHhW1v0A26wdXBlouILBLv2HiGe_sqJP1wj_XHsuxkQuA3TI2X5TybzaoiCdQn2mLY1BIIsYqyPWBQrI2JyPIx4vnvu1KDoCTk95q5BZ1HkmPAa8bymVh0wIVW9Nx8ER8qw-P56hJCus2kxqKGS817nyJkDzw7lYuSRX_cc6me_m2SF6guRPXkFgb0DfNyLj2epgdrmqeTKesxF5KzE9Jan700N5o2iAEOIgyMk3BIXDKxk_hFH4QavcGkHTYfun8J2Y-5u35KrPjFvTfppXIKxPjXu7Kd_KAJbKpfOWka3-q4YZ1gDYXtkS6Rb1xqYpsx0kgjOJr_jxMcCAdtWhhvwYOKtT0DSdG3X0d46ixjhi7zLCzhpmEcJES_UFy4oQ0NiNdeFnd-yp1WJBNPusC6n3Q%3D%3D",
+    "zumper": "https://links.zumper.com/z/vf226tc30eut04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e694411c-01c7-4741-8549-8d48e80afa0a&mid=e494a726-a6ee-4c7c-9155-2b596347da1c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-13T23%3A39%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
    },
    "sources": [
-    "redfin"
+    "redfin",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-11-30T20:45:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -15668,7 +15967,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -17526,7 +17825,8 @@
    "description": "3 Beds | 2 Baths. 261 Washington, Santa Clara",
    "photos": [
     "https://img.zumpercdn.com/933296699/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/927178390/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/927178390/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vh2566ci01ho04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=900cea61-21bd-4161-ad4e-37c561df199b&mid=7ccb7a9c-858e-4241-ac1d-f91b03e0fbe8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-01T17%3A47%3A50Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=405&bsft_lx=59"
@@ -17540,7 +17840,7 @@
    "lat": 37.3191414,
    "lon": -121.8843635,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -20119,7 +20419,8 @@
    "photos": [
     "https://img.zumpercdn.com/867840784/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/939529444/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/732701873/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vw2x6qcd041f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=031019b7-28e9-4e71-8d30-fab7f5ef6897&mid=167eef1d-3ec7-40c4-9e30-461ab400aacb&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-02T13%3A08%3A35Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
@@ -20133,7 +20434,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -20448,7 +20749,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -21745,7 +22046,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26176,7 +26477,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -33222,7 +33523,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -35433,7 +35734,7 @@
    "lat": 37.301110228697,
    "lon": -122.02034540274,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -37471,7 +37772,8 @@
    "available_date": "",
    "description": "",
    "photos": [
-    "https://img.zumpercdn.com/732701873/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/732701873/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/768619707/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v8216occ0em304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4902e79a-bb03-4045-a837-59da05e76e68&mid=9538088f-281b-4fb9-879f-21756df968e9&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-13T00%3A22%3A31Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -37485,7 +37787,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -37519,9 +37821,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "3D TOURS",
    "photos": [
-    "https://img.zumpercdn.com/774628475/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/774628475/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/739596701/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vc2q6vcm0m9i04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4902e79a-bb03-4045-a837-59da05e76e68&mid=9538088f-281b-4fb9-879f-21756df968e9&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-13T00%3A22%3A31Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
@@ -37535,7 +37838,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -37622,7 +37925,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Pointe at Cupertino, 3 Beds | 2 Baths, 3D tours",
+   "description": "The Pointe at Cupertino. Call (408) 317-4196. SPECIALS / 3D TOURS badges.",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -37638,7 +37941,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -37704,7 +38007,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -37961,7 +38264,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38015,7 +38318,7 @@
    "lat": 37.364034987024,
    "lon": -122.108531514435,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38137,7 +38440,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38191,7 +38494,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38283,7 +38586,8 @@
    "description": "Bright and Spacious Sunnyvale home with a Large Corner Lot and neatly landscaped yards. \nThis home has a newer central Air Conditioning and Furnace\nBeautifully stained and recently refinished hardwood floors throughout the home. \nFreshly painted white interior walls throughout \nBright kitchen with large window, eat-in area and freshly stained kitchen cabinets\nLarge living room with additional space for desk or dining table and overhead light. \nNew hallway bathroom including remodeled tub, enclosure, and shower door. \nMaster bedroom features black out shade, walk in closet and remodeled master bathroom\nBackyard includes a large newer paved slab great for entertaining and barbequing, partially covered overhang for lounging and nicely manicured lawn and landscaping. \nWasher and Dryer are Included\n2 Car Garage\nWeekly gardening service Included\nClose to Apple Campus/Kaiser Hospital, Schools, Shopping and Parks! \nSanta Clara Unified Schools - tenant to verify\n\n1 Year Lease. No pets except for required service animals.",
    "photos": [
     "https://photos.zillowstatic.com/fp/b836207dbf85d5b2151ed967ac7ee4c1-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/b836207dbf85d5b2151ed967ac7ee4c1-p_d.jpg"
+    "https://photos.zillowstatic.com/fp/b836207dbf85d5b2151ed967ac7ee4c1-p_d.jpg",
+    "https://img.zumpercdn.com/941657176/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zillow": "https://www.zillow.com/homedetails/19617883_zpid/",
@@ -38300,7 +38604,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T23:18:33+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39755,6 +40059,371 @@
    "geo": {
     "place_checked": true
    },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4397:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4397,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS. The Pointe at Cupertino, Cupertino. 3 Beds | 1 Bath. Call (408) 317-4196.",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vd2m6tcg0si404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e694411c-01c7-4741-8549-8d48e80afa0a&mid=e494a726-a6ee-4c7c-9155-2b596347da1c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-13T23%3A39%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4397,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4010:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4010,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS. Americana Apartments, Mountain View. 2 Beds | 2 Baths.",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e694411c-01c7-4741-8549-8d48e80afa0a&mid=e494a726-a6ee-4c7c-9155-2b596347da1c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-13T23%3A39%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4010,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "36179 cabrillo dr||fremont",
+   "address": "36179 Cabrillo Dr",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3750,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1106,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Recently Remodeled 3-Bedroom Single-Family Home in Fremont's Cabrillo Neighborhood $3,750/month\n\nWelcome home to 36179 Cabrillo Drive, a recently remodeled single-story ranch home on a quiet, tree-lined street in Fremont's established Cabrillo neighborhood. Available now schedule a tour today!\n\nThe home:\n\n- 3 bedrooms, 1 bathroom, 1,106 sq ft of living space\n- Single-story layout no stairs\n- New laminate flooring throughout\n- Kitchen with wooden cabinets, marble-look stone countertops and backsplash, new sink, and stainless range hood, stove and refrigerator included\n- Newly remodeled bathroom with marble-look tile and glass-enclosed shower\n- Brick fireplace in the living room\n- Large wood deck off the back of the home\n- Fresh paint and new lighting throughout\n- New washer and dryer included\n- New garage door (current garage door will be replaced prior to rental)\n- Heating - forced air, no air conditioning\n- Attached 2-car garage plus driveway parking\n- Spacious 5,400 sq ft lot; backyard alone offers over 1,000 sq ft of open space ample room for the avid gardener or a dog to roam (tenant maintains yards)\n- Backyard storage shed\n- Three rose bushes along the right side of the backyard, plus mature lemon and avocado trees\n- Fully fenced backyard\n\nThe neighborhood:\n\n- Quiet residential streets with mature trees, in northwest Fremont between I-880 and Fremont Boulevard\n- Patterson Park and Cabrillo Trail right in the neighborhood; Quarry Lakes Regional Recreation Area and Alameda Creek Trail just minutes away for hiking, fishing, and picnics\n- Assigned Fremont Unified schools for this address (GreatSchools ratings; verify assignment with FUSD):\n - Cabrillo Elementary (K 5) in the neighborhood, ~0.4 mi 4/10\n - Centerville Middle School (6 8) ~1.1 mi 8/10\n - Washington High School (9 12) ~1.4 mi 9/10\n- Everyday shopping close by: Lucky supermarket on Fremont Blvd (about half a mile), Safeway, and the Fremont Hub with Whole Foods and Raley's; 99 Ranch Market and other specialty grocers a short drive away\n- Dining and shops in nearby Centerville district\n\nCommute-friendly:\n\n- Minutes to I-880 (Oakland / San Jose) and Highway 84 / Dumbarton Bridge to the Peninsula\n- Fremont and Union City BART stations roughly 3 4 miles away; AC Transit buses along Fremont Boulevard\n- Easy reach to Silicon Valley employers, Tesla Fremont, Ohlone College, and Washington Hospital\n\nTerms:\n\n- Rent: $3,750/month; security deposit: one month's rent\n- Lease term: 12-month lease to start; longer terms welcome\n- Owner-managed by a local landlord who responds quickly to maintenance requests\n- Yard care: tenant maintains front and back yards or add professional gardener service for $150/month ($3,900/month total) and skip the yard work\n- Tenant is responsible for all utilities: gas, electricity (including heating and cooling), water, garbage, and internet\n- Pet-friendly home pets welcome with NO pet fee and no pet rent; assistance animals welcome\n- No smoking inside the home\n- Renter's insurance required\n\nRental requirements:\nAll adult applicants (18+) must complete a rental application and authorize a credit, background, and eviction-history screening through TransUnion SmartMove.\n\nTo qualify, applicants must meet the following criteria:\n Gross monthly household income of at least 3x the monthly rent, verifiable with pay stubs or other documentation\n Credit score of 650 or higher, with no unpaid housing-related collections\n No evictions or unlawful detainer judgments within the past 7 years\n Positive, verifiable rental history\n Complete and truthful application\n\nCriminal history, if any, is reviewed on an individual basis.\n\nPlease review the criteria above before applying.\n\nTo schedule a tour: Please contact hwilliam50[at]gmail[dot]com. include your desired move-in date, number of occupants, and a brief note about your household. Serious inquiries only, please.\n\nTerms:\n\n- Rent: $3,750/month; security deposit: one month's rent\n- Lease term: 12-month lease to start; longer terms welcome\n- Owner-managed by a local landlord who responds quickly to maintenance requests\n- Yard care: tenant maintains front and back yards or add professional gardener service for $150/month ($3,900/month total) and skip the yard work\n- Tenant is responsible for all utilities: gas, electricity (including heating and cooling), water, garbage, and internet\n- Pet-friendly home pets welcome with NO pet fee and no pet rent; assistance animals welcome\n- No smoking inside the home\n- Renter's insurance required",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/017482445ac93dd9999b8fa84f878264-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/017482445ac93dd9999b8fa84f878264-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/25004887_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3750,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1106 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1249 socorro ave||sunnyvale",
+   "address": "1249 Socorro Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4800,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Located right in the center of Silicon Valley, this elegantly furnished 1-story jewel has 2 bedrooms and a study, about 1100SqFt. There are ample natural light/2 skylights make the entire interior delightfully bright with a cozy atmosphere. Hardwood/tile floorings throughout. Laundry is conveniently situated inside (washer and dryer). There is a 2-car garage offers side-by-side parking and more on the wide driveway. This sweet unit is only a few minutes away from Lawrence Expy, Costco, elementary school, KinderCare, municipal golf course, and access to main roads, Fwy 82, 85, 237, etc. Utilities and internet included. No smoking allowed.\n\nOffers 1 month, 3 months, 6 months leases, utilities and internet are included.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/400b10d2b84086af47e972ba6a85e635-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/400b10d2b84086af47e972ba6a85e635-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19490811_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress-homerec_1"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4800,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "11450 summit wood rd||los altos hills",
+   "address": "11450 Summit Wood Rd",
+   "unit": "",
+   "city": "Los Altos Hills",
+   "zip": "",
+   "price": 7800,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1970,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Welcome to this inviting single-level home in Los Altos Hills, nestled in a private setting with beautiful views of the valley and the Bay. A spacious driveway provides ample parking and leads to a detached two-car garage.\n\nThe main house offers 3 spacious bedrooms and 2.5 bathrooms. Soaring vaulted ceilings, large windows, and sliding glass doors fill the living spaces with natural light. The open kitchen flows into the dining area and family room, where a wood-burning fireplace creates a warm and welcoming atmosphere. A door from the family room opens to the walkway leading to the garage.\n\nRecently installed engineered flooring, newer plumbing fixtures, and central heating and air conditioning add comfort to the home.\n\nEnjoy a convenient location just minutes from Interstate 280 and Foothill College, approximately 10 minutes from Downtown Los Altos and the library, and approximately 15 to 20 minutes from Stanford University and the Stanford Shopping Center.\n\nNearby schools include Gardner Bullis Elementary, Egan Junior High, and Los Altos High School. Prospective tenants should verify school assignments and eligibility.\n\nPet-friendly and surrounded by natural beauty, this home offers a wonderful combination of privacy, views, and convenience.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e772e55e36cf984acfbe278ade3754ea-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e772e55e36cf984acfbe278ade3754ea-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19629265_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress-homerec_2"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 7800,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "rent $7,800 > $7,300",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "538 s mathilda ave|208|sunnyvale",
+   "address": "538 S Mathilda Ave",
+   "unit": "208",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5750,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1477,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "538 Mathilda Ave #208, Sunnyvale: Former Model Unit in an Amenity-Rich Building\n\nSpacious, bright and updated, this home was the building's original model unit, and it still shows like the day it was finished. Inside you'll find a modern kitchen, updated baths, in-unit washer and dryer, and private balconies.\n\nThe building's amenities are just steps from your door. The fitness center is directly across the hall, so you can skip the gym membership. The flex room next to it, with a ping-pong table, works for hosting friends or casual game nights. Upstairs, the terrace has BBQ space for summer evenings and a fireplace for cooler nights.\n\n1+ year rental. 1 month deposit and all utilities on renter. No pets.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/1857bf47d239eb8d65ed1b2cb9de5006-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/1857bf47d239eb8d65ed1b2cb9de5006-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/124393892_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress-homerec_4"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5750,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1200 rickabaugh way|786|santa clara",
+   "address": "1200 Rickabaugh Way",
+   "unit": "786",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 6507,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1288,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Orlo & Alba set life in motion. \n\nSituated within Gateway Crossing, a new enclave at the crossroads of San Jose and Santa Clara, Orlo & Alba presents studio, one, two, and three-bedroom residences that set the tone for what a living experience should offer. \n\nLocated within one of the most innovative regions in the world and pairing highly refined amenities with layered, eclectic design, Orlo & Alba truly stands at an intersection all its own. \n\nHolland Residential California DRE License # 01378119",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/santa-clara-ca/orlo-+-alba/CkCPmk/?rtoken=670528f9-e408-496c-bb2d-50938a4d0f73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A20261213233903efc4755b7fa2d8ca&utm_medium=email&utm_content=forrentaddress-homerec_6-_rid-premium-property_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-14T02:29:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 6507,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
    "walk": {},
    "details_checked": [
     "zillow"
