@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-14T14:25:15+00:00",
+  "last_run": "2026-12-14T17:19:36+00:00",
   "last_counts": {
-   "raw": 39,
-   "new": 16,
-   "updated": 8,
-   "delisted": 2
+   "raw": 2,
+   "new": 2,
+   "updated": 0,
+   "delisted": 0
   },
   "active": 34
  },
@@ -1240,7 +1240,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
@@ -1515,7 +1515,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a fully remodeled kitchen: white shaker cabinets, quartz-style counters, herringbone black tile backsplash, gas range with hood, stainless dishwasher and undermount sink. Counter run looks modest and the layout is fairly compact, but it is clean and modern.",
@@ -1937,7 +1937,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2204,7 +2204,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
@@ -2338,7 +2338,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The photo shows a fully remodeled kitchen with white shaker cabinets, stone counters, a tile backsplash, stainless fridge, a range with hood, a peninsula with seating, and a big window over the sink. The range is a basic white electric one, but overall it is updated and spacious.",
@@ -4757,7 +4757,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -4875,7 +4875,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -5503,7 +5503,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -6146,7 +6146,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T02:34:42+00:00",
+   "listed_checked_at": "2026-12-14T17:19:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -39199,56 +39199,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4247:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4247,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Reed Square, Sunnyvale. 3D TOURS. Call (408) 317-4535",
-   "photos": [
-    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c707f84-1cb6-493b-8323-d9dc9b5dfed6&mid=e40152c3-df19-4236-b9fc-725fb6166aff&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-13T13%3A22%3A58Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 4247,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:santa clara:2:3895:",
    "address": "",
    "unit": "",
@@ -41459,8 +41409,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Reed Square. Call (408) 317-4535.",
-   "photos": [],
+   "description": "Reed Square, Sunnyvale. 3D TOURS. Call (408) 317-4535",
+   "photos": [
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
    },
@@ -41472,9 +41424,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-14T14:23:52+00:00",
+   "first_seen": "2026-12-13T14:20:07+00:00",
    "last_seen": "2026-12-14T14:23:52+00:00",
    "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4247,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-14",
      "price": 4229,
@@ -41590,6 +41547,152 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-walker-dr-bed-bathroom/r7Nm8yNcZ68S52dTP9i8qw",
+   "address": "Walker Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94035",
+   "price": 900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$900 - 3br - Walker Dr - 3 Bed 2 Bathroom Home (Mountain View, CA)",
+   "photos": [
+    "https://images.craigslist.org/00s0s_fVmqdR7sjMG_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-walker-dr-bed-bathroom/r7Nm8yNcZ68S52dTP9i8qw"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.4019284,
+   "lon": -122.0637479,
+   "first_seen": "2026-12-14T17:18:58+00:00",
+   "last_seen": "2026-12-14T17:18:58+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 900,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so there is no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. It shows a tidy single-story house with a front lawn and a garage, but that says little about the interior. Capped at 5.",
+    "yard": 6,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3-bed, 2-bath house on Walker Dr in Mountain View, shown in one exterior photo with a front lawn and garage. The $900 rent is far too low for the area, so it only suits Cole and Mia if it turns out to be real, and that is unlikely.",
+    "pros": [
+     "Looks like a single-family house with a front lawn and garage",
+     "3 bed / 2 bath meets the bedroom requirement",
+     "Mountain View location is good for commuting"
+    ],
+    "cons": [
+     "Only one exterior photo, no interior photos",
+     "No square footage, pet policy or availability date",
+     "Backyard not shown, so fencing and usability are unknown"
+    ],
+    "red_flags": [
+     "Rent of $900 is about 80% below the $4,500-$7,000 range for a 3-bed house in Mountain View, a classic bait-pricing pattern",
+     "Listing text is a single title line with no real details",
+     "Craigslist-only listing with no sqft, pet or lease information",
+     "Photo may be copied from a sale listing or another site, so do a reverse image search"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "Is the $900 rent correct? Is it for the whole house or a room?",
+     "Can you show the home in person before any payment or deposit?",
+     "Are dogs allowed, and is there a weight limit for a 50 lb dog?",
+     "What is the square footage, and is the backyard fenced?",
+     "When is it available, and what lease term is offered?",
+     "Who owns the property, and can you share proof of ownership or management?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 900,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-charming-bed-bath-main-house/3zjuAPYxA28bvzHHkYA7VH",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 3500,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 2 bed & 2 bath main house",
+   "photos": [
+    "https://images.craigslist.org/00e0e_fgRuXTKBJyf_0ne0ft_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-charming-bed-bath-main-house/3zjuAPYxA28bvzHHkYA7VH"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-14T17:18:58+00:00",
+   "last_seen": "2026-12-14T17:18:58+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
