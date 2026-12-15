@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-15T05:23:14+00:00",
+  "last_run": "2026-12-15T14:24:36+00:00",
   "last_counts": {
-   "raw": 13,
-   "new": 6,
-   "updated": 1,
+   "raw": 28,
+   "new": 10,
+   "updated": 6,
    "delisted": 0
   },
   "active": 35
@@ -2977,7 +2977,7 @@
    "lat": 37.342188357755,
    "lon": -122.033500255465,
    "first_seen": "2026-12-11T14:22:48+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -3902,6 +3902,132 @@
    "notified": false
   },
   {
+   "key": "1643 kentfield ave||redwood city",
+   "address": "1643 Kentfield Avenue",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/938678244/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/vptIYnh5F_pW2FoEEh9DWQ~~/AAPDZhA~/ykV1z0VFZRYPl8nPYYDriSxV40PatiW5tgan171FSO8ziVdP9e4l3lqjW-lqIL6csMCmAlvjlN1v7YQYGdpRGIFnaotLQMQX46SIQYmQOxiydKprTVLIHJ04o_gGXIK-NUNPUr6Hgjmzs3bROtv720GSC2LuuSrjlMg2wylr0uodYaCKU3HR6mb6Pf8Ioq4H5R4CCRSCUCT--g8i5VBjF9J8amBjKMO0zAorSnnQwZYSSuWKKCerNAf4kWsg_kOUiXwAND7cnrFqXHiDiF5PdrFypi1HVum23nbrRVSkiCK0v-ALQj1D17NyN6k7yASVpnboHNij7nfvKGEexniG4WWGDRwY4GkFlqDXmRz-NvKTewuUr5Af9c0sSgzoYgADYI-tXhxkh4n_5XBmewo5zA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.464324851603,
+   "lon": -122.227324684282,
+   "first_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-14T23:19:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 223,
+    "arterial_name": "Woodside Road",
+    "rail_meters": 800,
+    "street_name": "Kentfield Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo, which shows a well-kept townhome row with garages in green siding. Interior condition, light and layout are unknown, so it is capped at 5.",
+    "yard": 3,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath attached townhome in a garage-fronted townhome community in Redwood City, listed at $5,500/mo with almost no detail. It could suit Cole and Mia on price and bedroom count, but nearly everything else needs to be confirmed.",
+    "pros": [
+     "3 bed / 2 bath meets the bedroom requirement",
+     "$5,500 is within the normal Redwood City range",
+     "Attached 2-car garage appears to be included",
+     "Exterior looks well maintained, and the setting is a quiet internal driveway rather than a main road"
+    ],
+    "cons": [
+     "No interior photos or description",
+     "Pet policy not stated",
+     "Square footage not listed",
+     "Yard or patio not shown; likely small or none",
+     "Availability date not given",
+     "Townhome complex may have HOA pet rules"
+    ],
+    "red_flags": [
+     "No stated pet policy, so confirm dogs are allowed and whether there is a weight limit for a 50 lb dog"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there any weight or breed limit for a ~50 lb dog? What are the pet deposit and rent?",
+     "Is there a private yard or patio, and is it fenced?",
+     "What is the square footage?",
+     "Is the unit available around Feb 1, and what lease terms are offered?",
+     "Can you share photos of the kitchen and interior, and can we tour in person?",
+     "Does the HOA restrict pets?",
+     "Is the community near a busy road, and how loud is it?"
+    ],
+    "v": 3
+   },
+   "score": 59.2,
+   "breakdown": {
+    "quiet_location": 18.3,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
    "key": "1662 hollenbeck ave||sunnyvale",
    "address": "1662 Hollenbeck Ave",
    "unit": "",
@@ -3914,17 +4040,20 @@
    "property_type": "townhouse",
    "pets": "unknown",
    "available_date": "",
-   "description": "3 Bed 2 Bath Townhome In Sunnyvale - In Unit Laundry!!",
+   "description": "Spacious 3-Bedroom Sunnyvale Townhome with 2-Car Garage",
    "photos": [
     "https://img.zumpercdn.com/937921360/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/937921360/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/731806387/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/v92469cy0c4l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
+    "zumper": "https://links.zumper.com/z/v92469cy0c4l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146",
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/ci6Zh1L48RG1joLyVfcdZw"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
     "recommendation",
@@ -3933,7 +4062,7 @@
    "lat": 37.3400003,
    "lon": -122.0415986,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-11T17:19:27+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -3968,7 +4097,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "",
+   "listed_checked_at": "2026-12-15T14:24:34+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a remodeled open kitchen with white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, electric range, microwave and a glass island hood. Peninsula counter with drawers adds storage. Looks modern and clean, though not huge.",
@@ -4036,121 +4165,6 @@
    },
    "scored_price": 4495,
    "notified": true
-  },
-  {
-   "key": "1643 kentfield ave||redwood city",
-   "address": "1643 Kentfield Avenue",
-   "unit": "",
-   "city": "Redwood City",
-   "zip": "94061",
-   "price": 5500,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/938678244/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/vptIYnh5F_pW2FoEEh9DWQ~~/AAPDZhA~/ykV1z0VFZRYPl8nPYYDriSxV40PatiW5tgan171FSO8ziVdP9e4l3lqjW-lqIL6csMCmAlvjlN1v7YQYGdpRGIFnaotLQMQX46SIQYmQOxiydKprTVLIHJ04o_gGXIK-NUNPUr6Hgjmzs3bROtv720GSC2LuuSrjlMg2wylr0uodYaCKU3HR6mb6Pf8Ioq4H5R4CCRSCUCT--g8i5VBjF9J8amBjKMO0zAorSnnQwZYSSuWKKCerNAf4kWsg_kOUiXwAND7cnrFqXHiDiF5PdrFypi1HVum23nbrRVSkiCK0v-ALQj1D17NyN6k7yASVpnboHNij7nfvKGEexniG4WWGDRwY4GkFlqDXmRz-NvKTewuUr5Af9c0sSgzoYgADYI-tXhxkh4n_5XBmewo5zA~~"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.464324851603,
-   "lon": -122.227324684282,
-   "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-14T23:19:46+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 5500,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo, which shows a well-kept townhome row with garages in green siding. Interior condition, light and layout are unknown, so it is capped at 5.",
-    "yard": 3,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3-bed, 2-bath attached townhome in a garage-fronted townhome community in Redwood City, listed at $5,500/mo with almost no detail. It could suit Cole and Mia on price and bedroom count, but nearly everything else needs to be confirmed.",
-    "pros": [
-     "3 bed / 2 bath meets the bedroom requirement",
-     "$5,500 is within the normal Redwood City range",
-     "Attached 2-car garage appears to be included",
-     "Exterior looks well maintained, and the setting is a quiet internal driveway rather than a main road"
-    ],
-    "cons": [
-     "No interior photos or description",
-     "Pet policy not stated",
-     "Square footage not listed",
-     "Yard or patio not shown; likely small or none",
-     "Availability date not given",
-     "Townhome complex may have HOA pet rules"
-    ],
-    "red_flags": [
-     "No stated pet policy, so confirm dogs are allowed and whether there is a weight limit for a 50 lb dog"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there any weight or breed limit for a ~50 lb dog? What are the pet deposit and rent?",
-     "Is there a private yard or patio, and is it fenced?",
-     "What is the square footage?",
-     "Is the unit available around Feb 1, and what lease terms are offered?",
-     "Can you share photos of the kitchen and interior, and can we tour in person?",
-     "Does the HOA restrict pets?",
-     "Is the community near a busy road, and how loud is it?"
-    ],
-    "v": 3
-   },
-   "score": 57.4,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 2.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 5500,
-   "notified": false
   },
   {
    "key": "10010 bret ave||cupertino",
@@ -6231,7 +6245,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -11552,17 +11566,18 @@
    "unit": "1570",
    "city": "Cupertino",
    "zip": "",
-   "price": 2910,
+   "price": 2950,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 700,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
    "description": "3D TOURS $2,910 \u00b7 2 Beds | 2 Baths 10065 Judy Ave #1570, Cupertino. Call (844) 326-6607 ext. 7735",
    "photos": [
     "https://img.zumpercdn.com/760600148/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/730966280/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/787164909/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/icvshbTYArUzrso0AzWlhQ~~/AAPDZhA~/Wqt7GMw51w79Hj_-3yxuePmpL_cHGnxztIokbPvOyogt5aMFA5M9mZBgJuLWDYPxeQ5xNpo-wDAEt6qHJDNOowHhvrhz9S82GPRly7icZFHRaelWn5osqWaYE93AQw2CQ9mYGWAwVSHrUzQT3rngEmVO8eY2XYVLK2cb6VAVZVp9ox1SvY-nonoWATAgGZRPw94F7y0I1T2BjZtaTWd53VOYNrR-tBO1sZsT4RrzBmKbMBggvlIwuyprLCAdk5NkzFqE_H9OLDEfNPfp2H-QPT_1-bqRrqfAZNAML1IMTTP5SSpA1JL6mw5btCm9PJnhAxPAvN2Nq9czFiYHyDqMVYpxlTBItQ1JUimf8XUoOB-v-gwEvwCE4FQVB0Fh4VWcWUYPxRvm5L-koPAnQvyBZA~~"
@@ -11571,21 +11586,27 @@
     "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
      "price": 2910,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 2950,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "700 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -12479,7 +12500,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -23814,7 +23835,8 @@
    "description": "Nineteen800 Apartments (community name, street address not given); SPECIALS; Total Monthly Price",
    "photos": [
     "https://img.zumpercdn.com/787164909/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/765343224/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v5216lc10nxg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3d313571-5e9c-4628-bce6-955f4635551a&mid=b9969b28-c961-4661-985a-95b3469b9e9a&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-03T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -23828,7 +23850,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26142,7 +26164,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 5950,
+   "price": 6000,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -26151,7 +26173,8 @@
    "available_date": "",
    "description": "3D TOURS. 2 Beds | 2 Baths. 20350 Stevens Creek Boulevard, Cupertino",
    "photos": [
-    "https://img.zumpercdn.com/765343224/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/765343224/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/933697995/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vv2u6oc1019m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=d9374653-9975-4ad0-a697-52e580b3d151&mid=26c732af-f77e-42eb-8bd0-a188e676d40e&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-04T18%3A17%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -26165,7 +26188,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T20:44:09+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -26180,6 +26203,11 @@
     {
      "date": "2026-12-12",
      "price": 5950,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 6000,
      "source": "zumper"
     }
    ],
@@ -27983,7 +28011,8 @@
    "available_date": "",
    "description": "3D TOURS. 2 Beds | 2 Baths. 20200 Lucille Avenue, Cupertino",
    "photos": [
-    "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/941788491/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vn2460cr02m204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=743d2093-a626-41a9-963e-25e72ce0668e&mid=b702a8b5-5009-4ce7-a905-66b150207a87&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-05T18%3A18%3A01Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -27997,7 +28026,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -37843,7 +37872,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38863,7 +38892,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38892,16 +38921,20 @@
    "unit": "3203",
    "city": "San Jose",
    "zip": "95110",
-   "price": 5421,
+   "price": 5370,
    "beds": 3,
    "baths": 2,
    "sqft": 1430,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Listed in the search results section with a pets indicator; no individual listing link provided.",
-   "photos": [],
-   "urls": {},
+   "photos": [
+    "/apple-touch-icon.png"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homes/for_rent/"
+   },
    "sources": [
     "zillow"
    ],
@@ -38911,22 +38944,29 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 5421,
      "source": "zillow"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 5370,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
-   "filter_reason": "outside search area (San Jose)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {
     "place_checked": true
    },
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "zillow"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -38964,7 +39004,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39017,7 +39057,7 @@
    "lat": 37.395540454666,
    "lon": -121.960687484674,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41093,7 +41133,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -41322,15 +41362,17 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 3643,
+   "price": 3638,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Arbor Terrace",
-   "photos": [],
+   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
+   "photos": [
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vy2p67cm0z2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
    },
@@ -41343,11 +41385,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
      "price": 3643,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 3638,
      "source": "zumper"
     }
    ],
@@ -42227,13 +42274,14 @@
    "price": 4250,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1300,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "612 Crescent Ave, Sunnyvale",
    "photos": [
-    "https://img.zumpercdn.com/941788491/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/941788491/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/185705416/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/aG-NFOKvl_hkyUW0p6i3Ww~~/AAPDZhA~/f9mg_NGjUn_Et10X0yi4C6g9wYGQM0dFmHqsokRQOA1eyFnCJilv_1vu3azJjIvRqpMmBls8QwHuq5o48rvGb0rZVDRPmqRLBoPPMDDmn5Mbf_JFfOFaJX44ylstDBTJrokdacgdDQ1Ni6a7FCr0UDKTwA31oSjkMZx0_ygTGE0ObppJExhlMpFwdXXq5af0tAUO_GH-kCV9lP92KwT0XlCJzF6d-nmduSr6mjKrt29cW14HdvvLwYB7oXcwrQ6yMuw4k4FGw6zvnE5LTf4kRzA6TNkzEoWP5ZJhtxl3eMXoCW6a1SrfdFTtXNQQgZsO_OYmJJ_iHvwEyMmYYChO47mI3Uu6CdcUiGeCSWlmx-MMJvuSBGyPrmoblpVtjhNT"
@@ -42242,12 +42290,13 @@
     "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-14T23:19:46+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -43145,6 +43194,520 @@
    "geo": {
     "place_checked": true
    },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3737 casa verde st|234|san jose",
+   "address": "3737 Casa Verde St",
+   "unit": "234",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4732,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1419,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cast a spotlight on your new home at Venue and be the star of your own show at Venue Apartment Homes in San Jose, CA. Here at Venue, you can stand out from the crowd - or just mingle and blend in at one of our many social and media spaces. Network with friends at our state-of-the-art outdoor media hub or conference rooms and entertain at the beautiful pool, outdoor fireplace lounge or chic resident lounge with WiFi. For some \"me\" time, take advantage of our 24-hour athletic center. Fairfield Property Management, Inc. CA DRE #01889456",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/bb2320083b14bf44d357f9dccd71ff3d-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/bb2320083b14bf44d357f9dccd71ff3d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/VujvNIO_FpoaOAmjrGUi7w~~/AAAAARA~/BQG_74fLGJOsiIx0FXCuKu8L6pvOeg3V7i9y4aFkgHc0zQt46ewpVPOqdMbC06N9Dkh6bEfRpge2Kz7rlw7QpIaByqPAbN-V8lZgQoD2S8NNrDWySHdArxiqUmAQTyXJQupjdaz4NengReaPUq96XA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fvenue-apartments%2F5j4Fm3%2F%3Fz%26rtoken%3D80adef1e-97ea-4046-8ac9-401519b328ee%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612150600485bf73edab8d3f32c%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 4732,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-bed-bat-condo-car-garage/pwJwiHdLFKkhuUsKeM5Zgn",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 1100,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 955,
+   "property_type": "condo",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2 Bed 1 Bat Condo // 2 car garage",
+   "photos": [
+    "https://images.craigslist.org/00B0B_jjAQPkr7dY6_0gw0b0_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-bed-bat-condo-car-garage/pwJwiHdLFKkhuUsKeM5Zgn"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1100,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "955 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:3295:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3295,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Enclave at Lawrence, Santa Clara",
+   "photos": [
+    "https://img.zumpercdn.com/937356216/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vj2a6bcn03b704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3295,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:3595:white",
+   "address": "1127-1129 White Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3595,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "AE98 - 1127-1129 White Dr, Santa Clara",
+   "photos": [
+    "https://img.zumpercdn.com/871425106/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vt206acb0aqp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3595,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "923 tamarack||sunnyvale",
+   "address": "923 Tamarack",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 2895,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "923 Tamarack, Sunnyvale",
+   "photos": [
+    "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vs2u6ecg0imc04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2895,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3375 homestead rd||santa clara",
+   "address": "3375 Homestead Rd",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 2895,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3375 Homestead Rd, Santa Clara",
+   "photos": [
+    "https://img.zumpercdn.com/730966280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vd2p6kcr0be704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2895,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "988 e el camino real|990-9|sunnyvale",
+   "address": "988 East El Camino Real",
+   "unit": "990-9",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3295,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "988 East El Camino Real, Unit 990-9, Sunnyvale (3D tour listed)",
+   "photos": [
+    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v1256ecg0jgt04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3295,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "465 w san carlos st|3106|san jose",
+   "address": "465 W San Carlos St",
+   "unit": "3106",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5160,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1396,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Come home to an incredible combination of convenience, culture, and style in the heart of Silicon Valley at Museum Park Apartments in Downtown San Jose, CA.\n\n \n\nOur community is home to eight unique layouts, including 1-, 1- plus den, 2-, and 3 bedroom Townhomes, Flats, Lofts, and Live/Work homes. Each of our residences features sleek finishes like granite countertops combined with conveniences like an in-home washer and dryer. Select homes feature additional enhancements such as soaring 19-foot ceilings, city views of downtown San Jose, a private patio or balcony, or a private 1- or 2-car garage.\n\n \n\nAround our pet-friendly apartments in Downtown San Jose, CA, you will enjoy a variety of on-site amenities, such as our relaxing spa and fully equipped fitness center. Plus, our location is perfect for partaking in nearby shopping, dining, events, and attractions. You'll find that Museum Park is aptly named, as it is situated near several cultural institutions, including the San Jose Learning Center, the Children's Discovery Museum, and the Tech Museum of Innovation.\n\n \n\nCommuters will appreciate easy access to many routes across the Bay Area. Our community is mere minutes away from the intersection of highways 87 and 280, as well as entrances to 17, 101, 680, and 880. You'll also find VTA Light Rail, bus, and Caltrain options are also within reach. From our premier amenities to our ideal location, you'll find everything you need at our Downtown San Jose apartments! Call today and reserve your new home.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e5d37e4c11be2ae8dc6f52566c25ef0e-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/e5d37e4c11be2ae8dc6f52566c25ef0e-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/san-jose-ca/museum-park/5XjQqd/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 5160,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1535 agnew rd|1|santa clara",
+   "address": "1535 Agnew Rd",
+   "unit": "1",
+   "city": "Santa Clara",
+   "zip": "95054",
+   "price": 4750,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 1853,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Prospective tenants must tour the property before submitting an application. Showings are by appointment only.\n\nNestled on a quiet cul-de-sac just off Cabrillo Avenue in Santa Clara, this charming single-level home offers wonderful curb appeal and a desirable corner-lot location.\n\nFeaturing over 1,000 square feet of living space, the home boasts beautiful hardwood floors throughout, a cozy dining nook, a separate living room, and an attached two-car garage complete with a washer and dryer.\n\nThe thoughtfully designed floor plan includes three generously sized bedrooms, including a primary bedroom with its own en-suite bathroom. Whether you're looking for a comfortable place to call home or a property in a sought-after neighborhood, this home offers both charm and convenience.\n\nMove in Special: 1/2 off 1st months rent \nRent: $4,550/ month\nDeposit: $5,500\nPets: Negotiable with owner approval\n\nPlease note: A separate accessory dwelling unit (ADU) is currently under construction on the property and will be rented independently from the main house. The ADU will have its own separate entrance to help provide privacy for both residences.\n\nEric Foard\nDRE# 02243421\nDWM Properties, Inc.\nDRE # 02021398",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/430e95d6ec38ff26e23fdb01938e8b56-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/430e95d6ec38ff26e23fdb01938e8b56-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19552005_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.395981201201,
+   "lon": -121.956228459715,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 4750,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "764 harvard ave||sunnyvale",
+   "address": "764 Harvard Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6450,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1341,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Studios, 1, 2 & 3 Bedroom Apartments & Lofts in San Jose, CA\n\nLegacy Fountain Plaza offers an elevated living experience in the heart of San Jose's vibrant Japantown. Our pet friendly community features a diverse selection of studios, 1, 2 and 3 bedroom apartments and lofts designed with modern finishes like quartz countertops and stainless steel appliances. Each home is built for convenience with an in unit washer and dryer, while our resident amenities provide a perfect balance of productivity and relaxation. You can stay active in the 24 hour fitness center, host gatherings in the clubhouse, or focus on professional tasks in the business center before unwinding at the resort style pool and spa pool. The property is perfectly positioned for professionals at world class employers such as Adobe, Zoom, and PwC, with the VTA Light Rail nearby for effortless commutes to North San Jose tech hubs. San Jose State University and Santa Clara University are only minutes away for students and faculty, along with highly regarded schools like Bellarmine Prep and Abraham Lincoln High. Daily essentials are always within reach, as residents are walking distance from local favorites like Nijiya Market and Santo Market, or a short trip to Target and Trader Joe's at the San Jose Market Center. This location truly places you at the center of Silicon Valley's innovation and culture.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/b9026c17e0881fba332ea011ba46f4b4-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/b9026c17e0881fba332ea011ba46f4b4-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/san-jose-ca/legacy-fountain-plaza/5XjSM3/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T14:22:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 6450,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
    "walk": {},
    "details_checked": [
     "zillow"
