@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-15T02:31:23+00:00",
+  "last_run": "2026-12-15T05:23:14+00:00",
   "last_counts": {
-   "raw": 45,
-   "new": 9,
-   "updated": 10,
-   "delisted": 1
+   "raw": 13,
+   "new": 6,
+   "updated": 1,
+   "delisted": 0
   },
   "active": 35
  },
@@ -341,7 +341,7 @@
    "lat": 37.349167289508,
    "lon": -121.984368605333,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1254,7 +1254,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, stone-style counters, herringbone backsplash, stainless gas range and a hood. Size and storage can't be judged from the close-up.",
@@ -1385,7 +1385,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
@@ -1938,7 +1938,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2174,7 +2174,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -2205,7 +2205,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
@@ -2339,7 +2339,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The photo shows a fully remodeled kitchen with white shaker cabinets, stone counters, a tile backsplash, stainless fridge, a range with hood, a peninsula with seating, and a big window over the sink. The range is a basic white electric one, but overall it is updated and spacious.",
@@ -4873,7 +4873,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -4991,7 +4991,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -5736,7 +5736,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -6261,7 +6261,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-14T17:19:10+00:00",
+   "listed_checked_at": "2026-12-15T05:22:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -8051,7 +8051,7 @@
    "lat": 37.381863094172,
    "lon": -122.094320241621,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -10638,7 +10638,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -11276,7 +11276,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3156,
+   "price": 3176,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -11285,7 +11285,8 @@
    "available_date": "",
    "description": "$3,156 - 2br - 1004ft 2 - In the heart of the action! 2 bed, 2.5 bath. Don't miss out! (Fremont)",
    "photos": [
-    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg",
+    "https://images.craigslist.org/00t0t_uV4lQIl5Bk_0iO0cC_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-in-the-heart-of-the-action-bed/vtZKPvaxvFs6Wnt6CeK1WW"
@@ -11299,11 +11300,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
      "price": 3156,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 3176,
      "source": "craigslist"
     }
    ],
@@ -16790,54 +16796,6 @@
     {
      "date": "2026-12-15",
      "price": 4880,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/vh2m65bx0q6g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2ba319cd-60b8-44ee-91ed-d7b7ca9ee17c&mid=66ab32c1-adfb-4bf0-becf-b69bb61a6058&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block1&bsft_ek=2026-11-30T23%3A48%3A19Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "eaves Creekside",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3660,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS. Call (408) 663-2740",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vh2m65bx0q6g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2ba319cd-60b8-44ee-91ed-d7b7ca9ee17c&mid=66ab32c1-adfb-4bf0-becf-b69bb61a6058&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block1&bsft_ek=2026-11-30T23%3A48%3A19Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "price": 3660,
      "source": "zumper"
     }
    ],
@@ -29599,64 +29557,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:4023:",
-   "address": "2110-2120 W Middlefield Rd",
-   "unit": "2125",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 4023,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$3,995/mo 2 beds 2110-2120 W Middlefield Rd #2125 Mountain View, CA 94043",
-   "photos": [
-    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
-   },
-   "sources": [
-    "zumper",
-    "hotpads"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 3995,
-     "source": "hotpads"
-    },
-    {
-     "date": "2026-12-07",
-     "price": 4023,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:4167:",
    "address": "Central Park at Whisman Station",
    "unit": "",
@@ -31275,56 +31175,6 @@
    ],
    "status": "filtered",
    "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:3744:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3744,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments. SPECIALS",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e40b9386-d509-418e-9223-7790534c835e&mid=77bb669a-65b7-431f-bc54-12a64587be68&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-07T23%3A43%3A15Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-07T23:51:43+00:00",
-   "last_seen": "2026-12-07T23:51:43+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "price": 3744,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -33823,54 +33673,6 @@
    ],
    "status": "filtered",
    "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:3696:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3696,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments, Mountain View. SPECIALS",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-10T02:30:06+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 3696,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -38328,71 +38130,6 @@
    "notified": false
   },
   {
-   "key": "fp:cupertino:3:4629:pointe",
-   "address": "The Pointe at Cupertino",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4629,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino. Call (408) 317-4196. SPECIALS / 3D TOURS badges.",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vu2b6lcf0h5l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=167ac9cb-d689-4b5b-b047-894ea09804df&mid=20dfa630-33af-47f5-832b-7ce6fc88a3b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-13T00%3A46%3A04Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 4657,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-11",
-     "price": 4649,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-12",
-     "price": 4639,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-13",
-     "price": 4629,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "1939 rock st|1|mountain view",
    "address": "1939 Rock St",
    "unit": "1",
@@ -38855,7 +38592,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39073,7 +38810,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -42638,7 +42375,7 @@
   },
   {
    "key": "fp:mountain view:2:3650:",
-   "address": "",
+   "address": "eaves Creekside",
    "unit": "",
    "city": "Mountain View",
    "zip": "",
@@ -42649,7 +42386,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "eaves Creekside. SPECIALS",
+   "description": "SPECIALS. Call (408) 663-2740",
    "photos": [
     "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -42664,9 +42401,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-15T02:28:55+00:00",
+   "first_seen": "2026-12-01T02:39:50+00:00",
    "last_seen": "2026-12-15T02:28:55+00:00",
    "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3660,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-15",
      "price": 3650,
@@ -42699,7 +42441,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments. SPECIALS",
+   "description": "Americana Apartments, Mountain View. SPECIALS",
    "photos": [
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -42714,9 +42456,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-15T02:28:55+00:00",
+   "first_seen": "2026-12-07T23:51:43+00:00",
    "last_seen": "2026-12-15T02:28:55+00:00",
    "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 3744,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3696,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-15",
      "price": 3720,
@@ -42738,35 +42490,50 @@
   },
   {
    "key": "fp:mountain view:2:3985:",
-   "address": "",
-   "unit": "",
+   "address": "2110-2120 W Middlefield Rd",
+   "unit": "2125",
    "city": "Mountain View",
-   "zip": "",
+   "zip": "94043",
    "price": 3985,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "eaves Mountain View at Middlefield.",
+   "description": "MOVE-IN BONUS: Move in during the month of December, get FEBRUARY 2027 RENT FREE! (after 1 month move in; upon approval based on application requirements) \n\nCompletely remodeled 2BD townhouse is located in a well-maintained community with a large pool in the heart of Mountain View. Just minutes away from Google, Yahoo, Microsoft, LinkedIn l and other major technology employers!\n\nTERMS: \n4,095 - monthly rent / 12-month lease (included: 1 designated parking space, water, sewer, and trash)\n1,500 - deposit\n500 - pet deposit\n50 - monthly pet rent \n\nThis unit is renovated with a new kitchen, new hardwood floors, full-sized bathtub & shower upstairs, half bath downstairs, and brand new appliances, including a dishwasher, stove, and refrigerator. The living room and bedroom have brand new flooring, with ample closet spaces for storage. There is a large patio area in the front and another larger patio area outside facing the pool. Perfect for entertaining guests. Parking includes one designated carport space, and one uncovered parking space.\n\nLocated directly across the street from Monta Loma Plaza, which includes stores and services such as: Safeway, Starbucks, Western Union Bank, and more. Other nearby shopping centers include the San Antonio Center and Rengstorff Center, with stores and services such as Costco, UPS, Walmart, Trader Joes, and 24 Hour Fitness.\n\nWorking in the Mountain View area or Stanford / Palo Alto area? Easy commute by car or public transportation! Major Silicon Valley tech companies such as Google and LinkedIn are just a short drive from the property. This apartment has a strong sense of community among the neighbors and perfect for young professionals, couples, or anyone looking for a new home!\n\nSimilar photos but may not be exact.",
    "photos": [
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e003e2e1-bf87-429c-9a2d-1c5a95841d8a&mid=15c03226-9dfc-49c0-8947-95a2bacd90dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-14T23%3A34%3A23Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e003e2e1-bf87-429c-9a2d-1c5a95841d8a&mid=15c03226-9dfc-49c0-8947-95a2bacd90dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-14T23%3A34%3A23Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-15T02:28:55+00:00",
+   "first_seen": "2026-11-29T23:38:53+00:00",
    "last_seen": "2026-12-15T02:28:55+00:00",
    "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3995,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4023,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-15",
      "price": 3985,
@@ -42778,7 +42545,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -42898,7 +42667,7 @@
   },
   {
    "key": "fp:cupertino:3:4619:",
-   "address": "",
+   "address": "The Pointe at Cupertino",
    "unit": "",
    "city": "Cupertino",
    "zip": "",
@@ -42910,7 +42679,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "The Pointe at Cupertino. Call (408) 317-4196. Tagged 3D TOURS and SPECIALS.",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2b6lcf0h5l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8275fa2a-67ea-4276-a18f-14f8304daa82&mid=7f9a71ff-82d8-4e28-b178-c80c85b9c1a7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-15T00%3A34%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
    },
@@ -42922,9 +42693,29 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-15T02:28:55+00:00",
+   "first_seen": "2026-12-10T20:19:58+00:00",
    "last_seen": "2026-12-15T02:28:55+00:00",
    "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 4657,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4649,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4639,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4629,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-15",
      "price": 4619,
@@ -43041,6 +42832,319 @@
    "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2421 sanders ave||durham",
+   "address": "2421 Sanders Ave",
+   "unit": "",
+   "city": "Durham",
+   "zip": "27703",
+   "price": 1650,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cottages at Brightleaf. $1,650 - $2,750, 1 Bed - 3 Beds, 1 - 2 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/oWxxHEvfn61PJPwNyV2dgOPpNgTAGNtSuA446iRdlkU/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTEsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMcsiR8aLIDxUAOJVT_mrsyCkL1OvlbAw_vdu0xwtJtt_Y5v5DSsO2iV-VAJqsmmDw0mw7PrpLSx27hgCRMXUeNUfvQEA0FVCemLIuGOxo6_w"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 35.944596918307,
+   "lon": -78.825365152792,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1650,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Durham)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1237 e naples pl||durham",
+   "address": "1237 E Naples Pl",
+   "unit": "",
+   "city": "Durham",
+   "zip": "27703",
+   "price": 1050,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Reserve @ Blu Townhomes. $1,050 - $2,050, 12 Month Lease, 1 Bed - 4 Beds, 1 - 2 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/4GgBZej3Y97C1HkNwGoRC5PO9L3PAFRya6H-FZWSwN8/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTEsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMcsiR8amchkt6huKvTSedkRU1R7DE4sQtBazM1I3ZDsDr3jKhodcKad5Q_B8bFTS_Cw7qNY1-aSgCburFb7RyfUmkFP-FsNIS1u_RoMMchBQ"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 36.003426875341,
+   "lon": -78.866033425981,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1050,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Durham)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "518 n hardee st||durham",
+   "address": "518 N Hardee St",
+   "unit": "",
+   "city": "Durham",
+   "zip": "27703",
+   "price": 975,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "BLU Station Apartments. $975 - $1,299, 12 Month Lease, 1 Bed - 2 Beds, 1 - 1.5 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/WjtkUbkVBJeKfsTzxJps2nd30rLMYGuP0TEAzf9R8GM/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTEsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMcsiR8bNv-hW-IyyKL_JO1CxJMngS0EyAed9aRUvhRuxJ7POKofi2OfK4pFN8u6s_pLdGyKbYSFC3cFaaplyQjpfYymb9Mp1V9trFYdfdAeA"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 975,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3004 ivey wood ln||durham",
+   "address": "3004 Ivey Wood Ln",
+   "unit": "",
+   "city": "Durham",
+   "zip": "27703",
+   "price": 1399,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Springwood Park. $1,399 - $1,802, 2 Beds - 3 Beds, 1 - 2 Baths.",
+   "photos": [
+    "https://images1.apartments.com/i2/oWxxHEvfn61PJPwNyV2dgOPpNgTAGNtSuA446iRdlkU/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTEsInQiOjEyMzY2LCJzIjoxfQABAAAAAAMcsiR8bmYm7lTS-zgqU4M9e1wfGlNj1IIG3x8bWCrEpTCN2rp6ikncsFGVdgQG3npUMspn8aKf20-T5yK6vjs8J89jUyDI9tJjUi3YmTlmTg"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 35.971144561029,
+   "lon": -78.846459976443,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1399,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Durham)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "44762 old warm springs blvd|4428|fremont",
+   "address": "44762 Old Warm Springs Blvd",
+   "unit": "4428",
+   "city": "Fremont",
+   "zip": "",
+   "price": 4966,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1304,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Nestled in the lively and vibrant community of Fremont, the surrounding neighborhood at Embark is a centrally located area that residents love to call home. Embark Apartments offers spacious 1, 2, and 3 bedroom homes that are meticulously outfitted with high-end, modern finishes and upgraded features. Offering an unparalleled amenity package that allows you to effortlessly live your life to the fullest, you'll never want to leave home. Everything you need is right here at Embark.Fairfield Property Management Inc. CA DRE #01889456",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/fad1825c0b2dacf625ea717132dcca82-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/fad1825c0b2dacf625ea717132dcca82-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/p1aIhFzKGp1Yac4AzPSzBQ~~/AAAAARA~/zX_0XoqttNxf-r5Q9137tEDgMX45iGowDil_WI9Rxu-74aSBNN7lQ94KJXYG57qD-jnUuhokLDEALE7Lax78Lsf2dvndXDOo1xjrcXPxGEvisRvtHmPohqkEmd1iiPkwd-g4HwKR__kS0LDvrpMKOA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Ffremont-ca%2Fembark-apartments%2FCnNyRM%2F%3Fz%26rtoken%3D7a72af45-1142-4eef-90a1-a26d52097d4e%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261215050648f9c1e0ba83cec13c%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 4966,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1200 rickabaugh way|771|santa clara",
+   "address": "1200 Rickabaugh Way",
+   "unit": "771",
+   "city": "Santa Clara",
+   "zip": "95053",
+   "price": 6073,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1275,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "See latest search results. $6,073/mo 3 bd | 2 ba | 1,275 sqft | Pets.",
+   "photos": [
+    "/apple-touch-icon.png"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/74AylTFNzVjFtuQNw7-heA~~/AAAAARA~/704FbkX6twbNfIcqfvlYxFlXdepiXJ-ozK-5GQI2k1Ixhi3x9l4WRkFTTLy37URKPPj4sHkRSRRm7mrJt53dwxrZSscu3bh2z73rzZyxQPAOGBzFuoZRxEEQAlzZSqei6bqoo74eSNbelcvl1b-OgQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomes%2Ffor_rent%2F%3FsearchQueryState%3D%257B%2522mapBounds%2522%253A%257B%2522west%2522%253A-122.45762468205356%252C%2522east%2522%253A-121.85200334416294%252C%2522south%2522%253A37.18737005557916%252C%2522north%2522%253A37.65090791690125%257D%252C%2522filterState%2522%253A%257B%2522isForSaleByAgent%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isComingSoon%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isAuction%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isForSaleForeclosure%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isNewConstruction%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isForSaleByOwner%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isForRent%2522%253A%257B%2522value%2522%253Atrue%257D%252C%2522isManufactured%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isLotLand%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522isMultiFamily%2522%253A%257B%2522value%2522%253Afalse%257D%252C%2522monthlyPayment%2522%253A%257B%2522max%2522%253A7300%257D%252C%2522beds%2522%253A%257B%2522min%2522%253A3%257D%252C%2522baths%2522%253A%257B%2522min%2522%253A1.0%257D%252C%2522onlyRentalLargeDogsAllowed%2522%253A%257B%2522value%2522%253Atrue%257D%252C%2522onlyRentalInUnitLaundry%2522%253A%257B%2522value%2522%253Atrue%257D%257D%252C%2522savedSearchEnrollmentId%2522%253A%2522X1-SS5sggbav4kyzl1000000000_b04cf%2522%257D%26rtoken%3D7a72af45-1142-4eef-90a1-a26d52097d4e%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261215050648f9c1e0ba83cec13c%26utm_medium%3Demail%26utm_content%3DviewAll"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.3558759,
+   "lon": -121.9345402,
+   "first_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 6073,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
    "walk": {},
    "details_checked": [
     "zillow"
