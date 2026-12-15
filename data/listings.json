@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-15T20:22:36+00:00",
+  "last_run": "2026-12-15T23:20:52+00:00",
   "last_counts": {
-   "raw": 30,
+   "raw": 27,
    "new": 11,
-   "updated": 5,
+   "updated": 1,
    "delisted": 0
   },
   "active": 35
@@ -12617,7 +12617,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -33502,7 +33502,7 @@
    "unit": "6-6112",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 7265,
+   "price": 7225,
    "beds": 3,
    "baths": 3,
    "sqft": 1479,
@@ -33526,11 +33526,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
      "price": 7265,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 7225,
      "source": "zillow"
     }
    ],
@@ -38855,7 +38860,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39055,7 +39060,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Listed in the search results section with a pets indicator; no individual listing link provided.",
+   "description": "For rent. $5,370/mo. 3 bd | 2 ba | 1,430 sqft | Pets. Listed without an individual listing link in the email.",
    "photos": [
     "/apple-touch-icon.png"
    ],
@@ -39071,7 +39076,7 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41260,7 +41265,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -43780,7 +43785,7 @@
    "lat": 37.395981201201,
    "lon": -121.956228459715,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -43835,7 +43840,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44327,12 +44332,14 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1430,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Listed in the search results block with Pets noted; no individual listing link provided.",
    "photos": [],
-   "urls": {},
+   "urls": {
+    "zillow": "https://www.zillow.com/homes/for_rent/"
+   },
    "sources": [
     "zillow"
    ],
@@ -44342,7 +44349,7 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44466,6 +44473,558 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39800 fremont blvd|241|fremont",
+   "address": "39800 Fremont Blvd",
+   "unit": "241",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$3,700/mo 3 bd | 2 ba | 1,100 sqft | Pets",
+   "photos": [],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/fremont-ca/bidwell-park-fremont/5XjRbJ/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3700,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3561 sneath ln||san bruno",
+   "address": "3561 Sneath Ln",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 6700,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2640,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "For rent, New. Listed at $6,700/mo, 5 bd | 3 ba | 2,640 sqft | Pets.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/bVdfXuyCQnbS82Whw_Ds0A~~/AAAAARA~/kiIlo0g7Vcobj7X4A8kJtcJTT9KwCyfUnzt_uxsIUTGS25tBG8_KdgQk8usllFyN3-SeT45_3LL2PocQ7RCTszrLflBnFl7KEROrXuN5d__6jBMMP0p_DtyEs1UByb8kp5adFNIm3UNSEIgcBr0sBA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15492921_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D178879f8-fedf-45f3-8106-bab58aa07b38%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121521044586eebf702886a3e1%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.622087,
+   "lon": -122.4533689,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 6700,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Bruno)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-live-the-dream-life-in-our/vtZKPvaxvFs6Wnt6CeK1WW",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3146,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Live the dream life in our gorgeous community! Stop by for a tour!','beds':2,'sqft':1004,'property_type':'unknown','pets':'unknown'}]}",
+   "photos": [
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-live-the-dream-life-in-our/vtZKPvaxvFs6Wnt6CeK1WW"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3146,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/p3EZu3cwPWmayn4R5CeGB9",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 4699,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1105,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Fully updated Westside 2-bed+office, 2-bath home, washer/dryer, yard!",
+   "photos": [
+    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/p3EZu3cwPWmayn4R5CeGB9"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 4699,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1105 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/elUBrgZOVO7FAtMiz9IopQ~~/AAPDZhA~/GeqdGNsBgtgN5D1ft2rAcmulJAEmQEEJWjBGLgiOTTA1-nqH-5xtTcknMcEjbiU5vc2CJpaLKyGrsWHPJAxrF7qa70kSoS-UMzntVhffSA6uKqzhp2kzQQXccn3RbKywA_eqwv5t_cNneod5hespo8abZX7zmPJ5K2aXPtEpAmgUfMtH__695IBkg31AostKZE5j1ju7fWNViIjxBWk5PtvuiwcNtutwBts8SwPizv7DlSToZUBKuM-LepKLfesyoGGqBQ9AglirlSD2IfqqKa8a8QJYXmK49LORuwR4g828uwj2wPC596Ecj_Naz4xJrzoFr8njg__MLC_Ff-qThKiWgo8Wq8QJTI6MwhlGIAN736-pozm9KvqyAaXlQqfw",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 1500,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Private room for rent in Kentwood avenue with CUSD , safe neighborhood and amazing nearby facilities",
+   "photos": [
+    "https://img.zumpercdn.com/905824141/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/elUBrgZOVO7FAtMiz9IopQ~~/AAPDZhA~/GeqdGNsBgtgN5D1ft2rAcmulJAEmQEEJWjBGLgiOTTA1-nqH-5xtTcknMcEjbiU5vc2CJpaLKyGrsWHPJAxrF7qa70kSoS-UMzntVhffSA6uKqzhp2kzQQXccn3RbKywA_eqwv5t_cNneod5hespo8abZX7zmPJ5K2aXPtEpAmgUfMtH__695IBkg31AostKZE5j1ju7fWNViIjxBWk5PtvuiwcNtutwBts8SwPizv7DlSToZUBKuM-LepKLfesyoGGqBQ9AglirlSD2IfqqKa8a8QJYXmK49LORuwR4g828uwj2wPC596Ecj_Naz4xJrzoFr8njg__MLC_Ff-qThKiWgo8Wq8QJTI6MwhlGIAN736-pozm9KvqyAaXlQqfw"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "73 3rd st||los altos",
+   "address": "73 3rd St",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "",
+   "price": 5100,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/920446096/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/PpKMmxMdeqGFVdZWgzPJaw~~/AAPDZhA~/9rxfLXBdQukLHeP7aZBU0kL-HjVXW6YD5it7IzTgiXNlNzgDrRYzsmYLYnb5O06nc4MoVZ_d8HzJll7IUbpVuL3Q9iPXMwKSh6NkcOlY_Ug2b-YqJ6cx1NefLBoHv7HhJ2vYxrvzVwlbSEQJ91d5PfTUQ3ZprL2ccI1CB6OGxfDfMNDtz0xjG2FHEWC_l4Svzs6HYqQjzrxKvhIM67ft69FBsve7P_8FVyPlv5gsV9clh6_YGY6gMyMyYRDwzrTKShJ2zw37_4Vcu6dmZK0iyedL0IpEiL3oIZ1Dkb2mP0hJIhQ__dYED4yjGEBs_nsJn4ItQo-1yR52dKm19aPlqZuJ1irryN72wTwgPwi0bE433MvG8OxygKIXYfZDdtWdm6AoTU4ndcFR9JTmqPJ7gQ~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 5100,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "10030 orange ave||cupertino",
+   "address": "10030 Orange Ave",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 2000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "DB001.30 - 10030 Orange Ave Cupertino CA 95014 - 4",
+   "photos": [
+    "https://img.zumpercdn.com/930832279/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/N7P3pXPyUhCk-sF-FT0hpg~~/AAPDZhA~/cw_AEUtVTtaDBoOlZC3uPG_prblwrmCc1JGLBoc-jeA2TXl0V29UteXTjyYnDc-nzGILmaCwO4ZXCmGW8kCYMGYwLWuIkztuJJ0Y8pHiQKW8RAKUE0oznNH1Hs---Bskr33mHOK8MgmCYYrSceqIFph5JUPYYH89IDVgMK9Yf9KIbRjVhuquUDgBL56xy-BK0DqnA6OhM_h8GvB3-VJNsmJgpXJCNl48rzBE-_kVxWjkEY3sixzbqfz2srvSFILuHbZgFh_E7hOuzclPUaJmT0yydAnEAKORnHAMmLc2mWFJ3bANYe6nPExFBTS6JlhsHShfoB4KqP2e86a3B7Z7xhyO2OTeRcY25dxVvUfP9U0cgNJ0jveyVvne0g_HmNWdggI8TbR5s-whktrhQU2NwQ~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/N76QDJPIsuLF-YbzV77b2A~~/AAPDZhA~/EtUw7jFhcPJm4rGduqbyuodtY7GdYAB6zkjfHG2pGoOK8DFiag2JqAoQaml6D5mSLNhd5ZWoaQnnixMs3XV6Fn69Wm1oU4AeZyYINI4eLCOJmBZBOQiMGadxo_o-1HyvQ-ePB1MckEpM4EZOpam27PWeVwaEx_V98RHbQAF8K3YLy6kB11aD53yPcecCoj13vqW1QNJwqRevLHmgT-c4UuIL3eMmGOLujRH67fXMgspUwZ2oaygrr27w2MKltQJFL3fHifYWLdq-4RRyp6iUai-1_9bjpqyxLEea0V1TKD9QDOCkX1XZNt9JE5gNmcwOJX1SPFZtYsYD6ZQJxwEO-_6XGbEKaz7QGghZZ3ErEZxekO8wX1KjkF8dZv5zdtdsihU6gqGoucjniyQqUklacg~~",
+   "address": "WESTFIELD AVE",
+   "unit": "3012-1 X",
+   "city": "San Jose",
+   "zip": "95128",
+   "price": 5250,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "WESTFIELD AVE 3012-1 X - 1",
+   "photos": [
+    "https://img.zumpercdn.com/933859032/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/N76QDJPIsuLF-YbzV77b2A~~/AAPDZhA~/EtUw7jFhcPJm4rGduqbyuodtY7GdYAB6zkjfHG2pGoOK8DFiag2JqAoQaml6D5mSLNhd5ZWoaQnnixMs3XV6Fn69Wm1oU4AeZyYINI4eLCOJmBZBOQiMGadxo_o-1HyvQ-ePB1MckEpM4EZOpam27PWeVwaEx_V98RHbQAF8K3YLy6kB11aD53yPcecCoj13vqW1QNJwqRevLHmgT-c4UuIL3eMmGOLujRH67fXMgspUwZ2oaygrr27w2MKltQJFL3fHifYWLdq-4RRyp6iUai-1_9bjpqyxLEea0V1TKD9QDOCkX1XZNt9JE5gNmcwOJX1SPFZtYsYD6ZQJxwEO-_6XGbEKaz7QGghZZ3ErEZxekO8wX1KjkF8dZv5zdtdsihU6gqGoucjniyQqUklacg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.3051902,
+   "lon": -121.946102,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 5250,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "22589 eunice ave||mountain view",
+   "address": "22589 Eunice Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5250,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "NEW CONSTRUCTION",
+   "photos": [
+    "https://img.zumpercdn.com/941798754/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/9XOSSLD2XgCB-eZ8pi98Jg~~/AAPDZhA~/a80d7c5j0wi3BaafNhSB6PN1BNBdegtLsruv7jGwL0ygQwiRW7hRfqLAsd3anEiU6bwNxylnDfqwgTaAwMeYOClMZTvDAnvlPF9o6zowGGI2wJ3-zQjT2ANHgUMgVD-I4M-ko484eDkHLFYQTnPGwOUiefpJfy5s6j-CgsKdnzP6gSpSe-ZyZiA0stZ0wGzWGyR23l67d5l1TdGRuh-jf-aTokUrUbbD6rB0reyBTVaaTtnqD0aO6gRN8XH8L60dUq0-pbf43IZLbgtK1kHYSE2WDUxYiKe6lzlR8kosM8JbIwET9yJcFP8h57KZ2vDuhfwDqe8Z7FBQ24jKojySet4YxCKPAxFSfdICciWv3uEUwWzC-aIasn9q-eYtKKSzfm2asNi1cSqsd1OMGtul0A~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 5250,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "496 bevans dr||san jose",
+   "address": "496 Bevans Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3800,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941969082/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/V4KEbRIZqD6vBYK7d8NsgQ~~/AAPDZhA~/_fIotM28PYEJtWo_PVeChkmldgokSiz8nOxgEWEXz-d75DcQCx_nQ6FgMYzCEtOoBGr2LrAJpvGjMcbVjrx7yIvj7XOI3yr-ocDkIxqkogxSAlm3HygyceDg3lIdpTEu5I_-KDkVD6bnH9Azg4bN1kuv8lg9e0tFNFyxGQFEDWmU2tiDBUxNMkaEQkgqkU1s-0w8JfgJ87S-1wlj0Sfx04X1ZumObomE4oWF8Y-hXdAWz2kN3N-NPW1T_zEBpNknsyL1XVE9rmpZ4exQzlUHhM7jfiaRG3er8nbS0-RiLZ2su7Tr4H_wJhXZk8CA54l1_JxdIJkdWewNjhUPixpYlWSV_z12ih1JlVF0-647zOdjCDHjt-PnbVB_kSQnsFdd"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3800,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/zwc3TO2gheZNlnNInu7x8A~~/AAPDZhA~/2g6Zvg2oqThM64ZjkOnqswIKGIRtVAkYPUr2YPFOERE50MAUP8iug60lvTr4xEYKw7EZGn13Ge2YJNXpwAZCkeA_bluNrncNXjiBky5SxYMQ8juJbI9b-DQedDX9H22ZY_xDrSLTpriWmp3bO1RG_PagHOmVGCjuEfwiZv1uPdn0nKP004xkR00Wyj-mtXhXxyDaHlCtT1xi2ujeLM23SzaLH1HO0RPC6qCBUbheYk0_-QT8UM6zJQztaMrcDRRkC-Lyi8gT1_t6T_aACdBYSRD9Bb2CBqZ1ncotWFUkJCBKAgF6IQYk50t72_WOyqMKO2wJjPMLRfj13KMX7rZyUv_22Rj0GpAkpZ2llgESzM8LhNCh1Sk8MJLPKT1oCWoO",
+   "address": "",
+   "unit": "114",
+   "city": "",
+   "zip": "",
+   "price": 2700,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/zwc3TO2gheZNlnNInu7x8A~~/AAPDZhA~/2g6Zvg2oqThM64ZjkOnqswIKGIRtVAkYPUr2YPFOERE50MAUP8iug60lvTr4xEYKw7EZGn13Ge2YJNXpwAZCkeA_bluNrncNXjiBky5SxYMQ8juJbI9b-DQedDX9H22ZY_xDrSLTpriWmp3bO1RG_PagHOmVGCjuEfwiZv1uPdn0nKP004xkR00Wyj-mtXhXxyDaHlCtT1xi2ujeLM23SzaLH1HO0RPC6qCBUbheYk0_-QT8UM6zJQztaMrcDRRkC-Lyi8gT1_t6T_aACdBYSRD9Bb2CBqZ1ncotWFUkJCBKAgF6IQYk50t72_WOyqMKO2wJjPMLRfj13KMX7rZyUv_22Rj0GpAkpZ2llgESzM8LhNCh1Sk8MJLPKT1oCWoO"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-15T23:20:23+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2700,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
