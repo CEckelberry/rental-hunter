@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-15T23:20:52+00:00",
+  "last_run": "2026-12-16T02:20:13+00:00",
   "last_counts": {
-   "raw": 27,
-   "new": 11,
-   "updated": 1,
-   "delisted": 0
+   "raw": 36,
+   "new": 2,
+   "updated": 9,
+   "delisted": 1
   },
   "active": 35
  },
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -1717,153 +1717,6 @@
     "size": 3.1
    },
    "scored_price": 6950,
-   "notified": true
-  },
-  {
-   "key": "1007 bryant way||sunnyvale",
-   "address": "1007 Bryant Way",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 4650,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1552,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Spacious 3-Bedroom Sunnyvale Townhome with 2-Car Garage",
-   "photos": [
-    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/939848530/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vv2p6cbz0xck04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59",
-    "craigslist": "https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/CPGz0OXu8RGfdN4hhsBRjw"
-   },
-   "sources": [
-    "zumper",
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": 37.35070729796,
-   "lon": -122.005627918227,
-   "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 4795,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-02",
-     "price": 4745,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-03",
-     "price": 4650,
-     "source": "craigslist"
-    },
-    {
-     "date": "2026-12-04",
-     "price": 4650,
-     "source": "zumper"
-    }
-   ],
-   "status": "delisted",
-   "filter_reason": "no longer listed (Craigslist: page removed)",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 1.25,
-    "freeway_name": "",
-    "arterial_meters": 158,
-    "arterial_name": "East El Camino Real",
-    "rail_meters": 800,
-    "street_name": "Bryant Way",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "2026-12-15T17:18:17+00:00",
-   "ai": {
-    "kitchen": 4,
-    "kitchen_notes": "Photo shows a U-shaped kitchen with a peninsula, a lot of counter space, a white electric range, dishwasher and a hood. It is clearly dated: dark brown cabinets, laminate counters, and old-style outlets. Functional and roomy but not updated.",
-    "overall_quality": 6,
-    "quality_notes": "The living room photo shows fresh paint, new-looking laminate plank flooring, recessed lights, a ceiling fan and a brick fireplace, with good natural light through sliding doors. The kitchen is dated, which pulls the score down. The exterior is a typical townhome row with a 2-car garage. Only a partial view of the interior.",
-    "yard": 6,
-    "yard_type": "patio",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba, 1,552 sq ft Sunnyvale townhome with a 2-car garage, a fenced patio and a refreshed living area, but a dated kitchen. It suits a couple with a dog who want space and a private patio at a below-range rent, if pets are allowed.",
-    "pros": [
-     "1,552 sq ft, 3bd/2ba, townhome with a 2-car garage",
-     "Rent of $4,650 is well within budget",
-     "Fenced private patio and yard area off the living room with sliding doors",
-     "Living room has fresh flooring, recessed lights, a fireplace and lots of light",
-     "Residential street with a 25 mph limit, not a cul-de-sac, and a freeway about 1.25 miles away",
-     "Large kitchen with plenty of counter space and a peninsula"
-    ],
-    "cons": [
-     "Kitchen is dated, with dark cabinets and laminate counters",
-     "East El Camino Real is about 158 m away, so there may be some traffic noise",
-     "Pet policy not stated",
-     "Availability date not stated",
-     "Not a cul-de-sac",
-     "Likely part of an HOA townhome community with shared walls and possible pet rules",
-     "Photos show cracked pavement in the front"
-    ],
-    "red_flags": [
-     "Pet policy is not stated, so dogs must be confirmed before going further",
-     "Description is very short and gives no details"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What is the pet deposit or rent?",
-     "Is the patio fully fenced, and how big is the yard area?",
-     "When is it available, and can the move-in be around Feb 1?",
-     "How much traffic noise comes from El Camino Real?",
-     "Are there HOA rules on pets, parking or the garage?",
-     "What is the lease length, deposit and utility setup?",
-     "Has the kitchen been updated or will it be?"
-    ],
-    "v": 3
-   },
-   "score": 69.3,
-   "breakdown": {
-    "quiet_location": 17.7,
-    "kitchen": 4.8,
-    "overall_quality": 7.2,
-    "home_type": 6.5,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 3.7
-   },
-   "scored_price": 4650,
    "notified": true
   },
   {
@@ -3653,7 +3506,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -5573,6 +5426,166 @@
    "notified": false
   },
   {
+   "key": "1007 bryant way||sunnyvale",
+   "address": "1007 Bryant Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 4495,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1552,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious 3-Bedroom Sunnyvale Townhome with 2-Car Garage",
+   "photos": [
+    "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/939848530/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg",
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vv2p6cbz0xck04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59",
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/CPGz0OXu8RGfdN4hhsBRjw"
+   },
+   "sources": [
+    "zumper",
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.35070729796,
+   "lon": -122.005627918227,
+   "first_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4795,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4745,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4650,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4650,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 4495,
+     "source": "zumper"
+    }
+   ],
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 158,
+    "arterial_name": "East El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Bryant Way",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-16T02:20:10+00:00",
+   "ai": {
+    "kitchen": 4,
+    "kitchen_notes": "The kitchen photo shows a U-shaped layout with a peninsula, a fair amount of counter space, a white electric range, a dishwasher and a stainless sink. The dark brown cabinets, white laminate counters and older fixtures look dated, though it is clean and roomy. It is functional, not updated.",
+    "overall_quality": 5,
+    "quality_notes": "The living room looks refreshed, with new luxury vinyl plank flooring, recessed lights, a ceiling fan, a brick fireplace and good natural light. The kitchen is dated and has different flooring, so the finishes are mixed. One exterior photo shows a different, detached house, so it is unclear which photos belong to this unit.",
+    "yard": 5,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath, roughly 1,550 sq ft townhome in Sunnyvale with a 2-car garage, a dated but roomy kitchen, a refreshed living room and a fenced patio. It could suit Cole and Mia as a quiet, spacious townhome at a fair price, if the pet policy works for Willy.",
+    "pros": [
+     "3 bed / 2 bath, about 1,552 sq ft, above their 1,200 sq ft minimum",
+     "Rent of $4,495 is within the normal Sunnyvale range and well under budget",
+     "Residential street with a 25 mph limit and no through-traffic signs",
+     "Freeway is about 1.25 miles away",
+     "Fenced patio or yard off the living room through sliders",
+     "2-car garage",
+     "Refreshed living room with new flooring, fireplace and recessed lighting",
+     "Townhome, not an apartment complex"
+    ],
+    "cons": [
+     "Pet policy is not stated",
+     "Kitchen is dated, with brown cabinets and laminate counters",
+     "El Camino Real is about 158 m away, so there may be some traffic noise",
+     "Not a cul-de-sac",
+     "The yard looks like a small patio, not a lawn for a dog",
+     "Listing text is one line with no availability date",
+     "Photos appear to show mixed or different properties"
+    ],
+    "red_flags": [
+     "The last photo shows a detached single-family house, not a townhome, which is a mismatch with the listing type",
+     "The kitchen and living room finishes and flooring look inconsistent, so the photos may come from different units",
+     "The pet policy is not stated, so a dog weight limit or pet deposit is unknown"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Do all the photos show this exact unit? One exterior photo looks like a detached house.",
+     "Can we tour in person before any deposit?",
+     "What is the move-in date, and is it available around Feb 1?",
+     "How big is the fenced patio or yard, and is it private?",
+     "Is there an HOA with pet rules?",
+     "How much noise comes from El Camino Real?",
+     "Are utilities included, and what is the lease length?"
+    ],
+    "v": 3
+   },
+   "score": 51.1,
+   "breakdown": {
+    "quiet_location": 17.7,
+    "kitchen": 4.8,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 3.7,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 4495,
+   "notified": true
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-beautiful3-bedrm-bath/8sptnJqRKNDWAhwCbX2326",
    "address": "",
    "unit": "",
@@ -6245,7 +6258,7 @@
    "lat": 37.349036636067,
    "lon": -121.996597929127,
    "first_seen": "2026-12-04T15:19:37+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -7803,7 +7816,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8310,7 +8323,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -10718,7 +10731,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-07T23:16:34+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12395,7 +12408,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -12617,7 +12630,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -13780,16 +13793,23 @@
    "unit": "B",
    "city": "Mountain View",
    "zip": "94040",
-   "price": 3874,
+   "price": 3838,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
+   "property_type": "apartment",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New Rental Matches in your saved search Los Altos Hills 2 Beds Up to $7300. $3,900/mo 2 beds 2004 Jardin Dr #B Mountain View, CA 94040",
+   "description": "Townhouse living with off-street parking.\n\n2nd floor deck faces south towards mountains.\n\n2nd floor interior open area combines kitchen, dining and living room.\n\n2 bedrooms on 1st floor with bonus room on 2nd floor for office or additional bedroom. \n\n1st floor separate family room\n\nOption for EV charging. \n\nUtilities are split with main house occupants.",
    "photos": [
-    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://photos.zillowstatic.com/fp/72539123e3474a0ae6e9efb4e087b555-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/72539123e3474a0ae6e9efb4e087b555-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/b83480c9fd149843145e1b0d771e26a3-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/eca3d4f82062c7bc33d88bad5875d294-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/d3d4ad58214a06226b450eac33ccc31f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/d6788bdef8a24ad3218386b682436ba7-rentals_large_1200_1200.webp",
+    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "hotpads": "https://hotpads.com/2004-jardin-dr-mountain-view-ca-94040-1m76feb/b/pad?nid=e9ff2c68-ec7c-11f1-9a13-728a417f89f1&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
@@ -13806,7 +13826,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T15:18:45+00:00",
-   "last_seen": "2026-12-02T02:41:54+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -13817,14 +13837,21 @@
      "date": "2026-12-02",
      "price": 3874,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 3838,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -16844,7 +16871,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16876,7 +16903,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 4880,
+   "price": 4800,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -16885,7 +16912,8 @@
    "available_date": "",
    "description": "2 Beds | 2 Baths",
    "photos": [
-    "https://img.zumpercdn.com/868192986/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/868192986/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/820847437/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vk2w6pbc07od04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2ba319cd-60b8-44ee-91ed-d7b7ca9ee17c&mid=66ab32c1-adfb-4bf0-becf-b69bb61a6058&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-11-30T23%3A48%3A19Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -16899,7 +16927,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -16934,6 +16962,11 @@
     {
      "date": "2026-12-15",
      "price": 4880,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 4800,
      "source": "zumper"
     }
    ],
@@ -17539,7 +17572,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -18654,26 +18687,37 @@
    "zip": "94025",
    "price": 4595,
    "beds": 2,
-   "baths": null,
+   "baths": 1,
    "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
+   "property_type": "apartment",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "2 beds 424 Oak Grove Ave #102 Menlo Park, CA 94025 $4,595/mo",
-   "photos": [],
+   "description": "The comforts you appreciate and the amenities you love welcome you home to Laurel Grove Apartments! Set your sights on our garden-style community where beautiful landscaping and aesthetically pleasing interior design promise a fulfilling experience. Our Menlo Park apartments are also pet-friendly, so your furry companions are invited to tag along.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/9c02c039be794c2b2a3302d85a56b27a-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/9c02c039be794c2b2a3302d85a56b27a-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/b4ce5c1bd530db9f325c31c0d9e251ff-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/ff3914a4f7be71f5bb9ffe651507c7f9-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/c38d3dce269aa08a6b1b74fe954d8109-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/0d6ad95a853d25eb63c87a2394f1544e-rentals_large_1200_1200.webp",
+    "https://img.zumpercdn.com/677681082/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
-    "hotpads": "https://hotpads.com/424-oak-grove-ave-menlo-park-ca-94025-skmksj/102/pad?nid=5e82f270-edcb-11f1-bb5d-6203b83be40f&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/424-oak-grove-ave-menlo-park-ca-94025-skmksj/102/pad?nid=5e82f270-edcb-11f1-bb5d-6203b83be40f&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "zumper": "https://links.zumper.com/z/vm2c64cy0b9s04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2194d03e-85a6-4f9a-87ea-03a34f3b306a&mid=0cdb2c9c-3f74-473b-9743-9b059364c634&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-15T23%3A46%3A50Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=420&bsft_lx=59"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -18686,7 +18730,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -20961,7 +21007,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -21297,7 +21343,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -22104,7 +22150,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 6110,
+   "price": 5770,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -22128,7 +22174,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-12T14:18:53+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -22163,6 +22209,11 @@
     {
      "date": "2026-12-12",
      "price": 6110,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 5770,
      "source": "zumper"
     }
    ],
@@ -22599,7 +22650,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -27027,83 +27078,6 @@
    "score": null,
    "breakdown": {},
    "scored_price": 6968,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/vv2w6zc50vfu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c28dd17e-029d-449e-a843-a8a5fda1a868&mid=e631d2e6-9153-44c8-a1e8-1101184320e0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-05T00%3A24%3A52Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 5500,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Listed as neighborhood 'Bollinger, San Jose'; no street address given.",
-   "photos": [
-    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vv2w6zc50vfu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c28dd17e-029d-449e-a843-a8a5fda1a868&mid=e631d2e6-9153-44c8-a1e8-1101184320e0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-05T00%3A24%3A52Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "price": 5500,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-02",
-     "price": 5500,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-03",
-     "price": 5500,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-04",
-     "price": 5500,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-05",
-     "price": 5500,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-06",
-     "price": 5500,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
    "notified": false
   },
   {
@@ -33449,7 +33423,7 @@
    "unit": "6-6103",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 7265,
+   "price": 7225,
    "beds": 3,
    "baths": 3,
    "sqft": 1479,
@@ -33473,11 +33447,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
      "price": 7265,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 7225,
      "source": "zillow"
     }
    ],
@@ -33931,7 +33910,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -36126,18 +36105,22 @@
    "unit": "",
    "city": "San Jose",
    "zip": "95129",
-   "price": 5000,
+   "price": 5500,
    "beds": 3,
    "baths": 2,
    "sqft": 1237,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Listed as neighborhood 'Bollinger, San Jose'; no street address given.",
    "photos": [
     "https://img.zumpercdn.com/941433331/1280x960?fit=crop&h=592&w=888",
     "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/938498728/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/938498728/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/941774724/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940470019/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/4CQTKKKhq7f8mTPzlNLuzg~~/AAPDZhA~/BRRHd9hyR3ha1QjBcK9uDHnRBPpGaQ7HveghXaCouxqgp-xlcFp51ncAtvhQVjyr6-3cBcLbue-mhWDdu50YmXp2Dazi5F3hjUSI2WAFhCXmKGpnq77gCeKnDS542QJ-WRP_5xlxWOUjKU5G46DlicgubbHO8h2ieDX0KzFUhGoSR0v-nKJUgiLjoNgxfZaOgcvvyMwUbncMYU98tAB6kbbqlkdFn3oi-rYx-6Nfvv6a9ClrrteGSA6nFO0yFZPXxqVplsF3HOzDkNxgIuBUN2Czkc5C9MYUX_9Pv1OfMrO6bQM1SA34UYHp6mIamExgigHBKEu2PbzDGfPtGSaSA6R6YhfPtbiUmBhbVZQFUT1GWul-OIJZvV835MgbE8xO"
@@ -36151,12 +36134,47 @@
    ],
    "lat": 37.301110228697,
    "lon": -122.02034540274,
-   "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-14T02:29:54+00:00",
+   "first_seen": "2026-12-01T20:47:48+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 5500,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5500,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5500,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5500,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5500,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5500,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-11",
      "price": 5000,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 5500,
      "source": "zumper"
     }
    ],
@@ -38165,7 +38183,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38216,7 +38234,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-14T20:20:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -38917,7 +38935,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -42334,7 +42352,7 @@
    "lat": 37.3182088,
    "lon": -121.9549788,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -42522,7 +42540,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 2690,
+   "price": 4230,
    "beds": 2,
    "baths": 2,
    "sqft": 950,
@@ -42545,11 +42563,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T02:28:55+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 2690,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 4230,
      "source": "zumper"
     }
    ],
@@ -42581,7 +42604,8 @@
    "available_date": "",
    "description": "SPECIALS. Call (408) 663-2740",
    "photos": [
-    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/210117897/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vg2c6jc40mj604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e003e2e1-bf87-429c-9a2d-1c5a95841d8a&mid=15c03226-9dfc-49c0-8947-95a2bacd90dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-14T23%3A34%3A23Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -42595,7 +42619,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -42887,7 +42911,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T20:19:58+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -42989,7 +43013,7 @@
    "unit": "5090839",
    "city": "San Mateo",
    "zip": "",
-   "price": 4810,
+   "price": 4925,
    "beds": 3,
    "baths": 2,
    "sqft": 1244,
@@ -43013,11 +43037,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T02:28:56+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 4810,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 4925,
      "source": "zillow"
     }
    ],
@@ -45021,6 +45050,104 @@
    ],
    "status": "filtered",
    "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:san jose:3:5500:bollinger",
+   "address": "Bollinger",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vv2w6zc50vfu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b3bf6776-07a2-4aa7-afb2-e0ac2763433f&mid=a84a875b-941d-46a5-8ac2-174663b84466&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-16T00%3A19%3A07Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=397&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T02:19:51+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:san jose:3:5500:",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Bollinger neighborhood. 3D TOURS not listed.",
+   "photos": [
+    "https://img.zumpercdn.com/938360156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb2w6wc90vi504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e2145515-4b27-4030-896b-fcd81af757ae&mid=278ba751-96fe-47a5-a322-a480470a0849&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-16T00%3A33%3A09Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=257&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T02:19:51+00:00",
+   "last_seen": "2026-12-16T02:19:51+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
