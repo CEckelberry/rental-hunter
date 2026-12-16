@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-16T02:20:13+00:00",
+  "last_run": "2026-12-16T05:15:32+00:00",
   "last_counts": {
-   "raw": 36,
-   "new": 2,
-   "updated": 9,
+   "raw": 2,
+   "new": 1,
+   "updated": 1,
    "delisted": 1
   },
   "active": 35
@@ -3950,7 +3950,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-15T14:24:34+00:00",
+   "listed_checked_at": "2026-12-16T05:15:28+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a remodeled open kitchen with white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, electric range, microwave and a glass island hood. Peninsula counter with drawers adds storage. Looks modern and clean, though not huge.",
@@ -7666,6 +7666,127 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/menlo-park-car-garage-and-private/eE4kjymDVH2uTDMYXFNCpt",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 3120,
+   "beds": 3,
+   "baths": null,
+   "sqft": 2340,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2 car garage and a private backyard Award winning Menlo Park school",
+   "photos": [
+    "https://images.craigslist.org/00q0q_3RWuaDTBta3_0jm0cV_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/menlo-park-car-garage-and-private/eE4kjymDVH2uTDMYXFNCpt"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T05:15:16+00:00",
+   "last_seen": "2026-12-16T05:15:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3120,
+     "source": "craigslist"
+    }
+   ],
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-16T05:15:28+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral score.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo, which shows a stucco home with an attached garage, a front entry and mature landscaping. A nice facade says little about the interior, so the score is capped at 5.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A reportedly 2,340 sq ft, 3-bedroom home in Menlo Park with a 2-car garage and a private backyard, shown in a single exterior photo. It would suit Cole and Mia only if it turns out to be real, because the rent is far below market and nothing is verified.",
+    "pros": [
+     "Listed as 3 bedrooms and 2,340 sq ft, well above the 1,200 sq ft minimum",
+     "Private backyard mentioned, which could work for Willy",
+     "2-car garage",
+     "Menlo Park location with a school mentioned",
+     "The street in the photo looks quiet and tree-lined"
+    ],
+    "cons": [
+     "Pet policy is not stated",
+     "Bathroom count, kitchen and interior are unknown",
+     "The exact address is not given, only 'Menlo Park'",
+     "Property type is unclear; the photo suggests a house or townhome-style home, but it is unconfirmed",
+     "Availability date is not given",
+     "Backyard size and fencing are unknown"
+    ],
+    "red_flags": [
+     "Rent of $3,120 for a 3-bed, 2,340 sq ft home in Menlo Park is roughly 40-50% below the normal $5,500-$8,500 range, which is a classic too-good-to-be-true signal",
+     "Listed on Craigslist with a one-line, generic description and no street address",
+     "The photo looks like a professional real-estate marketing image and could be copied from a sale listing, so a reverse image search is worth doing",
+     "Could be a mislabeled listing, for example a room rental or a sale price"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before sending any money?",
+     "Is the $3,120 rent for the entire home, and is it a typical 12-month lease?",
+     "Are dogs allowed, with any weight limit, for a ~50 lb dog, and what is the pet deposit or rent?",
+     "Is the backyard fully fenced, and how big is it?",
+     "How many bathrooms are there, and can we see kitchen and interior photos?",
+     "Is it a single-family home, townhome or part of an HOA complex?",
+     "When is it available, and can we move in around Feb 1?",
+     "Who owns the property, and can you verify ownership?",
+     "What are the nearby road conditions and noise levels?"
+    ],
+    "v": 3
+   },
+   "score": 38.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 3120,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-affordable-rental/2aqZHmxoV4W2tWdgptNkH1",
    "address": "",
    "unit": "",
@@ -10758,7 +10879,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3176,
+   "price": 3146,
    "beds": 2,
    "baths": null,
    "sqft": 1004,
@@ -10768,7 +10889,8 @@
    "description": "$3,156 - 2br - 1004ft 2 - Bright Days, Cozy Nights: Your Perfect Home Base! (Fremont)",
    "photos": [
     "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
-    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg",
+    "https://images.craigslist.org/00H0H_3eJQthkxdMc_0kU0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-bright-days-cozy-nights-your/qX1TuMsbaqbgwgEHa5N5S1"
@@ -10782,7 +10904,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-16T05:15:16+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -10792,6 +10914,11 @@
     {
      "date": "2026-12-12",
      "price": 3176,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-16",
+     "price": 3146,
      "source": "craigslist"
     }
    ],
@@ -45062,56 +45189,8 @@
    "notified": false
   },
   {
-   "key": "fp:san jose:3:5500:bollinger",
-   "address": "Bollinger",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 5500,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vv2w6zc50vfu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b3bf6776-07a2-4aa7-afb2-e0ac2763433f&mid=a84a875b-941d-46a5-8ac2-174663b84466&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-16T00%3A19%3A07Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=397&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-16T02:19:51+00:00",
-   "last_seen": "2026-12-16T02:19:51+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 5500,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:san jose:3:5500:",
-   "address": "",
+   "address": "Bollinger",
    "unit": "",
    "city": "San Jose",
    "zip": "",
