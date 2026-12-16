@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-16T14:21:22+00:00",
+  "last_run": "2026-12-16T17:14:37+00:00",
   "last_counts": {
-   "raw": 25,
-   "new": 8,
-   "updated": 13,
+   "raw": 9,
+   "new": 4,
+   "updated": 0,
    "delisted": 0
   },
-  "active": 36
+  "active": 37
  },
  "listings": [
   {
@@ -3897,6 +3897,126 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 7240,
+   "notified": false
+  },
+  {
+   "key": "1168 las palmas dr||santa clara",
+   "address": "1168 Las Palmas Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 3250,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1380,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The adjacent kitchen is a chef's dream, boasting sleek white cabinetry, gorgeous marble-patterned countertops, stainless steel appliances, and abundant natural light pouring through skylights and large windows.\r\r\nBeyond the main living spaces, this home offers comfortable bedrooms, including a serene primary suite designed for ultimate relaxation, alongside pristine, modern bathrooms featuring elegant fixtures and glass-enclosed showers. Additional interior highlights include a versatile sunroom bathed in sunlight, perfect for quiet mornings or entertaining, as well as a spacious indoor laundry area and ample storage options throughout. Step outside into the fully fenced backyard oasis, which showcases a lovely patio space, meticulous hardscaping, a detached storage shed, and plenty of room to unwind or host outdoor gatherings in the pleasant California climate.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/baa34d17ee15dbd7d49e87571cd79fb0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/baa34d17ee15dbd7d49e87571cd79fb0-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19594619_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=e0ceeebb-a214-44be-a2f4-5adb38715c70~X1-ZU18vrze2ljnv9l_4ixyh"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.347161513039,
+   "lon": -121.970136430162,
+   "first_seen": "2026-12-16T17:14:08+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3250,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "price unusually low for a 3-bed, verify",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-16T17:14:34+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Only the text shows the kitchen (no interior photos): white cabinets, marble-look counters, stainless appliances, skylights and large windows. It sounds updated and bright, but this is unverified marketing copy.",
+    "overall_quality": 5,
+    "quality_notes": "Both photos are exteriors of the same view. The house looks like a single-story, flat-roofed, stucco home that is tidy but plain. The text describes a modern interior, but I capped this at 5 because no interior photos back it up.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath, 1,380 sq ft detached-looking single-story home in Santa Clara with a fully fenced, hardscaped backyard and a described updated kitchen. It would suit Cole and Mia if the pet policy works out and the low rent and the listing itself turn out to be genuine.",
+    "pros": [
+     "3 bed / 2 bath at 1,380 sq ft meets the size requirement",
+     "Fully fenced backyard with patio and a storage shed, good for Willy",
+     "Kitchen described as updated with stainless appliances, marble-look counters and skylights",
+     "Indoor laundry, sunroom and ample storage",
+     "Rent of $3,250 is far under the $7,000 budget"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "No interior photos, so the kitchen and finish quality can't be verified",
+     "Backyard looks mostly concrete, with little lawn",
+     "Availability date not given",
+     "Street noise and walkability unknown"
+    ],
+    "red_flags": [
+     "Rent of $3,250 is about 28% below the normal ~$4,500 floor for a 3-bed house in Santa Clara, which is a concrete scam sign",
+     "The description reads like a for-sale listing (marketing language, 'chef's dream'), so it may be copied from another listing",
+     "Only one exterior photo (duplicated) for a home with this much interior description"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What are the pet deposit or rent?",
+     "Can we tour the home in person before any payment, and who is the owner or property manager?",
+     "Is the Feb 1 move-in date available, and what lease terms (12 months?) are offered?",
+     "Can you share interior photos or a video walkthrough?",
+     "Why is the rent set at $3,250, and what is included (utilities, landscaping)?",
+     "Is the backyard fence secure and in good repair for a dog?",
+     "What is the street like for traffic and noise, and how close is the nearest busy road?"
+    ],
+    "v": 3
+   },
+   "score": 59.2,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 9.6,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.7,
+    "thin_listing_penalty": -2.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 3250,
    "notified": false
   },
   {
@@ -12915,7 +13035,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-16T14:18:13+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -41613,7 +41733,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -43667,7 +43787,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "See latest search results. $6,073/mo 3 bd | 2 ba | 1,275 sqft | Pets.",
+   "description": "Other rentals you might like. Listed in Orlo + Alba apartments community.",
    "photos": [
     "/apple-touch-icon.png"
    ],
@@ -43683,7 +43803,7 @@
    "lat": 37.3558759,
    "lon": -121.9345402,
    "first_seen": "2026-12-15T05:22:39+00:00",
-   "last_seen": "2026-12-15T05:22:39+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44145,7 +44265,7 @@
    "lat": 37.395981201201,
    "lon": -121.956228459715,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-16T14:18:13+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44200,7 +44320,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -45907,6 +46027,164 @@
    "walk": {},
    "details_checked": [
     "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:san mateo:3:5300:",
+   "address": "",
+   "unit": "",
+   "city": "San Mateo",
+   "zip": "",
+   "price": 5300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming home located on a spacious corner lot with a large backyard, perfect for outdoor activities. This recently renovated property features a modern, updated kitchen, providing a fresh and inviting space for cooking and entertaining. The two-car garage offers ample storage and parking. Situated in a peaceful, family-friendly neighborhood, this home is within walking distance to both an elementary and middle school, making it ideal for families. Don't miss the opportunity to live in this quiet, convenient location!\n\nTenant is responsible for all utilities, including garbage. A one-year lease is required. This is a non-smoking, drug-free property. While we welcome pets, we ask for a maximum of two dogs or cats no other animals are permitted.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/832f31aa3be55b8295dcfbfde338bbef-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/832f31aa3be55b8295dcfbfde338bbef-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/mpmSnX-285YBnzWQlT91jQ~~/AAAAARA~/jGESEVUv9XpDdD1MxG9RjmHub2fcmNn2WT55zu-ZW_4_GTPDYgDd03NOLftFX5YUlz6skxR4kM2NXSIxOprFbCLbl9Ml3wYKSB_INqYhqgqHfcEapgh03EosvwLzzDDfJoQepB7tn6YmdNKDHIp2gQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F467112731_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D9d4a4d02-999f-4efa-995d-cd33f9dc57ee%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261216054322f67404a38df8febe%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T17:14:08+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 5300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-well-maintained-bedroom-bath/egrySuuLx5J85p2kXbdyrA",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 800,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Well-maintained 2-bedroom, 2-bath Home (San Jose, CA)",
+   "photos": [
+    "https://images.craigslist.org/00505_enpl2603m57_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-well-maintained-bedroom-bath/egrySuuLx5J85p2kXbdyrA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T17:14:08+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "29165 eden shores dr||hayward",
+   "address": "29165 Eden Shores Dr",
+   "unit": "",
+   "city": "Hayward",
+   "zip": "94545",
+   "price": 3200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1822,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This 1822 square foot single family home has 3 bedrooms and 2.0 bathrooms. This home is located at 29165 Eden Shores Dr, Hayward, CA 94545.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/8e6a47b839cfa6a7a593908e19be230f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/8e6a47b839cfa6a7a593908e19be230f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/W_G_Fco9tbDwDjwiQOHg5w~~/AAAAARA~/5xmzl4zk9goNi_l4M9rsmLLFfYKp36Tx_tkkgIeSzh7o3vKqI6PaoAOgNUStUHmxsCDBjpjdzzM9KbscLLm-ryV6gSVbwyoIVh_Q_1G09fBDl0Cqv0PqRUYvSj-AN4BccYuR9-RfxaXT4nLYvj3JBA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F64964970_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D63b0afc1-0727-4864-afb3-c98a5f8ad848%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261216162755cd961bd6d603b60b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.611046775476,
+   "lon": -122.091838821525,
+   "first_seen": "2026-12-16T17:14:08+00:00",
+   "last_seen": "2026-12-16T17:14:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Hayward)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
    ],
    "listed_checked_at": "",
    "ai": {},
