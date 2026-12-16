@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-16T20:19:28+00:00",
+  "last_run": "2026-12-16T23:20:45+00:00",
   "last_counts": {
-   "raw": 29,
-   "new": 6,
-   "updated": 5,
-   "delisted": 2
+   "raw": 21,
+   "new": 13,
+   "updated": 0,
+   "delisted": 0
   },
   "active": 37
  },
@@ -3246,9 +3246,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/40e692043cb296f20c5c3a784dc73f83-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/08ad74153c2b54ea6309a7c7b6925dfa-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aee47351ed95520333ce42722745d1ac-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2945009499b0b145841200fc4bad45c3-full.jpg",
-    "https://photos.zillowstatic.com/fp/ac0fe5deae6048dbd7d4077557c80706-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/ac0fe5deae6048dbd7d4077557c80706-p_d.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2945009499b0b145841200fc4bad45c3-full.jpg"
    ],
    "urls": {
     "zillow": "https://www.zillow.com/homedetails/121043020_zpid/",
@@ -3265,7 +3263,7 @@
    "lat": 37.387869278729,
    "lon": -121.996971088452,
    "first_seen": "2026-12-16T14:18:13+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -13057,7 +13055,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -17439,7 +17437,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -23091,7 +23089,8 @@
     "https://photos.zillowstatic.com/fp/fdf4ef53989f65260231043e4914a36a-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/fdf4ef53989f65260231043e4914a36a-p_d.jpg",
     "https://img.zumpercdn.com/931356059/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/931356059/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vk2665cn08pt04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9a77d3d5-7fc5-4cc8-88ef-dc20943e0f2e&mid=6fca6db4-8627-4d74-8415-1c8e57368701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-03T00%3A31%3A02Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59",
@@ -23108,7 +23107,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -44297,7 +44296,7 @@
    "lat": 37.395981201201,
    "lon": -121.956228459715,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44861,7 +44860,7 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -45625,7 +45624,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T14:18:13+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -45679,7 +45678,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T14:18:13+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -46592,6 +46591,758 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "37972 ballard dr||fremont",
+   "address": "37972 Ballard Dr",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94536",
+   "price": 3414,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1594,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Nestled in the highly desirable Glenmoor neighborhood, this gorgeous single-story home has an ideal floor plan and upgrades around every corner. Enticing features include refinished hardwood floor throughout, freshly painted interior and exterior, recessed lighting, copper plumbing, and a large family room. The beautifully updated kitchen has quartz counters, sleek white cabinets, custom backsplash, and stainless steel appliances. Additional upgrades include new tile flooring and vanities in both bathrooms along with a custom shower in the primary suite. The spacious backyard features a versatile patio, a lush lawn, tool shed, raised flower bed and concrete patio - ideal for outdoor gatherings with family and friends! This home is in an excellent location, walking distance to great schools, community parks, playgrounds, tennis courts & pools! Perfect for commuters, nearby 880, Dumbarton Bridge, BART & Centerville Station. With its blend of modern upgrades & classic charm, this property is move-in ready- don\u2019t miss the opportunity to call this Glenmoor gem your home!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/d7ac3887af49b338750d49b28c13ce0d-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/d7ac3887af49b338750d49b28c13ce0d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/V83Q7zOtAwDhMPfLwBS4MQ~~/AAAAARA~/L7yLO-2gMa6GivsYK9N547MJkByJEPM6NugxHAynvtxbzxBCLmB6Ikcd8Cx5tayHGtENL6A47WYfWnzwuSnU4jmYAPwyCe1sWnG3vZAwDW29BNVAuUnVKJqa5MvSEraW6r8LU89LnXXayDA-Gl92DA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F25008961_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Deb477f6a-75c7-47b2-afd8-ef682311c68e%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261216181242d25f17a8496a8565%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.540873359358,
+   "lon": -122.010789354287,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3414,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "153 positano cir||redwood city",
+   "address": "153 Positano Cir",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 5700,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to 153 Positano Cir, Redwood City, CA 94065 a beautifully appointed 3-bedroom, 2.5-bathroom townhome offering 1,520 sq. ft. of living space in desirable Redwood Shores.\n\nThis light-filled corner home features an open floor plan, high ceilings, contemporary finishes, and a stylish kitchen with stainless steel appliances. Enjoy a spacious primary suite with a walk-in closet, a built-in workspace, a private landscaped patio, and an attached two-car garage.\n\nComplete with in-unit laundry and access to the community swimming pool, this home is conveniently located near waterfront trails, shopping, dining, and Highway 101.\n\nHome Features\n\n- 3 bedrooms\n- 2.5 bathrooms\n- 1,520 sq. ft. of living space\n- Two-story corner-unit townhome\n- Open floor plan\n- High ceilings and abundant natural light\n- Wood-style flooring throughout living areas and bedrooms\n- Recessed lighting\n- Contemporary light fixtures\n- Large windows with roller shades\n- Spacious living room with fireplace\n- Separate dining area\n- Built-in shelving and cabinetry\n- Built-in upstairs workspace\n- Modern kitchen with tiled backsplash\n- Spacious kitchen countertops\n- Stainless steel appliances\n- French-door refrigerator with water and ice dispenser\n- Gas range and oven\n- Range hood\n- Dishwasher\n- Ample kitchen cabinet storage\n- Primary suite with walk-in closet\n- Dual-sink bathroom vanities\n- Glass-enclosed shower and bathtub combinations\n- Mirrored bedroom closets\n- Downstairs powder room\n- Central heating and air conditioning\n- Private, fenced landscaped patio\n- Attached two-car garage\n- Washer and dryer\n- Additional garage storage cabinetry\n\nCommunity Amenities\n\n- Community swimming pool\n- Landscaped common areas\n- Community walking paths\n\nLocation\n\n- Located in the California Seacrest community of Redwood Shores\n- Convenient access to Highway 101\n- Close to Redwood Shores Lagoon and waterfront walking trails\n- Near Redwood Shores Library\n- Close to grocery stores, restaurants, shopping, and everyday services\n- Convenient access to major Peninsula and Silicon Valley employment centers\n\nSchools\n\n- Redwood Shores Elementary School\n- Ralston Intermediate School\n- Carlmont High School\n\nProspective tenants are encouraged to verify school attendance boundaries directly with the respective school districts.\n\nDon't miss the opportunity to make this beautiful Redwood Shores townhome your next home.\n\nContact us today to schedule a showing or submit an application.\n\nOne year lease term. Tenant pays utilities.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/18f571446b1a975c2ee445c7864ec938-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/18f571446b1a975c2ee445c7864ec938-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f658a92a2d2634f466db6c0c62e6e4c1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d8e568aa3d2ee3bdf5876711d06e0c1b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9cd0ac29473049b89c7572ba6afd9b56-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/204a7a73ac21ce0c9cc0900b2d701c31-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2bcf0953e674b5d6c8e0bb79367f5763-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ca9baea162c6996f8615b7c70c2e37fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/44f0c134f08938a2fe817819994ef77e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/14beb3b1180f6cac97728cff9278f907-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0959a7e5d12d1102cb28d1762ec3d40d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2656f3b9719f67ea2d09f3f65be3bafe-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/r70tO83NnGuaaEbJkr1nug~~/AAAAARA~/6LHyhvMvIC6zg8Hmheow2Y0lc49Gx5U8Lb-N58fa0NoVIPW4d345nA3rE0r0HbQLANaqYxQSij-qQD5zX_n-iw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F153-positano-cir-redwood-city-ca-94065-15638747%253Fnav_ids%253Dm%253A1001546456%252Cm%253A2082762615%252Cm%253A2360315278%252Cm%253A2571103843%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791105"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 5700,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1113 17th ave||redwood city",
+   "address": "1113 17th Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4800,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Completely remodeled in 2018! Located in the Friendly Acres section of Redwood City. Highlights include: Newer kitchen w/heather Grey cabinets, quartz counter tops, stainless steel appliances, porcelain floors, double pane windows, front and back patio. Be the next Steve Jobs are start your business out of this great work space in the huge 700 square foot detached garage w/ long driveway and rolling gate for privacy. All new plumbing and electrical. Close to Facebook's HQ, Stanford's new campus, and numerous High-tech companies. Amazing Peninsula location! Ready for occupancy immediately. NO PETS. NO SMOKERS. $4,800 first month $4,800 security deposit, $600 upfront cleaning fee so you don't have to clean when you vacate. Call/text Glenn for more information. \nThis is a duplex with separate entrances and are fully detached units.\n\nRenters are responsible for all utilities including water, garbage, electricity, gas, WIFI, cable/satellite TV. \n\nOwner pays for landscaping and property management",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/fc837bdbe8e16e5ec37b839eb66bccc2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fc837bdbe8e16e5ec37b839eb66bccc2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e2b768b33d156e7b4006e50000f4ad8c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7b93d11124467d8cb72434e9d9894b32-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/53f0ff701260ff90814013d0a9159d55-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d0ce19c8d56d9be6e0e331cb05a1f4d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3cd479f64218dba9c45e59a6b995584a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5c64da095384b29dc8b0a7e7ab8892d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fcce3d36b128ef71eab94c456a28680b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9dcfd74c70c2d9ac27d75f79304ed803-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1749d2088e974ac1e16aeadd77849787-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/74f8ffa5756663eaecf07e867487a3c1-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/uH8bKtGjQf5T2qdpX0RVBA~~/AAAAARA~/6LHyhvMvIC6zg8Hmheow2Y0lc49Gx5U8Lb-N58fa0NoVIPW4d345nA3rE0r0HbQLANaqYxQSij-qQD5zX_n-iw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F1113-17th-ave-redwood-city-ca-94063-2087613548%253Fnav_ids%253Dm%253A1001546456%252Cm%253A2082762615%252Cm%253A2360315278%252Cm%253A2571103843%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791105"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 4800,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "630 veterans blvd|5-id849|redwood city",
+   "address": "630 Veterans Blvd",
+   "unit": "5-ID849",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4770,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Show up and start living from day one in Redwood City with this bright one bedroom Blueground apartment. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Centennial home. (ID #SFO849)\n\nThe advertised rate of $4,770/month is the lowest available price, based on a 11 month(s) and 29 day(s) stay with a move-in date of April 1, 2029.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nAs with any Blueground apartment, you'll find a thoughtfully designed space complete with beautiful furniture and a fully equipped kitchen in this one bedroom property. And, thanks to our superior quality mattresses, fully stocked linens, and towels, you can relax knowing you'll always feel comfortably at home. When you're ready for some fun, you can take in the Redwood City vibes or bring the entertainment to you with the premium wireless speaker or smart TV. This apartment also offers in-apartment laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n\nAmenities\n\nBuilding amenities unique to this one bedroom apartment include an on-site:\n - BBQ Area\n - Dryer\n - Elevator\n - Swimming pool\n - Washing machine\n - Lounge\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nBuilding amenities may have an extra cost.\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/091c1e2d0d15429ae905fba7ec46994a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/091c1e2d0d15429ae905fba7ec46994a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fac9d194a8e86624c013a764f7ff6c09-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ebf2aa385b4aa88f8f98efd3e8caccaa-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/472e9db5610e61896c5c9bbf0e04c5a0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/08c37cdeda3d81af1446da2e1f671731-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c57634262e1ac479b62c191705411115-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/640ed76ddd007814ad5e9500d82cec63-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5d55ca09859349f3aaa018b36b75f163-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aca8eb37ca58057810f44dbaee8cd741-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/395702bf98b598d3a72987ab4c1365e4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/186d4b9d3310dead9f3cabb5fb12e506-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/ZEoXCX54YdVm5VhzssC-1Q~~/AAAAARA~/6LHyhvMvIC6zg8Hmheow2Y0lc49Gx5U8Lb-N58fa0NoVIPW4d345nA3rE0r0HbQLANaqYxQSij-qQD5zX_n-iw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F630-veterans-blvd-5-id849-redwood-city-ca-94063-2064302801%253Fnav_ids%253Dm%253A1001546456%252Cm%253A2082762615%252Cm%253A2360315278%252Cm%253A2571103843%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791105"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 4770,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1099 admiral ct||san bruno",
+   "address": "1099 Admiral Ct",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 3615,
+   "beds": 3,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avalon San Bruno offers 1-3 bedroom rentals starting at $3,615/month. Avalon San Bruno is located at 1099 Admiral Ct, San Bruno, CA 94066. See 5 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/9c6776644b6a216797595d09a5435c81-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9c6776644b6a216797595d09a5435c81-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/bY1RFm6eA_01L1fz-pl-mw~~/AAAAARA~/6LHyhvMvIC6zg8Hmheow2Y0lc49Gx5U8Lb-N58fa0NoVIPW4d345nA3rE0r0HbQLANaqYxQSij-qQD5zX_n-iw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Favalon-san-bruno-1099-admiral-ct-san-bruno-ca-94066-1001546456%253Fnav_ids%253Dm%253A1001546456%252Cm%253A2082762615%252Cm%253A2360315278%252Cm%253A2571103843%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791105"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3615,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1341 las palmas dr||santa clara",
+   "address": "1341 Las Palmas Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 3300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1546,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Turn-key gem! Beautifully updated 4b2b single-story house with plenty of NATURAL SUNLIGHT on a gorgeous lot nestled in a sought-after Santa Clara neighborhood. Step into the stunning living and dining area with SOARING VAULTED CEILINGS, beautiful SKYLIGHTS, cozy fireplace, and wall-to-wall windows overlooking the serene backyard. Newly remodeled kitchen w/ s/s appliances. Additional family room provides extra space for entertainment and relaxation. Extra-spacious master suite w/ walk-in closet and charming French doors open to a private backyard retreat. Hard floor throughout. Central heating & A/C. Gorgeous backyard w/ a deck is perfect for relaxing, hosting gatherings, and making lasting memories with loved ones. Ideal location for both work and lifestyle convenience! Easy access to freeways and Expys. Close to major tech companies. Just 5 mins to  NVIDIA, 10 mins to Apple park. Close to shopping plazas, K-town, groceries, bakeries, restaurants, coffees and more. Walk to Central park & library. Close public/private schools and hospitals. Rare and fantastic opportunity to own a SFH in the center of Silicon Valley -Don't miss it!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/1ab33f921dda2d32ae03f1e0b80322aa-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/1ab33f921dda2d32ae03f1e0b80322aa-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/svzJx9Hd6_cRHU3ckuYsvw~~/AAAAARA~/pAgfAUIx3cDArJad2Fvg2_pE3jiw_sXFCNuNTuHzbKx7be3kZbP0g4RZEQXtaYij5zwQ46zwMJ2y8-MDDUIlamAGzGvRhWnmNerTbPE0RknZPplacKcW26qopVHjKL2MRP2UPuQb4rr1wKOJnxwLZg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19594139_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D190d00bd-6836-4a77-9176-e7dc4f269826%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121621131778da322e7453063f%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.349564755126,
+   "lon": -121.970027886843,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "The photo shows an open kitchen with white cabinets, a black stainless fridge, light counters and backsplash, and a skylight. The description says newly remodeled with s/s appliances. It looks updated, but only a small part is visible, so I can't confirm the counters or storage.",
+    "overall_quality": 8,
+    "quality_notes": "The living area has vaulted beamed ceilings, skylights, recessed lighting, and newer hard flooring. It is bright and well kept. The furniture looks staged, and only one room is shown, so the rest of the house is unseen.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A bright, updated single-story house in Santa Clara with vaulted ceilings, a remodeled kitchen, and a backyard with a deck. It would suit Cole and Mia on paper, but the listing looks like a recycled for-sale ad with a suspiciously low rent.",
+    "pros": [
+     "Single-family house with 1546 sq ft and 2 baths",
+     "Bright vaulted living area with skylights and an open remodeled-looking kitchen",
+     "Private backyard with a deck, which Willy could use",
+     "Description says walkable to Central Park and the library",
+     "Central A/C and heat; hard floors throughout",
+     "Rent of $3,300 is well under the $7,000 budget"
+    ],
+    "cons": [
+     "The pet policy is not stated",
+     "Bedroom count conflicts: the listing says 3 beds, the description says 4b2b",
+     "Only two photos, both of the same living room, so the kitchen, bedrooms, and yard are not shown",
+     "Backyard size and fencing are unknown",
+     "No availability date",
+     "Description mentions easy freeway and expressway access, so check how close the home is to busy roads"
+    ],
+    "red_flags": [
+     "Rent of $3,300 is more than 25% below the normal $4,500-$7,000 range for a 3-bed house in Santa Clara",
+     "The description is written as a for-sale ad (\"opportunity to own a SFH\"), which suggests copied or hijacked sale-listing text",
+     "3 beds in the listing data versus 4 beds in the description",
+     "Photos appear staged and could be copied from a past sale listing"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "Is this home actually for rent, and who is the owner or property manager?",
+     "Can we tour in person before paying anything?",
+     "Is it 3 or 4 bedrooms?",
+     "Are dogs allowed, with any weight limit, and what are the pet deposit and rent?",
+     "Is the backyard fully fenced, and how big is it?",
+     "What is the move-in date, and is a lease starting around Feb 1 possible?",
+     "Why is the rent $3,300, and what are the lease terms and deposit?",
+     "Which streets does the house back onto, and how is the traffic noise?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 3300,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-spacious-sunnyvale-townhome/iiq73oq9HY1ZsdirnuZxXv",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3218,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1168,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious Sunnyvale Townhome \u00e2 2BR, Loft & Indoor Laundry",
+   "photos": [
+    "https://images.craigslist.org/00B0B_ibPbUq3fSXz_0ew08i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-spacious-sunnyvale-townhome/iiq73oq9HY1ZsdirnuZxXv"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3218,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1168 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-renovated-2b2b-townhome/8nmWjrfS3wv4KApS2CyLjG",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6274,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1336,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Renovated 2B2B Townhome Sunnyvale - two story layout",
+   "photos": [
+    "https://images.craigslist.org/00C0C_1Hd5rw6Stb0_0kz0qC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-renovated-2b2b-townhome/8nmWjrfS3wv4KApS2CyLjG"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 6274,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:palo alto:1:2595:",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 2595,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1 bedroom, 1 bath, downstairs unit",
+   "photos": [
+    "https://img.zumpercdn.com/942082197/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/4GkFvvS9mEzEVPSVwWX40g~~/AAPDZhA~/dnUYscc1RUfl05EnJ2lE9Ljo2L2pTuaRgkGjfEMR1Pfat-lNcCUyr3Ooab3rhW0KIWLD5tVp89HFuR7YvXqEYQ3uiBnrOO6pxpjr1IcmpejlVX-DJ9-HXFsDs-inx7kXY1u7gYF2zbDlftISdXXQx1jBDWn41kr-0MDFppexipAGDPKiP1Uc5mn9Ts4F80AoRIhLbmWS-6isqw1XwvFnss7l0SvLi1ORDXFx2mlJrZl_oFpssXztPEzyKK83FGeJ_vBAQC1QLdWjZ0Oc7VxFMiwLY0YKVDbRMRGGXQA2WhYcJFZwjILa0jEFMhCeKnZRtMZR6Mchx_DHDHBbCZpAvVkwKggzAvxQHNtWXU6uQmMfAOVABJa5Mg5-zeYavnhc2lXq2moiOz3cqDuUOLbVBw~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 2595,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3901 lick mill blvd|153|santa clara",
+   "address": "3901 Lick Mill Blvd",
+   "unit": "153",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3500,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1 Bed | 1 Bath, 3901 Lick Mill Blvd #153, Santa Clara",
+   "photos": [
+    "https://img.zumpercdn.com/873630252/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/Pb0RsBHg501PseYiQh6ETQ~~/AAPDZhA~/jPWlFuR_oR1Iuf-OOfud4KbqZd_vDMly1fi6YekaUB-5eMmocyEhQ-7oGl4fg-yy7DlZrJQts7jaVVlhAQkmnhQsfAGt9TYvjyaIKDS1ZR5199OELiy6kd_V5iRVQk04zRHF4sFpREz-3BhKwwoaXhQzA8fPY1QHcmVSqm1uyeLZ3xph6Rb6umM4p9VSwRpUvDHRQgaCpBCNkALY-AnGlfAIo1MAQrqJzK6w3B84kXKIyMUt0X3gUfmpfPLoHCBM8sDEpCOQfcGbFKwCgESfkk5pUmGkl677DLQzCd07_JEdpn_vCpcy5x9SEZWKLyO1giwGzwtDoHR1mrQddByb73zLEgXOvzwfDnJk8qk-FGN0mRBoE6Ge69z25Oah50asDzqRzaTVRlHpcgQn2DWX_bu4a7quIz6RleX4aXAqEIo~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:redwood city:1:1400:",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1400,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1 Bed | 1 Bath, Private bedroom with a private bath in Redwood City",
+   "photos": [
+    "https://img.zumpercdn.com/942095456/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/Gpv2Rxm7eSiUH-7gHvvycQ~~/AAPDZhA~/xTk4lmGaGQLPe4my9pDj6ScKMlIxYE2UIJIF4leROvduITo1qs-kjVblsz9xbmej1i6SXR_0t4-JvvELDzgEB-vC1sxC2rHzDiIVEN_qvgCEI0gkvuh18C8SsG-AYs8_0t1IdR2tsxRt-yDEEi1YwGvjDsph6dTDdPXSJ-PBiczk1GSY5D11T_-w80RSJTXk2U1edloKjH7MfzgbBWPVgMUxdPbYRQNoA6T4wvg7lT54nwMoSmAweMKFhbjEmL58vYkRM6uuc2qvbAlRw_HQGJFn9u3z1PV1gX3B1EjYwNmsPUbeMZSSLXFdXeuFb_MxyeRAEFXZ5JTnLuFooQHm9hoouQ_BItQQaC-qW7TsaqapVbKhXvSE1o17P7R4vK9q25WP4R7aWs5g8njqk6CIRw~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 1400,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:menlo park:1:3850:",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 3850,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1 Bed | 1 Bath, ResidentialLease, MenloPark, CA",
+   "photos": [
+    "https://img.zumpercdn.com/939843503/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/KTZsynoBrq-SLkYvxAP8dw~~/AAPDZhA~/UYyYh-X3uRpoMHsC2QMNXLB-0e0WcRPJgD0rbAa_exj5_xb8m8vMht4dw1K8Hj-UzCYlEy4XfacY1Cf02oN722_tkjIsevNCkVQeIKuz9pLlsUaEQva2DERJb_wuH93Y_FGcltfPlXf9gd4Nhv3w1i2FPfOwOaUBEdVCCDd90zrXoxArXlTiq8CY41HceB1qRcEQrR9LjriGhuKcvxCHY0PPqqZ5rMpnQ_vrJ-Vbj28bi12AoMpm4wc7dcwzXuqb_FS-ZXXzI6GijHxSs8V0wIwrLdyrfMped7derWYe2xjtCY5xftjrXrI-vCuk8476JQpv3OJyrNLmJMyN1p_6KwMEAWDfQ3j2vd8e1NNO0XxB0tQ5jh2uhHhfBNvl_yD07b2wjBj9rTFaT48s5hqBCg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3850,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "112 cypress ave||santa clara",
+   "address": "112 Cypress Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 2250,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Studio | 1 Bath, 112 Cypress Ave, Santa Clara",
+   "photos": [],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/tjX6MbyT4kcvme4qe-AgYw~~/AAPDZhA~/jbQKlgx3jjP_A-ZoW37GZhN8vmGZVxQ8c8H71ZEIiv4gxbRnX9BJ7NqGsu9_P7TKfxCDV5C2QodKDMxdnQS2v_jIuySGFLiAC3UZdQva4i5VrkwYGpH2TIgDHO-QIR7e8l97s5xGrHWvpcAZsIQPTXvUf_R-rgVbN7yBmgbzNsrLQ6t-ur3iudLwdwt7DV0vWAbGbYWz2kBeqeoPWcxiuhr55ZwynEXeuS9ptl2ZqusXn00p_aJsFAEIXyX4Jt21Hc3VFRcBmL3sHG9VfQpRqqgMIuPH8zLRC0eRVagCGfz2Z-PBVKtDwvhel75kZfB8ffY-H_8qCEEVW3DjTJGpMX-MEy72xVwiEnVYNhDlOTn7zHpbp5N7iIdjrnUYltH7"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-16T23:16:08+00:00",
+   "last_seen": "2026-12-16T23:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 2250,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "0 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
