@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-17T14:22:05+00:00",
+  "last_run": "2026-12-17T17:15:14+00:00",
   "last_counts": {
-   "raw": 58,
-   "new": 21,
-   "updated": 9,
-   "delisted": 1
+   "raw": 11,
+   "new": 4,
+   "updated": 1,
+   "delisted": 0
   },
-  "active": 38
+  "active": 39
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -373,7 +373,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, quartz counters with full-height slab backsplash, new LG range, stainless hood, undermount sink, new flooring. The description adds a peninsula, recessed lighting and a walk-in pantry. Photo shows a gap where the dishwasher would go, and no dishwasher is mentioned. The hood and range still have install stickers and plastic on them.",
@@ -524,7 +524,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No kitchen photo. The description (a recycled 2018 sale listing) mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances, which is a good spec but 8 years old and unverified by photo.",
@@ -1251,7 +1251,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, stone-style counters, herringbone backsplash, stainless gas range and a hood. Size and storage can't be judged from the close-up.",
@@ -1382,7 +1382,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
@@ -1530,7 +1530,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2066,7 +2066,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2194,7 +2194,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -2333,7 +2333,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
@@ -2468,7 +2468,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The photo shows a fully remodeled kitchen with white shaker cabinets, stone counters, a tile backsplash, stainless fridge, a range with hood, a peninsula with seating, and a big window over the sink. The range is a basic white electric one, but overall it is updated and spacious.",
@@ -2966,7 +2966,7 @@
    "lat": 37.467998131603,
    "lon": -122.204670973117,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -3268,7 +3268,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
@@ -3562,7 +3562,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4357,7 +4357,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -4851,6 +4851,121 @@
    "notified": true
   },
   {
+   "key": "1026 jena ter||sunnyvale",
+   "address": "1026 Jena Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94089",
+   "price": 5600,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1725,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "4 bd | 4 ba | 1,725 sqft",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/a34zzJFgXIYAbS76kbCvlg~~/AAAAARA~/BUkmIvFXBihufME-I_1GSUzeLZHorMdQtfl2gqiJbgXYECo9po143-OELuD_Qy6n-PpIxATjrKrEvSEOumU7EOv8f2vOa0zIKz1RRT6D9zCCP3vjLsWd_bdsjLrztL36tWCGwaNySkzzgSMdRdTWYA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F79845677_zpid%2F%3Frtoken%3D30c46df2-cfed-45d1-8c24-c30e3a33cfc1%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D5f13b214-c61e-335b-b565-418ceab9fa15%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-oGcYwdPmznNkAYfkbCPbzB_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.398102460672,
+   "lon": -122.015348090156,
+   "first_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5600,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no photos",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No photos or description beyond bed/bath/sqft, so condition, finishes and light can't be judged; neutral 5.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 4-bed, 4-bath, 1,725 sqft rental in Sunnyvale at $5,600/mo, with nothing else known about it. The size, bedroom count and price fit Cole and Mia's needs on paper, but the home type, yard, pet policy and condition all need to be confirmed.",
+    "pros": [
+     "4 bedrooms and 1,725 sqft exceed the 3-bed, 1200+ sqft requirement",
+     "$5,600 is within budget and in the normal range for Sunnyvale",
+     "4 baths is a lot of bathrooms for the size"
+    ],
+    "cons": [
+     "No description, photos or interior details",
+     "Pet policy not stated",
+     "Yard not mentioned",
+     "Property type unknown; 4 bed/4 bath at 1,725 sqft could be a townhome, a condo or a split-unit layout",
+     "Availability date not given",
+     "Street quietness and walkability can't be judged"
+    ],
+    "red_flags": [
+     "Very thin listing with only bed/bath/sqft; 4 baths for 4 beds in 1,725 sqft could mean a townhouse or a multi-unit or shared-rental setup, so confirm it's the whole home"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this a single-family home, townhome or condo, and is it the entire unit rather than rooms rented separately?",
+     "Are dogs allowed, and are there weight or breed limits for a ~50 lb dog? What are the pet deposit and rent?",
+     "Is there a private yard or patio, and is it fenced?",
+     "Is it available around Feb 1, and is a 12-month lease offered?",
+     "Can you share interior photos, especially of the kitchen?",
+     "Is the street quiet, and how close is the nearest busy road or freeway?",
+     "Is there an HOA or shared walls with neighbors?"
+    ],
+    "v": 3
+   },
+   "score": 54.6,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 9.7,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 5600,
+   "notified": false
+  },
+  {
    "key": "34 starlite ct||mountain view",
    "address": "34 Starlite Ct",
    "unit": "",
@@ -5295,7 +5410,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -5413,7 +5528,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -6448,7 +6563,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -7115,7 +7230,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -7950,7 +8065,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T02:23:52+00:00",
+   "listed_checked_at": "2026-12-17T17:14:19+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence; neutral 5.",
@@ -39937,7 +40052,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -46231,7 +46346,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T14:18:13+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -46974,7 +47089,7 @@
    "lat": 37.492073979371,
    "lon": -122.23178924378,
    "first_seen": "2026-12-16T20:18:44+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -48907,7 +49022,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -49015,7 +49130,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -49025,56 +49140,6 @@
    ],
    "status": "filtered",
    "filter_reason": "no dogs",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "1026 jena ter||sunnyvale",
-   "address": "1026 Jena Ter",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 5600,
-   "beds": 4,
-   "baths": 4,
-   "sqft": 1725,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [],
-   "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/a34zzJFgXIYAbS76kbCvlg~~/AAAAARA~/BUkmIvFXBihufME-I_1GSUzeLZHorMdQtfl2gqiJbgXYECo9po143-OELuD_Qy6n-PpIxATjrKrEvSEOumU7EOv8f2vOa0zIKz1RRT6D9zCCP3vjLsWd_bdsjLrztL36tWCGwaNySkzzgSMdRdTWYA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F79845677_zpid%2F%3Frtoken%3D30c46df2-cfed-45d1-8c24-c30e3a33cfc1%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D5f13b214-c61e-335b-b565-418ceab9fa15%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-oGcYwdPmznNkAYfkbCPbzB_"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "price": 5600,
-     "source": "zillow"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -49461,6 +49526,248 @@
    ],
    "status": "filtered",
    "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "251 c st||redwood city",
+   "address": "251 C St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4595,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Welcome to 251 C Street in Redwood City.\n\nThis home sits amongst the tech capital, commuting hub, and small-town community of Redwood City. Two bedrooms and one bath delight in this renovated charmer. Real hardwood floors, upgraded counters, stainless appliances and a fenced in yard with real grass are standard.\n\nA bright sunny yard with mature trees, a storage shed and covered brick patio await a discerning naturalist. \n\nIn the garage, just off the kitchen, a laundry facility with washer and dryer sit.\n\nThe kitchen is modern with lighted glass upper cabinets and wine storage. White marble look counters with grey veining bring movement and ease into this chefs kitchen. Dishwasher, refrigerator with freezer, garbage disposal, large stainless kitchen skin with pull down faucet and backyard views from this post don't disappoint. A peninsula breakfast bar, underlit toe kicks, a gas range stove and hood vent finish off this space. \n\nEat-in kitchen style dining room with backyard views is open to the living space with fireplace and entry for easy entertaining or cozy nights. \n\nRedwood City is home to \"Climate Best By Government Test\". Closer to San Carlos, this home is in a very walkable neighborhood. Enjoy Music in the Park at Stafford Park, just down the street, a great 20 minute walk in the summer months (local tip).\n\nCall this home yours before Christmas.\n\nFirst showings now booking fast for Monday Dec 21st 5pm. (SORRY NO VIEWINGS NOW)\n\nCentral Bay Area Location\nNear Stanford University/Mall/Hospital 15 min\nNear Google Mountain View 14 min\nNear Meta Menlo Park 13 min\nNear Tesla Headquarters Palo Alto 19 min\nNear Sandhill Road 19 min\nNear Palo Alto 12 min\nNear CalTrain Station 5 min (easy 15 min walk!)\nNear Starbucks 6 min\nNear In-n-Out 3 min\nNear highway 101 4 min\n(times are approximates)\n\nMust have good credit\n1 Year Lease Offered\nSorry, No pets\nSorry, No smoking\nAvailable Dec 21st\n\nHome is UNFURNISHED\nStorage INCLUDED!\nGardener INCLUDED!\nALL UTILITIES INCLUDED in one simple monthly rate $385\n1 Driveway Parking Space Reserved\nProfessionally Managed and Maintained by Terrace Associates Inc.\n\nAVAILABLE SOON FOR FIRST VIEWINGS AND MOVE-IN. Security deposit and first month's rent due at signing. Easy Click-through AuthentiSign lease! Optional 6 month lease extension possible at signing. All utilities included in one additional monthly sum. No corporate maintenance calling centers or middle men, one-stop easy reporting and contact for all maintenance.\n\n$385 monthly utilities\nNo pets \nNo smoking\nNo subletting\nRenters Insurance Required\n$30 per person application fee required\nMove-in fees include first months rent, security deposit and utility fee.\nMust have good credit\n3x monthly income to rent ratio required",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/e482f15f1dd865fcbef540acc8e804f7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e482f15f1dd865fcbef540acc8e804f7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ca61d7e3d1400e52c38e0614a76a6aca-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e568a6bdab70598e467918aaa0b017ae-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c09ee11a332e7c9418e0809038752cd4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/828b6360b84acc7c80b146aa7456e99c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/66cfc804ccffcae637915767de96b6ca-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c4ca83d07df0d7ffda58e99deae7eddb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c844dd783094dc7fe3f7500d7fee8fbf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bd35c6d4803f04a3a32f4af0511815d2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b21ceca1b5d574c8979fc03ae7be1867-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ab3409a439489e284da708245f3ca339-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/-Skruvse3e_lW38hm82bkQ~~/AAAAARA~/1EcXJtBeSC_0zybykBQAFMUX-YBY8fvhHsJg2Db2lnTDyTJzh1Rw45eE5Th8OwdX9ghU09181zkQ6j0oNoJUPw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F251-c-st-redwood-city-ca-94063-15563471%253Fnav_ids%253Dm%253A1044150528%252Cm%253A2082772395%252Cm%253A2082777741%252Cm%253A2082757799%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426011"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T17:13:57+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4595,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "273 poplar ave||san bruno",
+   "address": "273 Poplar Ave",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 5800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Discover your new sanctuary in the heart of San Bruno, CA, where contemporary living meets convenience. This charming apartment offers a perfect blend of comfort and style, providing a welcoming atmosphere that you'll love coming home to. \n\nInside, you'll find an inviting layout that maximizes space and natural light, making it the ideal backdrop for your personal touch. The standard amenities ensure a practical living experience, while the apartment's thoughtful design allows for easy furnishings and functionality. \n\nSituated in a vibrant neighborhood, this location places you just moments away from local shops, cafes, and parks, offering an easy-going lifestyle with everything you need at your fingertips. Enjoy the convenience of nearby public transportation, making your commute effortless and connecting you to the wider Bay Area. \n\nWith availability now, step into a lifestyle of comfort and convenience in this delightful San Bruno home. Don't miss the opportunity to make this space your own.\n\nFor applying through the RentRedi mobile app, please follow these steps:\n\nStep 1. Tap the \"Apply\" button.\nStep 2. Click the \"+\" icon.\nStep 3. Select whether you're prequalifying or applying.\nStep 4. Enter in your unit code: RTG-823.\nStep 5. Click \"Enter Information\" and answer the questions.\nStep 6. Click \"Send\" to submit to the landlord.\n\nThis property is using RentRedi for rent payments. With RentRedi, you can easily submit rent payments, boost your credit by reporting rent payments, sign up for affordable renters insurance, and more from the app!",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/29e013b5b54154f69403386debce983e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/29e013b5b54154f69403386debce983e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a5990b522ac8b10bd432208c9b86b7b6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/efa9de28f8ee9fd043b07f60f5d0bc90-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/75563250cfc0d550de3eb024922c05ac-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e66bbffecfbdceeb575cef971077b341-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/20d9a2bd986c91fc5635fc8bc4786ebb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/104c09a12bfc401e21031dd43ec3fed1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/61904253e9893856b181ff6c56788488-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6490d22032325fc19a8d9f018addf997-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3609648f8867fae67c38408be31b0277-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4fa8d2ae404b7c3218c3bd665aa02f58-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/MdAo-WmlYGu3cXTNpYrMgw~~/AAAAARA~/1EcXJtBeSC_0zybykBQAFMUX-YBY8fvhHsJg2Db2lnTDyTJzh1Rw45eE5Th8OwdX9ghU09181zkQ6j0oNoJUPw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F273-poplar-ave-san-bruno-ca-94066-15499279%253Fnav_ids%253Dm%253A1044150528%252Cm%253A2082772395%252Cm%253A2082777741%252Cm%253A2082757799%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426011"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T17:13:57+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5800,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "749 3rd ave||san bruno",
+   "address": "749 3rd Ave",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 5000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Refined San Bruno Living | Fully Remodeled 2BR with Private Garage & In-Unit Laundry\n\nMove-in-ready, turnkey home. Rent includes utilities, eliminating the need to establish or transfer service accounts.\n\nExperience elevated living in this beautifully remodeled 730 sq ft 2-bedroom, 1-bath residence in the heart of San Bruno. Thoughtfully designed for both comfort and convenience, this fully furnished home offers a seamless, turnkey living experience in a highly accessible Peninsula location.\n\nRare Amenities That Set This Home Apart\nThis property offers two standout features that are increasingly hard to find:\n- A private 1.5-car garage providing secure, off-street parking and additional storage\n- In-unit washer and dryer, delivering everyday convenience and complete independence\n\nTogether, these amenities create a level of ease and functionality rarely available in comparable rentals.\n\nModern Interior, Thoughtfully Appointed\nThe interior features a bright, contemporary layout with carefully selected furnishings and finishes throughout. The living area includes a Smart TV and high-speed WiFi, creating a comfortable and connected environment.\n\nThe fully equipped kitchen is designed for daily living and includes a full-size stove, dishwasher, and all essential cookware.\n\nDesigned for Productivity & Comfort\nEach bedroom is outfitted with its own dedicated workspace, offering flexibility for work, study, or personal use while maintaining a clean and relaxing atmosphere.\n\nPrivate Outdoor Living\nEnjoy the added benefit of multiple outdoor spaces:\n- A ~200 sq ft private backyard, ideal for unwinding or enjoying fresh air\n- A ~300 sq ft front yard, enhancing both usability and curb appeal\n\nPrime Peninsula Location 749 Third Ave\nPerfectly positioned for convenience and connectivity:\n- Minutes to San Francisco International Airport (SFO)\n- Close to BART, Caltrain, and major transit options\n- Easy access to Highways 101, 280, and 380\n- Near Bayhill Shopping Center, Tanforan Mall, dining, and everyday essentials\n\nThis residence offers a rare combination of modern design, functional amenities, and an unbeatable location delivering a higher standard of living in a fully furnished setting.\n\nInquire today to learn more.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/d5f647ec424d8af7462e9cec1c4b2df6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5f647ec424d8af7462e9cec1c4b2df6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/54dfaa7ed51a83cd593519731536a491-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ab84415dd5a66ce6815afe69e53cc487-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ceee8949434543675c33cdb5b5e6eb1f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/04104e8dde90b1015c6a1dabc4c5aeb3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/00f2394d29c726eb8b6c27a29b8aabda-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5820c1bb62aeacd334fcd926fac972a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/954890132c3796bbcdf5e89c587d3d59-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4ccc724cb72027f7f2f3e195af7c9436-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7650af163a7bd668a467bc1dd8d56bca-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4c0af9c8d62c0d09047e7425cf2737dc-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/eA1kh0LcSfpCjgAKhfeR-A~~/AAAAARA~/1EcXJtBeSC_0zybykBQAFMUX-YBY8fvhHsJg2Db2lnTDyTJzh1Rw45eE5Th8OwdX9ghU09181zkQ6j0oNoJUPw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F749-3rd-ave-san-bruno-ca-94066-15497235%253Fnav_ids%253Dm%253A1044150528%252Cm%253A2082772395%252Cm%253A2082777741%252Cm%253A2082757799%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426011"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T17:13:57+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "550 e weddell dr|1307|sunnyvale",
+   "address": "550 E Weddell Dr",
+   "unit": "1307",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5845,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1700,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to Encasa, a collection of luxury apartment homes available to rent in Sunnyvale, CA.\n\nWelcome to Encasa in Sunnyvale, a residential community featuring Studio, one bedroom, two and three bedroom apartment homes in Sunnyvale, CA. Spacious layouts and amenities welcome you home, along with exceptional service and an ideal location within walking distance to shopping, dining and entertainment options. Enjoy a year-round heated pool, 24-hour fitness center, extra storage options, and smart home technology in every apartment home. Thoughtful kitchens and baths with elevated finishes and fixtures offer your living space an extra touch of luxury.\n\nFloor plans are artist's rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/c9caa302fd2c578773397b192440afe2-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/c9caa302fd2c578773397b192440afe2-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/CLnnc8MCu1HYv6--Dp-jlg~~/AAAAARA~/E8hMMoA6TBJxwjhYf-h2FDYqbYu3j4XtSGYKcZGttnK0-fnhBy0kWr-MG_zNl2nd3GKY2-7rBz0yWwTROmjahZtFsLeZgqsGXHRFpkX_KP9dyC9GqXvtoHF5dGIrhrfa53LN37iQ8_IHNfRjVyqmsg~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsunnyvale-ca%2Fencasa%2FCkBWjT%2F%3Fz%26rtoken%3Dbb0acf81-4bf3-4d50-bac4-4f5841f47bc7%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121715554522af7e576f530636%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T17:13:57+00:00",
+   "last_seen": "2026-12-17T17:13:57+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5845,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex (listing text)",
    "flags": [],
    "geo": {},
    "walk": {},
