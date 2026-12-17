@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-17T02:24:50+00:00",
+  "last_run": "2026-12-17T05:17:09+00:00",
   "last_counts": {
-   "raw": 51,
-   "new": 9,
-   "updated": 6,
-   "delisted": 3
+   "raw": 4,
+   "new": 4,
+   "updated": 0,
+   "delisted": 1
   },
   "active": 35
  },
@@ -1860,6 +1860,138 @@
     "size": 3.1
    },
    "scored_price": 6950,
+   "notified": true
+  },
+  {
+   "key": "3510 farm hill blvd|3524|redwood city",
+   "address": "3510 Farm Hill Blvd",
+   "unit": "3524",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 4695,
+   "beds": 3,
+   "baths": 1.5,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Farm Hill Manor Townhomes\n3 bedroom, 1.5 bath Townhome $4,695/month $1,200 deposit\n\nWe are showing this spacious three bedroom townhome by individual appointment. Complete address is 3510 Farm Hill Blvd #23A, Redwood City, CA 94061.\n\nDescription\n\nWelcome to Farm Hill Manor! Located in Redwood City, our quiet building presents proximity to major employers, transportation corridors, and a myriad of shopping, dining, and entertainment options. Nearby mass transit options offer direct access to all major Bay Area destinations. The Redwood City Caltrain Station provides an inexpensive, hassle free commute to major employment and entertainment centers in San Francisco, the Peninsula and the South Bay. Residents have easy access to Interstate 280 as well as U.S. Route 101 and Highway 92.\n\nResidents enjoy access to many convenient amenities including a sunny community garden, tuck-under parking, on-site laundry, and extra on-site storage. All 3 bedroom townhomes have private yards and private balconies. All 2 bedroom townhomes have private decks overlooking the courtyard. The buildings have recently undergone renovations including new double pane windows, updated roofing, and new decks and balconies.\n\nFeatures\n\n New W/D outside unit- a rare find!\n Modern kitchen cabinets with tiled counter-tops.\n Kitchen appliances include microwave rangehood & dishwasher!\n LVT flooring in the living room. \n Lovely patio deck in front of unit.\n 3 bedrooms, 2 with carpet and 1 with LVT flooring.\n Modern bathroom with tub/shower. \n 2 assigned parking spaces!\n Freshly painted and cleaned.\n Laundry on-site.\n Pet friendly.\n\nWe are showing this spacious three bedroom townhome by individual appointment. Complete address is 3510 Farm Hill Blvd #23A, Redwood City, CA 94061.\n\nContact Us",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/2da11b77e6d101ee492e68628c41e250-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2da11b77e6d101ee492e68628c41e250-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/06a47ef89e7aa57a885283f5240fe036-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c7c69040773e5636d787308f4e47f94d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/638629e49a78920fd97b6ee09a57ce42-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e71485842dbd2249b4f40a2086e5794f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2f210cf930a13e7d74d8faae3a58cb94-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e31addd76c9e06fe9a7366e652fb99fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3ec154fcab0d73dbc886a16c2f074f3d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/64c2c6f7a383deba12571ac1c8daec81-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/345c3cb6ed4d8305b1fc29d39da8cc94-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5fcb8ceee4ea1bb7e5119a78578bfb5c-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/s4dsNlWU0TN4HytpubhMVg~~/AAAAARA~/kSA8p7F2319pGOHduCEdpnTtaxsMZvSeIEZEln3ahlcLD6-9nHK3wBW1w0ztIWu_Mwt3Oq3F5KvrRzzKh4rU5g~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3510-farm-hill-blvd-3524-redwood-city-ca-94061-2056312435%253Fnav_ids%253Dm%253A1062337489%252Cm%253A2082760766%252Cm%253A2082737180%252Cm%253A2710932082%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": 37.464992289796,
+   "lon": -122.249495657919,
+   "first_seen": "2026-12-17T05:16:39+00:00",
+   "last_seen": "2026-12-17T05:16:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4695,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "2026-12-17T05:17:03+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
+    "overall_quality": 6,
+    "quality_notes": "Interior photos show new LVT flooring, fresh paint, good natural light and a new W/D enclosure. The carpeted stairs and tile kitchen floor look dated. Only the living area and a kitchen glimpse are shown, with no bedrooms or bathroom. Sqft is not stated.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 6,
+    "pets_policy": "dogs_ok",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 1.5-bath townhome in the Farm Hill Manor townhome community in Redwood City, with new LVT flooring, a private yard and deck, and an in-unit-area washer/dryer. It suits Cole, Mia and Willy if they accept a dated kitchen and community living, at a price well within budget.",
+    "pros": [
+     "$4,695/month is well under the $7,000 budget",
+     "Dogs OK (listed as pet friendly) with no weight limit stated",
+     "Private yard and deck, with a fenced area visible in photos",
+     "New washer/dryer in a private outdoor enclosure",
+     "New LVT flooring, fresh paint and good natural light",
+     "Two assigned parking spaces",
+     "Close to Caltrain, shopping and dining"
+    ],
+    "cons": [
+     "Part of a multi-unit townhome community, not a standalone house",
+     "Kitchen looks dated, with oak cabinets and tile counters",
+     "Yard looks small and partly deck and concrete; the fence may not be fully dog-secure",
+     "Sqft not stated; may be under or near 1,200",
+     "Easy access to I-280, US-101 and Hwy 92 suggests possible road noise",
+     "Bedrooms and bathroom not shown",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Unit number inconsistent: the header says #3524 but the description says #23A",
+     "Pet policy says only 'pet friendly'; breed, weight limits and pet deposit or rent are not stated",
+     "Sqft not listed"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is the Feb 1 move-in date available, and what lease terms are offered?",
+     "What is the square footage?",
+     "Are there any dog weight or breed limits, and what are the pet deposit and monthly pet rent?",
+     "Is the private yard fully fenced and secure for a 50 lb dog?",
+     "Is the unit number #23A or #3524?",
+     "How much traffic or freeway noise is there at the unit?",
+     "Can we see the bedrooms and bathroom, or get more photos of the kitchen?",
+     "Are utilities included, and is there an HOA or other fee?"
+    ],
+    "v": 3
+   },
+   "score": 69.4,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": 4695,
    "notified": true
   },
   {
@@ -5130,8 +5262,8 @@
      "source": "zillow"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: rented)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "price unusually low for a 3-bed, verify",
@@ -5154,7 +5286,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-16T17:14:34+00:00",
+   "listed_checked_at": "2026-12-17T05:17:03+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the text shows the kitchen (no interior photos): white cabinets, marble-look counters, stainless appliances, skylights and large windows. It sounds updated and bright, but this is unverified marketing copy.",
@@ -47856,6 +47988,195 @@
    "walk": {},
    "details_checked": [
     "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "641 turnbuckle dr|1710|redwood city",
+   "address": "641 Turnbuckle Dr",
+   "unit": "1710",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 5195,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Live next to the water in this beautiful 3 bed/ 2.5 bath townhouse. Property is located near Whipple Avenue exit and the Boardwalk Easy access to hwy 101 and downtown Redwood City and San Carlos.\n\nUnit features:\n\n-Beautiful hardwood floors throughout\n-Double pane windows\n-Air conditioning and central heat\n-Living room with a balcony with a gorgeous view of the water\n-Kitchen with all stainless steel appliances, a gas stove and a pantry!\n-Quartz counter tops with room for 4 bar stools\n-Ample closets (linen/storage and coat closets)\n-Washer and dryer in the hallway\n-1/2 bath by the kitchen, 1 full bath in the hallway and 1 master bathroom suite\n-Master bedroom has a walk-in closet with an organizer system\n-Bedroom sizes: Master: 11'x15.5\"/Middle: 10'x10'/3rd: 10'x11'\n-2-car tandem garage with extra room for storage\n-This community permits a maximum of 2 cars per unit.\n\nThis house/property is shown by appointment only. Please call, email, or text us to schedule an appointment. $50.00 fee per application. All occupants over the age of 18 years old must submit an application. Applicants must have good credit. Gross household income requirement = 3x the monthly rent per month. Sorry, no smoking allowed. Renters insurance required. The information set forth on this ad is based upon information which we consider reliable, but is not guaranteed and therefore should not be relied upon as such. All dimensions are approximate and have not been verified by the selling parties and have not been verified by Urban Homes and Properties. Tenants are responsible for verifying school enrollment. DRE #01527725",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/17552a70bd3551e0e46c38e706b76cfc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/17552a70bd3551e0e46c38e706b76cfc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7f25f9b9e501d2ee17c48d77558acf75-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dce13fe7b5deb7aab9d38b8dabca2d5d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5ddaf8111b6d1535a796c069531b07ee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b7fbe8cf6e8699db240e1cec4d78b8c9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9ebbd46531c071850a50cd9ddd96cb65-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7429e73a00ce16e481d7a1a76164ca70-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f07577956d193d2966165a40efa45ec4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/40a9f3b26c69d118c91b57a6ea2b9659-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/37a5041c5e0eebcf7be807acffca546a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9f5ec41994e66f53caa429588fa10b6b-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/_9P9VJLgFUgCI-ltAXZiFg~~/AAAAARA~/kSA8p7F2319pGOHduCEdpnTtaxsMZvSeIEZEln3ahlcLD6-9nHK3wBW1w0ztIWu_Mwt3Oq3F5KvrRzzKh4rU5g~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F641-turnbuckle-dr-1710-redwood-city-ca-94063-122245733%253Fnav_ids%253Dm%253A1062337489%252Cm%253A2082760766%252Cm%253A2082737180%252Cm%253A2710932082%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T05:16:39+00:00",
+   "last_seen": "2026-12-17T05:16:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5195,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "546 redwood ave||pescadero",
+   "address": "546 Redwood Ave",
+   "unit": "",
+   "city": "Pescadero",
+   "zip": "94060",
+   "price": 4500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Gated Community in the Redwoods. A few miles out of town from Pescadero. Recently updated home offers a tranquil retreat from Bay Area. Enjoy living in a Redwood Forest, with Butano Creek running down the center of the canyon. stroll the neighborhood, or enjoy the trails in the canyon.Trails in nearby Butano State Park. Gate is secure 24/7 helps from your friends or mother in-law just dropping into to see you! Two story home, loft space, skylights, new appliances, large deck. open floor plan, spacious loft, laundry on lower level. Laminate floors gas heaters, and fireplace. Tons of natural light coming in thru the windows and sliding glass doors. Butano Creek is just across the road. High speed internet is available which allows Wi-Fi calling. Private roads and water system. Limited parking 2 spaces.\n\nStart with 12 month lease: if it works out option to renew\nWe run Applications thru Rentspree, ALL applicants over 18 are required to complete application.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/04825d6772d90b9cb5145295929a5465-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/04825d6772d90b9cb5145295929a5465-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ceb75c16a27cf8eb8a92ec6877488e63-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/860b74c50b3d59743167ff6dc2a3d585-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5c1b8f3eed40231b1f0197f459be880-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cb5e56668fc8be93314833f21ce31264-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c81dd7c9253f5b0ff3b7ad3313a8b65a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b3749fbb0968583d55820fdedb73e47a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/28537bee1b4b090d8f8af7957768c7d6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b04e91d797f3cfd56477037c62e90228-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8cb74dc11f80c608e9da2fe98e37d665-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e7110a2ac045f32a9e7797bee3df3cde-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/tO2BbvL5S6xDOqjhbuRPMw~~/AAAAARA~/kSA8p7F2319pGOHduCEdpnTtaxsMZvSeIEZEln3ahlcLD6-9nHK3wBW1w0ztIWu_Mwt3Oq3F5KvrRzzKh4rU5g~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F546-redwood-ave-pescadero-ca-94060-15604053%253Fnav_ids%253Dm%253A1062337489%252Cm%253A2082760766%252Cm%253A2082737180%252Cm%253A2710932082%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T05:16:39+00:00",
+   "last_seen": "2026-12-17T05:16:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2410 whitman way||san bruno",
+   "address": "2410 Whitman Way",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 5975,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Property Description\n\nLocated in the peaceful and desirable Crestmoor neighborhood of San Bruno, this beautiful single-story home offers comfortable living in a quiet residential setting.\n\nThis spacious three bedroom, two bathroom single family home features a welcoming living room, a separate dining area, and a functional kitchen. Conveniently located near local schools, shopping centers, recreational areas, and running trails, the property also offers easy access to major freeways, including I-280, US-101, and Highway 35.\n\nProperty Details:\n\n3 Bedrooms\n\n2 Remodeled Bathrooms\n\n2 Car Garage\n\nAdditional 2 Curbside Parking Spaces\n\nInterior Features & Amenities:\n\nHardwood Flooring\n\nSpacious Living Room\n\nDining Room\n\nFireplace\n\nCentral Heating System\n\nRefrigerator and Freezer\n\nDishwasher\n\nGarbage Disposal\n\nGas Cooktop and Oven\n\nWasher and Dryer\n\nKitchen Pantry Closets\n\nAdditional Garage Storage Space\n\nEnjoy the comfort of this inviting home in one of San Bruno's most desirable residential neighborhoods, with convenient access to everyday amenities, recreational areas, and major transportation routes\n\nProperty Address: 2410 Whitman Way, San Bruno, CA\n\nProperty Type: Single-Family, Single-Story Home\nAvailability: February 1, 2026\nMonthly Rent: $5,975\nSecurity Deposit: $5975\nLease Duration: 12-month minimum lease agreement\n\nUtilities: Tenant is responsible for all utilities, including water, PG&E (gas and electricity), garbage, cable, and internet.\n\nRental Requirements:\n\nProof of steady and verifiable income is required.\n\nNo Smoking Allowed.\n\nNo pets Allowed.\n\nLocation: Located in the peaceful Crestmoor neighborhood of San Bruno, with convenient access to local schools, shopping centers, nearby running trails, and major freeways, including I-280, US-101, and Highway 35.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/dba72b1443d602419ebd7ceea261a92c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dba72b1443d602419ebd7ceea261a92c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d2b085c4da175f7203ae0fdc32b6382e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dc504318866df8701f1f48e4c67cda29-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ceec76b5fff122e6752637560e63864c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fcb665caa9e6e5b659139a048d778762-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ffbf5a7c933c1e01073152100df66282-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/803bc64f025c5d7e3a6373a5f27097e2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/edad4127e5931d9d635500fb85fc8ba5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/03fbc0bb60e8991bb9a21f36f35805cb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/800bb6f1e516138de1d00d09510592cc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/23ed77af8736b3118a864a4009d646ba-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/3IyLRuNdQTV4N-56IJp7SQ~~/AAAAARA~/kSA8p7F2319pGOHduCEdpnTtaxsMZvSeIEZEln3ahlcLD6-9nHK3wBW1w0ztIWu_Mwt3Oq3F5KvrRzzKh4rU5g~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F2410-whitman-way-san-bruno-ca-94066-15494813%253Fnav_ids%253Dm%253A1062337489%252Cm%253A2082760766%252Cm%253A2082737180%252Cm%253A2710932082%2526alat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797409791349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T05:16:39+00:00",
+   "last_seen": "2026-12-17T05:16:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5975,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
