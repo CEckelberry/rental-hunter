@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-17T20:19:28+00:00",
+  "last_run": "2026-12-17T23:16:10+00:00",
   "last_counts": {
-   "raw": 34,
-   "new": 8,
-   "updated": 5,
+   "raw": 10,
+   "new": 6,
+   "updated": 1,
    "delisted": 0
   },
   "active": 39
@@ -1218,7 +1218,7 @@
    "lat": 37.465691252146,
    "lon": -122.236224947201,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -34401,7 +34401,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-16T14:18:13+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -43205,61 +43205,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4587:teneast",
-   "address": "6tenEast",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4593,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS",
-   "photos": [
-    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2b6dcn06az04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T20:20:55+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 4587,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 4593,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:santa clara:2:4402:tuscany",
    "address": "Tuscany",
    "unit": "",
@@ -47221,7 +47166,7 @@
    "unit": "",
    "city": "Redwood City",
    "zip": "94063",
-   "price": 4097,
+   "price": 4110,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -47245,11 +47190,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T20:18:44+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
      "price": 4097,
+     "source": "trulia"
+    },
+    {
+     "date": "2026-12-17",
+     "price": 4110,
      "source": "trulia"
     }
    ],
@@ -49797,7 +49747,8 @@
    "available_date": "",
    "description": "Just the place you're looking for! Come and see!",
    "photos": [
-    "https://images.craigslist.org/00M0M_kQ8ByX1Xive_0iO0ea_300x300.jpg"
+    "https://images.craigslist.org/00M0M_kQ8ByX1Xive_0iO0ea_300x300.jpg",
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/mZ4HLkVekezMdEqEPdqCTM"
@@ -49811,7 +49762,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-17T20:17:43+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -50033,7 +49984,7 @@
   },
   {
    "key": "fp:sunnyvale:2:4589:",
-   "address": "",
+   "address": "6tenEast",
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
@@ -50045,7 +49996,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "6tenEast. SPECIALS",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v62o6hcv0jyj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7e330370-f40c-4088-a04f-8a9db3f08c36&mid=a3b849de-c272-4a3b-ad36-446f312902be&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-17T18%3A35%3A25Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=443&bsft_lx=60"
    },
@@ -50057,9 +50010,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-17T20:17:43+00:00",
+   "first_seen": "2026-12-14T20:20:55+00:00",
    "last_seen": "2026-12-17T20:17:43+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4587,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4593,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-17",
      "price": 4589,
@@ -50169,6 +50132,336 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1540 hudson st|302|redwood city",
+   "address": "1540 Hudson St",
+   "unit": "302",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Features of this massive apartment include:\n\n- Large living room with sliding glass door that leads to private balcony\n- Updated kitchen includes generous cabinet space and brand new stainless steel appliances, including a dishwasher\n- Dining area off kitchen\n- Primary bedroom with updated ensuite bathroom\n- Full updated guest bathroom with shower/tub combo \n- One parking space included\n- Electric laundry hookups \n- Shared laundry room on-site\n\nLocation:\n- Short distance to Target, Costco, Safeway, CVS, and other retailers\n- Convenient access to Highway 101 and Highway 280\n- Walking distance to shopping and restaurants\n\nLease Terms:\n-12 month lease\n-Water and garbage are included\n-Small pets permitted with additional deposit and pet rent\n-No smoking anywhere on the premises\n\nSF City Rents\nDRE# 02187202 (please don't use the DRE# to request a showing; instead provide the property address: 1540 Hudson St. Unit 302)\n\nAll data is obtained from various sources and is deemed to be true and accurate but is not guaranteed. All information is subject to change at any time and should be independently reviewed and verified for accuracy. Broker assumes no legal responsibility for errors or omissions in this ad or any syndicated ads on third party websites.\n\nApplications submitted before viewing the unit, or via third party websites will not be processed; a valid application link will be provided at the showing.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/a21cceadebaaef0a8b77de179b7d19f0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a21cceadebaaef0a8b77de179b7d19f0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e606bef76d74182ec4a44b2f1ac776a7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/45472d00dee6979e6926a585edf9d723-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b1964386c32f3ac5de10858bc7ea9fff-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fefa22a3ac4ec77cb6a7e2b7b9153e43-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4b2a8db3a2131512776fc9e2c87b0327-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0846efc1a059d9814e93ecc9624ad46-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ba616ea10914fcf802db266c3f20c9cf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/236b27442564f1991cc3f291cc46f390-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c7b7b99c3e290d88d9beb68c90853164-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c83809287c64ca2b5fce92e987003d21-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1540-hudson-st-302-redwood-city-ca-94061-2119368731"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3991 coronado way||san bruno",
+   "address": "3991 Coronado Way",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 5250,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "The property's location offers easy access to Skyline 35 and the 280 Expressway and is less than 20 minutes from San Francisco. This corner family home has beautiful hardwood floors, is painted throughout, and features a remodeled, updated kitchen with stainless steel appliances. It has new cabinets, drawers, quartz countertops, and a spacious kitchen sink. Both bathrooms are tiled. It is 1,160 sq ft with 3 bedrooms and 2 baths, plus access to a spacious enclosed rear deck off the kitchen area that offers a scenic view and is ideal for entertaining. The rear yard is fully fenced and landscaped, includes an extra storage shed for the tenant's use, and comes with a monthly gardening service. The 2-car attached garage and washer/dryer are shared with the tenant in the in-law unit; access is limited to the garage doors. The downstairs in-law tenant will not have access to the upstairs home. The property has functional solar panels that are paid for and were recently serviced. As a result, PG&E invoices are very cost-efficient.\n\nPlease note that the owner is currently remodeling the in-law unit in the garage; work will be completed by April 15, 2027, or sooner. Once the project is complete, the in-law unit will be listed for rent. To view this beautiful corner home, please get in touch with Larry D. Fisher of San Mateo Real Estate, Inc. to schedule a viewing appointment.\n\nThe tenant is aware that the owner is currently remodeling the in-law unit in the garage to reclassify it as a JADU. Once the project is complete, the property owner will list the property for rent. The project is expected to be completed by April 30, 2026. The property owner installed functional, highly efficient solar panels on the roof to reduce the monthly PG&E bill.\n1. Applicant must have a FICO credit score of 700+. Applicant to provide their FICO score.\n2. Applicants must provide 2-3 months of payroll statements up to the current date.\n3. Applicants must have Employment history of 3+ years in good standing to the current date.\n4. Applicants must have a residency history of 3+ years to the current date in good standing.\n5. Once the applicant has been selected, the owner will provide online instructions for the tenant to set up their Online Rent Manager account to pay all move-in funds and monthly rents.\n6. No Smoking and No Pets are allowed. Photo IDs are required (DMV License, State ID, or Passport) and must be current.\n7. The owner provides Professional Publishing lease/rental applications for tenants' use.\n8. The lease term will not be less than 12 months. All adults must complete lease applications.\n9. Applicant's gross monthly income must be equal to or greater than 27% of the tenant's gross monthly income.\n10. Applicant to provide a brief synopsis about themselves and the reason for their move.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/7ed0c460b9983179955f4df7b5a0d7a2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7ed0c460b9983179955f4df7b5a0d7a2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1712883120c0b14a91a5139cae77a4c6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fb5b2cd474ca68578954f6e2bc0ea700-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c45e28f0051d7a620bdcc648f26d4ffb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7193fa8e9953f95f4b20dfef5038485a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4c1754a7a0e544a9c50b94bcbfd84f2d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/024dd3a255d5a4c831cce2e535018efc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58fa67058e7fbb69641bcece8c36852a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5d6d5caa5bcf2cec94ad1aa5eaa560ed-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9b9b193b80865423cd6d7fe8c77d4d22-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/30969400ed964197d798832aad015306-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/3991-coronado-way-san-bruno-ca-94066-15490279"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 5250,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "889 santa rita ave||los altos",
+   "address": "889 Santa Rita Avenue",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "",
+   "price": 3950,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/935142241/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/TtofK1MeCikSblftcKV5Yg~~/AAPDZhA~/Ye1xFe9R6kZct_n9lt3xQsQdz3ew0PWLG7Yb2qCpZAipUiYq9raEX5FvBVCJDreoL1SzfLJ_5buJ1-Ps3hFHPbwL904RRYzdtABwTuTtjOI2o8I2yEpksiGdzJcnmG7pDeDiDcIrYPLYnq-89q7LxK_Nmqu7ViBkhXcEUJqoMpvTY6tpRDURWCQZzOynAetP9eNHJXjWvK9Exdk8VP0Tbnr54rx-EZJSrr0DQ7VExpQpdC26GPoBKdr8N6fFSsA2bPrMRIi1DMI4ZBRU4tTnHF2VWBJ4hZZwlbaMw_fVCMLLhmHQS4A6R2lQFqUDxxk3wLvovtFDANGL6lDZRsNSYqet-EociyuO4_Sop3CKIAyCDX32oZV42fE3mbVCD5Pz3N9uxDcQcMPIh4iEG6w5VQ~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3950,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2380 homestead rd|3205|santa clara",
+   "address": "2380 Homestead Rd",
+   "unit": "3205",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/942311408/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/cQV3U35MRCtJN1IW-BPv8g~~/AAPDZhA~/i4FH8yKzxLpId2L--safK9t-CqYjyRoTHAdPjHcPg8qR1TSED-a9G7XJK_fIkR41qOkPqqdScNB5syu84CfKF8W-t77DO57NT_VJ6GaXe3oAr2MuV8RYUfK6How04O778LKWjXd2y9QPhLpm6S5Fmp8OTGTUfEI6q1xLjmi9Y6mNrYWdEKf-IkSbvTAE-SmFvfPZ-_UsTI7YTFrwuzMmr_VJbINheJaj2_aJxTdUEUViU2_SHHSDdSd4MnEAIk0X7cY1y8sxtx7ffmcevXuOygA5LVy9xAOpG0YBg_mEnxexl0pJ2ZwTmjl5WTNN4Hmpft2PUjbiucDC6EWz2T5GB6FMJbsmSFWzfhESk_EoptIkbLx_l1vhNFovqTFyqySI"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20154 knollwood dr|main|saratoga",
+   "address": "20154 Knollwood Dr",
+   "unit": "MAIN",
+   "city": "Saratoga",
+   "zip": "95070",
+   "price": 3700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/942383349/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/4FmOWT4xq9qnnoFFYrSpEg~~/AAPDZhA~/LitUPvn6TJc8XlyUhYOmEnxjFPWDzk1cpt0oCqIcTemic8IrNM83Lb6PQehMH58v7P8yEtY-RFWwhShbNF7MP_3eg5bMDwHDSMvFhrC40_oukQF0VA__F7udAwPAjQ8_3RL2ei0SmT0HA5UoD_Ox8SMhZhtuSEs8qI5t87LTlDe5eFD76nOT1sV04QuQfTMBAj4zA3ndXjEQzHJOBXTOhmye9dNUAM-8KXU7QELSxmFXlicoSob1QNK7PY2s8txuOiURcyOIghw92ezzSQuzzo9-uXeedLh9uPB_0yqYG_oD6exCKwV3PLE_pSveaJ-_07RcZRaF2mLkzsuEOst6bmD9p62Uf8KZp3OwhmdFmOhG1mx7igp-Y_mIkYAB-QI0HTOUxesAOU3qd2iG-rM7vg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.29001271754,
+   "lon": -122.026077597377,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3700,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Saratoga)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "498 bevans dr||san jose",
+   "address": "498 Bevans Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95129",
+   "price": 4800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/942415815/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/gnR1b3tuB2U2COKu5TMn5g~~/AAPDZhA~/VUHDxk2dqpVgz6zENuF48kdjT3q2s_TARlICWFLe3wt6lR6TiaQ0O4dx0Snvj8I6YbPjFBjY4N0_FfbACQNHN0Wgakioo2Jlk5_rizNhcK--vhfdPRm8kMCR50J7F79JiVNQ4qIqehhpHOe48NnKZKT-wJyNmH03kuYJ7nuC3Y8QVd4bAVAgO0iKDEBtnimaKb8LIbWoNoWEX9GvWE4y0BANNHQVqC_Z97oNMxfaWNAI3TuD5Df9j58H2CzSZTP1LfqghcQb872_LnulcBzPpO1yUUo-HW6lNp2T4IBRWchyF3rCdLukx-aKQB7yoBk0sfsPUfHHKPGXT1L4zJPJ_20Qz0sdCO3E81mHbfRJd4N-6PyYfKVtwufZdq0p8NuV"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.317867487177,
+   "lon": -121.994215970817,
+   "first_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-17T23:15:01+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4800,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
