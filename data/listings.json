@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-18T20:18:31+00:00",
+  "last_run": "2026-12-18T23:16:40+00:00",
   "last_counts": {
-   "raw": 18,
-   "new": 10,
+   "raw": 12,
+   "new": 9,
    "updated": 3,
-   "delisted": 1
+   "delisted": 0
   },
-  "active": 37
+  "active": 38
  },
  "listings": [
   {
@@ -4046,6 +4046,134 @@
     "size": 4.0
    },
    "scored_price": 6350,
+   "notified": true
+  },
+  {
+   "key": "11037 linda vista dr||cupertino",
+   "address": "11037 Linda Vista Dr",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 6750,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "11037 Linda Vista Dr, Cupertino",
+   "photos": [
+    "https://img.zumpercdn.com/873631978/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/EKqqUyd2FQ10wmtE6nhmig~~/AAPDZhA~/izLCMHl6vvtXN16yrsKmM0FyF7NpeXNJzQM7L9dxknzFGNvCRUdHtRy-o9wrjNcb_O5EO6euVO7ypBiS3oHB75b2F5qRDd2QF4vXwMr_vDzYWppJ2CJb0g_bTPQi2CuXMrwqArfWHv7OEfgVW_w1iy-hzMk8ZF2sqcr1OeRx-Ud5itXafnQqm8lZU6p07DbfbzPmgLqFpl0lXvbYS1zU-8rVaLE33PjYSuUTGJWn0TO-PMYmb9Mgy4-L1ZndJ_8Jt4hGMekpK8TQ937G1q24J30GeYmOoaGPE2y78xH9wPd7oiB36VGE2xfPnwkdFWPqn54q6B7aRusnh2QICy-Qc6zzjLmOGQSu3ZM2ifYNkKb7zlxv51MzWgPgWuc8v6Ta"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.308277315256,
+   "lon": -122.059582000137,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6750,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.83,
+    "freeway_name": "CA 85",
+    "arterial_meters": 1795,
+    "arterial_name": "Stevens Creek Boulevard",
+    "rail_meters": 800,
+    "street_name": "Linda Vista Drive",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description. The only photo is an exterior, so there is no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. It shows a tidy mid-century ranch with a tile roof, brick chimney, 2-car garage, stamped-concrete driveway and mature landscaping. A nice facade says little about the interior, so capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath single-story ranch-style house in Cupertino at $6,750/mo, shown with one exterior photo and no description. It could suit Cole, Mia and Willy on location and the likely house type, but almost everything else is unverified.",
+    "pros": [
+     "Looks like a detached single-family ranch house with a 2-car garage",
+     "3 beds and 2 baths, meeting the bedroom requirement",
+     "Residential street, not a cul-de-sac, about 0.83 mi from CA 85 and 1.8 km from Stevens Creek Blvd, so likely fairly quiet",
+     "Rent of $6,750 is within budget and the normal Cupertino range",
+     "Fenced side area and mature landscaping are visible, so there may be some yard"
+    ],
+    "cons": [
+     "No interior photos, so kitchen and condition are unknown",
+     "No description, square footage, availability date or pet policy",
+     "Not a cul-de-sac",
+     "Yard size and fencing for a dog are unclear",
+     "Rail line about 800 m away could mean some train noise",
+     "Walkability unknown, no walk score"
+    ],
+    "red_flags": [
+     "Listing is extremely thin: address only, no description, no square footage, no pet policy",
+     "Pet policy not stated, so dogs are not confirmed"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What pet deposit or rent applies?",
+     "Is the backyard fenced and private, and how big is it?",
+     "What is the square footage and is the home available for a Feb 1 move-in?",
+     "Can we see interior photos or tour the home, especially the kitchen?",
+     "What is the lease length and are utilities or gardening included?",
+     "Is there any noise from the nearby rail line or CA 85?",
+     "What is the condition and age of the appliances, and is there laundry?"
+    ],
+    "v": 3
+   },
+   "score": 61.5,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 6.2,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6750,
    "notified": true
   },
   {
@@ -21667,7 +21795,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 3914,
+   "price": 3895,
    "beds": 2,
    "baths": 1.5,
    "sqft": null,
@@ -21695,7 +21823,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-13T02:27:42+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -21711,6 +21839,11 @@
      "date": "2026-12-12",
      "price": 3914,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-18",
+     "price": 3895,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -26627,28 +26760,32 @@
    "price": 3000,
    "beds": 2,
    "baths": 1,
-   "sqft": null,
+   "sqft": 1240,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
    "description": "Kentfield, Redwood City. 2 Beds | 1 Bath.",
    "photos": [
     "https://img.zumpercdn.com/837767350/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/935607605/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/935607605/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00s0s_20Y48COJbDH_0CI0t2_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vh216eck0hol04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b0644621-a164-4b4f-a854-cb47f3a2c0d2&mid=62b2e0f5-29c4-4972-ab76-35e38b3c01b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-03T23%3A51%3A41Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vh216eck0hol04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b0644621-a164-4b4f-a854-cb47f3a2c0d2&mid=62b2e0f5-29c4-4972-ab76-35e38b3c01b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-03T23%3A51%3A41Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-charming-woodside-plaza/gVh7oaqL5BpKB1VF1zEadZ"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -52596,12 +52733,13 @@
    "beds": 2,
    "baths": 2,
    "sqft": 1052,
-   "property_type": "unknown",
+   "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Charming 2-Bed, 2-Bath Single-Family Home on a Spacious Lot in Prime Sunnyvale!",
    "photos": [
-    "https://img.zumpercdn.com/942548774/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/942548774/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/942548774/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vj2x6gc40yi104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45a672a0-4b1d-4f0d-9e91-57b848367e97&mid=eff99437-ba13-4c22-b320-42683c4000dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-18T18%3A24%3A08Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
@@ -52610,12 +52748,13 @@
     "zumper"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -52987,6 +53126,473 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3324 bay rd||redwood city",
+   "address": "3324 Bay Rd",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 6495,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully constructed, newly built 3-bedroom, 2- bathroom home combining modern luxury with everyday convenience. Open-concept layout featuring a gourmet kitchen with brand new applicances and refrigerator, perfect for cooking and entertaining. Oversized rooms add comfort to your living space. Gated parking.\n\nConvenient access to schools, freeways, restaurants and Delucchi's Market.\n\nMinimum 1-year lease.\nTenant responsible for all utlities.\nNo smoking.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ac50a691eb1b19918ded099e8f817413-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ac50a691eb1b19918ded099e8f817413-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e2dc5fb22a3b5c91e1afbc6f487243f9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f335c82f70d4d2dc2bb6a61b174f01db-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1f2f9f965947885de409265e102aaba5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b2452f8f7a291d2897ba4e46da00ff39-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3de1e85deb4521efff000969aeb6eb7a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c89384e6ef3d1933b9f79defca3ca19a-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/-4W7_Io-41uCTPNqHgu9ww~~/AAAAARA~/mtOTrP7fpLDSLoAuCoTGmDV15-djvuBb3H9aHf7-qalsNb8lJe97ICRNyWjXPHZ0XO9dQ1n98l6kYQm5GiAIWg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3324-bay-rd-redwood-city-ca-94063-15568164%253Fnav_ids%253Dm%253A1001475395%252Cm%253A1001470909%252Cm%253A1044687334%252Cm%253A2082758895%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797582667725"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6495,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "700 bair island rd||redwood city",
+   "address": "700 Bair Island Rd",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 5025,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Villas at Bair Island offers 1-2 bedroom rentals starting at $5,025/month. The Villas at Bair Island is located at 700 Bair Island Rd, Redwood City, CA 94063 in the Bair Island neighborhood. See 3 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/a321d6b52e7aafcdefe0f389ba046674-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a321d6b52e7aafcdefe0f389ba046674-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/LmmmMTyN5hx0lL5JS8hsGw~~/AAAAARA~/mtOTrP7fpLDSLoAuCoTGmDV15-djvuBb3H9aHf7-qalsNb8lJe97ICRNyWjXPHZ0XO9dQ1n98l6kYQm5GiAIWg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-villas-at-bair-island-700-bair-island-rd-redwood-city-ca-94063-1001470909%253Fnav_ids%253Dm%253A1001475395%252Cm%253A1001470909%252Cm%253A1044687334%252Cm%253A2082758895%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797582667725"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 5025,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "801 marine pkwy||redwood city",
+   "address": "801 Marine Pkwy",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 3975,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Indian Creek Apartments offers 1-2 bedroom rentals starting at $3,901/month. Indian Creek Apartments is located at 801 Marine Pkwy, Redwood City, CA 94065 in the Redwood Shores neighborhood. See 5 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/84fedb6f850dca5bb0c99d01e0f5b247-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/84fedb6f850dca5bb0c99d01e0f5b247-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/dqsmY2SDWtI-Z5tdXUFzPA~~/AAAAARA~/mtOTrP7fpLDSLoAuCoTGmDV15-djvuBb3H9aHf7-qalsNb8lJe97ICRNyWjXPHZ0XO9dQ1n98l6kYQm5GiAIWg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Findian-creek-apartments-801-marine-pkwy-redwood-city-ca-94065-1001475395%253Fnav_ids%253Dm%253A1001475395%252Cm%253A1001470909%252Cm%253A1044687334%252Cm%253A2082758895%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797582667725"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3975,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2 pacific bay cir||san bruno",
+   "address": "2 Pacific Bay Cir",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 3431,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Pacific Bay Vistas offers Studio-2 bedroom rentals starting at $3,431/month. Pacific Bay Vistas is located at 2 Pacific Bay Cir, San Bruno, CA 94066. See 4 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/81ce539b423ff92fa9aec39f7e1839ff-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81ce539b423ff92fa9aec39f7e1839ff-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/ZtMznraHPidwJGZCcbTOzQ~~/AAAAARA~/mtOTrP7fpLDSLoAuCoTGmDV15-djvuBb3H9aHf7-qalsNb8lJe97ICRNyWjXPHZ0XO9dQ1n98l6kYQm5GiAIWg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fpacific-bay-vistas-2-pacific-bay-cir-san-bruno-ca-94066-1044687334%253Fnav_ids%253Dm%253A1001475395%252Cm%253A1001470909%252Cm%253A1044687334%252Cm%253A2082758895%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797582667725"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3431,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/anUccg1wtTXhg_T9O3pU3w~~/AAPDZhA~/3Y0tNUDtdAOCxt99PfJkaxZ73-A-vzNACegzW7bECDmMxZFQiGdkmJD6X43aes4uGNXNh-NfnisHhUd1Hp_lRgIoaAZgypy4RiJMfNrz-vPdTO21JqL7aokHZs86gWImjh6JQDMGR91ZTryfWio4srI5d4rD974c5pZmoypwRqGkY5wIgoas9Z9aGS7YlZZG1jzpyOe5ahH0ryWMl_WeICGWgBj2jKzE97qi5Q8KgQbmyi3N3MTx1c3WdvsGFOlDjU6x4NGqhNtx1ZTpMuqOVggeGk6hH4REMRtFv4hW3caQ4w1z6gvIH3CpbyuMr7vAM2Q__rbLZyEzpCyfdzAnsi6rN5S856ieiuMVTSswY8tzo9UvBI3CDQJQ_u8aej5PA_I0y5nDkIxmqzJaweLybw~~",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 4500,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1000,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Modern Backyard ADU 1000sqft 2br 2 ba",
+   "photos": [
+    "https://img.zumpercdn.com/936290680/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/anUccg1wtTXhg_T9O3pU3w~~/AAPDZhA~/3Y0tNUDtdAOCxt99PfJkaxZ73-A-vzNACegzW7bECDmMxZFQiGdkmJD6X43aes4uGNXNh-NfnisHhUd1Hp_lRgIoaAZgypy4RiJMfNrz-vPdTO21JqL7aokHZs86gWImjh6JQDMGR91ZTryfWio4srI5d4rD974c5pZmoypwRqGkY5wIgoas9Z9aGS7YlZZG1jzpyOe5ahH0ryWMl_WeICGWgBj2jKzE97qi5Q8KgQbmyi3N3MTx1c3WdvsGFOlDjU6x4NGqhNtx1ZTpMuqOVggeGk6hH4REMRtFv4hW3caQ4w1z6gvIH3CpbyuMr7vAM2Q__rbLZyEzpCyfdzAnsi6rN5S856ieiuMVTSswY8tzo9UvBI3CDQJQ_u8aej5PA_I0y5nDkIxmqzJaweLybw~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 4500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1000 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/2zz1Q9QI9Dli-cG5dy7OjA~~/AAPDZhA~/KxeCvzo3VacYUTze3_g_lFcFWRclU4tCMVm8SmaqfCL2STBEHg8FmaoDmZg9INM6mhHl-dqLL25CE6G4gTssG_RCejNF4S3ApP4PdAd7ggZzMG1ESSi0mWgWmlDFPPK8IScnEusFLZcQ4BehG8VCTEv_fgaRB0A3J6zMh8SAlHSQ4KCn4XD6Sd-OkJVKhMZ8Isvw1qHicrNzBmgX4L5NSH-xnPMocxhIy6XyGJ5hhp_vqa1ceXxgolJKxeCO1AHGIwB-sn1ljS7TXBv1-MhHrje3HKqIBp72_OEKTmYh6cQfWYGSrHk2jwqZmpLwkFQwUzCtWAcXBdR_qrrpzEKfeQnEVwN5W5J_n5etQ_UnOnFV4Ai0w8Yd6M5AQ5V0M05tHy82MkVbrIgeDbqhLHVzFw~~",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 6800,
+   "beds": 4,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "Available Now",
+   "description": "Updated 4BD/2BA Home Close to Cupertino Apple Campus - Available Now!",
+   "photos": [
+    "https://img.zumpercdn.com/942489422/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/2zz1Q9QI9Dli-cG5dy7OjA~~/AAPDZhA~/KxeCvzo3VacYUTze3_g_lFcFWRclU4tCMVm8SmaqfCL2STBEHg8FmaoDmZg9INM6mhHl-dqLL25CE6G4gTssG_RCejNF4S3ApP4PdAd7ggZzMG1ESSi0mWgWmlDFPPK8IScnEusFLZcQ4BehG8VCTEv_fgaRB0A3J6zMh8SAlHSQ4KCn4XD6Sd-OkJVKhMZ8Isvw1qHicrNzBmgX4L5NSH-xnPMocxhIy6XyGJ5hhp_vqa1ceXxgolJKxeCO1AHGIwB-sn1ljS7TXBv1-MhHrje3HKqIBp72_OEKTmYh6cQfWYGSrHk2jwqZmpLwkFQwUzCtWAcXBdR_qrrpzEKfeQnEVwN5W5J_n5etQ_UnOnFV4Ai0w8Yd6M5AQ5V0M05tHy82MkVbrIgeDbqhLHVzFw~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6800,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (unknown city)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20128 stevens creek blvd|212|",
+   "address": "20128 Stevens Creek Boulevard",
+   "unit": "212",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "20128 Stevens Creek Boulevard Unit 212 - 212",
+   "photos": [
+    "https://img.zumpercdn.com/942555473/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/zGrZjWvtCu2opCR5qBgYKQ~~/AAPDZhA~/dhWRy5TlQp2lTMYHbXOt3hpyGdQPWsnUNaYkkAFp6cginWUkb3_XbRSuJiF6o_lwwp3kRTfMiqIdwG-zm113ybdmPMWivbAgI92m6Ejn6EjGDC-_of9IUsBDtUeuhHiKY59J_wQ-x8UktKqoGMULzu9s5wsGMQ9ofDdQ561fdzLCNOpe7i9MEwAeZMQJptMj0nbnAkS36rjkvxtrV_0vb3TDZ_VvpfxhLFFtqOGsWWFS-W2i1y3jIJ0mGebPcZ9ogSOaOUjJAfKdwY65chJ_V7v8Xrk5xl7PJKVl9KYtdqQiwkwEPtjtqUPO-AwzCQoutKvV4Z8M782fdxtupLosmPXueovcfp4IWUDBEgeuO5ClEYhBBSdwAp68O0A00GJy"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.3224923,
+   "lon": -122.0255587,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 5500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "One photo shows an updated kitchen: stainless fridge, gas range, microwave, quartz counters, cherry cabinets, under-cabinet lighting and a peninsula. It looks clean and modern but fairly compact, and storage and pantry space are unclear.",
+    "overall_quality": 6,
+    "quality_notes": "The only photo is the kitchen, which is clean and well kept with newer finishes and wood-look flooring. Nothing shows the rest of the unit, the light or the layout, so quality is capped at a modest score.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "condo",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "This is a 3-bed, 2-bath unit (#212) on Stevens Creek Boulevard in Cupertino, likely in a multi-unit condo or apartment building, with an updated kitchen. It suits renters who want a newer-feeling unit and can accept a busy-road location with no clear yard.",
+    "pros": [
+     "Updated kitchen with stainless appliances, gas range and quartz counters",
+     "3 bed / 2 bath at $5,500 is within the normal Cupertino range",
+     "Cupertino location with likely good walkability and access to shops"
+    ],
+    "cons": [
+     "Stevens Creek Boulevard is a major busy arterial, contrary to the quiet-street wish",
+     "Unit number suggests a multi-unit building, so likely no private yard",
+     "Pet policy not stated",
+     "Square footage not listed",
+     "Only one photo and almost no description",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Very thin listing: the description is only the address and there is one photo",
+     "Pet policy unknown, and building rules or weight limits could be a problem for a 50 lb dog",
+     "Could be an apartment-style complex, which Cole and Mia want to avoid"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction? What are the pet deposit and pet rent?",
+     "Is this a condo in an HOA building or an apartment complex?",
+     "What is the square footage?",
+     "Is there a private patio, balcony or yard?",
+     "Is the unit available around Feb 1 and what lease terms are offered?",
+     "How loud is traffic from Stevens Creek Blvd, and which way does the unit face?",
+     "Are parking and in-unit laundry included?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 5500,
+   "notified": false
+  },
+  {
+   "key": "979 asilomar ter|1|",
+   "address": "979 Asilomar Terrace",
+   "unit": "1",
+   "city": "",
+   "zip": "",
+   "price": 4450,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "979 Asilomar Terrace - 1",
+   "photos": [
+    "https://img.zumpercdn.com/737076096/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/wt4tidE4uLz96UZjgIFasA~~/AAPDZhA~/PIdFRJo2NAhj_yGbZU-zW-RB2cP97cmwfiEwovWHYqdjnQMk4wx-bg2S1WmwblCNYf34_e58BYeKKXcXizmQsYpHodtBZ9HbYyCj6KvxWHVpKtMu2c6a4ddxh90BzN0ZC8OhPB88r_c2-Z8k0jkbxZR0ysyB7GYKzQ_sjX5Prdy2UtP72DATfR7VK0CLS4TZLSrNP2Jrty9Tis_WhPf6N4eqcmAHGCOCQgWsgVC5jtGuOQ7eEccR38OmPdPbfH0kKA2EWhm20ASZlvZRmKPfNgZSZCIVB4zrFFJj14sXDD3mx8I36KeKvwrCnCDlVqUSh7iTMXWuFQ3LBszpIKCVSg5qi7RTtDvnrpcawsbXmQiH_mT6so8ukzrnIpNe0VidFZof46ePkudj1ti1TbwhWg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-18T23:14:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 4450,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
