@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-18T14:23:21+00:00",
+  "last_run": "2026-12-18T17:15:25+00:00",
   "last_counts": {
-   "raw": 75,
-   "new": 12,
-   "updated": 14,
+   "raw": 11,
+   "new": 6,
+   "updated": 0,
    "delisted": 0
   },
   "active": 38
@@ -4486,7 +4486,7 @@
    "lat": 37.38178001454,
    "lon": -122.051943588886,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -30221,111 +30221,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/v82m64c90j9m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 3769,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Summerhill Park, Sunnyvale. SPECIALS. 3D TOURS. 2 Beds | 2 Baths. $3,769. Call (562) 330-4039.",
-   "photos": [
-    "https://img.zumpercdn.com/932202959/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v82m64c90j9m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-05",
-     "price": 3779,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-06",
-     "price": 3769,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/v32g6ocs0my004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4129,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Briarwood, Sunnyvale. 3D TOURS. 2 Beds | 2 Baths. $4,129. Call (559) 384-3363.",
-   "photos": [
-    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32g6ocs0my004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a0c797f4-e3ad-4e0c-bb29-dd02ac93f93a&mid=e88986c9-0d9e-4f17-bff3-fb8a9551af90&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-05T23%3A49%3A44Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-06T02:30:00+00:00",
-   "last_seen": "2026-12-06T02:30:00+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-06",
-     "price": 4129,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/dQEXcoBxJ943T7vCenaxKx",
    "address": "",
    "unit": "",
@@ -49206,7 +49101,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -49260,7 +49155,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -49348,7 +49243,7 @@
    "beds": 3,
    "baths": 3,
    "sqft": 1716,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "no_pets",
    "available_date": "",
    "description": "A ready to move in townhouse available to rent in Rivermark community that has easy access to various amenities that make every day life a breeze. \n\nSpecs: \n- 1716 sq ft, 3 bed 2.5 bath\n- wood + carpet flooring + granite counter tops\n- equipped with microwave, dishwasher, refrigerator, oven, washer, dryer\n- master room with walk-in closet\n- 2 car garage\n\nAmenities:\n- The community has pool. \n- Walking distance to Santa Clara public library, Safeway\n- Easy access to good restaurants in Rivermark Village shopping center\n- Near a lot of hi-tech companies in the bay area - Cisco, Google, Samsung, many\n\nNo pets\nNo smokers\nDeposit one month rental",
@@ -49369,7 +49264,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51785,7 +51680,7 @@
    "lat": 37.349468634765,
    "lon": -121.964962096808,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -51978,9 +51873,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Reed Square. 3D tours.",
+   "description": "Briarwood, Sunnyvale. 3D TOURS. 2 Beds | 2 Baths. $4,129. Call (559) 384-3363.",
    "photos": [
-    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f2cff63a-345f-48fe-98b3-40f6bdc160ad&mid=f8d6c9f5-9b2d-48d4-b32c-c89e05901a46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-18T13%3A07%3A30Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -51993,9 +51889,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-18T14:20:04+00:00",
+   "first_seen": "2026-12-06T02:30:00+00:00",
    "last_seen": "2026-12-18T14:20:04+00:00",
    "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 4129,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-18",
      "price": 4157,
@@ -52128,9 +52029,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Arbor Terrace. 3D tours.",
+   "description": "Summerhill Park, Sunnyvale. SPECIALS. 3D TOURS. 2 Beds | 2 Baths. $3,769. Call (562) 330-4039.",
    "photos": [
-    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932202959/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vy2p67cm0z2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f2cff63a-345f-48fe-98b3-40f6bdc160ad&mid=f8d6c9f5-9b2d-48d4-b32c-c89e05901a46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-18T13%3A07%3A30Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -52143,9 +52045,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-18T14:20:04+00:00",
+   "first_seen": "2026-12-05T02:29:59+00:00",
    "last_seen": "2026-12-18T14:20:04+00:00",
    "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 3779,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3769,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-18",
      "price": 3753,
@@ -52154,6 +52066,339 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "166 central ave||redwood city",
+   "address": "166 Central Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 4500,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "166 Central Avenue, Redwood City, CA 94061\n\nWESTSIDE: Beautiful & Charming 2 bedroom 1 bath duplex in RWC near Atherton border. Unit offers a comfortable private-layout with an attached garage. Centrally located to Caltrain and Highways 101 & 280.\n\nOpen floor plan that consists of the following:\n-Stainless steel appliances (Gas range, microwave & refrigerator)\n- Gleaming hardwood floors (Living room, bedrooms & hallway)\n- Kitchen tile\n-Sleek quartz counter top with stainless steel under mount sink.\n- LED light fixtures throughout (Bedrooms, Kitchen & Bath).\n-Mirrored closet doors in each bedroom\n-Window blinds\n-Milgard double pane windows\n-1 car garage with remote control\n-Large private backyard (to grow your fruits & vegetables). Designed for relaxation & outdoor enjoyment.\n-Washer & Dryer hookups\n-Conveniently located to schools, shops, restaurants, Red Morton Park, Hawes Park, Hoover Park , YMCA & more . . .\n\nMajor Employers: Stanford Hospital, Facebook (within 10 miles), Oracle, Box, Kaiser Hospital , Oral B Labs and many more . . . .\n\n\"Weather Best by Government Test\" is Redwood City's motto.\n \n-Available: January 15, 2027\n -No Pets, No Smoking\n-Tenant is responsible for all utilities.\n-$4,500 monthly rent & $4,500 security deposit due up front prior to move in.\n-Application/credit check fee of $35.00 for each adult 18+ years (non refundable).\n-Two most recent paystubs per applicant will be required.\n-Most recent 2 month Bank statements.\n\n166 Central Avenue, Redwood City, CA 94061\n\nWESTSIDE: Beautiful & Charming 2 bedroom 1 bath duplex in RWC near Atherton border. Unit offers a comfortable private-layout with an attached garage. Centrally located to Caltrain and Highways 101 & 280.\n\nOpen floor plan that consists of the following:\n-Stainless steel appliances (Gas range, microwave & refrigerator)\n- Gleaming hardwood floors (Living room, bedrooms & hallway)\n- Kitchen tile\n-Sleek quartz counter top with stainless steel under mount sink.\n- LED light fixtures throughout (Bedrooms, Kitchen & Bath).\n-Mirrored closet doors in each bedroom\n- Window blinds\n-Milgard double pane windows\n-1 car garage with remote control\n-Large private backyard (to grow your fruits & vegetables). Designed for relaxation & outdoor enjoyment.\n-Washer & Dryer hookups\n-Conveniently located to schools, shops, restaurants, Red Morton Park, Hawes Park, Hoover Park , YMCA & more . . .\n\nMajor Employers: Stanford Hospital, Facebook (within 10 miles), Oracle, Box, Kaiser Hospital , Oral B Labs and many more . . . .\n\n\"Weather Best by Government Test\" is Redwood City's motto.\n \n-Available: January 15, 2027\n -No Pets, No Smoking\n-Tenant is responsible for all utilities.\n-$4,500 monthly rent & $4,500 security deposit due up front prior to move in.\n-Application/credit check fee of $35.00 for each adult 18+ years (non refundable).\n-Two most recent paystubs per applicant will be required.\n-Most recent 2 month Bank statements.\n-Open House Tour Tuesday, Jan. 5th 3:00 - 6:00PM (Call for your scheduled time).",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/1f79a442815e53140c28b5fa4d729ac1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1f79a442815e53140c28b5fa4d729ac1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4813b9c8671bbdf7a47fa2e769c8c3fc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/57fe4df427f3993a1ea179afb2a012a6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/74069525fa3b1d0d367ebdc29bf0673c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4445438833ff83c48170e1136711b08e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/38cf72b5bcb663a5765fec58664d81f1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/404a162a68a4864a849ac6f679bb3b39-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/166-central-ave-redwood-city-ca-94061-15576596"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 4500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "855 veterans blvd||redwood city",
+   "address": "855 Veterans Blvd",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4086,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Encore offers 1-2 bedroom rentals starting at $4,086/month. Encore is located at 855 Veterans Blvd, Redwood City, CA 94063 in the Downtown neighborhood. See 2 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/fe1d9f43697087c73336a8cf81eedbfd-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fe1d9f43697087c73336a8cf81eedbfd-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/encore-855-veterans-blvd-redwood-city-ca-94063-2750776254"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 4086,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "850 davit ln||redwood city",
+   "address": "850 Davit Ln",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 3422,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Riva Terra Apartments at Redwood Shores offers 1-2 bedroom rentals starting at $3,317/month. Riva Terra Apartments at Redwood Shores is located at 850 Davit Ln, Redwood City, CA 94065 in the Redwood Shores neighborhood. See 4 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ff5e6b387775cebd00d3067f33df70f9-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff5e6b387775cebd00d3067f33df70f9-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/riva-terra-apartments-at-redwood-shores-850-davit-ln-redwood-city-ca-94065-1001477450"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3422,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:san bruno:4:6000:",
+   "address": "",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 6000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to this generous 4-bedroom, 3-bathroom home ideally situated in San Bruno. Designed for everyday comfort and effortless commuting, the property sits just minutes from San Francisco International Airport (SFO), BART, and Caltrain, offering easy access across the Peninsula and into San Francisco.\nInside, you will find a thoughtfully laid-out floor plan with plenty of room to spread out and central heating to keep the home comfortable year-round. The bright, open-concept kitchen flows seamlessly into the main living space and comes equipped with sleek stainless steel appliances. A full-size washer and dryer are also included for daily convenience.\nStep outside to enjoy a private backyard perfect for weekend relaxing, outdoor dining, or entertaining. The property includes a garage with driveway parking, plus street parking available nearby.\n\nOwner pays for trash and sewage. 12 month lease is preferred but flexible.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/1fdb2c205a818ccf9e65a8e43f6366f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1fdb2c205a818ccf9e65a8e43f6366f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d00413ecd85d3fce95f6a3b552204640-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e889895eff402e62eddb9747c6c7f00e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/263276b6b2c24c8e982bde45ab14e7ec-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c210d6984c4d969340f8ea0e0162486b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/69eda02524ce2daba9e496c09cf242e2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a74b8de37f483f1bade275b63c4c5492-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8bc3f57fc8582f6ffe155693051aff8b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a19bff3f2e275fbd581b3ba199bebad8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/703a5fb5b07fe4fa08f95823640c8220-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5231a42d91145739ffd95626559ab1c-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/address-not-disclosed-san-bruno-ca-94066-15496891"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "817 fan palm ct||san jose",
+   "address": "817 Fan Palm Ct",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95133",
+   "price": 4100,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1600,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Spacious 2-story single-family home in Berryessa with upgraded kitchen and new flooring throughout. Unfurnished and available immediately. Quiet court location, walkable to VTA Light Rail (Penitencia Creek station) with BART nearby. Berryessa Union / East Side Union school districts. Backyard with fruit trees and drip irrigation; tenant maintains the yard. Pets allowed. Owner pays HOA; tenant pays utilities. $4,100/month, 12-month lease, one month deposit.\n\n12-month lease. $4,100/month rent, $4,100 security deposit. Available now. Owner pays HOA; tenant pays utilities. Tenant maintains the backyard. Pets allowed (dogs and cats). Washer-dryer included. Unfurnished.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/32538ec6002a3106ac85679b8e9510d6-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/32538ec6002a3106ac85679b8e9510d6-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19573905_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/?z&rtoken=fe4781df-c95a-4085-bdac-9ddeb87f5b73%7EX1-ZU18vrze2ljnv9l_4ixyh&utm_campaign=emo-instantsavedsearch-rental&utm_source=email&utm_term=urn%3Amsg%3A2026121816013851e773a2371754b2&utm_medium=email&utm_content=forrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.377474013982,
+   "lon": -121.854652370658,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 4100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/dQEXcoBxJ943T7vCenaxKx",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3056,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Woof! Bark! Meow! Pets Allowed Here! Check us out!",
+   "photos": [
+    "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/dQEXcoBxJ943T7vCenaxKx"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-18T17:15:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3056,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
