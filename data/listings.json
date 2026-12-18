@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-18T02:22:25+00:00",
+  "last_run": "2026-12-18T05:17:28+00:00",
   "last_counts": {
-   "raw": 46,
-   "new": 7,
-   "updated": 8,
-   "delisted": 1
+   "raw": 12,
+   "new": 9,
+   "updated": 1,
+   "delisted": 2
   },
-  "active": 38
+  "active": 37
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -373,7 +373,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, quartz counters with full-height slab backsplash, new LG range, stainless hood, undermount sink, new flooring. The description adds a peninsula, recessed lighting and a walk-in pantry. Photo shows a gap where the dishwasher would go, and no dishwasher is mentioned. The hood and range still have install stickers and plastic on them.",
@@ -524,7 +524,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No kitchen photo. The description (a recycled 2018 sale listing) mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances, which is a good spec but 8 years old and unverified by photo.",
@@ -1226,8 +1226,8 @@
      "source": "trulia"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: rented; Trulia: off market)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "confirm Feb 1 availability"
@@ -1251,7 +1251,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, stone-style counters, herringbone backsplash, stainless gas range and a hood. Size and storage can't be judged from the close-up.",
@@ -1382,7 +1382,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
@@ -1530,7 +1530,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2063,7 +2063,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2171,8 +2171,8 @@
      "source": "zillow"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market)",
    "flags": [],
    "geo": {
     "place_checked": true,
@@ -2191,7 +2191,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says updated kitchen with granite counters, modern appliances (fridge, range, microwave, dishwasher) and ample cabinets. No kitchen photo to confirm, so text-based only.",
@@ -2330,7 +2330,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
@@ -2465,7 +2465,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The photo shows a fully remodeled kitchen with white shaker cabinets, stone counters, a tile backsplash, stainless fridge, a range with hood, a peninsula with seating, and a big window over the sink. The range is a basic white electric one, but overall it is updated and spacious.",
@@ -2665,6 +2665,120 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 5500,
+   "notified": true
+  },
+  {
+   "key": "1625 meadowlark ln||sunnyvale",
+   "address": "1625 Meadowlark Ln",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 6800,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1723,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "Available Now",
+   "description": "Available Now! Beautiful 4 Bedroom, 2 Bath Home with kitchen totally open to living room, dining room and family room.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/91322fc3-7bef-4c5e-acc9-5d3d251a729b/ruphoto/genRu.0_2.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tl95B8sGlr8H3Mz92irSsQbEbFnv44jl9NzeoOud26oG-Aa7P30KvCEf1SOs7AQAj-YyWnhoegT6-LhZM1jloCyvhoFjhMRENNUrvUrFXV2w_FFkrGfXDtvXmk6EgIc73MZpKO2e5NteaBtwAmPH16EpQy1LWskORrtxLuomkRb0a9qGRBbC638B7wIzu5W9gVOs6skXQp9ucVVT4L2CeMIb1-MLtDpbjlRi84OHnBm-gPJu0NQARqGKx_xlhjIkMwpQ8tCsSYYqRN7_2KjFY_JtcGAUXnkJ6XgaerIo6PrUjWxBG_vPeZg9xRcfc8HGMOMC-xrXphYGANYNEo4162zppo3csT-dvNLD_IZVSki2HJYaVoxIe36roRe098swN_DGXvLhWaykR1Jmggt3FNo4vcp0zYuYvOqRJI0fXPX-9R0P0L-n-3PwxFW-gVZS1HYWuj6YOQYRjMCqpwQt-jjr4_dnMMCOvt4dIyYp76YbctV_qlY_6qVT6qjlo99FUXg8JJ56ZE_fZhtTetDd3H1YqyPg5JaBVXw-ZznBuuruT1NLKZKPuWw3BnT04xGdd704SEPPNFCK53wfV9Ae0OB19b2byOq1OdxhapaAtbwA0dNQtE7Mk-j2RkayFcgKCc%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.340508231653,
+   "lon": -122.013345809422,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6800,
+     "source": "redfin"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "The description says the kitchen is totally open to the living, dining and family rooms, which is a good layout. There are no kitchen photos and nothing about finishes, appliances or counters, so I can't rate it higher.",
+    "overall_quality": 5,
+    "quality_notes": "The only photo is an exterior of a tidy single-story home with a green front lawn and a 2-car garage. With no interior photos, the condition and finishes are unknown. The description says 'beautiful' but gives no specifics.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 4-bed, 2-bath single-family home of about 1,723 sq ft in Sunnyvale, on a residential lane with front lawn and fencing. It looks like a good size and layout for a couple with a dog, if the pet policy and interior condition check out.",
+    "pros": [
+     "4 bed/2 bath single-family home, more space than the 3-bed target",
+     "About 1,723 sq ft, well above the 1,200 sq ft minimum",
+     "Open kitchen, living, dining and family room layout",
+     "Front lawn, fenced side yard and a 2-car garage",
+     "Rent of $6,800 is within the normal Sunnyvale range",
+     "Available now, so Feb 1 should be workable",
+     "Located on a residential street, apparently not a busy road"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "No interior photos, so kitchen and overall condition are unverified",
+     "Backyard size and fencing are not shown",
+     "Rent is near the top of the budget",
+     "Walkability unknown"
+    ],
+    "red_flags": [
+     "Pet policy is not stated, so confirm dogs are allowed and that there is no weight limit under 50 lb"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Can we see the interior and backyard, in person or with more photos?",
+     "Is the backyard fully fenced and private?",
+     "What are the kitchen appliances and counters like, and has the kitchen been updated?",
+     "What lease terms are offered, and is a 12-month lease available starting around Feb 1?",
+     "Is the street quiet, and how close is the nearest busy road?",
+     "Which utilities are included, and what is the security deposit?"
+    ],
+    "v": 3
+   },
+   "score": 67.2,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 7.2,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 6.1,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6800,
    "notified": true
   },
   {
@@ -3407,7 +3521,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
@@ -3701,7 +3815,7 @@
     "zillow",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4496,7 +4610,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -6587,7 +6701,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -7254,7 +7368,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -7513,7 +7627,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -8214,7 +8328,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-18T05:16:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence; neutral 5.",
@@ -29091,7 +29205,8 @@
    "available_date": "",
    "description": "Holloway, Cupertino, CA 95014. Apartment, 2 Beds, 2 Baths, 1,147 Sq. Ft., $4,745-$4,770/mo.",
    "photos": [
-    "https://ssl.cdn-redfin.com/photo/rent/0756366d-542c-459e-a12e-41bf494afa8e/ruphoto/genRu.0_3.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/0756366d-542c-459e-a12e-41bf494afa8e/ruphoto/genRu.0_3.jpg",
+    "https://ssl.cdn-redfin.com/photo/rent/b2076022-d32f-4c10-9b8e-924cd5bdd3da/ruphoto/genRu.0_3.jpg"
    ],
    "urls": {
     "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=443b54e25e874dd896b9f248da4f95b0&_e=qs8-zEOrgMZPEU97iB3Z3lvGM6FOtspB2p8htIaMCsIAROGqbMPFqRYdtXevis7GkY1MlMgscKpOObsYKanWHUmjF-JiGQr447yp9hTxG5LFy_5JD8MhOu9iTN1HxxiuQOdvNJSKz3nsao2thLjMKMRCxdbywYSPw5XRG8x5fFdnc5dW04uvik5lMaE0vg3o0_wHBD-fUV-kQlWPohU23yoTLkPWSzCTUDCbPaMotwb2kvX4N602tvaOjzofc6PmLWtb1zxRQ7JhnHJUWZAmRv-xBjIlQq9PLXkTYDutVV8ttvJjlyhFr3aQ8yejTT_0p0nYYTv-yQF74Tz7fWF6wgA4Yx7Eh4AoLyLvJ6d5R19HoAzvSzrMMVUDBV7uFkmO90mPJGeIZS-ZfrVMdY2VDjCIVTZcPoMlbbuWLMl3N7m2sKt0GLiaDzqX66oJZys8erlGSSvUOufVSyEB9NvpuhU4qRHKX6zM7X1x5ef2g_l8O533zviOgBAv8GtCZtNwParVLrjx92fcKK89qwahc_17Z72aU3KPgBC0csyda3h_RIoetwDWr-1pBshexn9GzQwUt6imk0_QNdMNXotXY9uDPZtENIbH-06JSYOCnNttJaEKNclWkYU7acFZHtBxAiZ2Hcq4oAWtE3q4uZfIwb7Iz-_NsvoXfZ5YNZsDR_H901OOsNUu1KMJhFsOpTFN"
@@ -29105,7 +29220,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-05T20:44:33+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -35614,110 +35729,6 @@
    "notified": false
   },
   {
-   "key": "fp:cupertino:3:4537:",
-   "address": "The Pointe at Cupertino",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4537,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino. Call (408) 317-4196. 3D TOURS badge shown.",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vb226fcu0es404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=5208d4d7-db24-40e9-8354-28a666b20000&mid=af668433-a2bb-4b97-acaf-179ee5c69876&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-10T13%3A20%3A17Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": 37.3328909,
-   "lon": -122.0215841,
-   "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-10T14:22:52+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 4537,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-03",
-     "price": 4537,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-10",
-     "price": 4537,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "The only photo is the community pool and exterior of two-story buildings. The exterior looks reasonably maintained, but there is no information on the unit interior, finishes, light or layout.",
-    "yard": 0,
-    "yard_type": "shared",
-    "dog_friendliness": 4,
-    "pets_policy": "unknown",
-    "property_type": "apartment",
-    "is_apartment_complex": true,
-    "evidence": "very_little",
-    "summary": "This is a 3bd/2ba unit in a managed multi-building apartment community (The Pointe at Cupertino) with a shared pool, listed with almost no details. It suits renters who are fine with a complex and a lower price, but it does not meet Cole and Mia's no-apartment-complex and private-yard criteria.",
-    "pros": [
-     "Rent of $4,537 is well under the $7,000 budget",
-     "3bd/2ba layout matches the bedroom and bath count",
-     "Cupertino location in Silicon Valley",
-     "Community amenities such as a pool are visible"
-    ],
-    "cons": [
-     "It is an apartment complex, which the couple wants to avoid",
-     "No private yard; only shared common areas and a pool",
-     "No square footage, so 1200+ sq ft is unverified",
-     "No pet policy stated, so Willy's eligibility is unknown",
-     "No interior photos, kitchen info, or availability date",
-     "Street noise, freeway proximity and walkability cannot be assessed"
-    ],
-    "red_flags": [
-     "Pet policy unknown; apartment complexes often have breed and weight limits and pet rent that could affect a ~50 lb dog",
-     "Listing has no description, sqft or availability date, so the details are unverifiable",
-     "Type is not stated, but the photo and name show a multi-unit complex",
-     "Rent for a 3bd in Cupertino is low-ish, which is plausible for an older complex but should be confirmed against the property's own site"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is a 3bd/2ba unit actually available for early February, and what is the exact square footage?",
-     "Are dogs allowed, and what are the breed and weight restrictions, pet deposit and monthly pet rent for a ~50 lb mixed breed?",
-     "Does any unit have a private patio, yard or ground-floor access?",
-     "What is the unit's layout, and has the kitchen been renovated (appliances, counters, storage)?",
-     "Which buildings are away from busy roads and freeways, and how noisy is the area?",
-     "What are the lease terms, deposit, fees and utilities included?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 4537,
-   "notified": false
-  },
-  {
    "key": "517 hope ter||sunnyvale",
    "address": "517 Hope Ter",
    "unit": "",
@@ -37397,56 +37408,6 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/f7Rvrm6VSEAkahXqpvPPsN",
-   "address": "",
-   "unit": "",
-   "city": "Redwood City",
-   "zip": "",
-   "price": 4999,
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1105,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Fully updated Westside 2-bed+office, 2-bath home, washer/dryer, yard!",
-   "photos": [
-    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/f7Rvrm6VSEAkahXqpvPPsN"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-11T20:20:22+00:00",
-   "last_seen": "2026-12-11T20:20:22+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 4999,
-     "source": "craigslist"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "1105 sq ft < 1200",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -39844,7 +39805,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43329,61 +43290,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4790:avalon silicon valley",
-   "address": "Avalon Silicon Valley",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4785,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Silicon Valley. SPECIALS",
-   "photos": [
-    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v9226vc400eg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c3d4126f-18a7-4895-ba80-1491e8e62548&mid=214cda5c-9867-4098-b3f2-ec40c7b8171d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-14T18%3A34%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T20:20:55+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 4790,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 4785,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:santa clara:2:4402:tuscany",
    "address": "Tuscany",
    "unit": "",
@@ -45476,40 +45382,49 @@
    "address": "Naya",
    "unit": "",
    "city": "Sunnyvale",
-   "zip": "",
-   "price": 4763,
+   "zip": "94087",
+   "price": 4800,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
+   "sqft": 1118,
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS. Total Monthly Price",
+   "description": "DEAL $4,800/mo. 2 Beds, 2 Baths, 1,118 Sq. Ft. Murphy Station Apartments.",
    "photos": [
-    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://ssl.cdn-redfin.com/photo/rent/1c19b88b-f719-4087-b31e-be7e04e6366f/ruphoto/genRu.0_1.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vu2562ct0duy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=360f6086-a927-402b-9400-61a767711f14&mid=4e7221a7-3205-4b5d-9e60-aa1fd08d769d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-15T18%3A40%3A05Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=443&bsft_lx=60"
+    "zumper": "https://links.zumper.com/z/vu2562ct0duy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=360f6086-a927-402b-9400-61a767711f14&mid=4e7221a7-3205-4b5d-9e60-aa1fd08d769d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-15T18%3A40%3A05Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=443&bsft_lx=60",
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlqaA4vRPqlNMLQMNXQSXcAD0A2wGVvWEzq2o2Rb4sHE2bhvMelp6efVgM-uQpCNGJ5Ty83WhOOr0vWrEhTy8i69uCYhZtbDeWagbHXEJ5o-YF42dJzhPxg3Yfr3vwGH8TFSexh1BHJozMRsYzVC4MF1dTKg7v4L-3eqjNxQk201sAawy5MC85A3NFle41B_WdL213h0ZFANvfw6uII5D45_TkXUZssMbigblzDlLmvYDDdz_htoVOqC3t6zI7Cq5aRDaX9j2hf4QEKxjwhB4oo4g0Cr-yrH_I8v-m9yH14fOOmXv-9QGwW1tLYPYl8rXvnJoe1nj9td6Uw-bRQzeohyPLDn0lWe1TOgi9l3wXRiLYlfBdfI78nz2d7-DZrxpDmcoR1ujvLBFBJBjouo1uEl9ghM7SJ28Rn2gnLQ6-28s-bXaFpVJXHs0xQ2CjlxsZgFLFySEXbeXlxhIRAod_mBEIQAykeqgOHefRJMEAwouLjWcQ-EYsKbAyRzs6PzABu9MNU8S-9xFnzCREUM6CpXTBO5wQQUkY5OIpIae0NSIWB4gJb8vKng1Hjnwry5MI0Wi_thmJzCm0Ympiy9qiZHsZpzFaugetucI80meTP27I2-EgUXz6b3igSU_cyDibG0hwVF_3H_6zsZBxJ6qo_O_dPTwDvn7A3pNggFu1pAQ%3D%3D"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "redfin"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 4763,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-18",
+     "price": 4800,
+     "source": "redfin"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "1118 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -50728,9 +50643,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-18T02:21:43+00:00",
+   "first_seen": "2026-12-14T20:20:55+00:00",
    "last_seen": "2026-12-18T02:21:43+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4790,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4785,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-18",
      "price": 4745,
@@ -50905,7 +50830,7 @@
   },
   {
    "key": "fp:cupertino:3:4577:",
-   "address": "",
+   "address": "The Pointe at Cupertino",
    "unit": "",
    "city": "Cupertino",
    "zip": "",
@@ -50913,10 +50838,10 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Pointe at Cupertino. Call (408) 317-4196. 3D TOURS.",
+   "description": "The Pointe at Cupertino. Call (408) 317-4196. 3D TOURS badge shown.",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -50929,11 +50854,26 @@
    "alert_kinds": [
     "recommendation"
    ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-18T02:21:43+00:00",
+   "lat": 37.3328909,
+   "lon": -122.0215841,
+   "first_seen": "2026-11-30T20:45:54+00:00",
    "last_seen": "2026-12-18T02:21:43+00:00",
    "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4537,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4537,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4537,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-18",
      "price": 4577,
@@ -50941,7 +50881,502 @@
     }
    ],
    "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "The only photo is the community pool and exterior of two-story buildings. The exterior looks reasonably maintained, but there is no information on the unit interior, finishes, light or layout.",
+    "yard": 0,
+    "yard_type": "shared",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "summary": "This is a 3bd/2ba unit in a managed multi-building apartment community (The Pointe at Cupertino) with a shared pool, listed with almost no details. It suits renters who are fine with a complex and a lower price, but it does not meet Cole and Mia's no-apartment-complex and private-yard criteria.",
+    "pros": [
+     "Rent of $4,537 is well under the $7,000 budget",
+     "3bd/2ba layout matches the bedroom and bath count",
+     "Cupertino location in Silicon Valley",
+     "Community amenities such as a pool are visible"
+    ],
+    "cons": [
+     "It is an apartment complex, which the couple wants to avoid",
+     "No private yard; only shared common areas and a pool",
+     "No square footage, so 1200+ sq ft is unverified",
+     "No pet policy stated, so Willy's eligibility is unknown",
+     "No interior photos, kitchen info, or availability date",
+     "Street noise, freeway proximity and walkability cannot be assessed"
+    ],
+    "red_flags": [
+     "Pet policy unknown; apartment complexes often have breed and weight limits and pet rent that could affect a ~50 lb dog",
+     "Listing has no description, sqft or availability date, so the details are unverifiable",
+     "Type is not stated, but the photo and name show a multi-unit complex",
+     "Rent for a 3bd in Cupertino is low-ish, which is plausible for an older complex but should be confirmed against the property's own site"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is a 3bd/2ba unit actually available for early February, and what is the exact square footage?",
+     "Are dogs allowed, and what are the breed and weight restrictions, pet deposit and monthly pet rent for a ~50 lb mixed breed?",
+     "Does any unit have a private patio, yard or ground-floor access?",
+     "What is the unit's layout, and has the kitchen been renovated (appliances, counters, storage)?",
+     "Which buildings are away from busy roads and freeways, and how noisy is the area?",
+     "What are the lease terms, deposit, fees and utilities included?"
+    ]
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 4537,
+   "notified": false
+  },
+  {
+   "key": "415 oak ave||redwood city",
+   "address": "415 Oak Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5100,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Special Note: The advertised rate reflects our best value for a 14-month lease. Shorter stays or bookings during peak seasons may be priced higher. We're happy to provide customized pricing based on your desired dates and length of stay. Please reach out to learn more\n\n*Due to the moderate Bay Area climate, this house (like most in the area) does not have central air conditioning*\n\nWelcome to this charming and beautifully maintained townhouse, offering 870 square feet of comfortable living space in a well-established community. This home features a warm and inviting layout highlighted by hardwood and tile flooring, a cozy living room with a gas-starter fireplace, and a functional dining ell that flows seamlessly into the updated kitchen equipped with a dishwasher, disposal, and microwave. With 2 bathroomsincluding one full and one half batha raised foundation, and a private deck for outdoor enjoyment, this residence provides a perfect blend of comfort and convenience. Covered and off-street parking adds to the ease of living in this delightful property.\n\nThe house offers an exceptionally convenient location with easy access to everyday essentials and major destinations. The home is just minutes from shopping centers, restaurants, and the vibrant Redwood City downtown area. Families will appreciate the strong local schools, including Roosevelt Elementary (about 1.1 miles away), John F. Kennedy Middle School (approximately 1.2 miles), and Woodside High School (around 2 miles). Residents also benefit from close proximity to Sequoia Hospital and other medical facilities for convenient healthcare access. Commuters will find the area highly accessible, with quick connections to Highway 101 and I-280, as well as nearby Caltrain and SamTrans routes for public transit. Overall, this location provides a balanced lifestyle with excellent transportation, schooling, healthcare, and everyday amenities all within a short drive.\n\n Clean, Fully Furnished and Decorated Home Located in Redwood City\n An Open-concept Kitchen and Breakfast Area with Beautiful Countertops\n All 2 bedrooms are conveniently located on the second floor, offering privacy and separation from the main living areas\n 1 Full Bathroom and 1 Half Bathroom for Your Convenience\n Hardwood Flooring Throughout The Home\n Fenced Backyard With Outdoor Seating\n 1 Covered Parking Spot & 1 Uncovered Parking Spot\n Laundry Room With Washer and Dryer",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/4c8cb315295c3ec197d923907f9b05fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4c8cb315295c3ec197d923907f9b05fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f9ac8763e9ef82bbdc9b9c27d37d880c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ab37a57c913983803493c771591fa86d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f7232c0c4e2f524d7af79435d36ae254-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/00858967aafc150a6f4f49df1eb0c677-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d18bc657b8caba8094197684c3320cbd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/90248fedb5a1fac96265974a474c2a05-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e6fde208585b144a88bdfb25be0ce50b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a26e68267a0336f4a187bf3abec00522-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d7212568d1909788d286b3c67d8d9c02-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d06f0fddf6be2564305e29aef118b767-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/TyhQtASxcO8Qp57uFTd2Ww~~/AAAAARA~/dqJjCj8lh26jbopkg63GCy6NaNQsk-Q4Rwd0JlKFyiGXoVhiI7AMDSyakXQWZmSUAdfITDUpIG02FJXefeGWLA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F415-oak-ave-redwood-city-ca-94061-15636006%253Fnav_ids%253Dm%253A2082774043%252Cm%253A2082761918%252Cm%253A2082744616%252Cm%253A1028378090%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426164"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 5100,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3601 fleetwood dr||san bruno",
+   "address": "3601 Fleetwood Dr",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 5250,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Contact Kevin This house is in desirable area in San Bruno. Great Schools and Skyline Collage, easy to transit to San Francisco Airport, Caltrans, Bart station, Peninsula cities, Silicon Valley, close to business park, YouTube headquarter, Google, Walmart Offices, El Camino Real, Tanforan Shopping Mall, easy access to running trails and 280, 101 and 35 freeways.\n3 bedrooms and 2 bathrooms\nLiving room with family room, fireplace, dinning room,\nKitchen with all appliances, big island and cabinets\nHardwood floor\nFront yard, court yard and back yard\nLaundry with washer and dryer\nGarage, 2 car side by side\nNo pet Thanks.\n\nContact Kevin at\n\nTenant pay all utilities, electric, gas, water, sewer and garbage. \nTenant is responsible for maintain front and back yards",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/cd85c90b09d1a043139051567796c30c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cd85c90b09d1a043139051567796c30c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e7955e8afe854ce02662618e3b6af41b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fb5f87e6965b6e18a8a01c8e042791f3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/33a425fe065a38c769183e0f7337f908-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3a80dd5e6f39ad6fd5543538649d4c0d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e6e96f0cfe21165f2be5727906570a09-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2a2877e5d125459db741e3c217ae6da6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a7b763ee62569d87c687ad611ddd75d2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aa8027a4accdce406e6747e1e73ab0c6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1fcb16c6c02427ae53935224235f7b13-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ca8d6afabf31c9f83d67100839147e2f-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/8UXV2D9oJ0uYHXJXfDwhiA~~/AAAAARA~/dqJjCj8lh26jbopkg63GCy6NaNQsk-Q4Rwd0JlKFyiGXoVhiI7AMDSyakXQWZmSUAdfITDUpIG02FJXefeGWLA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3601-fleetwood-dr-san-bruno-ca-94066-15491836%253Fnav_ids%253Dm%253A2082774043%252Cm%253A2082761918%252Cm%253A2082744616%252Cm%253A1028378090%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426164"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 5250,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
    "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "907 6th ave||redwood city",
+   "address": "907 6th Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 5500,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Stylish 2 bedroom, 1 bathroom house for rent in Redwood City with amazing backyard. Centrally located in the Bay Area; within 5-minute walking distance of the new Stanford Medical Campus in Redwood City, 8-minute drive to Meta and 15-minute drive to G-Plex. Close to 101 and downtown Redwood City.\n\nUnfurnished.\nWasher/Dryer in Unit.\nAttached 1-car garage and additional parking on the driveway.\n1 year lease term (short term rent available - inquire for rental rate)\nMonthly Rent: $5,500\nDeposit: last month rent due at move-in + $1000 security deposit due at signing.\nUtilities paid by tenant. Landlord pays for gardening and landscaping. \nNo Smoking.\nNot Pets.\n\nThe photos provided are from a previous vacancy; while they accurately reflect the layout and features, the current condition may vary.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/5d81d210dde47a1fa2e61bd65a675138-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5d81d210dde47a1fa2e61bd65a675138-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/581d6462f2c78edbe496483401929e3f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9e8826609ee1eae51b68c36ad9aef2cf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fc854df1a502a3e79d55dd1125951752-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3d1fad5d56fb79b3cdcb49113b16e588-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e84dadecdfb10d2a88007748de5b9dbe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9e9f61546add6d842493796ea319c5cb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5c6f28db2f28dd8bf378bf7c073ef2d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/073a6ca776aaa586971c34f9f4f21a28-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/17613a6dbe60d052c6bb95c398459e81-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/376d0d229b3f6c4972472f37ceebd320-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/eLyujHr0Mr9OYULoFpYq1A~~/AAAAARA~/dqJjCj8lh26jbopkg63GCy6NaNQsk-Q4Rwd0JlKFyiGXoVhiI7AMDSyakXQWZmSUAdfITDUpIG02FJXefeGWLA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F907-6th-ave-redwood-city-ca-94063-15567930%253Fnav_ids%253Dm%253A2082774043%252Cm%253A2082761918%252Cm%253A2082744616%252Cm%253A1028378090%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426164"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 5500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "391 summit dr||redwood city",
+   "address": "391 Summit Dr",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94062",
+   "price": 4995,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1105,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Looking to move? This is a rare opportunity to rent a stand alone two bedroom, two bath unfurnished cottage. Wide plank wood-look flooring throughout. Vaulted ceilings with skylights. Abundance of natural light. There is a full kitchen with stainless steel Kitchen Aid appliances -gas range, microwave, dishwasher, and large refrigerator: quartz counters, mosaic-tile backsplash and white shaker cabinetry. Two full baths--designer tile, one with shower over tub, one with glass stall shower. One year lease, renewable. Absolutely no smoking of anything anywhere and no pets. Utilities included--water and garbage fully covered, electric and gas up to a generous fair-use cap (solar offsets much of the electric)-plus high speed Wi-Fi up to 250 Mbps (or you may add your own). AT&T Fiber available. This is zoned officially as an ADU, but you have your own private entry, private front yard, and a private deck. This home is fully independent of the other home on said lot. Parking is an option. In addition you have your own exclusive use of a washer and a dryer. Grounds tended by a gardener (as available, not a fixed schedule). The location is Emerald Hills, an unincorporated area of San Mateo County. Clifford School (K-8) and Sequoia High.\nIf you are interested, give a call is necessary and we will confirm a time to show you the beautiful house. If you prefer to have a furnished place, the rent will be $5800.00.\n\nLooking to move? This is a rare opportunity to rent a stand alone two bedroom, two bath furnished cottage. Wide plank wood-look flooring throughout. Vaulted ceilings with skylights. Abundance of natural light. There is a full kitchen with stainless steel Kitchen Aid appliances -gas range, microwave, dishwasher, and large refrigerator: quartz counters, mosaic-tile backsplash and white shaker cabinetry. Two full baths--designer tile, one with shower over tub, one with glass stall shower. One year lease, renewable. Absolutely no smoking of anything anywhere and no pets. Utilities included--water and garbage fully covered, electric and gas up to a generous fair-use cap (solar offsets much of the electric)-plus high speed Wi-Fi up to 250 Mbps (or you may add your own). AT&T Fiber available. This is zoned officially as an ADU, but you have your own private entry, private front yard, and a private deck. This home is fully independent of the other home on said lot. Parking is an option. In addition you have your own exclusive use of a washer and a dryer. Grounds tended by a gardener (as available, not a fixed schedule). The location is Emerald Hills, an unincorporated area of San Mateo County. Clifford School (K-8) and Sequoia High.\nIf you are interested, give a call is necessary and we will confirm a time to show you the beautiful house.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/8855b09ee76d778a9090fa90a6fd4530-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8855b09ee76d778a9090fa90a6fd4530-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dfb5c40e8585503a29ddeea897ed212c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/29b06d3a49da7b412fbd240b0dddbe2e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/854e643f3d2810509e8e00585e6f654d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/88b9d66f73e530314be961e88be04bcd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4389e362cde4ef840becff8107335c4d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9c85aaf7c2fb7650bd241ec91a436219-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0991bf40f5071000d441b8e4d22981f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2f4cefb2058634271ac3a289e5ec7316-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fa2ef32da469c6e0506659dcfa042ee2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/138a5b64cc4ef3fcc3a1a894ab99216a-full.jpg",
+    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/fC1n7X1wu7CkV9YfDWUwqg~~/AAAAARA~/dqJjCj8lh26jbopkg63GCy6NaNQsk-Q4Rwd0JlKFyiGXoVhiI7AMDSyakXQWZmSUAdfITDUpIG02FJXefeGWLA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F391-summit-dr-redwood-city-ca-94062-15571161%253Fnav_ids%253Dm%253A2082774043%252Cm%253A2082761918%252Cm%253A2082744616%252Cm%253A1028378090%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797496426164",
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/f7Rvrm6VSEAkahXqpvPPsN"
+   },
+   "sources": [
+    "trulia",
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-11T20:20:22+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 4999,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-18",
+     "price": 4995,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1105 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlciphUANkEkBjETqGxRvfVCao06zHplp1IlbKU8jFN-KbzwY1dFOVgrOLbygwokvloC2uH3zSHBsNPY_EOOUJQ-QCAwqGl4DL_BWIsJ7lfbUtCaZODO7S4gTAugcxOX4WPU7Qdnb9au-HTQuS07NR9ctxLInCL5iLoWpm1YjGKKbYVIlY1utvHcLu4q_m-5gax7-4mu_rPZi1kLHRk1V3JGV2DbRNk7wSB-9Lel_L8TUUSG-k0K2IDYo3vcBP3s1ae2Fov98Q2rJd5MsyEo4Kz0E1W-4R0zwPqlZ2e961yNGtglCKdkgZPZo_RdVFua865WhXA1rsF8VdUu7fqySZwjvpavLfvYIz69nYrM8J2e-NS90gB3ImwV_J0MW7Lc8o_AiP8Bef7Z1E0bY-UK0O9KgmiEMz2fOTMeSqQRvDMGsibHesniSWVlcFpncz2TAtRv1DDJhu0v0XAbj-1mX6pyM_Druzp1zT1lRiQrx2UXuL7zr2xZqvla-EPdesGRXJnwZe4ov3ZmtIg9044J5KcjmiSMmNIGQUpAcqJWjcOEchU8zGk7s6xk4c7uM4KwkphCmF2e6II1faf2-E_sZPCurXOanq3Mw_95vx8ht6OAwXmvdyTXIvQx1rZKkLaH0Es8QNRsL9snED0GwnxQqeb",
+   "address": "Lake Terrace",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": 620,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Contact for Price. 1 Bed, 1 Bath, 620 Sq. Ft.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlciphUANkEkBjETqGxRvfVCao06zHplp1IlbKU8jFN-KbzwY1dFOVgrOLbygwokvloC2uH3zSHBsNPY_EOOUJQ-QCAwqGl4DL_BWIsJ7lfbUtCaZODO7S4gTAugcxOX4WPU7Qdnb9au-HTQuS07NR9ctxLInCL5iLoWpm1YjGKKbYVIlY1utvHcLu4q_m-5gax7-4mu_rPZi1kLHRk1V3JGV2DbRNk7wSB-9Lel_L8TUUSG-k0K2IDYo3vcBP3s1ae2Fov98Q2rJd5MsyEo4Kz0E1W-4R0zwPqlZ2e961yNGtglCKdkgZPZo_RdVFua865WhXA1rsF8VdUu7fqySZwjvpavLfvYIz69nYrM8J2e-NS90gB3ImwV_J0MW7Lc8o_AiP8Bef7Z1E0bY-UK0O9KgmiEMz2fOTMeSqQRvDMGsibHesniSWVlcFpncz2TAtRv1DDJhu0v0XAbj-1mX6pyM_Druzp1zT1lRiQrx2UXuL7zr2xZqvla-EPdesGRXJnwZe4ov3ZmtIg9044J5KcjmiSMmNIGQUpAcqJWjcOEchU8zGk7s6xk4c7uM4KwkphCmF2e6II1faf2-E_sZPCurXOanq3Mw_95vx8ht6OAwXmvdyTXIvQx1rZKkLaH0Es8QNRsL9snED0GwnxQqeb"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [],
+   "status": "filtered",
+   "filter_reason": "620 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tn-ob1WezWdplvum9ZOwpF-C3nmKuqDZVm4PPUX2CFPO4XXfVvVaDQYXtTlOSXb7whVWTllk8xD03n7sDCY0MEXDVJS_0KpWQIGNpvpLvJHndy3-vrKAgOgnHkX7sIqP-cRgtX2buvkA8y8wH_ElJHXt3BQUEZFKpxzv-1jgQl1TTrhShmTNX64XK5KTvlQyOcwOW1UNdPks73LzHy0j2G6Ohx4wLasIxYfEL3LyWn14vrVK3SvBSvg8OTgbPqPHXSgFSEVrRjWUDEaWAvj8N7nKfZkZ2cst1BgtZw_9TM-vj6X7FBsjB1MKaJcYSVNG3lPLX2TnaLNSVtx5u2ql_tXMH8mXbaed0tQIL2RYGd2NY3j2lME4EqJMSUqY33-Rzi0hbbEoKAtPtZNQOL1oyASSusRg4471VsuU2atdUgDAyh0Et6xsshswTysGdVoG7zTI8t4lT7unlhmjL3R60PNcN2xZ5wburnBbMlp4tvm0e95vcSJcYpqB79i9fSlIBqBn5x4MaE3vFt_ISn8_bwlsbT3vQdMGPQakPJOFwgqgzbTRxn3LTYiK2ALc9sxLuC_0yj5EdAIFTkrf1PO1YGIZq4mnuRHij3Ozsb5I3ATrWscIP6iHIx_vMMX6yuELLVG-_SxLt5sg7X8LfuyLcaSAFnU5eRIvrPkyDpRD9vpYA%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 3361,
+   "beds": null,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "DEAL $3,361-$3,585/mo. 1-2 Beds, 1 Bath, 700-950 Sq. Ft. The Crossings Apartments.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/b5e82587-c842-45f4-8c41-9ce930b333d1/ruphoto/genRu.0_5.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tn-ob1WezWdplvum9ZOwpF-C3nmKuqDZVm4PPUX2CFPO4XXfVvVaDQYXtTlOSXb7whVWTllk8xD03n7sDCY0MEXDVJS_0KpWQIGNpvpLvJHndy3-vrKAgOgnHkX7sIqP-cRgtX2buvkA8y8wH_ElJHXt3BQUEZFKpxzv-1jgQl1TTrhShmTNX64XK5KTvlQyOcwOW1UNdPks73LzHy0j2G6Ohx4wLasIxYfEL3LyWn14vrVK3SvBSvg8OTgbPqPHXSgFSEVrRjWUDEaWAvj8N7nKfZkZ2cst1BgtZw_9TM-vj6X7FBsjB1MKaJcYSVNG3lPLX2TnaLNSVtx5u2ql_tXMH8mXbaed0tQIL2RYGd2NY3j2lME4EqJMSUqY33-Rzi0hbbEoKAtPtZNQOL1oyASSusRg4471VsuU2atdUgDAyh0Et6xsshswTysGdVoG7zTI8t4lT7unlhmjL3R60PNcN2xZ5wburnBbMlp4tvm0e95vcSJcYpqB79i9fSlIBqBn5x4MaE3vFt_ISn8_bwlsbT3vQdMGPQakPJOFwgqgzbTRxn3LTYiK2ALc9sxLuC_0yj5EdAIFTkrf1PO1YGIZq4mnuRHij3Ozsb5I3ATrWscIP6iHIx_vMMX6yuELLVG-_SxLt5sg7X8LfuyLcaSAFnU5eRIvrPkyDpRD9vpYA%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3361,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlL-U_XfLyJsg30m0IAVZoVKNbUC0vfW67AM7R2fMclLdAE26Kso5oetF9IoR5KLQ20jGooLFUcAMhuKUgqTGYjgEwBNafS8oFV527xeCGyGcYsq_Quq6-dDGYD7oqiQlB0KWyvPgBoPqhP-6Uk-saXxgrBt24bd04_P9OrrrAjiw_gNbYMeH6vdWQtabc3C4Zsr2nabBBO2bvXdVbgRF_KNa4z4hBhuoqiWkoKb2GM2Co-pqPDenes7Sba9fKPLkUaQsiYXx_s3VFDxpZuUWy_OEiEc6p3F9wCp6tuPmZTLKvImwRe3GmZi4rXR5Hw7hz7pYOPIn_pS0S-HA_AAKCza6BkM7WlpK11Qs6J9P0gRGiUTdEBv8I23AyMLFCTDaW6jkcDpa6OruV6HMFvvpYI9u1Kt9je_cAdYx1jzfmer7rQAkb4JW89HI7lthtKXNJzkkgzYqmowjwm-5ga6dU8SoqMoDsToqrBHEfLky99ekG6VGQNU3u_mQICcxCHmlBE5_oWjgiVklJ4jGe_uzy-n8uwv9BmHjYtoDcKRz2arW1xWl3Q1PzMYOHvMLxqL8x3dk5NphxUXvWURI9YeGGlRlSNAkxZNXJZZCKsmYbYCG1qv3V2ax1be2hEkEiivYdkQI0tWNtx4E4oTg4JPN4TNJiItiEp1Ose6CrSIzVq9w%3D%3D",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 2625,
+   "beds": null,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$2,625-$2,950/mo. 1-2 Beds, 1 Bath, 0-798 Sq. Ft. Alder Park Apartments.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/8db65258-2577-4fd9-8d61-f0d34066688e/ruphoto/genRu.0_3.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlL-U_XfLyJsg30m0IAVZoVKNbUC0vfW67AM7R2fMclLdAE26Kso5oetF9IoR5KLQ20jGooLFUcAMhuKUgqTGYjgEwBNafS8oFV527xeCGyGcYsq_Quq6-dDGYD7oqiQlB0KWyvPgBoPqhP-6Uk-saXxgrBt24bd04_P9OrrrAjiw_gNbYMeH6vdWQtabc3C4Zsr2nabBBO2bvXdVbgRF_KNa4z4hBhuoqiWkoKb2GM2Co-pqPDenes7Sba9fKPLkUaQsiYXx_s3VFDxpZuUWy_OEiEc6p3F9wCp6tuPmZTLKvImwRe3GmZi4rXR5Hw7hz7pYOPIn_pS0S-HA_AAKCza6BkM7WlpK11Qs6J9P0gRGiUTdEBv8I23AyMLFCTDaW6jkcDpa6OruV6HMFvvpYI9u1Kt9je_cAdYx1jzfmer7rQAkb4JW89HI7lthtKXNJzkkgzYqmowjwm-5ga6dU8SoqMoDsToqrBHEfLky99ekG6VGQNU3u_mQICcxCHmlBE5_oWjgiVklJ4jGe_uzy-n8uwv9BmHjYtoDcKRz2arW1xWl3Q1PzMYOHvMLxqL8x3dk5NphxUXvWURI9YeGGlRlSNAkxZNXJZZCKsmYbYCG1qv3V2ax1be2hEkEiivYdkQI0tWNtx4E4oTg4JPN4TNJiItiEp1Ose6CrSIzVq9w%3D%3D"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 2625,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tnZk-vmhtznVkk-eWXJVPvc10x641Aem04bb_2YxwGbAoyxjYwIISpcjfWPH8y1ZmE9tmsd0UjJTR8RqEwCclscKi_Uuujk0fTnSqBV2EfUu2lmwEw7cK13u_5PqQTfunj6CkNWMgHi-XJjZxbYNN59BGVo2Zs-ByBtYmxUXt1m1IH6xCsaUdagXku68VBx4DvUKUFy35NJXh6pJC7DSCl-HJCTZcqg0g7ZZ42SRhEmlYOAI9n71Q3mZjWM5ddcUOm0suxSAbhkklj4R_9ORYIAq8qIcW8mnr22ZIU6I4OKymrjPkmkKvaa3599PjZyXIKigNl_Z3plsJNqOr9K3JdPgFR6f96JoiCQDMTDgovTyz3dXF6mx9QlQeiZIhirnxZOW9-zTjllPiAj-KFwoDVujYuzXtBh4lJ6jiS-lIeoeJGJeMsJNgyW0boJNXwC_g0fFahAX67ppeVsBULQr0LZhO8lyS1dVRbYAPwgcTfmdB7RlT1M0az3dHSFwOBtbaXb2K-qt5SUmjZoXYOkRVx4KXdsb1RYlZXKUlSPfP8UWd0gwBsXtoZfBp7mXdsfweLAEP7t_FeIalMds6XYJMdpgOK5vLJSPEWBRhxPqQl0rTNVJSlEtWXWpJ8KU_n96plyaFSElNHdmRgc_EFmbmZN",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 3588,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "DEAL 3D WALKTHROUGH $3,588-$4,494/mo. 1-2 Beds, 1-2 Baths, 829-1,005 Sq. Ft. Aviare.",
+   "photos": [],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tnZk-vmhtznVkk-eWXJVPvc10x641Aem04bb_2YxwGbAoyxjYwIISpcjfWPH8y1ZmE9tmsd0UjJTR8RqEwCclscKi_Uuujk0fTnSqBV2EfUu2lmwEw7cK13u_5PqQTfunj6CkNWMgHi-XJjZxbYNN59BGVo2Zs-ByBtYmxUXt1m1IH6xCsaUdagXku68VBx4DvUKUFy35NJXh6pJC7DSCl-HJCTZcqg0g7ZZ42SRhEmlYOAI9n71Q3mZjWM5ddcUOm0suxSAbhkklj4R_9ORYIAq8qIcW8mnr22ZIU6I4OKymrjPkmkKvaa3599PjZyXIKigNl_Z3plsJNqOr9K3JdPgFR6f96JoiCQDMTDgovTyz3dXF6mx9QlQeiZIhirnxZOW9-zTjllPiAj-KFwoDVujYuzXtBh4lJ6jiS-lIeoeJGJeMsJNgyW0boJNXwC_g0fFahAX67ppeVsBULQr0LZhO8lyS1dVRbYAPwgcTfmdB7RlT1M0az3dHSFwOBtbaXb2K-qt5SUmjZoXYOkRVx4KXdsb1RYlZXKUlSPfP8UWd0gwBsXtoZfBp7mXdsfweLAEP7t_FeIalMds6XYJMdpgOK5vLJSPEWBRhxPqQl0rTNVJSlEtWXWpJ8KU_n96plyaFSElNHdmRgc_EFmbmZN"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-18T05:16:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 3588,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
