@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-19T20:16:54+00:00",
+  "last_run": "2026-12-19T23:15:19+00:00",
   "last_counts": {
-   "raw": 23,
-   "new": 11,
-   "updated": 6,
-   "delisted": 0
+   "raw": 11,
+   "new": 3,
+   "updated": 2,
+   "delisted": 1
   },
-  "active": 36
+  "active": 38
  },
  "listings": [
   {
@@ -754,142 +754,6 @@
    "notified": true
   },
   {
-   "key": "756 kilkenny ct||sunnyvale",
-   "address": "756 Kilkenny Ct",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 5750,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1260,
-   "property_type": "single_family",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "Prime Sunnyvale Cul-de-Sac Gem | Top Cupertino Schools!\n\nLive moments from Apple HQ in this charming 3-bed, 2-bath home tucked into a quiet cul-de-sac. Inside, enjoy brand-new flooring, all-new plumbing, and modernized bathrooms featuring a relaxing jetted tub. \n\nNeed extra space? The finished garage comes complete with built-in storage cabinets.\n\nStep outside to charming front and back yards maintained for you with gardener service included and harvest fresh apples, oranges, and lemons right from your own trees. \n\nWith effortless access to major freeways, South Bay shopping, and top-rated Cupertino schools (Stocklmeir Elementary, Cupertino Middle, Fremont High), this home has it all!\n\nRenter responsible for water & utilities.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/317f687eb0e7917aa1c16013c7afbaee-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/317f687eb0e7917aa1c16013c7afbaee-p_d.jpg",
-    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/317f687eb0e7917aa1c16013c7afbaee-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/317f687eb0e7917aa1c16013c7afbaee-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0503e2a7a5cf0d121e63a740a72a49e-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81235307ee191fbe9014f3a175319d69-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f267b39ca9dd4f9248296db10921cb43-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b9ad2a9541205c7287a7e243eaa7dffd-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5a1075ed22c1a5c6d4f1736e02704b1c-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2c70a9904f98233797c66226813cfe83-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/28b6c72ae06c4c8e089470132cbfa69d-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d7d89e17389013f405784acfdf016e9c-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a6ff56fda3207ff872f2f779d6dab710-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d1e57062ed6c26a57694432acb1950bc-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/f0503e2a7a5cf0d121e63a740a72a49e-full.jpg"
-   ],
-   "urls": {
-    "trulia": "https://click.alerts.trulia.com/f/trulia/_BqEJ_gq2kcnXb1Z4VfaJw~~/AAAAARA~/JTv-uFDdsYwr4uxitam5fhQ02vGk9wOdbdTiC9YxA_89jQAibE-d8RF3aLVbcOGYadpJZogs25rTfovKzxQYrw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F756-kilkenny-ct-sunnyvale-ca-94087-19615698%253Falat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797704365653",
-    "zillow": "https://click.mail.zillow.com/f/a/3zKvqvtTO4Ynha8ivS9B2g~~/AAAAARA~/pTmrW-Q9HcEZUwJN0AALawksLzRqUG8e0x0z7OFze9BWd2G-HDNr3jpw0d7s-hTA8_7NJnrONok08oEUsDN5BPPjrzG2PbfTwD09TjnmLzUiG5KI9Fxesz6U-iHY7eBrr1YNP8bdkIaBrtWEGWKbDQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19615698_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D00ebbd28-3bf2-4eed-be68-3a7b5ed68a87%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261219181925617ba293c5d74271%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
-   },
-   "sources": [
-    "trulia",
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.339807157196,
-   "lon": -122.019510263302,
-   "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 5750,
-     "source": "trulia"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "trulia",
-    "zillow@2"
-   ],
-   "listed_checked_at": "2026-12-19T20:16:30+00:00",
-   "ai": {
-    "kitchen": 7,
-    "kitchen_notes": "Photo shows a galley kitchen with cherry-toned shaker cabinets, granite counters and backsplash, stainless fridge and dishwasher, and new wood-look flooring. It is updated and has decent cabinet storage, but it is narrow (galley) and not especially spacious. It opens to a dining area with a window.",
-    "overall_quality": 7,
-    "quality_notes": "Interior photos show hardwood and new flooring, bright rooms, a fireplace and an updated kitchen. The text mentions new plumbing, modernized bathrooms and a jetted tub. The garage is a bit worn (stained floor, scuffed walls), and the listing photos are small collage images, so finishes are hard to judge in detail. Landscaping looks well kept.",
-    "yard": 6,
-    "yard_type": "small_yard",
-    "dog_friendliness": 7,
-    "pets_policy": "dogs_ok",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3-bed, 2-bath, 1,260 sq ft single-family home on a quiet Sunnyvale cul-de-sac with an updated kitchen, front and back yards, and a finished garage with laundry. It suits Cole and Mia well, since it meets nearly all of their criteria within budget and allows dogs.",
-    "pros": [
-     "Cul-de-sac location, quiet street",
-     "3 bed / 2 bath, 1,260 sq ft meets size requirement",
-     "Rent $5,750 is within budget and the normal Sunnyvale range",
-     "Dogs OK with no weight limit stated",
-     "Front and back yards with gardener included",
-     "Updated kitchen with granite counters and stainless appliances",
-     "Fruit trees (apple, orange, lemon)",
-     "Garage with built-in cabinets, washer/dryer and utility sink",
-     "Near Apple HQ and major freeways for commuting",
-     "New flooring, new plumbing, modernized bathrooms with jetted tub"
-    ],
-    "cons": [
-     "Back yard fencing and size are not shown or described",
-     "Galley kitchen is somewhat narrow",
-     "Availability date not listed",
-     "Walkability unknown",
-     "Tenant pays water and utilities",
-     "Photos are small collage images, so few details are visible",
-     "Description says \"effortless freeway access\", so the home may be close to a freeway even though it is on a cul-de-sac"
-    ],
-    "red_flags": [],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is the back yard fully fenced, and how large is it?",
-     "Is there any dog weight or breed limit, and is there a pet deposit or pet rent?",
-     "What is the move-in date, and can it be around Feb 1?",
-     "How close is the home to the nearest freeway, and is there noticeable road noise?",
-     "Are the washer and dryer in the garage included?",
-     "What is the lease length and security deposit?",
-     "Is the gardener service included for both yards for the full lease term?",
-     "Can we schedule an in-person viewing?"
-    ],
-    "v": 3
-   },
-   "score": 75.7,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 8.4,
-    "overall_quality": 8.4,
-    "home_type": 10.0,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 9.2,
-    "dog_friendliness": 4.2,
-    "layout": 6.0,
-    "size": 2.0
-   },
-   "scored_price": 5750,
-   "notified": true
-  },
-  {
    "key": "1661 kentfield ave||redwood city",
    "address": "1661 Kentfield Ave",
    "unit": "",
@@ -1178,6 +1042,152 @@
     "size": 3.2
    },
    "scored_price": 5300,
+   "notified": true
+  },
+  {
+   "key": "756 kilkenny ct||sunnyvale",
+   "address": "756 Kilkenny Ct",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 5750,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1260,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Prime Sunnyvale Cul-de-Sac Gem | Top Cupertino Schools!\n\nLive moments from Apple HQ in this charming 3-bed, 2-bath home tucked into a quiet cul-de-sac. Inside, enjoy brand-new flooring, all-new plumbing, and modernized bathrooms featuring a relaxing jetted tub. \n\nNeed extra space? The finished garage comes complete with built-in storage cabinets.\n\nStep outside to charming front and back yards maintained for you with gardener service included and harvest fresh apples, oranges, and lemons right from your own trees. \n\nWith effortless access to major freeways, South Bay shopping, and top-rated Cupertino schools (Stocklmeir Elementary, Cupertino Middle, Fremont High), this home has it all!\n\nRenter responsible for water & utilities.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/317f687eb0e7917aa1c16013c7afbaee-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/317f687eb0e7917aa1c16013c7afbaee-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/317f687eb0e7917aa1c16013c7afbaee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/317f687eb0e7917aa1c16013c7afbaee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0503e2a7a5cf0d121e63a740a72a49e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81235307ee191fbe9014f3a175319d69-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f267b39ca9dd4f9248296db10921cb43-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b9ad2a9541205c7287a7e243eaa7dffd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5a1075ed22c1a5c6d4f1736e02704b1c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2c70a9904f98233797c66226813cfe83-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/28b6c72ae06c4c8e089470132cbfa69d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d7d89e17389013f405784acfdf016e9c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a6ff56fda3207ff872f2f779d6dab710-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d1e57062ed6c26a57694432acb1950bc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/f0503e2a7a5cf0d121e63a740a72a49e-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/_BqEJ_gq2kcnXb1Z4VfaJw~~/AAAAARA~/JTv-uFDdsYwr4uxitam5fhQ02vGk9wOdbdTiC9YxA_89jQAibE-d8RF3aLVbcOGYadpJZogs25rTfovKzxQYrw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F756-kilkenny-ct-sunnyvale-ca-94087-19615698%253Falat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797704365653",
+    "zillow": "https://click.mail.zillow.com/f/a/3zKvqvtTO4Ynha8ivS9B2g~~/AAAAARA~/pTmrW-Q9HcEZUwJN0AALawksLzRqUG8e0x0z7OFze9BWd2G-HDNr3jpw0d7s-hTA8_7NJnrONok08oEUsDN5BPPjrzG2PbfTwD09TjnmLzUiG5KI9Fxesz6U-iHY7eBrr1YNP8bdkIaBrtWEGWKbDQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19615698_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D00ebbd28-3bf2-4eed-be68-3a7b5ed68a87%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261219181925617ba293c5d74271%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.339807157196,
+   "lon": -122.019510263302,
+   "first_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-19T20:15:41+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 5750,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.41,
+    "freeway_name": "I 280",
+    "arterial_meters": 1125,
+    "arterial_name": "Sunnyvale-Saratoga Road",
+    "rail_meters": 800,
+    "street_name": "Kilkenny Court",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T20:16:30+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "Photo shows a galley kitchen with cherry-toned shaker cabinets, granite counters and backsplash, stainless fridge and dishwasher, and new wood-look flooring. It is updated and has decent cabinet storage, but it is narrow (galley) and not especially spacious. It opens to a dining area with a window.",
+    "overall_quality": 7,
+    "quality_notes": "Interior photos show hardwood and new flooring, bright rooms, a fireplace and an updated kitchen. The text mentions new plumbing, modernized bathrooms and a jetted tub. The garage is a bit worn (stained floor, scuffed walls), and the listing photos are small collage images, so finishes are hard to judge in detail. Landscaping looks well kept.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 7,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath, 1,260 sq ft single-family home on a quiet Sunnyvale cul-de-sac with an updated kitchen, front and back yards, and a finished garage with laundry. It suits Cole and Mia well, since it meets nearly all of their criteria within budget and allows dogs.",
+    "pros": [
+     "Cul-de-sac location, quiet street",
+     "3 bed / 2 bath, 1,260 sq ft meets size requirement",
+     "Rent $5,750 is within budget and the normal Sunnyvale range",
+     "Dogs OK with no weight limit stated",
+     "Front and back yards with gardener included",
+     "Updated kitchen with granite counters and stainless appliances",
+     "Fruit trees (apple, orange, lemon)",
+     "Garage with built-in cabinets, washer/dryer and utility sink",
+     "Near Apple HQ and major freeways for commuting",
+     "New flooring, new plumbing, modernized bathrooms with jetted tub"
+    ],
+    "cons": [
+     "Back yard fencing and size are not shown or described",
+     "Galley kitchen is somewhat narrow",
+     "Availability date not listed",
+     "Walkability unknown",
+     "Tenant pays water and utilities",
+     "Photos are small collage images, so few details are visible",
+     "Description says \"effortless freeway access\", so the home may be close to a freeway even though it is on a cul-de-sac"
+    ],
+    "red_flags": [],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is the back yard fully fenced, and how large is it?",
+     "Is there any dog weight or breed limit, and is there a pet deposit or pet rent?",
+     "What is the move-in date, and can it be around Feb 1?",
+     "How close is the home to the nearest freeway, and is there noticeable road noise?",
+     "Are the washer and dryer in the garage included?",
+     "What is the lease length and security deposit?",
+     "Is the gardener service included for both yards for the full lease term?",
+     "Can we schedule an in-person viewing?"
+    ],
+    "v": 3
+   },
+   "score": 73.1,
+   "breakdown": {
+    "quiet_location": 13.9,
+    "kitchen": 8.4,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 9.2,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": 5750,
    "notified": true
   },
   {
@@ -5437,7 +5447,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T23:17:52+00:00",
-   "last_seen": "2026-12-12T23:17:52+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -5445,7 +5455,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "stale",
+   "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -5457,7 +5467,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-19T23:15:13+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -5555,7 +5565,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T23:17:52+00:00",
-   "last_seen": "2026-12-12T23:17:52+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -5563,7 +5573,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "stale",
+   "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -5575,7 +5585,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T17:14:19+00:00",
+   "listed_checked_at": "2026-12-19T23:15:13+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -6442,7 +6452,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -6461,7 +6471,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-17T14:21:56+00:00",
+   "listed_checked_at": "2026-12-19T23:15:13+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description doesn't mention the kitchen, so there is no evidence. Neutral 5.",
@@ -25256,16 +25266,17 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4475,
+   "price": 4250,
    "beds": 3,
    "baths": 2,
    "sqft": 1000,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "3D TOURS",
    "photos": [
-    "https://img.zumpercdn.com/936909948/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/936909948/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/936909948/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v92u60ck0z7004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=759040ed-3708-4c22-bbc9-05d9c9b77f01&mid=81590216-3567-4987-8277-19f75c3c518b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-03T16%3A24%3A08Z&T=email&C=viewed-listings-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=419&bsft_lx=146"
@@ -25274,16 +25285,22 @@
     "zumper"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-03T20:48:57+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
      "price": 4475,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4250,
      "source": "zumper"
     }
    ],
@@ -37923,54 +37940,6 @@
    "notified": false
   },
   {
-   "key": "fp:san jose:2:4608:",
-   "address": "",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 4608,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "City Gate at Cupertino, San Jose. 3D tours.",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vr2x69ct06rn04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c44f98a-a505-4eb7-b660-0da8e96a80d6&mid=7a796b33-482e-4863-812d-7eeca7696f9d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-11T23%3A51%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-12",
-     "price": 4608,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "49 showers dr||mountain view",
    "address": "49 Showers Dr",
    "unit": "",
@@ -40995,61 +40964,6 @@
     {
      "date": "2026-12-13",
      "price": 3895,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:san jose:2:4658:",
-   "address": "",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 4668,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "City Gate at Cupertino, San Jose. 3D TOURS. Call (559) 282-2380",
-   "photos": [
-    "https://img.zumpercdn.com/238068749/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vr2561cu0tln04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c707f84-1cb6-493b-8323-d9dc9b5dfed6&mid=e40152c3-df19-4236-b9fc-725fb6166aff&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-13T13%3A22%3A58Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 4658,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-13",
-     "price": 4668,
      "source": "zumper"
     }
    ],
@@ -45980,23 +45894,29 @@
    "baths": 3,
    "sqft": 2640,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "For rent, New. Listed at $6,700/mo, 5 bd | 3 ba | 2,640 sqft | Pets.",
-   "photos": [],
+   "description": "Spacious 3-Bedroom Home with Beautiful Views Easy Access to SF & SFO\n\nWelcome to this spacious and beautifully maintained upper-level 3-bedroom, 2-bathroom home in a desirable San Bruno neighborhood. With hillside views, generous living space, and thoughtful updates, this home offers comfort, privacy, and convenience.\n\nHome Features\n- 3 spacious bedrooms and 2 newly remodeled bathrooms\n- Beautiful hillside views\n- Bright and spacious living room with hardwood flooring and double-pane windows\n- Dining area conveniently connected to the kitchen\n- Kitchen with stainless steel appliances\n- Private in-unit washer and dryer\n- Central heating for year-round comfort\n- Private 2-car garage with finished interior, built-in cabinets, and additional storage\n- Private backyard, ideal for outdoor relaxation and entertaining\n\nConvenient Location\nEnjoy being just a block and a half from Portola Elementary School and around the corner from the popular Sweeney Ridge hiking trails. Easy access to Highway 280 makes commuting convenient, with San Francisco and San Francisco International Airport (SFO) both within easy reach. Nearby shopping, dining, and transportation add to the convenience.\n\nAdditional Information\n- No smoking\n- Up to one dog or one cat may be considered on a case-by-case basis, subject to additional pet rent and deposit.\n\nEnjoy the space, comfort, beautiful surroundings, and privacy of this inviting San Bruno home!\n\nThe tenant is responsible for all utilities, including water, sewage, garbage, and PG&E.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/fc70433912a498bf9689ec0257642349-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/fc70433912a498bf9689ec0257642349-p_d.jpg"
+   ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/bVdfXuyCQnbS82Whw_Ds0A~~/AAAAARA~/kiIlo0g7Vcobj7X4A8kJtcJTT9KwCyfUnzt_uxsIUTGS25tBG8_KdgQk8usllFyN3-SeT45_3LL2PocQ7RCTszrLflBnFl7KEROrXuN5d__6jBMMP0p_DtyEs1UByb8kp5adFNIm3UNSEIgcBr0sBA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15492921_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D178879f8-fedf-45f3-8106-bab58aa07b38%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121521044586eebf702886a3e1%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+    "zillow": "https://click.mail.zillow.com/f/a/bVdfXuyCQnbS82Whw_Ds0A~~/AAAAARA~/kiIlo0g7Vcobj7X4A8kJtcJTT9KwCyfUnzt_uxsIUTGS25tBG8_KdgQk8usllFyN3-SeT45_3LL2PocQ7RCTszrLflBnFl7KEROrXuN5d__6jBMMP0p_DtyEs1UByb8kp5adFNIm3UNSEIgcBr0sBA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15492921_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D178879f8-fedf-45f3-8106-bab58aa07b38%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026121521044586eebf702886a3e1%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "trulia": "https://click.prop.trulia.com/f/trulia/J3FiY9nLRrtGHTCWhqfGzQ~~/AAAAARA~/K-oWPFORq-x-s7Xmc7VIqHiCvlnGg7n2bCTs45VQWRgz_8H7hiWiNOTdsDktTiqVqcyTTlVpty7BFIY8KSstHQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3561-sneath-ln-san-bruno-ca-94066-15492921%253Fnav_ids%253Dm%253A2082767575%252Cm%253A1012176732%252Cm%253A2748608312%252Cm%253A1015909808%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797669176913"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.622087,
    "lon": -122.4533689,
    "first_seen": "2026-12-15T23:20:23+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -46017,7 +45937,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -47383,7 +47304,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Blu Harbor by Windsor offers Studio-3 bedroom rentals starting at $4,120/month. Blu Harbor by Windsor is located at 1 Blu Harbor Blvd, Redwood City, CA 94063 in the Bair Island neighborhood. See 11 floorplans, review amenities, and request a tour of the building today.",
@@ -47403,7 +47324,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T20:18:44+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -52378,7 +52299,8 @@
    "available_date": "",
    "description": "Woof! Bark! Meow! Pets Allowed Here! Check us out!",
    "photos": [
-    "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg"
+    "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg",
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/dQEXcoBxJ943T7vCenaxKx"
@@ -52392,7 +52314,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T17:15:11+00:00",
-   "last_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -52732,7 +52654,7 @@
    "lat": 37.450870200283,
    "lon": -122.260405654511,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -55951,8 +55873,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "City Gate at Cupertino (3D TOURS)",
-   "photos": [],
+   "description": "City Gate at Cupertino, San Jose. 3D TOURS. Call (559) 282-2380",
+   "photos": [
+    "https://img.zumpercdn.com/238068749/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vi2y6mch0pku04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=748907e4-943b-4f36-96ed-94e1921bb933&mid=17e83cee-04cf-4de9-a646-a9fb1edfeba7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-19T18%3A19%3A39Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
    },
@@ -55964,9 +55888,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-19T20:15:41+00:00",
+   "first_seen": "2026-12-12T02:27:33+00:00",
    "last_seen": "2026-12-19T20:15:41+00:00",
    "price_history": [
+    {
+     "date": "2026-12-12",
+     "price": 4608,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4658,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4668,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-19",
      "price": 4643,
@@ -56025,6 +55964,171 @@
    ],
    "status": "filtered",
    "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-mateo-modern-spacious-home-for-rent/mCD31TQTXNLiN2svUzJbS3",
+   "address": "",
+   "unit": "",
+   "city": "San Mateo",
+   "zip": "",
+   "price": 4000,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1070,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Modern & Spacious Home for Rent in San Mateo!!",
+   "photos": [
+    "https://images.craigslist.org/00k0k_8vGjfbAfV63_0x20og_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-mateo-modern-spacious-home-for-rent/mCD31TQTXNLiN2svUzJbS3"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T23:14:22+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1070 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "120 darby pl||san bruno",
+   "address": "120 Darby Pl",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 6200,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful 3-Bedroom Home with Bay Views, New HVAC & Private Outdoor Spaces in Desirable Crestmoor Park\n\nAnticipated Availability: Mid-December - Flexible Move-In Date\n\nThis beautiful San Bruno home is anticipated to be available mid-December 2027. We are currently accepting inquiries from prospective tenants interested. Please contact us to discuss availability and schedule a showing.\n\nWelcome to this beautiful 3-bedroom, 2.5-bathroom home offering approximately 1,540 square feet of comfortable living space in San Bruno's desirable Crestmoor Park neighborhood. Situated in a peaceful cul-de-sac community, this inviting residence combines spacious interiors, modern conveniences, and excellent access to the Peninsula and San Francisco.\n\nThe bright, spacious kitchen features stainless steel appliances, generous cabinet storage, and sliding glass doors opening to a charming front patio perfect for enjoying your morning coffee or dining outdoors.\n\nThe open living and dining areas feature a cozy fireplace and two sliding glass doors leading to a private backyard patio, creating an inviting indoor-outdoor living experience.\n\nUpstairs, you'll find a spacious primary bedroom with an ensuite bathroom, two additional bedrooms, and a second full bathroom. Two of the upstairs bedrooms offer beautiful views of the San Francisco Bay.\n\nProperty Highlights:\n\n3 spacious bedrooms and 2.5 bathrooms\n\nApproximately 1,540 sq. ft. of living space\n\nNewly installed central heating and air conditioning system\n\nBright kitchen with stainless steel appliances\n\nFireplace in the living room\n\nPrivate front and backyard patios\n\nBeautiful bay views from two upstairs bedrooms\n\nAttached one-car garage with wiring for EV charger installation\n\nAdditional covered carport parking space\n\nIn-home washer and dryer\n\nAccess to a private community swimming pool\n\nPeaceful cul-de-sac setting\n\nExcellent Location\n\nConveniently located near Junipero Serra Park, local schools, shopping, dining, and major employment centers. Enjoy easy access to Highways 280, 380, and 101, San Francisco International Airport, and destinations throughout the Peninsula.\n\nThe home's central location between San Francisco and Silicon Valley makes it an excellent choice for anyone seeking a comfortable residential setting with convenient access to surrounding communities.\n\nMonthly Rent: $6,200\n\nSecurity Deposit: $6,200\n\nLease Term: 12 months preferred\n\nPets considered subject to the property's pet policy.\n\nEnjoy the comfort of a well-maintained home, modern climate control, beautiful views, private outdoor living spaces, and convenient Peninsula access.\n\nMonthly Rent: $6,200\n\nSecurity Deposit: $6,200 (refundable, subject to applicable California law).\n\nLease Duration: Minimum 12-month lease preferred.\n\nUtilities: Tenant responsible for electricity, gas, water, sewer, garbage, and internet/cable services, unless otherwise specified in the lease.\n\nRenters Insurance: Required throughout the lease term.\n\nPets: One small dog (under 40 lbs) or one cat may be considered with prior approval. Additional pet rent of $50/month applies to approved pets. Assistance animals are accommodated in accordance with applicable fair housing laws.\n\nSmoking: No smoking or vaping inside the home.\n\nParking: One attached garage space and one additional covered carport space included.\n\nCommunity Amenities: Access to the community swimming pool, subject to HOA rules and availability.\n\nMaintenance: Tenant responsible for maintaining the home in a clean and sanitary condition and promptly reporting maintenance concerns. Owner responsible for repairs and maintenance as required by California law.\n\nHOA Rules: Tenants must comply with applicable community rules and regulations.\n\nApplication: All applicants will be evaluated using consistent screening criteria and applicable fair housing requirements.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/11df8526f533b0944a90a3bbfdcc4972-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/11df8526f533b0944a90a3bbfdcc4972-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8c965df34f6651ab5efbeff7aa8b9e81-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ecd2868673023767a94e1a245c931186-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fdccf580f11cc9d9ca3d85049ffffd36-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8a271217dea51fdb7a68d158fc5bd8c6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/54ec48b357a38d16fcbdbd94ef3b7d6e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f47d5740bcb14b389c5254beccc910a6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4228409ffe25f4701ecc9145c1cf8a39-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d02a6e816a90fef7c3b455c13ec9dfee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e8658afd21fe9220dacf3081b510355e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fb37c72fee4c74e2bcc3bef09b1b32c6-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/470tLVeyYApilWprcxDD2A~~/AAAAARA~/K-oWPFORq-x-s7Xmc7VIqHiCvlnGg7n2bCTs45VQWRgz_8H7hiWiNOTdsDktTiqVqcyTTlVpty7BFIY8KSstHQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F120-darby-pl-san-bruno-ca-94066-15495465%253Fnav_ids%253Dm%253A2082767575%252Cm%253A1012176732%252Cm%253A2748608312%252Cm%253A1015909808%2526alat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797669176913"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": 37.606680710629,
+   "lon": -122.429755481544,
+   "first_seen": "2026-12-19T23:14:22+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 6200,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Bruno)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:los altos hills:1:3175:",
+   "address": "",
+   "unit": "",
+   "city": "Los Altos Hills",
+   "zip": "",
+   "price": 3175,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "ResidentialLease, LosAltosHills, CA",
+   "photos": [
+    "https://img.zumpercdn.com/942791704/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/IL746FLsBQwlJhLD1LfgVA~~/AAPDZhA~/fhd3os92GdUEDFEwtHUIBFKY8j2FPKk1UQgIpu5d7lVnn4HVNhoS9ZWr2g9OYb9x-pCmBVXBYmVLBVwDDOSgm3wcB15bbBHQWtwLzZQEELIyNE1VwM0XssJlELmEYJa5k2sHaxAIb2jZWpnxqoXFGa2YXubPUmgtr00vmY2QD7FwZZCMc-XtXMog5tJbIFUYpjNw0idA5dbaZVoWyiVBA_aF2pWA-4DudnH3OIfbx3FYT5STJQKxi8IKbH0Qy-wq1QTCP_5qjWK4v39o5MZsjv1r9Vcg0sOkaDxvz1RvdTwTiZyw9GewPV768Vl5ipVNamyeP9GKKNeS0O2viCcTAxU3cPGWv9_XbyB677eF-fj7KBV-8cFJQLVS6jmjSPrcnffYrEYOwKYXDMGDupyYLw~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T23:14:22+00:00",
+   "last_seen": "2026-12-19T23:14:22+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 3175,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
    "flags": [],
    "geo": {},
    "walk": {},
