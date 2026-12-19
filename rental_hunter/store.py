@@ -29,7 +29,7 @@ log = logging.getLogger("rental_hunter")
 PRICE_TOLERANCE = 0.01        # address-less listing vs. another listing
 UNIT_PRICE_TOLERANCE = 0.03   # 'street' vs. 'street #unit'
 STABLE_ID_SOURCES = {"craigslist"}   # sources whose post URL/id doesn't change between sightings
-RESTRICTIVE_PETS = ("no_pets", "cats_only")
+RESTRICTIVE_PETS = ("no_pets", "cats_only", "small_dogs_only")
 
 
 def now_iso() -> str:

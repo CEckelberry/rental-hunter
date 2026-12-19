@@ -52,12 +52,17 @@ def page_details(url: str) -> dict:
                 imgs = [imgs]
             if isinstance(imgs, list):
                 out["photos"] += [i for i in imgs if isinstance(i, str)]
+    zp = zillow_pets(soup)
+    if zp:
+        out["pets"] = zp   # the landlord's own policy field beats anything inferred from text
     emb = embedded_listing(soup)
     if emb.get("description") and len(emb["description"]) > len(out.get("description", "")):
         out["description"] = emb["description"]
     out["photos"] = emb.get("photos", []) + out["photos"]
-    if emb.get("pets"):
+    if emb.get("pets") and not zp:
         out["pets"] = emb["pets"]
+    elif zp:
+        pass
     elif out.get("pets_text") or "pets" not in out:
         # Only the listing's own words: the rest of a portal page is full of "pet-friendly rentals
         # nearby" links and city FAQs that say nothing about this home.
@@ -65,6 +70,39 @@ def page_details(url: str) -> dict:
     out.pop("pets_text", None)
     out["photos"] = list(dict.fromkeys(out["photos"]))[:12]
     return out
+
+
+def zillow_property(soup: BeautifulSoup) -> dict:
+    """The listing record in a Zillow page's __NEXT_DATA__ (props.pageProps.componentProps.gdpClientCache)."""
+    tag = soup.find("script", id="__NEXT_DATA__")
+    try:
+        data = json.loads(tag.string or "") if tag else {}
+        cache = (data.get("props", {}).get("pageProps", {}).get("componentProps", {}) or {}).get("gdpClientCache")
+        cache = json.loads(cache) if isinstance(cache, str) else cache or {}
+    except Exception:
+        return {}
+    for v in cache.values():
+        prop = isinstance(v, dict) and v.get("property")
+        if isinstance(prop, dict):
+            return prop
+    return {}
+
+
+def zillow_pets(soup: BeautifulSoup, min_dog_lb: int = 50) -> str:
+    """Zillow's own pet fields (resoFacts): allowedPets is e.g. ["No Pets"], ["Cats", "Small Dogs"] or
+    ["Cats", "Dogs", "Small Dogs"]; "Dogs" is Zillow's large-dog option. Returns "" when the page doesn't say."""
+    facts = zillow_property(soup).get("resoFacts") or {}
+    allowed = {str(p).strip().lower() for p in facts.get("allowedPets") or []}
+    limit = facts.get("petsMaxWeight")
+    if "no pets" in allowed or facts.get("hasPetsAllowed") is False:
+        return "no_pets"
+    if "dogs" in allowed or "large dogs" in allowed:
+        return "small_dogs_only" if isinstance(limit, (int, float)) and 0 < limit < min_dog_lb else "dogs_ok"
+    if "small dogs" in allowed:
+        return "small_dogs_only"
+    if allowed and allowed <= {"cats"}:
+        return "cats_only"
+    return ""
 
 
 _SKIP_LD = {"FAQPage", "Question", "Answer", "BreadcrumbList", "ListItem", "Organization", "WebSite"}

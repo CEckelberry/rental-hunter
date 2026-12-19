@@ -19,7 +19,7 @@ class Listing:
     baths: float | None = None
     sqft: int | None = None
     property_type: str = "unknown"            # single_family | townhouse | condo | duplex | apartment | unknown
-    pets: str = "unknown"                     # dogs_ok | cats_only | no_pets | unknown
+    pets: str = "unknown"                     # dogs_ok | small_dogs_only | cats_only | no_pets | unknown
     available_date: str = ""
     description: str = ""
     photos: list[str] = field(default_factory=list)

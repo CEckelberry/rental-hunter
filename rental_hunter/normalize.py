@@ -117,6 +117,9 @@ def match_city(city: str, zip_code: str, lon: float | None, cfg: dict) -> tuple[
 
 
 ZUMPER_MARKETING = re.compile(r"//links\.zumper\.com/.*[?&]C=", re.I)   # Blueshift campaign links
+# Zillow saved-search emails end with a "homes you might like" block whose links carry
+# utm_content=...-homerec_N. Those homes skip the saved filters (dogs included).
+ZILLOW_HOMEREC = re.compile(r"homerec", re.I)
 
 
 def alert_kind(source: str, url: str, email_kind: str | None = None) -> str:
@@ -130,6 +133,8 @@ def alert_kind(source: str, url: str, email_kind: str | None = None) -> str:
             return "recommendation"
         if "clicks.zumper.com" in url:
             return "search"
+    if source == "zillow" and ZILLOW_HOMEREC.search(url):
+        return "recommendation"
     return "recommendation" if email_kind == "recommendation" else "search"
 
 

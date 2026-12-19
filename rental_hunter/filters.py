@@ -23,6 +23,8 @@ def hard_filter(l: Listing, cfg: dict) -> str:
     if s.get("dogs_required"):
         if l.pets in ("no_pets", "cats_only"):
             return "no dogs"
+        if l.pets == "small_dogs_only":
+            return "small dogs only (Willy is ~50 lb)"
         if l.description and NO_DOG_RE.search(l.description):
             return "no dogs (listing text)"
     if s.get("exclude_apartment_complexes"):

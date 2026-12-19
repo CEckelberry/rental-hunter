@@ -608,3 +608,56 @@ def test_three_bed_one_bath_is_a_full_match():
     two = Listing(key="2b", price=5800, beds=3, baths=2, sqft=1300, property_type="single_family", pets="dogs_ok")
     assert scoring.combine(one, CFG)[1]["layout"] == scoring.combine(two, CFG)[1]["layout"] == CFG["weights"]["layout"]
     assert not any("ba" in f.split() for f in filters.soft_flags(one))
+
+
+def _zillow_page(reso: dict) -> str:
+    import json as _j
+    cache = {'ForRentShopperPlatformFullRenderQuery{"zpid":1}': {"property": {"homeStatus": "FOR_RENT", "resoFacts": reso}}}
+    nd = {"props": {"pageProps": {"componentProps": {"gdpClientCache": _j.dumps(cache)}}}}
+    return f'<html><head><meta property="og:description" content="Nice home"></head><body><script id="__NEXT_DATA__" type="application/json">{_j.dumps(nd)}</script></body></html>'
+
+
+def test_zillow_pet_policy_from_page(monkeypatch):
+    from rental_hunter.enrich import details
+    from rental_hunter import http
+    for reso, want in [
+        ({"hasPetsAllowed": False, "allowedPets": ["No Pets"]}, "no_pets"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Cats", "Dogs", "Small Dogs"]}, "dogs_ok"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Dogs", "Small Dogs"]}, "dogs_ok"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Cats", "Small Dogs"]}, "small_dogs_only"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Small Dogs"]}, "small_dogs_only"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Dogs"], "petsMaxWeight": 25}, "small_dogs_only"),
+        ({"hasPetsAllowed": True, "allowedPets": ["Cats"]}, "cats_only"),
+    ]:
+        html = _zillow_page(reso)
+
+        class R:
+            text = html
+        monkeypatch.setattr(details.http, "get", lambda url, **kw: R())
+        assert details.page_details("https://www.zillow.com/homedetails/1_zpid/").get("pets") == want, reso
+    # nothing stated on the page -> no pet value from the policy fields
+    monkeypatch.setattr(details.http, "get", lambda url, **kw: type("R", (), {"text": _zillow_page({})})())
+    assert "pets" not in details.page_details("https://www.zillow.com/homedetails/1_zpid/")
+
+
+def test_small_dogs_only_is_dropped():
+    l = Listing(key="sd", price=5000, beds=3, baths=2, sqft=1300, property_type="single_family", pets="small_dogs_only")
+    assert "small dogs only" in filters.hard_filter(l, CFG)
+
+
+def test_zillow_homerec_links_are_recommendations():
+    from rental_hunter.normalize import alert_kind
+    rec = ("https://click.mail.zillow.com/f/a/x?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2F"
+           "%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_content%3Dforrentaddress-homerec_5-_rid-abc_")
+    match = ("https://click.mail.zillow.com/f/a/y?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2F"
+             "%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_content%3Dforrentaddress")
+    assert alert_kind("zillow", rec, "saved_search_alert") == "recommendation"
+    assert alert_kind("zillow", match, "saved_search_alert") == "search"
+
+
+def test_zillow_pages_read_before_the_pet_parser_get_one_reread():
+    from rental_hunter.main import pending_detail_sources
+    l = Listing(key="z", pets="unknown", urls={"zillow": "https://www.zillow.com/homedetails/1_zpid/"}, details_checked=["zillow"])
+    assert pending_detail_sources(l, CFG) == ["zillow"]
+    l.details_checked.append("zillow@2")
+    assert pending_detail_sources(l, CFG) == []

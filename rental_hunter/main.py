@@ -28,7 +28,15 @@ def pending_detail_sources(l: Listing, cfg: dict) -> list[str]:
     if l.pets != "unknown" and len(l.description) >= 400 and len(l.photos) >= 4:
         return []
     on = cfg["sources"].get("detail_pages", {})
-    return [s for s in l.urls if on.get(s) and s not in l.details_checked]
+    return [s for s in l.urls if on.get(s) and page_read_token(s) not in l.details_checked]
+
+
+# Bump a site's token when its page parser learns something new, so homes read before get one re-read.
+PAGE_READ_TOKENS = {"zillow": "zillow@2"}   # @2: Zillow's own pet-policy fields
+
+
+def page_read_token(src: str) -> str:
+    return PAGE_READ_TOKENS.get(src, src)
 
 
 def read_listing_pages(l: Listing, cfg: dict) -> None:
@@ -36,7 +44,7 @@ def read_listing_pages(l: Listing, cfg: dict) -> None:
     once per home; a site that blocks us is skipped). If the page adds anything, Claude re-rates."""
     changed = False
     for src in pending_detail_sources(l, cfg):
-        l.details_checked.append(src)
+        l.details_checked.append(page_read_token(src))
         d = details.page_details(l.urls[src])
         desc = d.get("description", "")
         if len(desc) > len(l.description) + 40:
