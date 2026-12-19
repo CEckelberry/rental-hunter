@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-19T14:24:48+00:00",
+  "last_run": "2026-12-19T17:14:03+00:00",
   "last_counts": {
-   "raw": 65,
-   "new": 22,
-   "updated": 14,
+   "raw": 4,
+   "new": 3,
+   "updated": 0,
    "delisted": 0
   },
-  "active": 39
+  "active": 35
  },
  "listings": [
   {
@@ -311,287 +311,6 @@
    "notified": true
   },
   {
-   "key": "3191 el sobrante st||santa clara",
-   "address": "3191 El Sobrante St",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 6200,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1707,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "OPEN HOUSE 12/13/26 12PM\n\nBeautifully updated single-story home in the heart of Silicon Valley! This spacious 4-bedroom, 2-bathroom home offers approximately 1,707 sq. ft. of living space on an expansive 9,750 sq. ft. lot.\n\nThe beautifully remodeled kitchen features modern white shaker cabinets, a stylish waterfall peninsula, a full-height backsplash, brand-new appliances, recessed lighting, and a walk-in pantry. Recent renovations also include a tastefully remodeled bathroom, adding to the home's fresh and modern appeal.\n\nThe inviting floor plan features a spacious family room and a generous dining room, both filled with abundant natural light. Newly installed flooring adds a fresh, modern touch to the living spaces.\n\nAdditional features include a newly installed air conditioning system, a water softener, and a dedicated indoor laundry room.\n\nEnjoy the expansive private backyard with new landscaping, fruit trees, and a brand-new storage shed, offering plenty of space for outdoor dining, gardening, entertaining, and relaxation.\n\nIdeally located near NVIDIA, Apple, and other major Silicon Valley employers, with convenient access to Highway 101, Lawrence Expressway, San Tomas Expressway, Central Expressway, and El Camino Real. Close to shopping centers, restaurants, grocery stores, parks, and everyday amenities.\n\nEnjoy the added benefit of Santa Clara's municipal utility services, with competitive water rates and lower electricity rates through Silicon Valley Power compared to neighboring cities served by PG&E.\n\nWith its thoughtful upgrades, spacious layout, and convenient location, this beautiful home is ready for you to make it your own!\n\nGardening service is included in the rent.\n\nTenant responsible for all utilities, including, but not limited to gas, electricity, water, garbage, pest control, cable/internet.\n\nNo smoking allowed on the property.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-p_d.jpg"
-   ],
-   "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/Cl-Y-aAc6HWFTDJyYCgdrg~~/AAAAARA~/mjRT7Oy_RvevZXxKFEZgWj4g9vgHmIajOGSPI_vN2Ynflvrh5zmAWl2zjoiRGD5t4LMke3NuQ0caTbtiX_OrYT-UG201c8rg9wgVphaPbtjd6dRqk2gOXk8pcz7P_YUCQAZgNyeUGlJVBDxZIltFCPvsxb9hCx19onQPEhQ8xBA~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19594040_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D15900cd1-2b79-4711-92ea-d22b596108db%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612131451549d5340d5dbaf75a2%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_5-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.349167289508,
-   "lon": -121.984368605333,
-   "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-15T05:22:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 6200,
-     "source": "zillow"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 1.25,
-    "freeway_name": "",
-    "arterial_meters": 350,
-    "arterial_name": "El Camino Real",
-    "rail_meters": 800,
-    "street_name": "El Sobrante Street",
-    "street_class": "residential",
-    "street_lanes": "2",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
-   "ai": {
-    "kitchen": 8,
-    "kitchen_notes": "Photo shows a freshly remodeled kitchen: white shaker cabinets, quartz counters with full-height slab backsplash, new LG range, stainless hood, undermount sink, new flooring. The description adds a peninsula, recessed lighting and a walk-in pantry. Photo shows a gap where the dishwasher would go, and no dishwasher is mentioned. The hood and range still have install stickers and plastic on them.",
-    "overall_quality": 7,
-    "quality_notes": "Only one interior photo (kitchen), but the description details a remodel: new flooring, new A/C, remodeled bathroom, family and dining rooms with natural light, indoor laundry. Single-story layout. The rest of the interior is not seen, and the gap where the dishwasher should be suggests the work may be unfinished.",
-    "yard": 8,
-    "yard_type": "large_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A remodeled single-story 4-bed, 2-bath house of about 1,707 sq ft on a 9,750 sq ft lot in Santa Clara, with a big private backyard and gardener included. It suits Cole and Mia well if dogs are allowed, because it exceeds their bedroom, size and yard wants within budget.",
-    "pros": [
-     "4 bed/2 bath single-family, 1,707 sq ft, bigger than required",
-     "Large private backyard (9,750 sq ft lot) with new landscaping and fruit trees",
-     "Remodeled kitchen with quartz, new appliances and walk-in pantry",
-     "New A/C, new flooring, indoor laundry",
-     "Quiet residential street, 25 mph, two lanes, not a cul-de-sac",
-     "Gardening service included in rent",
-     "$6,200 is within budget and typical for Santa Clara",
-     "Santa Clara's Silicon Valley Power gives lower electricity rates",
-     "Close to NVIDIA and Apple, which suits software engineers"
-    ],
-    "cons": [
-     "Pet policy not stated",
-     "Fence is not mentioned, so the yard may not be dog-secure",
-     "No dishwasher visible, with an empty gap in the kitchen",
-     "Tenant pays all utilities, including water, garbage and pest control",
-     "About 350 m from El Camino Real and 1.25 mi from a freeway, so some noise is possible",
-     "Walk score unknown",
-     "Move-in date not stated",
-     "Only one interior photo"
-    ],
-    "red_flags": [
-     "Dog policy is not stated, so it must be confirmed before touring",
-     "Kitchen photo shows what looks like a missing dishwasher and appliances still in wrapping, which suggests renovation may not be finished"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit, breed restriction, pet deposit or pet rent? Willy is about 50 lb.",
-     "Is the backyard fully fenced and secure for a dog?",
-     "Is a dishwasher included or planned for the empty space in the kitchen?",
-     "What is the move-in date, and can it be around Feb 1?",
-     "What is the lease term and the security deposit?",
-     "Are the renovations finished?",
-     "Is there a washer/dryer, and what parking is there (garage, driveway)?",
-     "What are typical monthly utility costs?",
-     "How much train or El Camino Real noise is there at the property?"
-    ],
-    "v": 3
-   },
-   "score": 78.2,
-   "breakdown": {
-    "quiet_location": 18.9,
-    "kitchen": 9.6,
-    "overall_quality": 8.4,
-    "home_type": 10.0,
-    "yard": 8.0,
-    "walkability": 5.0,
-    "price": 7.9,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 6200,
-   "notified": true
-  },
-  {
-   "key": "799 peekskill dr||sunnyvale",
-   "address": "799 Peekskill Dr",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 6900,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1811,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Open house:\n\nDec 13th Sunday, 4pm - 5:30pm\n\nGreat location: walking distance to elementary / middle school and parks. Quiet (no heavy traffic noise), safe and friendly neighborhood. \n\nThe property is was remodeled in 2018, below is a description when the property was listed in 2018:\n\n\"Fantastic High End Remodel, Almost like a New Home\". Impeccable design with high end finishes throughout this gorgeous remodeled home in the Cumberland South neighborhood. Lots of natural light with gorgeous hardwood floors throughout. Perfect home for a large family with 4 spacious bedrooms, 3 bathrooms, living room & separate family room. Entertainer's dream kitchen with new white shaker cabinets, chrome hardware, Carrara marble counters, subway tile backsplash & stainless steel appliances. Completely renovated bathrooms have the feel of a relaxing spa-like retreat with designer tile & marble counters. Great backyard for entertaining with spacious patio , new landscaping & automatic sprinklers. Highly desired schools: Cumberland Elementary, Sunnyvale Middle & Homestead High School",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/36ea19943d9e6385f7a4482b96b601ee-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/36ea19943d9e6385f7a4482b96b601ee-p_d.jpg",
-    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/36ea19943d9e6385f7a4482b96b601ee-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/36ea19943d9e6385f7a4482b96b601ee-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5902b06a74f1d47e9c63cd92585e8cca-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/26cb8618c92657d5e5ccdc288edf1fbb-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7514fe2b9f853d9c081f65479e29e593-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f139fe0dd21554a3029a6ee2605532a8-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c0a0b845c53209847b598fe820421d70-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/104f65763e70062536d21b8dbc5343f7-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a2a74cb18fe7d795326fb3e63f2ba842-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a91f198de0ffe3e13df59b44ee6d2b03-full.jpg"
-   ],
-   "urls": {
-    "trulia": "https://click.alerts.trulia.com/f/trulia/dx3oSqkVCn9t1uM0y4wnTw~~/AAAAARA~/QKGESMekzzkXpPkC_XQKaY455-ZcvtU93T7rt5OoqYlGWdebr-0UsI6Pi37CLNBAF-fBxogu3hx1cbXCSBCm_w~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F799-peekskill-dr-sunnyvale-ca-94087-19538591%253Falat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797191036234",
-    "zillow": "https://click.mail.zillow.com/f/a/K8B0ofDHYcPWViDKtJupgA~~/AAAAARA~/t_TYsuR5dzzYM3z76OS50whlFgLqLuhf0hLXpmW2SJQeBXZpi_teMZOR75AdETbchIhkmjM9j1sDC0chFoZFS2KkSC_q6M46m5MeL0oleOJRNNjcAqQHbOdLqdVP1T_ichnVZHJa4zQH2o1gnUz0cQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19538591_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Da6cd6c02-9187-4d88-b9f7-12c28154c03b%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261213194358b8f012e4112deed7%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
-   },
-   "sources": [
-    "trulia",
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.361219744648,
-   "lon": -122.046411165667,
-   "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-16T14:18:13+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 6900,
-     "source": "trulia"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.9,
-    "freeway_name": "CA 85",
-    "arterial_meters": 1050,
-    "arterial_name": "South Mathilda Avenue",
-    "rail_meters": 800,
-    "street_name": "Peekskill Drive",
-    "street_class": "residential",
-    "street_lanes": "2",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [
-    "trulia",
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
-   "ai": {
-    "kitchen": 7,
-    "kitchen_notes": "No kitchen photo. The description (a recycled 2018 sale listing) mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances, which is a good spec but 8 years old and unverified by photo.",
-    "overall_quality": 8,
-    "quality_notes": "Interior photos show refinished light hardwood floors, fresh white paint, a beamed wood ceiling with cove lighting, a stone fireplace and big windows and a slider onto the backyard. It looks bright, clean and well kept. The 2018 remodel is dated but it appears to have held up.",
-    "yard": 8,
-    "yard_type": "large_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A remodeled 4-bed, 3-bath, 1,811 sq ft single-family home on a quiet 25 mph residential street in Sunnyvale's Cumberland South, with a fenced grass backyard and patio. It suits Cole and Mia well on space, yard and quality, with the pet policy and availability still to confirm.",
-    "pros": [
-     "4 bed / 3 bath, 1,811 sq ft, well above the 1,200 sq ft minimum and with a spare bedroom for an office",
-     "Fenced backyard with lawn and patio, plus a front lawn, good for Willy",
-     "Bright, updated interior with hardwood floors and good light",
-     "Quiet residential street (2 lanes, 25 mph) with no arterial nearby",
-     "Walking distance to schools and parks per the listing",
-     "Rent of $6,900 is under the $7,000 cap and normal for Sunnyvale"
-    ],
-    "cons": [
-     "Pet policy is not stated, so dogs are unconfirmed",
-     "Rent is at the top of the budget",
-     "Not a cul-de-sac",
-     "CA 85 is about 0.9 mi away, though not an issue for noise",
-     "No kitchen photo and no walk score; the kitchen description dates from 2018",
-     "Availability date is blank"
-    ],
-    "red_flags": [
-     "The listing does not say whether dogs are allowed, or any weight limit or pet deposit. Confirm before visiting.",
-     "The description is copy-pasted from a 2018 sale listing, so details such as the kitchen may be outdated."
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction? Willy is about 50 lb, a mixed breed.",
-     "What are the pet deposit and pet rent?",
-     "Is the home available for a move-in around Feb 1, and is the lease 12 months?",
-     "Can we see the kitchen and the other rooms in person, or get more photos of them?",
-     "Is the backyard fully fenced and secure for a dog?",
-     "Which utilities are included, and who maintains the yard?",
-     "Is the open house on Dec 13 still on, and can we book a private showing?"
-    ],
-    "v": 3
-   },
-   "score": 78.1,
-   "breakdown": {
-    "quiet_location": 18.9,
-    "kitchen": 8.4,
-    "overall_quality": 9.6,
-    "home_type": 10.0,
-    "yard": 8.0,
-    "walkability": 5.0,
-    "price": 5.8,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0
-   },
-   "scored_price": 6900,
-   "notified": true
-  },
-  {
    "key": "965 russell ave||los altos",
    "address": "965 Russell Ave",
    "unit": "",
@@ -882,6 +601,156 @@
     "size": 3.6
    },
    "scored_price": 5000,
+   "notified": true
+  },
+  {
+   "key": "799 peekskill dr||sunnyvale",
+   "address": "799 Peekskill Dr",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 6900,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1811,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Open house:\n\nDec 13th Sunday, 4pm - 5:30pm\n\nGreat location: walking distance to elementary / middle school and parks. Quiet (no heavy traffic noise), safe and friendly neighborhood. \n\nThe property is was remodeled in 2018, below is a description when the property was listed in 2018:\n\n\"Fantastic High End Remodel, Almost like a New Home\". Impeccable design with high end finishes throughout this gorgeous remodeled home in the Cumberland South neighborhood. Lots of natural light with gorgeous hardwood floors throughout. Perfect home for a large family with 4 spacious bedrooms, 3 bathrooms, living room & separate family room. Entertainer's dream kitchen with new white shaker cabinets, chrome hardware, Carrara marble counters, subway tile backsplash & stainless steel appliances. Completely renovated bathrooms have the feel of a relaxing spa-like retreat with designer tile & marble counters. Great backyard for entertaining with spacious patio , new landscaping & automatic sprinklers. Highly desired schools: Cumberland Elementary, Sunnyvale Middle & Homestead High School",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/063f2e19b44d503f022ac6a10dc1d35c-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/063f2e19b44d503f022ac6a10dc1d35c-p_d.jpg",
+    "https://photos.zillowstatic.com/fp/36ea19943d9e6385f7a4482b96b601ee-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/36ea19943d9e6385f7a4482b96b601ee-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/36ea19943d9e6385f7a4482b96b601ee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/36ea19943d9e6385f7a4482b96b601ee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5902b06a74f1d47e9c63cd92585e8cca-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/26cb8618c92657d5e5ccdc288edf1fbb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7514fe2b9f853d9c081f65479e29e593-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f139fe0dd21554a3029a6ee2605532a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c0a0b845c53209847b598fe820421d70-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/104f65763e70062536d21b8dbc5343f7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a2a74cb18fe7d795326fb3e63f2ba842-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a91f198de0ffe3e13df59b44ee6d2b03-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/dx3oSqkVCn9t1uM0y4wnTw~~/AAAAARA~/QKGESMekzzkXpPkC_XQKaY455-ZcvtU93T7rt5OoqYlGWdebr-0UsI6Pi37CLNBAF-fBxogu3hx1cbXCSBCm_w~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%26alrt%3Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F799-peekskill-dr-sunnyvale-ca-94087-19538591%253Falat%253D84f8f445c9b55c0fb491203797e37a81b449cef7526425919c6352573b68e3c4%2526alrt%253Dfee3a0454b984293eb0e97a7bc6068f3588bc116b3e94e2dce01f825ccc5b858%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797191036234",
+    "zillow": "https://click.mail.zillow.com/f/a/K8B0ofDHYcPWViDKtJupgA~~/AAAAARA~/t_TYsuR5dzzYM3z76OS50whlFgLqLuhf0hLXpmW2SJQeBXZpi_teMZOR75AdETbchIhkmjM9j1sDC0chFoZFS2KkSC_q6M46m5MeL0oleOJRNNjcAqQHbOdLqdVP1T_ichnVZHJa4zQH2o1gnUz0cQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19538591_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Da6cd6c02-9187-4d88-b9f7-12c28154c03b%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261213194358b8f012e4112deed7%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.361219744648,
+   "lon": -122.046411165667,
+   "first_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-16T14:18:13+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 6900,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.9,
+    "freeway_name": "CA 85",
+    "arterial_meters": 1050,
+    "arterial_name": "South Mathilda Avenue",
+    "rail_meters": 800,
+    "street_name": "Peekskill Drive",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "No kitchen photo. The description, quoted from a 2018 sale listing, mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances. That sounds good, but it is 8 years old and unverified.",
+    "overall_quality": 7,
+    "quality_notes": "The exterior photos show a well-kept home with tidy landscaping, a front lawn and a newer-looking front door and windows. The text claims a high-end 2018 remodel with hardwood floors and lots of natural light, but there are no interior photos to confirm the current condition.",
+    "yard": 7,
+    "yard_type": "large_yard",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 4-bed, 3-bath, about 1,811 sq ft single-family home in Sunnyvale's Cumberland South neighborhood, on a quiet residential street with a front lawn and a backyard patio. It suits Cole, Mia and Willy well if the interior matches the remodel description, though the rent is near the top of their budget.",
+    "pros": [
+     "Listing reports dogs OK with no weight limit stated",
+     "4 bed / 3 bath, 1,811 sq ft, with room for home offices",
+     "Description cites a high-end remodel with marble counters, stainless appliances and hardwood floors",
+     "Backyard with spacious patio plus a front lawn",
+     "Residential 2-lane street with a 25 mph limit, not a cul-de-sac but quiet",
+     "Walking distance to schools and parks",
+     "CA 85 is about 0.9 mi away and the nearest arterial about 1 km away, so likely little traffic noise",
+     "Rent of $6,900 is within budget and in the normal Sunnyvale range"
+    ],
+    "cons": [
+     "No interior photos, so the kitchen and overall condition are unverified",
+     "Remodel description dates from 2018",
+     "Rent is just under the $7,000 cap",
+     "Backyard fencing and size are not confirmed",
+     "Availability date is not stated",
+     "Not a cul-de-sac",
+     "Walk Score is not provided, and shops and restaurants are likely a drive away"
+    ],
+    "red_flags": [
+     "Only exterior photos, so the interior can't be verified before a viewing",
+     "Description reuses a 2018 sale listing, so the interior may have changed"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Can we get interior photos or a video tour, especially of the kitchen and bathrooms?",
+     "Is the backyard fully fenced, and how big is it?",
+     "What is the move-in date, and can it be around Feb 1?",
+     "Is there a pet deposit or pet rent, and are there any breed or weight restrictions for a ~50 lb dog?",
+     "What is the lease length, and are 12 months or longer terms available?",
+     "Have the kitchen and appliances been updated or replaced since the 2018 remodel?",
+     "Which utilities are included, and what is the security deposit?",
+     "Is there an open house or private showing before applying?"
+    ],
+    "v": 3
+   },
+   "score": 76.3,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 8.4,
+    "overall_quality": 8.4,
+    "home_type": 10.0,
+    "yard": 7.0,
+    "walkability": 5.0,
+    "price": 5.8,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6900,
    "notified": true
   },
   {
@@ -1317,140 +1186,6 @@
     "size": 3.0
    },
    "scored_price": 5200,
-   "notified": true
-  },
-  {
-   "key": "383 charles morris trl||sunnyvale",
-   "address": "383 Charles Morris Trl",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94085",
-   "price": 5495,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1456,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Nestled on a quiet hillside in one of Los Altos' most desirable neighborhoods, this beautifully maintained home offers breathtaking panoramic Bay views, exceptional privacy, and award-winning Los Altos schools.\n\nThis spacious 3-bedroom, 2-bathroom home features approximately 2,100 square feet of light-filled living space with an open, functional floor plan. The remodeled kitchen is equipped with high-end appliances. A large family room, creating the perfect space for both everyday living and entertaining. Hardwood floors, abundant natural light, and expansive windows showcase the stunning views throughout the home.\n\nStep outside to a generous view deck where you can enjoy spectacular sunrises, evening city lights, and peaceful outdoor living. The large front yard provides ample space for gardening, play, or simply relaxing in a private setting.\n\nConveniently located just minutes from downtown Los Altos, Rancho Shopping Center, major tech campuses, hiking trails, and commuter routes. Situated within the highly acclaimed Los Altos school district, including Loyola Elementary, Blach Intermediate, and Los Altos High School (tenant to verify school availability)\n\nA rare opportunity to lease a private view home in one of Silicon Valley's premier neighborhoods offering the perfect combination of tranquility, convenience, and top-rated schools.\n\nTenants pay for utilities\nRenters insurance is required",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/3a5f0f8eb2390622e58b0e35b6c768b1-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/3a5f0f8eb2390622e58b0e35b6c768b1-p_d.jpg"
-   ],
-   "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/ifJjEXhWmiWY-GhrkKwmvA~~/AAAAARA~/5S_D9VkVfAjNlH1BxBY-NB8a_DrvZmytzDDIN4WPkohCBbmVljP0Rl48IBflCeJDC4cApLaVeWbtCHeoP4-f-Hyvf98cr125I1k4RcKd_ix9f9FukQ_DEcmco0QfddlJkS50ZLtG-sxl3TSKf65TynF2Cnepayyj5XYy_Jo5PAU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F464587167_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dfeed0077-7dc0-44b2-b2c1-0f5cf821a273%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261213073457fcfe7cec93bd78ce%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_3-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.382529865048,
-   "lon": -122.015246078506,
-   "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-15T02:28:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 5495,
-     "source": "zillow"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.91,
-    "freeway_name": "US 101",
-    "arterial_meters": 163,
-    "arterial_name": "East Arques Avenue",
-    "rail_meters": 800,
-    "street_name": "Charles Morris Terrace",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
-   "ai": {
-    "kitchen": 7,
-    "kitchen_notes": "Only the description speaks to the kitchen: it says remodeled with high-end appliances. No kitchen photos confirm it, so I held it at 7 rather than higher.",
-    "overall_quality": 5,
-    "quality_notes": "Both photos are the same exterior view deck. The text says beautifully maintained, with hardwood floors and lots of light, but nothing inside is shown. Capped at 5 per the rules.",
-    "yard": 6,
-    "yard_type": "large_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A hillside view home with a big deck, a large front yard and a remodeled kitchen, described as being on a quiet street with Bay views. It could suit Cole and Mia well if the facts check out and Willy is allowed, but the listing details contradict each other.",
-    "pros": [
-     "Quiet hillside location described as private, so probably away from busy roads",
-     "Large view deck with panoramic Bay views",
-     "Large front yard for Willy",
-     "Remodeled kitchen with high-end appliances (per text)",
-     "Hardwood floors and lots of natural light (per text)",
-     "Rent of $5,495 is within the normal range for a 3-bed in this area",
-     "Near downtown Los Altos, Rancho Shopping Center, hiking trails and commuter routes"
-    ],
-    "cons": [
-     "No interior photos, only two near-identical shots of the deck",
-     "Pet policy not stated",
-     "Front yard fencing not mentioned; a hillside lot may be sloped and not very usable for a dog",
-     "Walkability is unknown and a hillside home is likely car-dependent",
-     "Availability date not given",
-     "Tenants pay all utilities"
-    ],
-    "red_flags": [
-     "The listing is inconsistent: the address says Sunnyvale but the text says Los Altos",
-     "The listing shows 3 baths and 1,456 sq ft, but the text says 2 baths and about 2,100 sq ft",
-     "The pet policy is not mentioned, so dogs are not confirmed"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, is there a weight limit, and what are the pet deposit and pet rent for a ~50 lb dog?",
-     "What is the correct city, bath count and square footage?",
-     "Is the front yard fenced or fenceable, and is it flat enough for a dog to use?",
-     "Can we see interior photos or tour the home before applying?",
-     "When is it available, and can the lease start around Feb 1?",
-     "How long is the lease term and what are the deposit and application fees?",
-     "How steep is the street, and how much traffic does it get?",
-     "What are typical monthly utility costs, and is there a garage or parking?"
-    ],
-    "v": 3
-   },
-   "score": 72.7,
-   "breakdown": {
-    "quiet_location": 17.8,
-    "kitchen": 8.4,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 3.1,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 5495,
    "notified": true
   },
   {
@@ -2005,127 +1740,6 @@
    "notified": true
   },
   {
-   "key": "3452 bonita ave||santa clara",
-   "address": "3452 Bonita Ave",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "95051",
-   "price": 4900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1240,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Updated Single-story 3BD/2BA Home with Spacious Backyard in a Convenient Santa Clara Location!\n\nWelcome to this bright and comfortable 3-bedroom, 2-bathroom home in a desirable Santa Clara neighborhood.\n\nThis inviting home features two completely remodeled bathrooms, new porcelain tile flooring in the kitchen, and new laminate flooring in the family room. Enjoy comfortable living spaces and a welcoming atmosphere, with a spacious backyard perfect for relaxing, outdoor enjoyment, and entertaining.\n\nEnjoy easy access to Highways 101 and 280, Lawrence Expressway, and Caltrain, making commuting throughout Silicon Valley and the greater Bay Area convenient. Close to shopping, restaurants, parks, and everyday amenities.\n\nProperty Highlights:\n- 3 bedrooms and 2 full bathrooms\n- 1,240 sq. ft. of living space\n- Two completely remodeled bathrooms\n- New porcelain tile flooring in the kitchen\n- New laminate flooring in the family room\n- Central air conditioning (AC)\n- Spacious backyard \n- Convenient access to HWY 101/280 and Caltrain Lawrence station\n- Available now\n\nCall today to schedule a tour.\n\n- 12-month lease\n- Monthly rent: $4,900\n- Security deposit: $4,900\n- No smoking inside the home\n- Renter's insurance with personal liability coverage is required.\n- Landscaping service included in rent\n- Tenants are responsible for all utilities and services, including electricity, gas, water, garbage, and internet.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/6231699c226d98b8ac8013df6001c0fc-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/6231699c226d98b8ac8013df6001c0fc-p_d.jpg"
-   ],
-   "urls": {
-    "zillow": "https://www.zillow.com/homedetails/19554347_zpid/"
-   },
-   "sources": [
-    "zillow"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": 37.3606017288,
-   "lon": -121.99255398646,
-   "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 4900,
-     "source": "zillow"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "Description mentions new porcelain tile flooring in the kitchen, but there are no kitchen photos and nothing on appliances, counters or cabinets. Rated neutral.",
-    "overall_quality": 5,
-    "quality_notes": "Only exterior photos (a tidy facade with a well-kept front lawn). The description says two bathrooms were remodeled and new flooring was installed, which is a good sign, but the interior is not shown. Capped at 5.",
-    "yard": 7,
-    "yard_type": "large_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "yes",
-    "on_busy_road": false,
-    "summary": "A single-story 3BD/2BA house of 1,240 sq ft in Santa Clara with a spacious backyard, central AC and landscaping service included, at $4,900/mo on a 12-month lease. It fits Cole and Mia on size, price and yard, but the pet policy is unconfirmed and the interior is not shown.",
-    "pros": [
-     "Single-family 3BD/2BA, 1,240 sq ft, meets the size requirement",
-     "Spacious backyard described",
-     "Rent of $4,900 is within the normal Santa Clara range",
-     "Two remodeled bathrooms and new kitchen and family room flooring",
-     "Central AC",
-     "Landscaping service included",
-     "Available now, 12-month lease",
-     "Residential street with a tidy front lawn and a 2-car garage",
-     "Close to Caltrain and shopping"
-    ],
-    "cons": [
-     "Pet policy not stated",
-     "No interior photos, so kitchen and overall condition are unknown",
-     "Listing promotes access to Highways 101 and 280 and Lawrence Expressway, so the home may be near noisy roads (the street in the photo looks quiet)",
-     "Tenant pays all utilities",
-     "Backyard fencing is not confirmed"
-    ],
-    "red_flags": [
-     "Pet policy not stated; dogs must be confirmed before applying",
-     "Backyard described but not shown, and fencing unknown"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit, pet deposit or pet rent for a ~50 lb dog?",
-     "Is the backyard fully fenced?",
-     "Can you share interior photos or a video, especially of the kitchen?",
-     "What are the kitchen appliances and counters like?",
-     "How far is the home from the freeways and Lawrence Expressway, and is there noticeable road or train noise?",
-     "Can the move-in date be set for around Feb 1?",
-     "Is the security deposit refundable and are there any other fees?"
-    ],
-    "v": 3
-   },
-   "score": 68.7,
-   "breakdown": {
-    "quiet_location": 16.5,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 7.0,
-    "walkability": 5.0,
-    "price": 10.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 1.8,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 4900,
-   "notified": true
-  },
-  {
    "key": "426 barnegat ln|426|redwood city",
    "address": "426 Barnegat Ln",
    "unit": "426",
@@ -2254,144 +1868,6 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 5350,
-   "notified": true
-  },
-  {
-   "key": "972 echo dr||los altos",
-   "address": "972 Echo Dr",
-   "unit": "",
-   "city": "Los Altos",
-   "zip": "94024",
-   "price": 6695,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1511,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "DO NOT APPLY ONLINE - REQUEST MORE INFORMATION TO SCHEDULE A TOUR AND GET AN APPLICATION LINK\n\nEnjoy this 3-bedroom, 2-bath home in Los Altos, CA, offering a spacious kitchen with a refrigerator, stove, microwave, dishwasher, and electric cooktop in place. The home also includes laundry hook-ups and an attached 2-car garage for added convenience. Outside, a large backyard provides extra space to enjoy, and landscaping is included for easy maintenance. With practical features and a well-equipped layout, this home offers comfortable everyday living in a desirable location. This is a one year lease only.\n\nAs a company, we do business in accordance with the Federal Fair Housing Law and welcome Persons of all Race, Color, Religion, Sex, Handicap, Familial Status or National Origin. We also comply with State and local ordinances that may include Age, Gender Identity, Gender Expression, Genetic Information, Veteran Status, Sexual Orientation, Citizenship Status, Primary Language, or Immigration Status.\n\nTo view details go to NCPMdotLive\n\nREQUIREMENTS TO APPLY:\nAll applicants 18 years and over need to apply\nAll applicants must have a credit score of 650+\nAll applicants must make 2.5 times the rent gross monthly combined\nAll applicants must have no negative landlord references or evictions on their credit report\n\nINCOME VERIFICATION:\nMost recent paystub if paid monthly\nLast two paystubs if paid twice a month\nLast three if paid every other week\nLast five if paid weekly\nFor self-employed applicants we need the last two years of their schedule C, all pages.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/368c4498c9369b328a3d95404a615be5-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/368c4498c9369b328a3d95404a615be5-p_d.jpg",
-    "https://img.zumpercdn.com/935940259/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/935940259/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/BTXZcZbvKTkqYl8qlYorzw~~/AAPDZhA~/SAy9Ps5a2a7bf2OkIfDDdPb5i8typMtip9xxVl-hvX42uCpQ5OJOwk0JItfFtZxXGYzEPHkq7X2Ch39Dgg9q-VybQUginYAHjXFnnedGisrMqWMlz-q-jG9IXrbllNtIVyVGhaCm-673sqO_fgBEuXxKi1h7rtvPJKRIZMzafbzZ2ctEotJXs87KjB3axXaJJVDZRiy_f0_Tmk7IbmoYKWUMCudyqZ_2G5o5F2nV61DLXf06MNu6gzEMcKG5O1GNTPb6t6i8sZymgoRTNUuSCy3eOrQqJGjKy6i5k6AQ9BxSokQLaxlsdLnGd4UM8UQHZ36MnYHg1BJ2YpW42MR4vV1FOtMVMwFCKsnICVT0BecBnoAG_TcAqv2e7vBDCjCi",
-    "zillow": "https://www.zillow.com/homedetails/19532079_zpid/"
-   },
-   "sources": [
-    "zumper",
-    "zillow"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.365589171356,
-   "lon": -122.100832876667,
-   "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-15T05:22:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "price": 6695,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.92,
-    "freeway_name": "I 280",
-    "arterial_meters": 207,
-    "arterial_name": "Foothill Expressway",
-    "rail_meters": 800,
-    "street_name": "Echo Drive",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [
-    "zillow"
-   ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "Description lists a 'spacious kitchen' with fridge, stove, microwave, dishwasher and electric cooktop, but no kitchen photos and no mention of updates or finishes. Appliance list is decent but condition unknown, so neutral with a slight lean only from text; kept at 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only exterior photos. The facade looks well kept (fresh paint, tidy lawn, new-looking garage door, mature trees), but that says little about the interior. Capped at 5 per the evidence rule.",
-    "yard": 7,
-    "yard_type": "large_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3-bed, 2-bath, 1,511 sq ft single-family ranch on a quiet residential street in Los Altos with a large backyard and attached 2-car garage. It suits Cole and Mia on size, yard and location, but the pet policy, interior condition and move-in date still need confirming.",
-    "pros": [
-     "Single-family home, 3 bed / 2 bath, 1,511 sq ft meets the size requirement",
-     "Large backyard described, good for Willy",
-     "Quiet residential street (Echo Drive), not a cul-de-sac but not an arterial",
-     "Rent $6,695 is within the normal Los Altos range and under the $7,000 budget",
-     "Attached 2-car garage and laundry hookups",
-     "Well-kept front landscaping and mature trees",
-     "Standard 12-month lease"
-    ],
-    "cons": [
-     "Pet policy not stated",
-     "No interior photos, so kitchen and overall condition are unverified",
-     "Foothill Expressway about 207 m away may bring some noise",
-     "I-280 about 0.9 miles away",
-     "Not a cul-de-sac",
-     "Walkability unknown",
-     "Availability date not given",
-     "Backyard fencing not confirmed"
-    ],
-    "red_flags": [
-     "Pet policy not stated; confirm dogs are allowed and that there is no weight limit under 50 lb",
-     "'Do not apply online' and a redirect to an external site ('NCPM dot live') is typical for property managers, but verify the manager is legitimate before sharing documents",
-     "Strict applicant criteria (650+ credit, 2.5x income), which Cole and Mia likely meet"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight or breed restriction for a ~50 lb dog? What are the pet deposit or rent?",
-     "Is the backyard fully fenced?",
-     "When is the home available, and can the lease start around Feb 1?",
-     "Can we tour in person, and can you share interior photos of the kitchen?",
-     "How much noise comes from Foothill Expressway at this address?",
-     "Are utilities and landscaping included in the rent?",
-     "What is the security deposit?"
-    ],
-    "v": 3
-   },
-   "score": 68.4,
-   "breakdown": {
-    "quiet_location": 18.1,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 7.0,
-    "walkability": 5.0,
-    "price": 6.4,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 3.5,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 6695,
    "notified": true
   },
   {
@@ -3258,7 +2734,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
@@ -3823,7 +3300,8 @@
    "walk": {},
    "details_checked": [
     "zillow",
-    "trulia"
+    "trulia",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -4625,7 +4103,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -4764,7 +4243,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
@@ -5325,7 +4805,8 @@
    "walk": {},
    "details_checked": [
     "trulia",
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
@@ -6093,7 +5574,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -7248,7 +6730,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -7915,7 +7398,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -8174,7 +7658,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "2026-12-19T14:24:20+00:00",
    "ai": {
@@ -9663,6 +9148,281 @@
    "notified": false
   },
   {
+   "key": "3191 el sobrante st||santa clara",
+   "address": "3191 El Sobrante St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 6200,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1707,
+   "property_type": "single_family",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "OPEN HOUSE 12/19/26 11AM\n\nBeautifully updated single-story home in the heart of Silicon Valley! This spacious 4-bedroom, 2-bathroom home offers approximately 1,707 sq. ft. of living space on an expansive 9,750 sq. ft. lot.\n\nThe beautifully remodeled kitchen features modern white shaker cabinets, a stylish waterfall peninsula, a full-height backsplash, brand-new appliances, recessed lighting, and a walk-in pantry. Recent renovations also include a tastefully remodeled bathroom, adding to the home's fresh and modern appeal.\n\nThe inviting floor plan features a spacious family room and a generous dining room, both filled with abundant natural light. Newly installed flooring adds a fresh, modern touch to the living spaces.\n\nAdditional features include a newly installed air conditioning system, a water softener, and a dedicated indoor laundry room.\n\nEnjoy the expansive private backyard with new landscaping, fruit trees, and a brand-new storage shed, offering plenty of space for outdoor dining, gardening, entertaining, and relaxation.\n\nIdeally located near NVIDIA, Apple, and other major Silicon Valley employers, with convenient access to Highway 101, Lawrence Expressway, San Tomas Expressway, Central Expressway, and El Camino Real. Close to shopping centers, restaurants, grocery stores, parks, and everyday amenities.\n\nEnjoy the added benefit of Santa Clara's municipal utility services, with competitive water rates and lower electricity rates through Silicon Valley Power compared to neighboring cities served by PG&E.\n\nWith its thoughtful upgrades, spacious layout, and convenient location, this beautiful home is ready for you to make it your own!\n\nGardening service is included in the rent.\n\nTenant responsible for all utilities, including, but not limited to gas, electricity, water, garbage, pest control, cable/internet.\n\nNo smoking allowed on the property.\n\nOne small dog (20 lbs or less when fully grown) may be considered, subject to landlord approval. No cats or large dogs.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/76781c38c4d23932473a8576de9cfc07-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Cl-Y-aAc6HWFTDJyYCgdrg~~/AAAAARA~/mjRT7Oy_RvevZXxKFEZgWj4g9vgHmIajOGSPI_vN2Ynflvrh5zmAWl2zjoiRGD5t4LMke3NuQ0caTbtiX_OrYT-UG201c8rg9wgVphaPbtjd6dRqk2gOXk8pcz7P_YUCQAZgNyeUGlJVBDxZIltFCPvsxb9hCx19onQPEhQ8xBA~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19594040_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D15900cd1-2b79-4711-92ea-d22b596108db%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612131451549d5340d5dbaf75a2%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_5-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.349167289508,
+   "lon": -121.984368605333,
+   "first_seen": "2026-12-13T17:20:09+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 6200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 350,
+    "arterial_name": "El Camino Real",
+    "rail_meters": 800,
+    "street_name": "El Sobrante Street",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6200,
+   "notified": true
+  },
+  {
+   "key": "383 charles morris trl||sunnyvale",
+   "address": "383 Charles Morris Trl",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94085",
+   "price": 5495,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1456,
+   "property_type": "single_family",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "Nestled on a quiet hillside in one of Los Altos' most desirable neighborhoods, this beautifully maintained home offers breathtaking panoramic Bay views, exceptional privacy, and award-winning Los Altos schools.\n\nThis spacious 3-bedroom, 2-bathroom home features approximately 2,100 square feet of light-filled living space with an open, functional floor plan. The remodeled kitchen is equipped with high-end appliances. A large family room, creating the perfect space for both everyday living and entertaining. Hardwood floors, abundant natural light, and expansive windows showcase the stunning views throughout the home.\n\nStep outside to a generous view deck where you can enjoy spectacular sunrises, evening city lights, and peaceful outdoor living. The large front yard provides ample space for gardening, play, or simply relaxing in a private setting.\n\nConveniently located just minutes from downtown Los Altos, Rancho Shopping Center, major tech campuses, hiking trails, and commuter routes. Situated within the highly acclaimed Los Altos school district, including Loyola Elementary, Blach Intermediate, and Los Altos High School (tenant to verify school availability)\n\nA rare opportunity to lease a private view home in one of Silicon Valley's premier neighborhoods offering the perfect combination of tranquility, convenience, and top-rated schools.\n\nTenants pay for utilities\nRenters insurance is required",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/3a5f0f8eb2390622e58b0e35b6c768b1-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/3a5f0f8eb2390622e58b0e35b6c768b1-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/ifJjEXhWmiWY-GhrkKwmvA~~/AAAAARA~/5S_D9VkVfAjNlH1BxBY-NB8a_DrvZmytzDDIN4WPkohCBbmVljP0Rl48IBflCeJDC4cApLaVeWbtCHeoP4-f-Hyvf98cr125I1k4RcKd_ix9f9FukQ_DEcmco0QfddlJkS50ZLtG-sxl3TSKf65TynF2Cnepayyj5XYy_Jo5PAU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F464587167_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dfeed0077-7dc0-44b2-b2c1-0f5cf821a273%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261213073457fcfe7cec93bd78ce%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_3-_rid-j7G7ab7RuwsxwnymLQ5EoM_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.382529865048,
+   "lon": -122.015246078506,
+   "first_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-15T02:28:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 5495,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.91,
+    "freeway_name": "US 101",
+    "arterial_meters": 163,
+    "arterial_name": "East Arques Avenue",
+    "rail_meters": 800,
+    "street_name": "Charles Morris Terrace",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 5495,
+   "notified": true
+  },
+  {
+   "key": "3452 bonita ave||santa clara",
+   "address": "3452 Bonita Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 4900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1240,
+   "property_type": "single_family",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Updated Single-story 3BD/2BA Home with Spacious Backyard in a Convenient Santa Clara Location!\n\nWelcome to this bright and comfortable 3-bedroom, 2-bathroom home in a desirable Santa Clara neighborhood.\n\nThis inviting home features two completely remodeled bathrooms, new porcelain tile flooring in the kitchen, and new laminate flooring in the family room. Enjoy comfortable living spaces and a welcoming atmosphere, with a spacious backyard perfect for relaxing, outdoor enjoyment, and entertaining.\n\nEnjoy easy access to Highways 101 and 280, Lawrence Expressway, and Caltrain, making commuting throughout Silicon Valley and the greater Bay Area convenient. Close to shopping, restaurants, parks, and everyday amenities.\n\nProperty Highlights:\n- 3 bedrooms and 2 full bathrooms\n- 1,240 sq. ft. of living space\n- Two completely remodeled bathrooms\n- New porcelain tile flooring in the kitchen\n- New laminate flooring in the family room\n- Central air conditioning (AC)\n- Spacious backyard \n- Convenient access to HWY 101/280 and Caltrain Lawrence station\n- Available now\n\nCall today to schedule a tour.\n\n- 12-month lease\n- Monthly rent: $4,900\n- Security deposit: $4,900\n- No smoking inside the home\n- Renter's insurance with personal liability coverage is required.\n- Landscaping service included in rent\n- Tenants are responsible for all utilities and services, including electricity, gas, water, garbage, and internet.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6231699c226d98b8ac8013df6001c0fc-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/6231699c226d98b8ac8013df6001c0fc-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19554347_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.3606017288,
+   "lon": -121.99255398646,
+   "first_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-19T14:16:53+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4900,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [
+    "pet policy not stated, ask about Willy"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 4900,
+   "notified": true
+  },
+  {
+   "key": "972 echo dr||los altos",
+   "address": "972 Echo Dr",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "94024",
+   "price": 6695,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1511,
+   "property_type": "single_family",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "DO NOT APPLY ONLINE - REQUEST MORE INFORMATION TO SCHEDULE A TOUR AND GET AN APPLICATION LINK\n\nEnjoy this 3-bedroom, 2-bath home in Los Altos, CA, offering a spacious kitchen with a refrigerator, stove, microwave, dishwasher, and electric cooktop in place. The home also includes laundry hook-ups and an attached 2-car garage for added convenience. Outside, a large backyard provides extra space to enjoy, and landscaping is included for easy maintenance. With practical features and a well-equipped layout, this home offers comfortable everyday living in a desirable location. This is a one year lease only.\n\nAs a company, we do business in accordance with the Federal Fair Housing Law and welcome Persons of all Race, Color, Religion, Sex, Handicap, Familial Status or National Origin. We also comply with State and local ordinances that may include Age, Gender Identity, Gender Expression, Genetic Information, Veteran Status, Sexual Orientation, Citizenship Status, Primary Language, or Immigration Status.\n\nTo view details go to NCPMdotLive\n\nREQUIREMENTS TO APPLY:\nAll applicants 18 years and over need to apply\nAll applicants must have a credit score of 650+\nAll applicants must make 2.5 times the rent gross monthly combined\nAll applicants must have no negative landlord references or evictions on their credit report\n\nINCOME VERIFICATION:\nMost recent paystub if paid monthly\nLast two paystubs if paid twice a month\nLast three if paid every other week\nLast five if paid weekly\nFor self-employed applicants we need the last two years of their schedule C, all pages.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/368c4498c9369b328a3d95404a615be5-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/368c4498c9369b328a3d95404a615be5-p_d.jpg",
+    "https://img.zumpercdn.com/935940259/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/935940259/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/BTXZcZbvKTkqYl8qlYorzw~~/AAPDZhA~/SAy9Ps5a2a7bf2OkIfDDdPb5i8typMtip9xxVl-hvX42uCpQ5OJOwk0JItfFtZxXGYzEPHkq7X2Ch39Dgg9q-VybQUginYAHjXFnnedGisrMqWMlz-q-jG9IXrbllNtIVyVGhaCm-673sqO_fgBEuXxKi1h7rtvPJKRIZMzafbzZ2ctEotJXs87KjB3axXaJJVDZRiy_f0_Tmk7IbmoYKWUMCudyqZ_2G5o5F2nV61DLXf06MNu6gzEMcKG5O1GNTPb6t6i8sZymgoRTNUuSCy3eOrQqJGjKy6i5k6AQ9BxSokQLaxlsdLnGd4UM8UQHZ36MnYHg1BJ2YpW42MR4vV1FOtMVMwFCKsnICVT0BecBnoAG_TcAqv2e7vBDCjCi",
+    "zillow": "https://www.zillow.com/homedetails/19532079_zpid/"
+   },
+   "sources": [
+    "zumper",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.365589171356,
+   "lon": -122.100832876667,
+   "first_seen": "2026-12-08T23:16:05+00:00",
+   "last_seen": "2026-12-15T05:22:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "price": 6695,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.92,
+    "freeway_name": "I 280",
+    "arterial_meters": 207,
+    "arterial_name": "Foothill Expressway",
+    "rail_meters": 800,
+    "street_name": "Echo Drive",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6695,
+   "notified": true
+  },
+  {
    "key": "3505 pruneridge ave||santa clara",
    "address": "3505 Pruneridge Ave",
    "unit": "",
@@ -10231,7 +9991,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {
@@ -17105,15 +16866,18 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4300,
+   "price": 4289,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Villa Granada. Specials. 3D tours.",
+   "photos": [
+    "https://img.zumpercdn.com/932204806/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/813190294/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2b64bj0lo604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=572cafe9-cabb-403d-a9b7-c361b0fbdd86&mid=fa667e98-ab71-42de-8790-450376cd1f47&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T18%3A16%3A17Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
    },
@@ -17126,11 +16890,26 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-11-30T20:45:54+00:00",
+   "last_seen": "2026-12-19T14:16:53+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
      "price": 4300,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-17",
+     "price": 4297,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4259,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4289,
      "source": "zumper"
     }
    ],
@@ -43134,61 +42913,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:3643:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 3638,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
-   "photos": [
-    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vy2p67cm0z2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 3643,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 3638,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "988 e el camino real||sunnyvale",
    "address": "988 East El Camino Real",
    "unit": "",
@@ -49509,56 +49233,6 @@
    "notified": false
   },
   {
-   "key": "fp:santa clara:2:4297:granada villa",
-   "address": "Villa Granada",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 4297,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Villa Granada. Specials. 3D tours.",
-   "photos": [
-    "https://img.zumpercdn.com/932204806/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vj266bcq0kj104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b9e1305d-a0ea-4e40-b898-02d1a426c7ff&mid=ee16f6bf-2195-461b-9c11-54146c682429&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-17T13%3A08%3A24Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "price": 4297,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:sunnyvale:2:3157:riley",
    "address": "Riley Square",
    "unit": "",
@@ -50465,11 +50139,11 @@
    "unit": "",
    "city": "Redwood City",
    "zip": "94063",
-   "price": null,
+   "price": 3883,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Highwater offers Studio-2 bedroom rentals starting at $3,883/month. Highwater is located at 1405 El Camino Real, Redwood City, CA 94063 in the Downtown neighborhood. See 10 floorplans, review amenities, and request a tour of the building today.",
@@ -50489,8 +50163,14 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-17T20:17:43+00:00",
-   "price_history": [],
+   "last_seen": "2026-12-19T17:13:18+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 3883,
+     "source": "trulia"
+    }
+   ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
    "flags": [],
@@ -54425,7 +54105,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -54980,9 +54661,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Arbor Terrace, Sunnyvale",
+   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
    "photos": [
-    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v72t69c20xcw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c8b76cdb-d783-41dc-8cc5-461d6265d341&mid=982ee217-d57b-4f9f-91dc-592e51a44909&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-19T13%3A19%3A59Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -54995,112 +54677,22 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-19T14:16:53+00:00",
+   "first_seen": "2026-12-14T14:23:52+00:00",
    "last_seen": "2026-12-19T14:16:53+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3643,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 3638,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-19",
      "price": 3657,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:santa clara:2:4259:",
-   "address": "",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 4259,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Mylo Santa Clara, Santa Clara",
-   "photos": [
-    "https://img.zumpercdn.com/813190294/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vl2y6icl0a8f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c8b76cdb-d783-41dc-8cc5-461d6265d341&mid=982ee217-d57b-4f9f-91dc-592e51a44909&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-19T13%3A19%3A59Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 4259,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:santa clara:2:4289:",
-   "address": "",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 4289,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Villa Granada, Santa Clara",
-   "photos": [
-    "https://img.zumpercdn.com/932204806/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vj266bcq0kj104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c8b76cdb-d783-41dc-8cc5-461d6265d341&mid=982ee217-d57b-4f9f-91dc-592e51a44909&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-19T13%3A19%3A59Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 4289,
      "source": "zumper"
     }
    ],
@@ -55530,6 +55122,185 @@
    "walk": {},
    "details_checked": [
     "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1145 cleveland st||redwood city",
+   "address": "1145 Cleveland St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 4995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious 3bed/2bath Redwood City Home\nSpacious 3 bedrooms, 2 full baths, 1450sf, home with charming period details and hardwood floors throughout. Home features recently renovated eat-in kitchen with beautiful counters and backsplash and stainless-steel appliances including gas range and dishwasher, spacious living room and separate formal dining room, and three carpeted bedrooms. Home also includes full size laundry, back patio w. small garden area, and two car garage.\n\nCentrally located, just minutes to downtown Redwood City's shops and restaurants, Whole Foods, CalTrain, Stanford University and Shopping Center and nearby business/tech campuses.\n\n~ Tenant pays all utilities\n\nNote: Separate/detached occupied cottage in back\n #1375R3N7-1-13976",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/6f3b7e751c4d6eb9cb8217a88bbae8f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6f3b7e751c4d6eb9cb8217a88bbae8f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e26dc147a25249aaa80f5be779bac12c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c3f6f4b8cffa77ed416067787f1695ed-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fac8c821066e5a90ecd49e030e6bb139-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/432164eb81254095dcde591e4aef13f3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0a0658ca2043188eb1d2c26ef2282223-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/452790f373b13020c5036c6c2fdc956a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dfc0c28c625b76ddc572196671f470d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2201f3d071c318bad2065af6dfe25e01-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c04bda38651f27e74689928edeed5077-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b0e7db40397cf7948190ee63f1a4b50d-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1145-cleveland-st-redwood-city-ca-94061-15565753"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T17:13:18+00:00",
+   "last_seen": "2026-12-19T17:13:18+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4995,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "437 cork harbour cir|h|redwood city",
+   "address": "437 Cork Harbour Cir",
+   "unit": "H",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Tastefully Furnished Top-Floor 3BR/2BA Condo with Lagoon Views in Redwood Shores\nAddress: 437 Cork Harbour Cir, Apt H, Redwood City, CA 94065\nRent: $5,500/month | Security Deposit: $5,500 (1 month's rent) | Available: First week of January | ALL FURNITURE INCLUDED\nExperience serene, upscale living in this updated, tastefully furnished two-level condo (furniture seen in photos stays in home) in Redwood Shores' sought-after Peninsula Landing community. Perched on the top floor with no upstairs neighbors, this bright and airy residence pairs scenic lagoon views with unmatched mid-Peninsula convenience.\nKey Features\n Spacious Two-Level Layout: Three generously sized bedrooms and two full bathrooms spread across two floors, complete with a dedicated laundry room.\n Bright, Inviting Living Space: Soaring vaulted ceilings, a cozy fireplace, and radiant heating create a warm, open atmosphere.\n Updated Kitchen & Dining: A modernized kitchen equipped with sleek stainless steel appliances and a breakfast bar flows seamlessly into a formal dining area.\n Private Primary Suite: Retreat to a spacious suite featuring a fireplace, radiant heating, a private balcony, and a renovated en-suite bath with dual vanities and high-end fixtures.\n Indoor-Outdoor Living: Enjoy two private balconies including a main balcony accessible from both the living room and kitchen that overlooks the tranquil lagoon.\n Added Convenience: Quiet top-floor privacy with dedicated parking included.\nPrime Redwood Shores Location\n Effortless Commuting: Minutes from Oracle and major Bay Area tech campuses, with quick access to Highway 101, Highway 92, and El Camino Real.\n Neighborhood Perks: Steps from scenic Redwood Shores walking trails, waterfront parks, the local library, and nearby shopping and dining.\n\nLease Terms & Policies\nAvailability: Move-in ready the first week of January.\nLease Duration: 1-year lease preferred (6-month lease considered).\nFurnishings are non-negotiable (Everything stays as is).\nUtilities: Water and garbage included; tenant is responsible only for PG&E and internet.\nHouse Rules: Strict no-pet and no-smoking policy.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/75f49ec8e9429690b7fce7f6f8af00d1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/75f49ec8e9429690b7fce7f6f8af00d1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bbf267d6ab4f2d4c1028f0a690c02c6f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5c8c7c67dd466b8961939c76a2241964-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f59e79802195cfcbc454f0f9ba7a521f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6e2702a83d1cd0ff16ce9792831bbebf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7a0692179e86b58bba6128fb14bfbc13-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4f3b743ed8ded0b8520bf2e918d3ca86-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e53e5c74a2461ff5919336e4ff36d3aa-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0e2a5e5c8a42eccc26a07a4da7598674-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0464241017caaabc9ff8be40bed34835-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/28f5bc622f962352f69ad304137f352c-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/437-cork-harbour-cir-h-redwood-city-ca-94065-15637121"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T17:13:18+00:00",
+   "last_seen": "2026-12-19T17:13:18+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 5500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "675 bradford st||redwood city",
+   "address": "675 Bradford St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4754,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Indigo offers 1-3 bedroom rentals starting at $4,754/month. Indigo is located at 675 Bradford St, Redwood City, CA 94063 in the Downtown neighborhood. See 3 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ed25ca8184082d0a5a348a1c6a26db03-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ed25ca8184082d0a5a348a1c6a26db03-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/indigo-675-bradford-st-redwood-city-ca-94063-2750804388"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T17:13:18+00:00",
+   "last_seen": "2026-12-19T17:13:18+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4754,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
