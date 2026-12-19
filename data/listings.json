@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-19T02:21:34+00:00",
+  "last_run": "2026-12-19T05:15:08+00:00",
   "last_counts": {
-   "raw": 43,
-   "new": 7,
-   "updated": 9,
+   "raw": 5,
+   "new": 5,
+   "updated": 0,
    "delisted": 1
   },
-  "active": 38
+  "active": 37
  },
  "listings": [
   {
@@ -2449,8 +2449,8 @@
      "source": "redfin"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market)",
    "flags": [
     "pet policy not stated, ask about Willy"
    ],
@@ -2471,7 +2471,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The description says the kitchen is totally open to the living, dining and family rooms and has tile floors, but it says nothing about appliances, counters or storage, so it is only slightly above neutral.",
@@ -2741,7 +2741,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3139,7 +3139,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -4645,7 +4645,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about the kitchen, so there is no evidence either way.",
@@ -4785,7 +4785,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a remodeled open kitchen with white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, electric range, microwave and a glass island hood. Peninsula counter with drawers adds storage. Looks modern and clean, though not huge.",
@@ -5206,7 +5206,7 @@
     "trulia",
     "zillow"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
@@ -6083,7 +6083,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence to rate it. Neutral 5.",
@@ -7135,7 +7135,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -7786,7 +7786,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "listed_checked_at": "2026-12-19T05:14:44+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
@@ -26904,54 +26904,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b0644621-a164-4b4f-a854-cb47f3a2c0d2&mid=62b2e0f5-29c4-4972-ab76-35e38b3c01b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-03T23%3A51%3A41Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4123,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments, Mountain View. 2 Beds | 1 Bath. Specials.",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b0644621-a164-4b4f-a854-cb47f3a2c0d2&mid=62b2e0f5-29c4-4972-ab76-35e38b3c01b8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-03T23%3A51%3A41Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-04T02:33:09+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "price": 4123,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "875 woodside rd||redwood city",
    "address": "875 Woodside Rd",
    "unit": "",
@@ -32332,72 +32284,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4369:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4377,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Reed Square (community name, street address not given); 3D TOURS; Call (408) 317-4535",
-   "photos": [
-    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vj2u66c408ss04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "price": 4369,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-08",
-     "price": 4367,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-12",
-     "price": 4387,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-13",
-     "price": 4377,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "530 - 532 alberta ave||sunnyvale",
    "address": "530 - 532 Alberta Ave",
    "unit": "",
@@ -36965,62 +36851,6 @@
     {
      "date": "2026-12-11",
      "price": 3150,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:sunnyvale:2:4308:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4320,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Silicon Valley, Sunnyvale. Specials. Call (408) 585-5885",
-   "photos": [
-    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32g6ocs0my004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e21a9cfe-490e-4bc8-a0f7-22a0fef5c0a3&mid=c0f83011-fb71-4034-bf6b-c5b384f434f1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block1&bsft_ek=2026-12-10T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-11T02:28:38+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 4308,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-19",
-     "price": 4320,
      "source": "zumper"
     }
    ],
@@ -53666,12 +53496,15 @@
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Windsor Ridge, Sunnyvale. 3D Tours. Call (408) 317-4136",
+   "description": "Reed Square (community name, street address not given); 3D TOURS; Call (408) 317-4535",
    "photos": [
-    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vg286rcw062g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=14d32c15-2ea0-435f-8d33-1b63293d0840&mid=ff7e203e-db35-4601-8669-7b933dfc6d32&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-18T23%3A40%3A53Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
@@ -53684,9 +53517,39 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-19T02:21:11+00:00",
+   "first_seen": "2026-12-07T20:18:23+00:00",
    "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
+    {
+     "date": "2026-12-07",
+     "price": 4369,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4367,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4308,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4387,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-13",
+     "price": 4377,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4320,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-19",
      "price": 4347,
@@ -53719,7 +53582,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments, Mountain View. Specials",
+   "description": "Americana Apartments, Mountain View. 2 Beds | 1 Bath. Specials.",
    "photos": [
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -53734,9 +53597,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-19T02:21:11+00:00",
+   "first_seen": "2026-12-04T02:33:09+00:00",
    "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 4123,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-19",
      "price": 4084,
@@ -54007,6 +53875,308 @@
    "details_checked": [
     "zillow"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "505 mendocino way||redwood city",
+   "address": "505 Mendocino Way",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 5700,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Gorgeous corner unit townhouse in Redwood Shores. Freshly painted walls and brand new floor throughout, with upgraded kitchen counters and newer appliances. Inviting floor plan, high ceilings, 2-car garage. Walking distance to Sandpiper schools.\n\nRent is $5700/mo. Security deposit is $5700 and additional $1000 for 1 pet. Tenant pays utility (check costs and fees section for details)",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/715fe7768bd54d8053a269469ac8bcbb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/715fe7768bd54d8053a269469ac8bcbb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f916877ad090b5de913fbffdb73ad761-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/50fc5791267b91adf12d1cc21d36fa6a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1c1e605cbac2e802d3997f5aa886dee9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a9417ca2b082b09f8b3ef5fa3d4237c9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58dde3902d3853b65a6bf21dab9746b6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c4ab571e9659260c2c905a759b576f12-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9582db2eb9ed7a6de15ac3df3261a0d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/06ffcca71327cd8112c51d8fbc6b7ff4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f954edd8d0d9eb0b553db35826f702ed-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3279da17cea6dcc7597a547d5aca9fcf-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/505-mendocino-way-redwood-city-ca-94065-15637674"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T05:14:34+00:00",
+   "last_seen": "2026-12-19T05:14:34+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 5700,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1102 redwood ave|a|redwood city",
+   "address": "1102 Redwood Ave",
+   "unit": "A",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 5595,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Remodeled Redwood City Residence with Generous Living Space and Gardens\n\nRemodeled in 2021, this inviting two-bedroom, two-bath residence offers spacious interiors and welcoming outdoor areas. An exceptionally large bedroom includes a separate room ideal for a home office, nursery room or quiet retreat.\n\nA generous sitting room, kitchen and dining area create comfortable spaces for everyday living and entertaining, while laundry facilities add convenience.\n\nOutside, a large, open front garden enhances the home's welcoming feel, complemented by enclosed side gardens on both sides. A lovely opportunity to enjoy spacious living and garden surroundings in Redwood City.\n\nTenant splits water, garbage and sewer. Tenant pays for all other utilities.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ed2e9b916f0caf3af53d53257c2eb45f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ed2e9b916f0caf3af53d53257c2eb45f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff412f21810d55a072caf32586c4dc16-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/638d680a8c553734e91ae658f7198c9b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7aa53b39b6b90b609846ba73d08a8438-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4c19ce27ca3b06cf9b3632c1569e5615-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4f4b99f419cf53cb79cce02999f8781a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/465323e3c36e99dee716ea503182fc21-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/989e65aa97d99aabd8046656a9456f5b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4af06567001f9c7ae46ee6756250ba9a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0550cd129d0514af1c7a8827f6c3158e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/434e5b8cf4e3bbb54eaece3028f1d326-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1102-redwood-ave-a-redwood-city-ca-94061-2065549518"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T05:14:34+00:00",
+   "last_seen": "2026-12-19T05:14:34+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 5595,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3990 moulton dr||san bruno",
+   "address": "3990 Moulton Dr",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 4950,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 3-bedroom, 2-bath home situated on a desirable corner lot. This move-in ready property features fresh interior paint throughout and new luxury vinyl plank flooring. The inviting living room offers a cozy wood-burning fireplace, creating the perfect gathering space. Enjoy the convenience of a two-car garage and a spacious, fully fenced backyard with plenty of room for entertaining, gardening, pets, or play. A wonderful opportunity to own a well-maintained home with comfort, functionality, and outdoor space. Tenant pays all utilities.\n\nTenant pays all utilities.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/b54ef68c0799f05079c0eaa30998a319-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b54ef68c0799f05079c0eaa30998a319-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1b34e617b232b3a1173819c820239346-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/26728300c718e78ac6f82f88ef213ea2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/21169278fdcf3995713636834d104547-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bfbff5532f6d36c7ed8017ec2c98236c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e93717f222b24c85f9534beca5f43fde-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7ce7d160f6d37e00f7ce2cb34184dac7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/780e206d861a7eba18fcca3ca871a1c7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58049efd7f70df251a965017317783f0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9499097e0f0a27f1136c37cf1491d0c4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1f32ca22869596989c74d91e35a7d541-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/3990-moulton-dr-san-bruno-ca-94066-15490195"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T05:14:34+00:00",
+   "last_seen": "2026-12-19T05:14:34+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4950,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "570 lakeview way||redwood city",
+   "address": "570 Lakeview Way",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94062",
+   "price": 4700,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Lakeview Way, Emerald Hills, CA 94062\n\nDiscover the charm of country living in the desirable Emerald Hills neighborhood of Redwood City!\n\nThis inviting 2-bedroom, 1-bathroom cottage offers a peaceful residential setting surrounded by greenery, beautiful views, and the relaxed atmosphere of the Peninsula.\n\n Property Highlights:\nCharming 2-bedroom, 1-bathroom residence\nSpacious living room and separate dining area\nKitchen equipped with refrigerator, stove/oven, and dishwasher\nSeparate laundry room with washer and dryer\nAdditional storage cabinetry\nAttached two-car garage with garage parking \n3 vehicles max. \nSpacious backyard surrounded by greenery\nBeautiful scenic views\n\nTenant pays All Utilities\nTenant pays Internet/Wifi\nAnnual Renters Insurance Required and must be on file.\nRental Rate $4700\nDeposit same as rent\n12 month lease required\nNo Pets Allowed\n1 Assigned Parking Space\n$40.00 Application fee\nCredit Score of 670 or higher\nGross monthly household income of at least 2.5 times the monthly rent\nAdditional screening criteria apply. \nAll applicants are screened in accordance with applicable federal, state, and local fair housing laws.\n\nTo Apply",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/d5028fce127669eb199b2675aad82dd5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5028fce127669eb199b2675aad82dd5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/836cc7859eb1e2130858c13650715e21-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2853d6df37b0036988ad677856be3882-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6993bcf2b8d67ed7f783d61b40b02efd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bc24bc51f657f859663d2e22ff338bd0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/04b01b5925beb4b8a03e23b93173eaf1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e85482ed84b49b77e450ef45a8b60964-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1380132b17e45eac163c006d1ee51a5d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e0a9f51eb979a1e5182fc32fdc7c0f5c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a32035fa12d0f8a654c9d9a965308758-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7f0b12df0390fc9e9b376f4169217231-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/570-lakeview-way-redwood-city-ca-94062-15571028"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T05:14:34+00:00",
+   "last_seen": "2026-12-19T05:14:34+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4700,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/hzm2dhwCX39YgaBnpFMYWX",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3086,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Woof! Bark! Meow! Pets Allowed Here! Check us out!",
+   "photos": [
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/hzm2dhwCX39YgaBnpFMYWX"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T05:14:34+00:00",
+   "last_seen": "2026-12-19T05:14:34+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 3086,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
