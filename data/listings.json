@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-18T23:16:40+00:00",
+  "last_run": "2026-12-19T02:21:34+00:00",
   "last_counts": {
-   "raw": 12,
-   "new": 9,
-   "updated": 3,
-   "delisted": 0
+   "raw": 43,
+   "new": 7,
+   "updated": 9,
+   "delisted": 1
   },
   "active": 38
  },
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -4336,7 +4336,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -4713,145 +4713,6 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 6000,
-   "notified": true
-  },
-  {
-   "key": "1903 cambridge dr||mountain view",
-   "address": "1903 Cambridge Dr",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 6300,
-   "beds": 3,
-   "baths": 3.5,
-   "sqft": 1644,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "OPEN HOUSE on 12/20 at 2:00- 4:00 PM\n\nWelcome home to this gorgeous, light-filled 3-bedroom, 3.5-bathroom townhouse featuring an open floor plan, soaring ceilings, expansive windows, and elegant wood flooring throughout. Designed for effortless entertaining and everyday comfort, the home boasts a gourmet kitchen complete with a central island, granite countertops, and premium stainless steel appliances that seamless flow into a spacious living room. Every bedroom offers the ultimate privacy of its own en-suite bathroom, with the primary suite serving as a luxurious retreat featuring a dedicated seating area, dual closets, and dual sinks. Nestled in a vibrant community with a central clubhouse, and nearby Sierra Vista Park, this property delivers an unbeatable location enjoy a walk to Google HQ, Costco, and Safeway, alongside instant access to Highways 101 and 85.\n\nHome is pre-wired for Gigabit AT&T Fiber and Comcast cable.\n\nRenter is responsible for all utilities.",
-   "photos": [
-    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/e1af71135c1ac55cb1dcd47b3800c6a1-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e1af71135c1ac55cb1dcd47b3800c6a1-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7b40218a582818275eb73a50491a75e2-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b47c9d8b7680ee8bce6933adcc2638e8-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e8cd53df0d4035c7d8640c0fee94e20c-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b244c70e121f00ce0d02e6eb3bc05fd4-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c0219265e4e1307bb26e547a7a71e0f-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/500d09eed490be99b62e1f99063d7a95-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2efce0677ad65b1064824673f9f94669-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cdf881f062810cc3afd5b5031a325fe3-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5b5d591862c58353934dd20fe135077-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/672fed529f0cd9715ff65adab05268de-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/7b40218a582818275eb73a50491a75e2-full.jpg"
-   ],
-   "urls": {
-    "trulia": "https://click.alerts.trulia.com/f/trulia/-TPvcJmjeAuyKbGfjauGMw~~/AAAAARA~/JiuO3HtN97pbRt_9oGZUwjQrT8FCYyCdKnprcBDISueY9biwHzqZrQ938OKpoHn4Q4OTUDCsd_6pBjFUWu_RRA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1903-cambridge-dr-mountain-view-ca-94043-89474098%253Falat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797559047392"
-   },
-   "sources": [
-    "trulia"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.416808535401,
-   "lon": -122.08758658194,
-   "first_seen": "2026-12-18T02:21:43+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "price": 6300,
-     "source": "trulia"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.03,
-    "freeway_name": "US 101",
-    "arterial_meters": 911,
-    "arterial_name": "North Shoreline Boulevard",
-    "rail_meters": 800,
-    "street_name": "Bayshore Freeway",
-    "street_class": "motorway",
-    "street_lanes": "5",
-    "street_maxspeed": "65 mph",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [
-    "trulia"
-   ],
-   "listed_checked_at": "2026-12-18T14:22:56+00:00",
-   "ai": {
-    "kitchen": 8,
-    "kitchen_notes": "Photos show an updated open kitchen with a central island and bar seating, granite counters, mosaic tile backsplash, stainless fridge, gas range, microwave and dishwasher, and white shaker cabinets. Storage looks decent. It's bright and well kept but not high-end custom.",
-    "overall_quality": 8,
-    "quality_notes": "Interior photos show a bright open layout, recessed lighting, dark hardwood floors, large windows and a clean, well-maintained look. The listing says 3 bedrooms each with an en-suite bath, 1644 sq ft, and soaring ceilings. The photos are staged, so real condition is unconfirmed, but nothing looks worn.",
-    "yard": 3,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A bright 3-bed, 3.5-bath, 1644 sq ft townhouse in a planned community in Mountain View, close to Google HQ, Costco and Sierra Vista Park, with a nice updated kitchen. It suits Cole and Mia well if a private yard isn't essential and the HOA allows a 50 lb dog.",
-    "pros": [
-     "3 bedrooms, each with its own en-suite bath, 1644 sq ft",
-     "Updated kitchen with island, granite counters and stainless appliances",
-     "Bright open layout with hardwood floors and large windows",
-     "Walkable to Google HQ, Costco, Safeway and Sierra Vista Park",
-     "Rent of $6,300 is within the normal Mountain View range",
-     "Gigabit fiber pre-wired, which suits remote work",
-     "Community clubhouse"
-    ],
-    "cons": [
-     "No yard is mentioned or shown; the windows seem to open onto a small balcony or deck at most",
-     "Pet policy is not stated",
-     "Part of an HOA community, which may have pet rules",
-     "Tenant pays all utilities",
-     "Move-in date is not stated",
-     "Highways 101 and 85 are close by, though the home itself is not shown facing them"
-    ],
-    "red_flags": [
-     "Pet policy not stated, so HOA breed or weight rules for a 50 lb dog are unknown"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there any weight, breed or number limit (Willy is about 50 lb)? What is the pet deposit or rent?",
-     "Is there a private patio, balcony or yard, and which areas of the community allow dogs?",
-     "Is the unit available around Feb 1, and what lease terms are offered?",
-     "Does the HOA have rules on pets that apply to renters?",
-     "Which unit floor and side is it, and how much noise comes from the nearby highways and streets?",
-     "Is parking (garage or assigned) included?",
-     "What are typical monthly utility costs, and are any HOA fees passed on?"
-    ],
-    "v": 3
-   },
-   "score": 57.7,
-   "breakdown": {
-    "quiet_location": 4.0,
-    "kitchen": 9.6,
-    "overall_quality": 9.6,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 7.6,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0
-   },
-   "scored_price": 6300,
    "notified": true
   },
   {
@@ -5267,6 +5128,150 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 6500,
+   "notified": true
+  },
+  {
+   "key": "1903 cambridge dr||mountain view",
+   "address": "1903 Cambridge Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6300,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 1644,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "OPEN HOUSE on 12/20 at 2:00- 4:00 PM\n\nWelcome home to this gorgeous, light-filled 3-bedroom, 3.5-bathroom townhouse featuring an open floor plan, soaring ceilings, expansive windows, and elegant wood flooring throughout. Designed for effortless entertaining and everyday comfort, the home boasts a gourmet kitchen complete with a central island, granite countertops, and premium stainless steel appliances that seamless flow into a spacious living room. Every bedroom offers the ultimate privacy of its own en-suite bathroom, with the primary suite serving as a luxurious retreat featuring a dedicated seating area, dual closets, and dual sinks. Nestled in a vibrant community with a central clubhouse, and nearby Sierra Vista Park, this property delivers an unbeatable location enjoy a walk to Google HQ, Costco, and Safeway, alongside instant access to Highways 101 and 85.\n\nHome is pre-wired for Gigabit AT&T Fiber and Comcast cable.\n\nRenter is responsible for all utilities.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e1af71135c1ac55cb1dcd47b3800c6a1-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e1af71135c1ac55cb1dcd47b3800c6a1-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/e1af71135c1ac55cb1dcd47b3800c6a1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e1af71135c1ac55cb1dcd47b3800c6a1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7b40218a582818275eb73a50491a75e2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b47c9d8b7680ee8bce6933adcc2638e8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e8cd53df0d4035c7d8640c0fee94e20c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b244c70e121f00ce0d02e6eb3bc05fd4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c0219265e4e1307bb26e547a7a71e0f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/500d09eed490be99b62e1f99063d7a95-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2efce0677ad65b1064824673f9f94669-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cdf881f062810cc3afd5b5031a325fe3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5b5d591862c58353934dd20fe135077-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/672fed529f0cd9715ff65adab05268de-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/-TPvcJmjeAuyKbGfjauGMw~~/AAAAARA~/JiuO3HtN97pbRt_9oGZUwjQrT8FCYyCdKnprcBDISueY9biwHzqZrQ938OKpoHn4Q4OTUDCsd_6pBjFUWu_RRA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1903-cambridge-dr-mountain-view-ca-94043-89474098%253Falat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797559047392",
+    "zillow": "https://click.mail.zillow.com/f/a/_7TpNY97a271w-mq5krwYw~~/AAAAARA~/USsYnfjVN62uMI9Whk8iDKMoDGLNrTEGSB8sERELVwyuqnW8fcYEAFsCUQCRjYhQre4_e9csreYJur4HvXOO43bwmkwg3l-cazE07sOju498sK_yaKxvswFuNok1jIhlRmw9rQBs8g6jPFIB4nBkBQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F89474098_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1797640704827.tg2Eyko5RPNGUCTI0eXx8w.BDmZKBzHPHhp41SeCA7BnA.nDYz-MQr2dJ5jqfLRjs0pgS9HH42Y4SXfE765AZhWSc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261219-baa44497-7339-4e13-aaf5-66cfe18a3f70%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.416808535401,
+   "lon": -122.08758658194,
+   "first_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "price": 6300,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.03,
+    "freeway_name": "US 101",
+    "arterial_meters": 911,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 800,
+    "street_name": "Bayshore Freeway",
+    "street_class": "motorway",
+    "street_lanes": "5",
+    "street_maxspeed": "65 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow"
+   ],
+   "listed_checked_at": "2026-12-18T14:22:56+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
+    "overall_quality": 8,
+    "quality_notes": "Interior photos show a bright, open floor plan with dark hardwood floors, recessed lighting, large windows and a clean, modern look. Each bedroom has its own en-suite bath per the description. Bedrooms and bathrooms are not pictured, and the photos are staged, so actual condition and upkeep are not fully confirmed.",
+    "yard": 0,
+    "yard_type": "none",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A bright, updated 3-bed, 3.5-bath, 1,644 sq ft townhouse in a Mountain View community with a clubhouse, within walking distance of Google, Costco and Safeway. It suits a couple wanting a spacious, modern home with walkability, but the location right beside US 101 and the lack of a private yard are significant drawbacks for a dog owner who wants quiet.",
+    "pros": [
+     "Spacious 1,644 sq ft with 3 bedrooms and 3.5 baths, each bedroom en-suite",
+     "Updated open kitchen with island, granite counters and stainless appliances",
+     "Bright living space with hardwood floors and large windows",
+     "Rent of $6,300 is within the normal range for Mountain View and under the $7,000 budget",
+     "Walkable to Google HQ, Costco and Safeway, with Sierra Vista Park nearby",
+     "Community clubhouse and gigabit fiber pre-wired"
+    ],
+    "cons": [
+     "Only about 0.03 miles from US 101, so likely freeway noise and air quality concerns",
+     "Not on a cul-de-sac and not a quiet street",
+     "No private yard or outdoor space mentioned or shown (maybe a small balcony)",
+     "Pet policy not stated",
+     "Renter pays all utilities",
+     "Availability date not given; open house on 12/20"
+    ],
+    "red_flags": [
+     "Located essentially next to US 101 (Bayshore Freeway, 5 lanes, 65 mph), which conflicts with the quiet-street requirement",
+     "Pet policy not stated, so dogs and any weight limit are unconfirmed"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "How noticeable is freeway noise inside the home, and do the windows have sound insulation?",
+     "Is there any private outdoor space such as a patio or balcony, and where do dogs get walked or exercised in the community?",
+     "What is the lease start date, and can it begin around Feb 1?",
+     "What are the lease length options and the security deposit?",
+     "Are there HOA rules or restrictions affecting pets?",
+     "What is the parking situation (garage or assigned spaces)?",
+     "Which direction do the unit and bedrooms face relative to US 101?"
+    ],
+    "v": 3
+   },
+   "score": 54.7,
+   "breakdown": {
+    "quiet_location": 4.0,
+    "kitchen": 9.6,
+    "overall_quality": 9.6,
+    "home_type": 6.5,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 7.6,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 6300,
    "notified": true
   },
   {
@@ -6679,7 +6684,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -6730,7 +6735,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-18T02:22:07+00:00",
+   "listed_checked_at": "2026-12-19T02:21:32+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "The kitchen photo shows a U-shaped layout with a peninsula, a fair amount of counter space, a white electric range, a dishwasher and a stainless sink. The dark brown cabinets, white laminate counters and older fixtures look dated, though it is clean and roomy. It is functional, not updated.",
@@ -9425,7 +9430,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -9934,7 +9939,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -13941,15 +13946,22 @@
    "unit": "2-ID1497",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5550,
+   "price": 5540,
    "beds": 2,
    "baths": null,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "$5,570/mo 2 beds 743 Roble Ave #2-ID1497 Menlo Park, CA 94025",
-   "photos": [],
+   "description": "Feel at home wherever you choose to live with Blueground. You'll love this pretty Downtown Menlo Park furnished two bedroom apartment with its modern decor, fully equipped kitchen, and exquisite living room. Ideally located, you're close to all the best that Menlo Park has to offer! (ID #SFO1497)\n\nThe advertised rate of $5,540/month is the lowest available price, based on a 9 month(s) and 18 day(s) stay with a move-in date of July 5, 2027.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom apartment. Ideally located in Menlo Park, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This apartment also offers in-apartment laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - King Bed, 70.8in/180cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.\nAlso note\n\nThere are stairs leading up to the entrance of this apartment, but no elevator",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/98d0706593cd17f0b3a0598a6fa5a3d7-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/98d0706593cd17f0b3a0598a6fa5a3d7-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/46d127dd6a2432a8567b57379587ceaf-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/f4eef029034a84ef0e858cdba027808f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/58c5aadb786130615d1d00759fccce4f-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/b8971d2fdba356167ba91c6342e5c399-rentals_large_1200_1200.webp"
+   ],
    "urls": {
     "hotpads": "https://hotpads.com/743-roble-ave-menlo-park-ca-94025-ttv4s7/2-id1497/pad?nid=be8cc7d7-ec4d-11f1-a0e8-06dc150de76b&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
@@ -13962,7 +13974,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-11T20:20:22+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -13973,6 +13985,11 @@
      "date": "2026-12-03",
      "price": 5550,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 5540,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -13980,7 +13997,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -14042,7 +14061,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 3849,
+   "price": 4689,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -14068,7 +14087,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -14138,6 +14157,11 @@
     {
      "date": "2026-12-18",
      "price": 3849,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4689,
      "source": "zumper"
     }
    ],
@@ -14300,7 +14324,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -17590,7 +17614,7 @@
    "unit": "2-ID1498",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5660,
+   "price": 5650,
    "beds": 2,
    "baths": null,
    "sqft": null,
@@ -17618,7 +17642,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -17633,6 +17657,11 @@
     {
      "date": "2026-12-15",
      "price": 5660,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 5650,
      "source": "hotpads"
     }
    ],
@@ -18579,7 +18608,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 6100,
+   "price": 4610,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -18603,7 +18632,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -18653,6 +18682,11 @@
     {
      "date": "2026-12-18",
      "price": 6100,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4610,
      "source": "zumper"
     }
    ],
@@ -22718,7 +22752,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -23054,7 +23088,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -23871,7 +23905,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94085",
-   "price": 5640,
+   "price": 5450,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -23896,7 +23930,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -23946,6 +23980,11 @@
     {
      "date": "2026-12-18",
      "price": 5640,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 5450,
      "source": "zumper"
     }
    ],
@@ -24211,14 +24250,14 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "",
-   "price": 6259,
+   "price": 6437,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS. 3D TOURS. Call (650) 420-1763",
+   "description": "777 Hamilton, Menlo Park. Specials, 3D Tours. Call (650) 420-1763",
    "photos": [
     "https://img.zumpercdn.com/932197534/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -24234,7 +24273,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24259,6 +24298,11 @@
     {
      "date": "2026-12-18",
      "price": 6259,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 6437,
      "source": "zumper"
     }
    ],
@@ -24414,7 +24458,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -25730,7 +25774,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26081,7 +26125,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -32053,7 +32097,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35636,7 +35680,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -36943,16 +36987,17 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4308,
+   "price": 4320,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Avalon Silicon Valley, Sunnyvale. Specials. Call (408) 585-5885",
    "photos": [
-    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v32g6ocs0my004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e21a9cfe-490e-4bc8-a0f7-22a0fef5c0a3&mid=c0f83011-fb71-4034-bf6b-c5b384f434f1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block1&bsft_ek=2026-12-10T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
@@ -36966,11 +37011,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-11T02:28:38+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
      "price": 4308,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4320,
      "source": "zumper"
     }
    ],
@@ -37909,14 +37959,14 @@
    "unit": "",
    "city": "Los Altos",
    "zip": "",
-   "price": 4529,
+   "price": 4499,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Brookside Oaks. Call (408) 317-1685. 3D tour available.",
+   "description": "Brookside Oaks, Los Altos. 3D Tours. Call (408) 317-1685",
    "photos": [
     "https://img.zumpercdn.com/932198590/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -37932,7 +37982,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -37947,6 +37997,11 @@
     {
      "date": "2026-12-13",
      "price": 4529,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4499,
      "source": "zumper"
     }
    ],
@@ -38079,7 +38134,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "0153 - Coronado Dr 1233, Sunnyvale",
    "photos": [
     "https://img.zumpercdn.com/938361227/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -38095,7 +38150,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -38138,7 +38193,8 @@
    "photos": [
     "https://img.zumpercdn.com/783514871/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://images.craigslist.org/00T0T_hjDP18yFdj8_0aJ077_300x300.jpg"
+    "https://images.craigslist.org/00T0T_hjDP18yFdj8_0aJ077_300x300.jpg",
+    "https://img.zumpercdn.com/932750952/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/va206rcz04mo04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=9c44f98a-a505-4eb7-b660-0da8e96a80d6&mid=7a796b33-482e-4863-812d-7eeca7696f9d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-11T23%3A51%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
@@ -38155,7 +38211,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -39719,7 +39775,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39770,7 +39826,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40471,7 +40527,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43797,7 +43853,7 @@
    "lat": 37.3182088,
    "lon": -121.9549788,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -44482,7 +44538,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T02:28:56+00:00",
-   "last_seen": "2026-12-16T02:19:51+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -46566,7 +46622,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T02:19:51+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -50742,7 +50798,7 @@
    "lat": 37.317867487177,
    "lon": -121.994215970817,
    "first_seen": "2026-12-17T23:15:01+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -52641,7 +52697,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -53593,6 +53649,364 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4347:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4347,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Windsor Ridge, Sunnyvale. 3D Tours. Call (408) 317-4136",
+   "photos": [
+    "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg286rcw062g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=14d32c15-2ea0-435f-8d33-1b63293d0840&mid=ff7e203e-db35-4601-8669-7b933dfc6d32&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-18T23%3A40%3A53Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4347,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4084:americana apartments",
+   "address": "Americana Apartments",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4084,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Americana Apartments, Mountain View. Specials",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=14d32c15-2ea0-435f-8d33-1b63293d0840&mid=ff7e203e-db35-4601-8669-7b933dfc6d32&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-18T23%3A40%3A53Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4084,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4567:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4567,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Pointe at Cupertino",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2b6lcf0h5l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=231f05e6-88ee-4986-85bb-3f0eb67632cd&mid=887ed401-6582-4783-9d75-927c8bd620cc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-19T00%3A35%3A55Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=266&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4567,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-in-the-heart-of-the-action-bed/bsfR4owSDJKk3Wk2SzY17J",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3056,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "In the heart of the action! 2 bed, 2.5 bath. Don't miss out!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-in-the-heart-of-the-action-bed/bsfR4owSDJKk3Wk2SzY17J"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 3056,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-beautifully-remoldeled/mzutHhhgxit8TqVJVRokUt",
+   "address": "Los Encinos St",
+   "unit": "316",
+   "city": "San Jose",
+   "zip": "",
+   "price": 2000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1050,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully Remoldeled 2Bedroom 2Bathroom",
+   "photos": [
+    "https://images.craigslist.org/00s0s_6VQupI5Z0xo_0bT07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-beautifully-remoldeled/mzutHhhgxit8TqVJVRokUt"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 2000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1050 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "549 s park victoria dr|312|milpitas",
+   "address": "549 S Park Victoria Dr",
+   "unit": "312",
+   "city": "Milpitas",
+   "zip": "",
+   "price": 3806,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 974,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Welcome to 555 Apartments!\n\nWith lush greenbelts, an abundance of amenities, and remodeled apartments, 555 is a wonderful place to call home. Float in our pool, barbecue in the relaxing park-like setting, or work up endorphins in our spacious gym. Your modern upgraded home offers a large floor plan, granite countertops, stainless steel appliances, and private patio or balcony. With a short drive to shopping, restaurants, and entertainment, fun is always accessible. Let us introduce you to 555 living!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/d9312e7095c64dabf79cfa14a3b2cb28-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/d9312e7095c64dabf79cfa14a3b2cb28-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/kkOGO63wilF-33R3wK0bbQ~~/AAAAARA~/USsYnfjVN62uMI9Whk8iDKMoDGLNrTEGSB8sERELVwyuqnW8fcYEAFsCUQCRjYhQre4_e9csreYJur4HvXOO43bwmkwg3l-cazE07sOju498sK_yaKxvswFuNok1jIhlRmw9rQBs8g6jPFIB4nBkBQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fmilpitas-ca%2F555-apartment-homes%2FCk2VQz%2F%3FaToken%3DatrProdV1.1797640704827.tg2Eyko5RPNGUCTI0eXx8w.BDmZKBzHPHhp41SeCA7BnA.nDYz-MQr2dJ5jqfLRjs0pgS9HH42Y4SXfE765AZhWSc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261219-baa44497-7339-4e13-aaf5-66cfe18a3f70%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 3806,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "974 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "5579 marquette dr||san jose",
+   "address": "5579 Marquette Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95118",
+   "price": 4900,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1252,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Location, location, Location!\n\nCompletely remodeled, one-story home located in a very sought-after neighborhood in Cambrian Park. Nice four bedrooms two baths with 2 car garage singel family house on a quiet tree-lined street across the park. \n Appointed with all the modern amenities and conveniences. The home combines California comfort with timeless architectural appeal for an ambiance that is warm and inviting.\nJust minutes away from schools, Westfield Oakridge, Costco, grocery Plaza,Highway 85& 87.\n\nBest Union Schools:\n\tLietz Elementary \tAPI: 881 \t\t0.5 miles\n\tDartmouth Middle\tAPI: 917 \t\t0.3 miles\n\tBranham High API: 810 \t\t0.9 miles\n** Renter to confirm schools**\n\t\n- Four bed rooms, 2 bathrooms, 1276 square feet with 6300 sqft lot, perfect for family use\n- Newly remodeled kitchen has custom cabinets, Quartz counter tops, and top of the line appliances\n- Great room with electric fireplace and sliding doors that open to the back garden and patio.\n- Master bedroom suite with spa like bath with double sinks and walk-in shower.\n- Double pane windows, new air-conditioning system, new pergo floor,recessed light, 2 car garage and much more...\n- Right across the parks with playground and sports court, perfect for entaintaiment\n- Walking distance to schools,Churches,grocery stors and shopping center\n- Minutes away from high tech companys, like Netflix,Ebay, Apple....\n\nThis house will become available for viewing and occupancy immediately\n\n**WE ONLY REVIEW APPLICATIONS SUBMITTED THROUGH OUR WEBSITE FOR SECURITY PURPOSES. Applications submitted to Zillow are not valid. **\n\n**Please note: AEZ REALTY Property Management will never ask for funds prior to application approval. \nWe require that you view the property before submitting an application and will always have a manager meet at the property for showings.\n\nRenter is responsible for all utilities except gardening and garbage",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/2886bf6fcc91af0c127daf9e0e6f4fbd-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/2886bf6fcc91af0c127daf9e0e6f4fbd-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/enNsPTnA_wY7CdMjrsrI1g~~/AAAAARA~/USsYnfjVN62uMI9Whk8iDKMoDGLNrTEGSB8sERELVwyuqnW8fcYEAFsCUQCRjYhQre4_e9csreYJur4HvXOO43bwmkwg3l-cazE07sOju498sK_yaKxvswFuNok1jIhlRmw9rQBs8g6jPFIB4nBkBQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F19755147_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1797640704827.tg2Eyko5RPNGUCTI0eXx8w.BDmZKBzHPHhp41SeCA7BnA.nDYz-MQr2dJ5jqfLRjs0pgS9HH42Y4SXfE765AZhWSc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261219-baa44497-7339-4e13-aaf5-66cfe18a3f70%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.242309925358,
+   "lon": -121.891758405251,
+   "first_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-19T02:21:11+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4900,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
