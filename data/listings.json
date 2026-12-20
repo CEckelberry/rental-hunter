@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-20T17:20:20+00:00",
+  "last_run": "2026-12-20T20:21:55+00:00",
   "last_counts": {
-   "raw": 6,
-   "new": 3,
-   "updated": 2,
+   "raw": 35,
+   "new": 9,
+   "updated": 11,
    "delisted": 0
   },
   "active": 36
@@ -9660,7 +9660,7 @@
    "lat": 37.3606017288,
    "lon": -121.99255398646,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -23515,7 +23515,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Nineteen800 Apartments. Total monthly price. Specials offered.",
+   "description": "Nineteen800 Apartments, Cupertino. SPECIALS. Total Monthly Price $5,548",
    "photos": [
     "https://img.zumpercdn.com/813190294/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -23532,7 +23532,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -29817,7 +29817,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -35051,7 +35051,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -35109,7 +35109,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -37627,7 +37627,7 @@
    "unit": "",
    "city": "Los Altos",
    "zip": "",
-   "price": 4499,
+   "price": 4489,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -37650,7 +37650,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -37670,6 +37670,11 @@
     {
      "date": "2026-12-19",
      "price": 4499,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 4489,
      "source": "zumper"
     }
    ],
@@ -39451,7 +39456,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39709,7 +39714,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40974,12 +40979,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40993,7 +40999,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -41211,14 +41218,14 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 5189,
+   "price": 5169,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Mylo Santa Clara. Call (408) 317-4525. 3D tour available.",
+   "description": "Mylo Santa Clara, Santa Clara. 3D TOURS. Call (408) 317-4525",
    "photos": [
     "https://img.zumpercdn.com/813190294/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -41234,7 +41241,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41249,6 +41256,11 @@
     {
      "date": "2026-12-19",
      "price": 5189,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 5169,
      "source": "zumper"
     }
    ],
@@ -41271,14 +41283,14 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 5613,
+   "price": 5571,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Santana Row. Total monthly price.",
+   "description": "Santana Row, San Jose. Total Monthly Price $5,571",
    "photos": [
     "https://img.zumpercdn.com/477643253/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -41294,11 +41306,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 5613,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 5571,
      "source": "zumper"
     }
    ],
@@ -42282,7 +42299,7 @@
    "lat": 37.391882347762,
    "lon": -122.001793794428,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -45158,7 +45175,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94087",
-   "price": 4800,
+   "price": 4810,
    "beds": 2,
    "baths": 2,
    "sqft": 1118,
@@ -45168,15 +45185,18 @@
    "description": "DEAL $4,800/mo. 2 Beds, 2 Baths, 1,118 Sq. Ft. Murphy Station Apartments.",
    "photos": [
     "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://ssl.cdn-redfin.com/photo/rent/1c19b88b-f719-4087-b31e-be7e04e6366f/ruphoto/genRu.0_1.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/1c19b88b-f719-4087-b31e-be7e04e6366f/ruphoto/genRu.0_1.jpg",
+    "https://images.craigslist.org/01616_90XdZJmPGX7_0gC0cE_300x300.jpg"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2562ct0duy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=360f6086-a927-402b-9400-61a767711f14&mid=4e7221a7-3205-4b5d-9e60-aa1fd08d769d&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-15T18%3A40%3A05Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=443&bsft_lx=60",
-    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlqaA4vRPqlNMLQMNXQSXcAD0A2wGVvWEzq2o2Rb4sHE2bhvMelp6efVgM-uQpCNGJ5Ty83WhOOr0vWrEhTy8i69uCYhZtbDeWagbHXEJ5o-YF42dJzhPxg3Yfr3vwGH8TFSexh1BHJozMRsYzVC4MF1dTKg7v4L-3eqjNxQk201sAawy5MC85A3NFle41B_WdL213h0ZFANvfw6uII5D45_TkXUZssMbigblzDlLmvYDDdz_htoVOqC3t6zI7Cq5aRDaX9j2hf4QEKxjwhB4oo4g0Cr-yrH_I8v-m9yH14fOOmXv-9QGwW1tLYPYl8rXvnJoe1nj9td6Uw-bRQzeohyPLDn0lWe1TOgi9l3wXRiLYlfBdfI78nz2d7-DZrxpDmcoR1ujvLBFBJBjouo1uEl9ghM7SJ28Rn2gnLQ6-28s-bXaFpVJXHs0xQ2CjlxsZgFLFySEXbeXlxhIRAod_mBEIQAykeqgOHefRJMEAwouLjWcQ-EYsKbAyRzs6PzABu9MNU8S-9xFnzCREUM6CpXTBO5wQQUkY5OIpIae0NSIWB4gJb8vKng1Hjnwry5MI0Wi_thmJzCm0Ympiy9qiZHsZpzFaugetucI80meTP27I2-EgUXz6b3igSU_cyDibG0hwVF_3H_6zsZBxJ6qo_O_dPTwDvn7A3pNggFu1pAQ%3D%3D"
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=dcaf086de8cf445b94136dd97aa7dce9&_e=TO1t1vaJM9yLxaZPXpRcMZ870w8nUbtRenw14OBm9tlqaA4vRPqlNMLQMNXQSXcAD0A2wGVvWEzq2o2Rb4sHE2bhvMelp6efVgM-uQpCNGJ5Ty83WhOOr0vWrEhTy8i69uCYhZtbDeWagbHXEJ5o-YF42dJzhPxg3Yfr3vwGH8TFSexh1BHJozMRsYzVC4MF1dTKg7v4L-3eqjNxQk201sAawy5MC85A3NFle41B_WdL213h0ZFANvfw6uII5D45_TkXUZssMbigblzDlLmvYDDdz_htoVOqC3t6zI7Cq5aRDaX9j2hf4QEKxjwhB4oo4g0Cr-yrH_I8v-m9yH14fOOmXv-9QGwW1tLYPYl8rXvnJoe1nj9td6Uw-bRQzeohyPLDn0lWe1TOgi9l3wXRiLYlfBdfI78nz2d7-DZrxpDmcoR1ujvLBFBJBjouo1uEl9ghM7SJ28Rn2gnLQ6-28s-bXaFpVJXHs0xQ2CjlxsZgFLFySEXbeXlxhIRAod_mBEIQAykeqgOHefRJMEAwouLjWcQ-EYsKbAyRzs6PzABu9MNU8S-9xFnzCREUM6CpXTBO5wQQUkY5OIpIae0NSIWB4gJb8vKng1Hjnwry5MI0Wi_thmJzCm0Ympiy9qiZHsZpzFaugetucI80meTP27I2-EgUXz6b3igSU_cyDibG0hwVF_3H_6zsZBxJ6qo_O_dPTwDvn7A3pNggFu1pAQ%3D%3D",
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-now-leasing-find-your-next/i2D4tyA6mabqrpe1fZXgW2"
    },
    "sources": [
     "zumper",
-    "redfin"
+    "redfin",
+    "craigslist"
    ],
    "alert_kinds": [
     "recommendation",
@@ -45185,7 +45205,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -45196,6 +45216,11 @@
      "date": "2026-12-18",
      "price": 4800,
      "source": "redfin"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 4810,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -52235,7 +52260,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -52287,7 +52312,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -53787,7 +53812,7 @@
    "address": "582 Leyte Ter",
    "unit": "",
    "city": "Sunnyvale",
-   "zip": "",
+   "zip": "94089",
    "price": 4500,
    "beds": 3,
    "baths": 3,
@@ -53797,14 +53822,28 @@
    "available_date": "",
    "description": "A great townhouse in prime Sunnyvale neighborhood, 3 Beds/2.5 Baths + Office (Potential 4th Bedroom), Well managed community,\nUpgraded kitchen with granite countertop, Separate shower and bathtub, Spacious master Bedroom, In Unit Laundry room, Community pool, Close to major employers, HWY, Expressways, etc.\n\nNo smoking allowed, No pets allowed",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/212f4cf9b674c64eba2c2399ea9b4718-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/212f4cf9b674c64eba2c2399ea9b4718-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b36f5c940e20d87bd1b1b0ab393b3f60-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/594eb9176a6181b9fa081d91381b2290-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/83c9be966f879bc8f7e3f3f7bc74e4f3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/331007f103c7ef3a0fad0ee6c9205eda-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4a86535fac988817aaca035eff62d9bc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e08b1dc9187ce7da0c1bc99fe777205f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/454d641b4f823caecbd62394facae147-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/790a38f4a7acb58815cf72f749262f15-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/213b7ad90ebd741e65c941d2562ed89b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/adf65c3bf6f43d52cdb69c7e7570a1b4-full.jpg",
     "https://photos.zillowstatic.com/fp/212f4cf9b674c64eba2c2399ea9b4718-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/212f4cf9b674c64eba2c2399ea9b4718-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://www.zillow.com/homedetails/64857018_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/64857018_zpid/",
+    "trulia": "https://www.trulia.com/home/582-leyte-ter-sunnyvale-ca-94089-64857018"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -53813,7 +53852,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -53827,7 +53866,9 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -53867,7 +53908,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54608,12 +54649,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54627,7 +54669,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -55206,12 +55249,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55312,12 +55356,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": 37.476851039846,
    "lon": -122.155931077908,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55329,7 +55374,17 @@
    "filter_reason": "short-term or furnished lease only",
    "flags": [],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 0.42,
+    "freeway_name": "US 101",
+    "arterial_meters": 283,
+    "arterial_name": "Willow Road",
+    "rail_meters": 601,
+    "street_name": "Sevier Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
    },
    "walk": {},
    "details_checked": [
@@ -55409,7 +55464,7 @@
    "beds": 4,
    "baths": 2,
    "sqft": 1250,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "no_pets",
    "available_date": "",
    "description": "Well maintained family house features 4 bedrooms/2 baths in a quiet and convenient family friendly neighborhood. Close to Apple, Google and many major Silicon Valley companies. The house has 1250 sf ft and 4947 lot, low maintenance front and back yard, 2-car garage, fireplace, dual pane windows, central AC, washer/dryer, refrigerator (no ick maker) and stove in a move-in ready condition. Just bring in your furniture and enjoy. Look for a responsible nonsmoking family who care their neighborhood and the property. No drug absolutely! Prefer no pets but may consider with additional security deposit. formal application process with application fee; move in with first month rent and deposit.\n\nTenants pay utilities, trash and gardening.",
@@ -55424,12 +55479,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55513,8 +55569,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Naya (SPECIALS, total monthly price)",
-   "photos": [],
+   "description": "Naya, Sunnyvale. SPECIALS. Total Monthly Price $4,961",
+   "photos": [
+    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2q61cx0v6p04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=748907e4-943b-4f36-96ed-94e1921bb933&mid=17e83cee-04cf-4de9-a646-a9fb1edfeba7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-19T18%3A19%3A39Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
    },
@@ -55527,7 +55585,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55554,7 +55612,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 4643,
+   "price": 4678,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -55577,7 +55635,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -55597,6 +55655,11 @@
     {
      "date": "2026-12-19",
      "price": 4643,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 4678,
      "source": "zumper"
     }
    ],
@@ -56097,7 +56160,7 @@
    "lat": 37.3328909,
    "lon": -122.0215841,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -56815,6 +56878,551 @@
    "walk": {},
    "details_checked": [
     "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "457 e evelyn ave|428|sunnyvale",
+   "address": "457 E Evelyn Ave",
+   "unit": "428",
+   "city": "Sunnyvale",
+   "zip": "94086",
+   "price": 6561,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1394,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Feel at home wherever you choose to live with Blueground. You'll love this lovely San Miguel furnished three bedroom house with its modern decor, fully equipped kitchen, and cheery living room. Ideally located, you're close to all the best that Sunnyvale has to offer! (ID #SFO1617)\n\nThe advertised rate of $5,400/month is the lowest available price, based on a 11 month(s) and 22 day(s) stay with a move-in date of April 14, 2027.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nAs with any Blueground house, you'll find a thoughtfully designed space complete with beautiful furniture and a fully equipped kitchen in this three bedroom property. And, thanks to our superior quality mattresses, fully stocked linens, and towels, you can relax knowing you'll always feel comfortably at home. When you're ready for some fun, you can take in the Sunnyvale vibes or bring the entertainment to you with the premium wireless speaker or smart TV. This house also offers in-house laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this three bedroom house include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire house is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground house has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/c2dd4f70db70b522600a5f71cbba5b65-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/c2dd4f70db70b522600a5f71cbba5b65-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/19544477_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.376008194276,
+   "lon": -122.025170912645,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 6561,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo; the description only says 'fully equipped kitchen', which says nothing about updates, counters or storage. Neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The living room photo shows a bright, clean, modern space with recessed lighting, laminate wood floors and a big window. The furnishings are staged by Blueground, and only one room is shown. Nothing about the rest of the home or the building.",
+    "yard": 0,
+    "yard_type": "none",
+    "dog_friendliness": 5,
+    "pets_policy": "dogs_ok",
+    "property_type": "condo",
+    "is_apartment_complex": true,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": true,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A Blueground-managed furnished 3-bed, 2-bath unit in a walk-up building on E Evelyn Ave in Sunnyvale, marketed as a 'house' but with a unit number (#428). It suits people who want a corporate, furnished short-term stay, not a standard unfurnished 12-month lease for a couple with a dog.",
+    "pros": [
+     "3 bed, 2 bath, about 1,394 sq ft",
+     "Bright, modern-looking living room",
+     "In-unit washer and dryer",
+     "Pets are allowed",
+     "Flexible lease durations from 1 to 12+ months"
+    ],
+    "cons": [
+     "Furnished corporate rental, so you'd pay for furniture you don't need",
+     "Walk-up unit in what looks like a complex (#428), not a single-family home",
+     "No yard or outdoor space mentioned",
+     "Kitchen not shown",
+     "Pet weight limits and breed restrictions apply, with fees",
+     "Parking costs extra and depends on availability",
+     "Listed rent of $6,561 does not match the $5,400 quoted in the text, and the quoted rate is for an April 14, 2027 move-in"
+    ],
+    "red_flags": [
+     "Pet weight limits and breed restrictions apply but the limit is not stated, so a 50 lb dog may not qualify",
+     "Furnished corporate rental; the advertised $5,400 rate assumes a move-in of April 14, 2027, not early February",
+     "The price on the listing ($6,561) differs from the $5,400 in the description; the real February price is unclear",
+     "Marketed as a 'house' but it is a walk-up unit (#428) in a building, so likely an apartment complex",
+     "Parking is not guaranteed and costs extra",
+     "The photo shows an 'Actual Home' banner and the description says decor may differ from the photos"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "What is the dog weight limit and are there breed restrictions? Does a ~50 lb mixed breed qualify?",
+     "What are the pet deposit and monthly pet rent?",
+     "What is the exact all-in monthly price for a Feb 1, 2027 move-in on a 12-month lease?",
+     "Is an unfurnished option available?",
+     "Is this a unit in a multi-unit complex, and is there any private outdoor space?",
+     "Is parking included, and what does it cost?",
+     "Can the kitchen be shown in photos?",
+     "How close is the unit to busy roads such as El Camino Real or Highway 82?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6561,
+   "notified": false
+  },
+  {
+   "key": "1200 rickabaugh way|600|santa clara",
+   "address": "1200 Rickabaugh Way",
+   "unit": "600",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 6357,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1289,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Orlo & Alba set life in motion. \n\nSituated within Gateway Crossing, a new enclave at the crossroads of San Jose and Santa Clara, Orlo & Alba presents studio, one, two, and three-bedroom residences that set the tone for what a living experience should offer. \n\nLocated within one of the most innovative regions in the world and pairing highly refined amenities with layered, eclectic design, Orlo & Alba truly stands at an intersection all its own. \n\nHolland Residential California DRE License # 01378119",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/santa-clara-ca/orlo-+-alba/CkCPmk/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 6357,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3600 flora vista ave|7|santa clara",
+   "address": "3600 Flora Vista Ave",
+   "unit": "7",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1344,
+   "property_type": "apartment",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "The apartment homes at Catalina Luxury Apartments feature an array of modern amenities and many extras for your convenience.\n\nChoose from a variety of living spaces designed to meet your every need. You'll be close to transportation, shopping, and great entertainment. Call today to make Catalina Luxury Apartments your new home!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/507ea26e5ad46a332a990ec8f2430589-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/507ea26e5ad46a332a990ec8f2430589-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/T8iCBtqs0luo6xcqI1H7MA~~/AAAAARA~/3EwPKVnBkScpyUNDbSM2SukrrFBndnmIUS2RgbG73fzE19-k2iLQ0HgEvi9PJ2h3K7NBjAmO4Fwti1juB7mJNA1ti-6DcRlvGU7Gf7lbw1UFFLphJ3VhmwmLNlNzjmjEWjcK4m92ZW9hoqjDabM-UtW-K88BskiXNAjVQviNTTA~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsanta-clara-ca%2Fcatalina-luxury-apartments%2F5XrxkS%2F%3Frtoken%3D477851b8-24bb-4fe9-95c4-61b21f5a5615%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612201736081684fe7a4c26f7fb%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_2-_rid-THqWbu3DKZEEQuryoT6B3w_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 5200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4545:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4545,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avalon Silicon Valley, Sunnyvale. SPECIALS. Call (408) 585-5885",
+   "photos": [
+    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2e6aca0idw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=72e4f50e-ae94-4ea7-8439-dca92d7e1d65&mid=d792235c-543a-4e01-870e-9ced1cf10eac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-20T18%3A17%3A36Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4545,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4619:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4619,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Bristol Commons, Sunnyvale. 3D TOURS. Call (408) 317-4236",
+   "photos": [
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vq2w6scv0byz04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=72e4f50e-ae94-4ea7-8439-dca92d7e1d65&mid=d792235c-543a-4e01-870e-9ced1cf10eac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-20T18%3A17%3A36Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4619,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4594:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4594,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "6tenEast, Sunnyvale. SPECIALS",
+   "photos": [
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v42p6bcz0hhu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=72e4f50e-ae94-4ea7-8439-dca92d7e1d65&mid=d792235c-543a-4e01-870e-9ced1cf10eac&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-20T18%3A17%3A36Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4594,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "39800 fremont blvd|230|fremont",
+   "address": "39800 Fremont Blvd",
+   "unit": "230",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3605,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Bidwell Park Fremont apartment community at 39800 Fremont Blvd Fremont CA, offers units from 830 - 1100 sqft, a Pet-friendly, In-unit dryer, and In-unit washer. Explore availability.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/e3b4687e8c51e1c2b408fbe5cbdfc858-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/fremont-ca/bidwell-park-fremont/5XjRbJ/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 3605,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "5034 palmetto ave||pacifica",
+   "address": "5034 Palmetto Ave",
+   "unit": "",
+   "city": "Pacifica",
+   "zip": "94044",
+   "price": 6500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Welcome to your stunning Pacifica rancher, where coastal charm meets modern luxury! This beautifully updated 3-bedroom, 2-bath home offers an unparalleled lifestyle. Imagine watching whales breach from nearby bluffs, savoring breathtaking sunsets from your private backyard patio, and waving to hang gliders as they gracefully float by. Step inside and discover a meticulously maintained interior featuring new interior and exterior paint and stylish laminate flooring throughout. The gourmet kitchen boasts sleek quartz countertops and top-of-the-line stainless steel appliances. Both bathrooms are a spa-like retreat with luxurious modern designs, quartz countertops, and heated floors for ultimate comfort. Beyond the aesthetics, this home offers significant upgrades including newish copper plumbing and sewer lateral (circa 2020). Enjoy ample storage from the garage and attic. The living room is made even cozier by the modern gas fireplace. Embrace the vibrant Pacifica lifestyle with an elementary school, community park, and scenic walking and hiking trails all within walking distance. Commuting is a breeze with convenient access to Highway 1 and 280, placing you just 20 minutes from both San Francisco and SFO Airport.\n\nAdditionally, the garage is equipped with a Tesla Level 2 charger and Speed Queen SF7 stacked washer and dryer. The backyard has a propane BBQ. No pets, no smoking.\n\nPhoto credit goes to Compass.\n\nRenter pays utilities (not included in rent)",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/73289b0aec6f294b5f5d92810c8d6cb3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/73289b0aec6f294b5f5d92810c8d6cb3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/84cdfdfd74250dc398b7b180f1f30b46-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8ba0a1748ff59166d18ea3d718bc9e82-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8031049539482caa65a95094063061d1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e9d614990c679147b16569c400bc70f6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5df65aee3ea27f2b92f8f94d56f2df87-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0982ce8d59edad01695aef96f6e206d2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/49cfa8a36e4b9d07c0c48d723c8a7f81-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c59a2148e9b81769576ea4f16f05f84a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f922de3d455458859ad4c6d6bcaaac54-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1a8c38301d11071ca076b2c51c95ffc7-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/5034-palmetto-ave-pacifica-ca-94044-15478103"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 6500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1390 flores dr||pacifica",
+   "address": "1390 Flores Dr",
+   "unit": "",
+   "city": "Pacifica",
+   "zip": "94044",
+   "price": 4850,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautifully updated home located in Sunny Linda Mar Valley. The Kitchen has All Stainless appliances, White cabinets, counter tops, dishwasher, Refrigerator, 5 Burner Gas Range, stainless refrigerator, garbage, disposal, microwave, hardwood flooring. The bathroom with all tile surround. Hardwood Floors. Carpets in all three bedrooms, Freshly painted. 2 car Garage with electric opener. Quiet Street. \n12 month Lease with good credit required\nVery small pet considered.\n\n12 months lease required with automatic lease renewal. Excellent credit required.\nVery small pet considered",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/73ea209ebb58c4685fd51f8fca0505df-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/73ea209ebb58c4685fd51f8fca0505df-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e9b7b971faf10d3a32aab3b637729e83-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fcb1d89c6a264d0236bf4524dfe8e27e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/158c2a934c1e7da31989c01b0628e123-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f199fe2643fb48df94d7c5a0f35de328-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e273c302709a4f9766d767709d2247b4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/676f966442153c24c61518cdb065d83d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5b32dce69339a73fc82654696980e757-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2a8ee89e017167e0b8942ae936fc1816-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e2b85e001b5c7f61cde6ac38ca9c2812-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1390-flores-dr-pacifica-ca-94044-15505169"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": 37.590900022905,
+   "lon": -122.50148153424,
+   "first_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-20T20:21:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4850,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Pacifica)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
