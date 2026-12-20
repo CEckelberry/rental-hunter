@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-20T14:24:09+00:00",
+  "last_run": "2026-12-20T17:20:20+00:00",
   "last_counts": {
-   "raw": 35,
-   "new": 8,
-   "updated": 9,
-   "delisted": 1
+   "raw": 6,
+   "new": 3,
+   "updated": 2,
+   "delisted": 0
   },
-  "active": 37
+  "active": 36
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -1409,7 +1409,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1813,7 +1813,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -3315,7 +3315,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4118,7 +4118,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -4908,9 +4908,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c0219265e4e1307bb26e547a7a71e0f-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/500d09eed490be99b62e1f99063d7a95-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2efce0677ad65b1064824673f9f94669-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cdf881f062810cc3afd5b5031a325fe3-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5b5d591862c58353934dd20fe135077-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/672fed529f0cd9715ff65adab05268de-full.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cdf881f062810cc3afd5b5031a325fe3-full.jpg"
    ],
    "urls": {
     "trulia": "https://click.alerts.trulia.com/f/trulia/-TPvcJmjeAuyKbGfjauGMw~~/AAAAARA~/JiuO3HtN97pbRt_9oGZUwjQrT8FCYyCdKnprcBDISueY9biwHzqZrQ938OKpoHn4Q4OTUDCsd_6pBjFUWu_RRA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%26alrt%3Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1903-cambridge-dr-mountain-view-ca-94043-89474098%253Falat%253Decb044268102a4c1959b1d8e3036713f579de4f2542525a56da2dbe8ceeb16ec%2526alrt%253Dfb384fa66dd1baa8323b48ce83bc9876aefda9c8b0e3696b69527344b976c719%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1797559047392",
@@ -4921,12 +4919,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.416808535401,
    "lon": -122.08758658194,
    "first_seen": "2026-12-18T02:21:43+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -5843,7 +5842,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about it. The one photo shows only the living and dining area, so the kitchen gets a neutral 5.",
@@ -6999,7 +6998,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -7927,7 +7926,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -8615,7 +8614,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "sq ft not listed",
@@ -8628,7 +8627,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T05:14:48+00:00",
+   "listed_checked_at": "2026-12-20T17:20:10+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence; neutral 5.",
@@ -35310,71 +35309,6 @@
    "notified": false
   },
   {
-   "key": "9 forest glen st||mountain view",
-   "address": "9 Forest Glen St",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5570,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1225,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Specials.",
-   "photos": [
-    "https://img.zumpercdn.com/760811600/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vy2z6ec106wk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "price": 5630,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-11",
-     "price": 5360,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-12",
-     "price": 5630,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-14",
-     "price": 5570,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "111 n rengstorff ave||mountain view",
    "address": "111 North Rengstorff Avenue",
    "unit": "",
@@ -52074,7 +52008,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T17:15:11+00:00",
-   "last_seen": "2026-12-19T23:14:22+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -54544,72 +54478,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:3657:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 3637,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
-   "photos": [
-    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v72t69c20xcw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=c8b76cdb-d783-41dc-8cc5-461d6265d341&mid=982ee217-d57b-4f9f-91dc-592e51a44909&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-19T13%3A19%3A59Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 3643,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 3638,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-19",
-     "price": 3657,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-20",
-     "price": 3637,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "39800 fremont blvd|305|fremont",
    "address": "39800 Fremont Blvd",
    "unit": "305",
@@ -56563,8 +56431,11 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. Arbor Terrace, Sunnyvale",
-   "photos": [],
+   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
+   "photos": [
+    "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v72t69c20xcw04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=631bc19c-5549-4be9-8dd2-81e3e86f2aa3&mid=5b723852-7145-4c6b-80f4-9ca613638f4c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-20T13%3A04%3A49Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
    },
@@ -56576,9 +56447,29 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T14:21:24+00:00",
+   "first_seen": "2026-12-14T14:23:52+00:00",
    "last_seen": "2026-12-20T14:21:24+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3643,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 3638,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 3657,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 3637,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-20",
      "price": 3662,
@@ -56611,7 +56502,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. Mylo Santa Clara, Santa Clara",
+   "description": "SPECIALS, 3D TOURS. Villa Granada, Santa Clara",
    "photos": [],
    "urls": {
     "zumper": "https://links.zumper.com/z/vl2y6icl0a8f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=631bc19c-5549-4be9-8dd2-81e3e86f2aa3&mid=5b723852-7145-4c6b-80f4-9ca613638f4c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-20T13%3A04%3A49Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -56629,55 +56520,12 @@
    "price_history": [
     {
      "date": "2026-12-20",
-     "price": 4257,
+     "price": 4287,
      "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:santa clara:2:4287:",
-   "address": "",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 4287,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS, 3D TOURS. Villa Granada, Santa Clara",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vj266bcq0kj104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=631bc19c-5549-4be9-8dd2-81e3e86f2aa3&mid=5b723852-7145-4c6b-80f4-9ca613638f4c&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-20T13%3A04%3A49Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
-   "price_history": [
+    },
     {
      "date": "2026-12-20",
-     "price": 4287,
+     "price": 4257,
      "source": "zumper"
     }
    ],
@@ -56746,6 +56594,227 @@
    "walk": {},
    "details_checked": [
     "realtor"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "9 forest glen st|id843|mountain view",
+   "address": "9 Forest Glen St",
+   "unit": "ID843",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 5570,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1225,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SWIMMING POOL MODERN DECOR GOLF COURSE",
+   "photos": [
+    "https://img.zumpercdn.com/760811600/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2z6ec106wk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "trulia": "https://click.prop.trulia.com/f/trulia/NabVsHXvxRp0WNkl0rVPzg~~/AAAAARA~/BpHLJZuZggt8yyYdN_jF7f06VSyF6P218UqtfzpnWeZH8607owddVp2GZUi8JeW-HfNKXCwoTjFe9XxPW9v2mA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F9-forest-glen-st-id843-mountain-view-ca-94043-2065621644%253Fnav_ids%253Dm%253A2531724361%252Cm%253A2568448335%252Cm%253A2082722714%252Cm%253A2082719310%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273248"
+   },
+   "sources": [
+    "zumper",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-10T02:30:06+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "price": 5630,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5360,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5630,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5570,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "443 central ave||mountain view",
+   "address": "443 Central Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4800,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "PRIVATE PATIO PLENTY OF CABINETS LAUNDRY",
+   "photos": [],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/S36Hrrl44V3IMprHyfaYGA~~/AAAAARA~/BpHLJZuZggt8yyYdN_jF7f06VSyF6P218UqtfzpnWeZH8607owddVp2GZUi8JeW-HfNKXCwoTjFe9XxPW9v2mA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F443-central-ave-mountain-view-ca-94043-153173074%253Fnav_ids%253Dm%253A2531724361%252Cm%253A2568448335%252Cm%253A2082722714%252Cm%253A2082719310%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273248"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T17:20:05+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4800,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "801 washington st|2-id449|mountain view",
+   "address": "801 Washington St",
+   "unit": "2-ID449",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 5080,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SWIMMING POOL GORGEOUS FURNITURE KING BED",
+   "photos": [],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/0x-uzu4kcnf7uUntEqwjJQ~~/AAAAARA~/BpHLJZuZggt8yyYdN_jF7f06VSyF6P218UqtfzpnWeZH8607owddVp2GZUi8JeW-HfNKXCwoTjFe9XxPW9v2mA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F801-washington-st-2-id449-mountain-view-ca-94043-2072157291%253Fnav_ids%253Dm%253A2531724361%252Cm%253A2568448335%252Cm%253A2082722714%252Cm%253A2082719310%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273248"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T17:20:05+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 5080,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "700 s san tomas aquino rd||campbell",
+   "address": "700 S San Tomas Aquino Rd",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "95008",
+   "price": 4300,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1750,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $4,300 per month (total monthly price). For rent, New. 4 bd | 2 ba | 1,750 sqft | Pets.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/rdTfCHTD9e6ig2OTCHSmCQ~~/AAAAARA~/bGXiFLKPiWv9pekBtC4S0giIMLIdSrnLlHetj-0-H-2szKE5u8lAcTQzHLwsV9oPaezlw1T2HoEsKiEciPh-BOxkaHcodNuPsv6m3sJlRXHk5vzuyco2LuSGyYAXpuNY2xmSiFJXc3E5O8d1KQUROA~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19664416_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D81b6df76-2198-4c04-96e6-4d3141d2a739%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261220170901d95c66890e04511c%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.27645851114,
+   "lon": -121.970904498511,
+   "first_seen": "2026-12-20T17:20:05+00:00",
+   "last_seen": "2026-12-20T17:20:05+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
