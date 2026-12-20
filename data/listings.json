@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-20T02:20:21+00:00",
+  "last_run": "2026-12-20T05:15:24+00:00",
   "last_counts": {
-   "raw": 38,
-   "new": 5,
-   "updated": 3,
-   "delisted": 1
+   "raw": 0,
+   "new": 0,
+   "updated": 0,
+   "delisted": 3
   },
-  "active": 38
+  "active": 35
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -656,8 +656,8 @@
      "source": "trulia"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market; Trulia: off market)",
    "flags": [
     "confirm Feb 1 availability"
    ],
@@ -681,7 +681,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No kitchen photo. The description, quoted from a 2018 sale listing, mentions white shaker cabinets, Carrara marble counters, subway tile backsplash and stainless appliances. That sounds good, but it is 8 years old and unverified.",
@@ -1411,7 +1411,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1815,7 +1815,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -3134,8 +3134,8 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market)",
    "flags": [],
    "geo": {
     "place_checked": true,
@@ -3154,7 +3154,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, bright kitchen with white cabinets, dark granite-look counters, a stainless dishwasher, a built-in wall oven, a cooktop and a large side-by-side fridge. The peninsula gives some counter space and seating. It is tidy and functional but not high-end: the layout is compact, there is a dated fluorescent light, and the counters look like basic laminate or granite.",
@@ -3449,7 +3449,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4252,7 +4252,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -5723,7 +5723,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about it. The one photo shows only the living and dining area, so the kitchen gets a neutral 5.",
@@ -6879,7 +6879,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -7524,8 +7524,8 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market)",
    "flags": [
     "pet policy not stated, ask about Willy"
    ],
@@ -7547,7 +7547,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description claims an updated gourmet kitchen, but the only kitchen glimpse (interior photo) shows dark, dated-looking cabinets and tile counters. The evidence conflicts, so 5.",
@@ -7807,7 +7807,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -8508,7 +8508,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-19T14:24:20+00:00",
+   "listed_checked_at": "2026-12-20T05:14:48+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence; neutral 5.",
@@ -28956,127 +28956,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/v6256zco03o804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=05241874-2e51-4c35-8da2-089c20e466d8&mid=d3f305cb-f192-4414-9b77-12c421b09228&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-05T00%3A34%3A54Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59",
-   "address": "The Pointe at Cupertino",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4607,
-   "beds": 3,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "The Pointe at Cupertino, Cupertino. 3D TOURS. Call (408) 317-4196",
-   "photos": [
-    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v6256zco03o804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=05241874-2e51-4c35-8da2-089c20e466d8&mid=d3f305cb-f192-4414-9b77-12c421b09228&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-05T00%3A34%3A54Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=236&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": 37.3328909,
-   "lon": -122.0215841,
-   "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-11T02:28:38+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "price": 4609,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-05",
-     "price": 4609,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-06",
-     "price": 4609,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-08",
-     "price": 4607,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.06,
-    "freeway_name": "I 280",
-    "arterial_meters": 940,
-    "arterial_name": "North De Anza Boulevard",
-    "rail_meters": 800,
-    "street_name": "",
-    "street_class": "unknown",
-    "street_lanes": "",
-    "street_maxspeed": "",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description. The only image is of the pool area, so there is no evidence either way.",
-    "overall_quality": 5,
-    "quality_notes": "The photo shows a clean, maintained pool and courtyard with two-story buildings, but nothing about unit interiors, finishes, light, or layout. The exterior looks like an older garden-style complex. Neutral score given the limited evidence.",
-    "yard": 0,
-    "yard_type": "shared",
-    "dog_friendliness": 4,
-    "pets_policy": "unknown",
-    "property_type": "apartment",
-    "is_apartment_complex": true,
-    "evidence": "very_little",
-    "summary": "This is a 3bd/1ba unit in a managed apartment community called The Pointe at Cupertino, shown only with a shared pool photo. It does not fit Cole and Mia's no-apartment-complex requirement and has only 1 bathroom, so it suits someone more flexible on property type.",
-    "pros": [
-     "Rent of $4,609 is well under the $7,000 budget",
-     "3 bedrooms in Cupertino",
-     "Community amenities such as a pool",
-     "Well-kept shared grounds visible in the photo"
-    ],
-    "cons": [
-     "Apartment complex, which is an explicit deal-breaker",
-     "Only 1 bathroom, but they want 2",
-     "No private yard, only shared amenity space",
-     "Square footage not listed",
-     "Pet policy not stated, and apartment complexes often have breed or weight limits",
-     "Unknown street noise or proximity to busy roads",
-     "No interior photos or kitchen info"
-    ],
-    "red_flags": [
-     "Listing is an apartment complex, which violates the stated requirements",
-     "Only 1 bathroom against a 2-bath requirement",
-     "Pet policy unknown. Apartment communities often cap dog weight at 25-50 lb or restrict breeds, which matters for a ~50 lb mixed-breed dog",
-     "No sqft, availability date, or interior photos"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight, breed, or number limit that would affect a ~50 lb mixed-breed dog? What are the pet deposit and monthly pet rent?",
-     "What is the square footage of the 3bd/1ba unit?",
-     "Is there any private outdoor space such as a patio or balcony?",
-     "Is the unit available in early February, and what lease terms are offered?",
-     "What are the kitchen appliances and finishes like, and can you share interior photos?",
-     "How close is the community to major roads or freeways, and how loud is it?",
-     "What are the total monthly costs, including fees, utilities, and parking?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 4609,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/fremont-live-the-dream-life-in-our/3tnHwbpLZutEuy7iV6QHc7",
    "address": "",
    "unit": "",
@@ -31467,67 +31346,6 @@
     {
      "date": "2026-12-07",
      "price": 1395,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:4167:",
-   "address": "Central Park at Whisman Station",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4167,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. $4,203 Total Monthly Price. 2 Beds | 1 Bath.",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-05",
-     "price": 4245,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-06",
-     "price": 4203,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-07",
-     "price": 4167,
      "source": "zumper"
     }
    ],
@@ -34256,62 +34074,6 @@
     {
      "date": "2026-12-09",
      "price": 3900,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:4101:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4101,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Mountain View, Mountain View. Call (650) 935-7255",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vt2u6kcq0l0e04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4435470d-e43e-48ac-8387-cbbc8d4ae402&mid=2ad9f3c0-68c6-4715-b716-c29213b3d58b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-08T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-09T02:23:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "price": 4069,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-09",
-     "price": 4101,
      "source": "zumper"
     }
    ],
@@ -44123,59 +43885,6 @@
     {
      "date": "2026-12-15",
      "price": 3200,
-     "source": "hotpads"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [
-    "hotpads"
-   ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:4095:middlefield",
-   "address": "2110-2120 W Middlefield Rd",
-   "unit": "2125",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 4095,
-   "beds": 2,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "MOVE-IN BONUS: Move in during the month of December, get FEBRUARY 2027 RENT FREE! (after 1 month move in; upon approval based on application requirements) \n\nCompletely remodeled 2BD townhouse is located in a well-maintained community with a large pool in the heart of Mountain View. Just minutes away from Google, Yahoo, Microsoft, LinkedIn l and other major technology employers!\n\nTERMS: \n4,095 - monthly rent / 12-month lease (included: 1 designated parking space, water, sewer, and trash)\n1,500 - deposit\n500 - pet deposit\n50 - monthly pet rent \n\nThis unit is renovated with a new kitchen, new hardwood floors, full-sized bathtub & shower upstairs, half bath downstairs, and brand new appliances, including a dishwasher, stove, and refrigerator. The living room and bedroom have brand new flooring, with ample closet spaces for storage. There is a large patio area in the front and another larger patio area outside facing the pool. Perfect for entertaining guests. Parking includes one designated carport space, and one uncovered parking space.\n\nLocated directly across the street from Monta Loma Plaza, which includes stores and services such as: Safeway, Starbucks, Western Union Bank, and more. Other nearby shopping centers include the San Antonio Center and Rengstorff Center, with stores and services such as Costco, UPS, Walmart, Trader Joes, and 24 Hour Fitness.\n\nWorking in the Mountain View area or Stanford / Palo Alto area? Easy commute by car or public transportation! Major Silicon Valley tech companies such as Google and LinkedIn are just a short drive from the property. This apartment has a strong sense of community among the neighbors and perfect for young professionals, couples, or anyone looking for a new home!\n\nSimilar photos but may not be exact.",
-   "photos": [
-    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-cc_ft_1152.jpg",
-    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-rentals_large_1200_1200.webp"
-   ],
-   "urls": {
-    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=92e63fd1-f819-11f1-a0eb-c67d59eeec49&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
-   },
-   "sources": [
-    "hotpads"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-15T02:28:55+00:00",
-   "last_seen": "2026-12-15T02:28:55+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 4095,
      "source": "hotpads"
     }
    ],
@@ -56154,35 +55863,56 @@
   },
   {
    "key": "fp:mountain view:2:4098:",
-   "address": "",
-   "unit": "",
+   "address": "2110-2120 W Middlefield Rd",
+   "unit": "2125",
    "city": "Mountain View",
-   "zip": "",
+   "zip": "94043",
    "price": 4098,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "apartment",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "SPECIALS. 2 Beds | 2 Baths. Americana Apartments, Mountain View.",
+   "description": "MOVE-IN BONUS: Move in during the month of December, get FEBRUARY 2027 RENT FREE! (after 1 month move in; upon approval based on application requirements) \n\nCompletely remodeled 2BD townhouse is located in a well-maintained community with a large pool in the heart of Mountain View. Just minutes away from Google, Yahoo, Microsoft, LinkedIn l and other major technology employers!\n\nTERMS: \n4,095 - monthly rent / 12-month lease (included: 1 designated parking space, water, sewer, and trash)\n1,500 - deposit\n500 - pet deposit\n50 - monthly pet rent \n\nThis unit is renovated with a new kitchen, new hardwood floors, full-sized bathtub & shower upstairs, half bath downstairs, and brand new appliances, including a dishwasher, stove, and refrigerator. The living room and bedroom have brand new flooring, with ample closet spaces for storage. There is a large patio area in the front and another larger patio area outside facing the pool. Perfect for entertaining guests. Parking includes one designated carport space, and one uncovered parking space.\n\nLocated directly across the street from Monta Loma Plaza, which includes stores and services such as: Safeway, Starbucks, Western Union Bank, and more. Other nearby shopping centers include the San Antonio Center and Rengstorff Center, with stores and services such as Costco, UPS, Walmart, Trader Joes, and 24 Hour Fitness.\n\nWorking in the Mountain View area or Stanford / Palo Alto area? Easy commute by car or public transportation! Major Silicon Valley tech companies such as Google and LinkedIn are just a short drive from the property. This apartment has a strong sense of community among the neighbors and perfect for young professionals, couples, or anyone looking for a new home!\n\nSimilar photos but may not be exact.",
    "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-rentals_large_1200_1200.webp"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60",
+    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=92e63fd1-f819-11f1-a0eb-c67d59eeec49&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T02:20:16+00:00",
+   "first_seen": "2026-12-02T02:41:54+00:00",
    "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 4069,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4101,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4095,
+     "source": "hotpads"
+    },
     {
      "date": "2026-12-20",
      "price": 4098,
@@ -56204,7 +55934,7 @@
   },
   {
    "key": "fp:mountain view:2:4178:",
-   "address": "",
+   "address": "Central Park at Whisman Station",
    "unit": "",
    "city": "Mountain View",
    "zip": "",
@@ -56212,12 +55942,13 @@
    "beds": 2,
    "baths": 1,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "$4,178 Total Monthly Price. 2 Beds | 1 Bath. Central Park at Whisman Station, Mountain View.",
    "photos": [
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vr2r60c0081y04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
@@ -56230,9 +55961,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T02:20:16+00:00",
+   "first_seen": "2026-12-05T02:29:59+00:00",
    "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 4245,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4203,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4167,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-20",
      "price": 4178,
@@ -56357,7 +56103,7 @@
   },
   {
    "key": "fp:cupertino:3:4637:",
-   "address": "",
+   "address": "The Pointe at Cupertino",
    "unit": "",
    "city": "Cupertino",
    "zip": "",
@@ -56365,10 +56111,10 @@
    "beds": 3,
    "baths": 1,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Pointe at Cupertino. Call (408) 317-4196",
+   "description": "The Pointe at Cupertino, Cupertino. 3D TOURS. Call (408) 317-4196",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -56381,11 +56127,31 @@
    "alert_kinds": [
     "recommendation"
    ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-20T02:20:16+00:00",
+   "lat": 37.3328909,
+   "lon": -122.0215841,
+   "first_seen": "2026-12-04T02:33:09+00:00",
    "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 4609,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4609,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4609,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4607,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-20",
      "price": 4637,
@@ -56393,16 +56159,72 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
-   "geo": {},
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.06,
+    "freeway_name": "I 280",
+    "arterial_meters": 940,
+    "arterial_name": "North De Anza Boulevard",
+    "rail_meters": 800,
+    "street_name": "",
+    "street_class": "unknown",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
    "walk": {},
    "details_checked": [],
    "listed_checked_at": "",
-   "ai": {},
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description. The only image is of the pool area, so there is no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "The photo shows a clean, maintained pool and courtyard with two-story buildings, but nothing about unit interiors, finishes, light, or layout. The exterior looks like an older garden-style complex. Neutral score given the limited evidence.",
+    "yard": 0,
+    "yard_type": "shared",
+    "dog_friendliness": 4,
+    "pets_policy": "unknown",
+    "property_type": "apartment",
+    "is_apartment_complex": true,
+    "evidence": "very_little",
+    "summary": "This is a 3bd/1ba unit in a managed apartment community called The Pointe at Cupertino, shown only with a shared pool photo. It does not fit Cole and Mia's no-apartment-complex requirement and has only 1 bathroom, so it suits someone more flexible on property type.",
+    "pros": [
+     "Rent of $4,609 is well under the $7,000 budget",
+     "3 bedrooms in Cupertino",
+     "Community amenities such as a pool",
+     "Well-kept shared grounds visible in the photo"
+    ],
+    "cons": [
+     "Apartment complex, which is an explicit deal-breaker",
+     "Only 1 bathroom, but they want 2",
+     "No private yard, only shared amenity space",
+     "Square footage not listed",
+     "Pet policy not stated, and apartment complexes often have breed or weight limits",
+     "Unknown street noise or proximity to busy roads",
+     "No interior photos or kitchen info"
+    ],
+    "red_flags": [
+     "Listing is an apartment complex, which violates the stated requirements",
+     "Only 1 bathroom against a 2-bath requirement",
+     "Pet policy unknown. Apartment communities often cap dog weight at 25-50 lb or restrict breeds, which matters for a ~50 lb mixed-breed dog",
+     "No sqft, availability date, or interior photos"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight, breed, or number limit that would affect a ~50 lb mixed-breed dog? What are the pet deposit and monthly pet rent?",
+     "What is the square footage of the 3bd/1ba unit?",
+     "Is there any private outdoor space such as a patio or balcony?",
+     "Is the unit available in early February, and what lease terms are offered?",
+     "What are the kitchen appliances and finishes like, and can you share interior photos?",
+     "How close is the community to major roads or freeways, and how loud is it?",
+     "What are the total monthly costs, including fees, utilities, and parking?"
+    ]
+   },
    "score": null,
    "breakdown": {},
-   "scored_price": null,
+   "scored_price": 4609,
    "notified": false
   }
  ]
