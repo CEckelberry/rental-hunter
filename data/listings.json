@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-20T20:21:55+00:00",
+  "last_run": "2026-12-20T23:17:29+00:00",
   "last_counts": {
-   "raw": 35,
-   "new": 9,
-   "updated": 11,
+   "raw": 5,
+   "new": 3,
+   "updated": 2,
    "delisted": 0
   },
-  "active": 36
+  "active": 35
  },
  "listings": [
   {
@@ -5409,135 +5409,6 @@
    "notified": false
   },
   {
-   "key": "2798 washington ave||",
-   "address": "2798 Washington Avenue",
-   "unit": "",
-   "city": "Redwood City",
-   "zip": "94061",
-   "price": 6500,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$6,500 \u00b7 3 Beds | 2 Baths 2798 Washington Avenue - 0",
-   "photos": [
-    "https://img.zumpercdn.com/940018078/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/D9i9-7T5tTbKW6401w3ENg~~/AAPDZhA~/7_g2MRXvNvdp1PaPSqcDWrhcYIg32v1aa9M-eAYjUq9IREaUJmofEiItECqAeiqRW2tWHoh8OYzUi_Q19JfLWQJ0EU2QP34e8s0pQFEAYTGps9TPireAsJuy92esk_WVmUPSBNbqsBtQ8StrTK2uv91PHd-tQjeQ8DqvZFqW5fhyVRA0QQI0BxzPiglSVbFKmjPXo7ygyxM9HCkxOUWRmdDo80EoDRyhCb7nqAHItjciZQvIQVOsC63MHb_NN0Opy2OEQF84nnvNGcbZqxYPFmpy3yN6bgmqTYaIpskcLWtMGL3we05tokpa8BPH7KnCZ3Ct4YOLMA7FAZ2W5OIIhVkW6bXFDXQoDQ2A5A1f8tGK_TqoeM_lVrETn5677SQ2KuV5TtsTbyopo7Mni5MRhw~~"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.457645005671,
-   "lon": -122.239367972196,
-   "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-04T02:33:09+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "price": 6500,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 1.25,
-    "freeway_name": "",
-    "arterial_meters": 988,
-    "arterial_name": "Woodside Road",
-    "rail_meters": 800,
-    "street_name": "Washington Avenue",
-    "street_class": "residential",
-    "street_lanes": "2",
-    "street_maxspeed": "",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description provided, so no evidence; neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo shows a tidy, well-kept Mediterranean-style stucco facade with landscaping. Exterior alone says little about the interior, so capped at 5.",
-    "yard": 0,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba two-story townhouse in Redwood City listed at $6,500, with a stucco and tile-roof exterior in a planned-community style. It could suit Cole and Mia on price and location, but the listing has almost no detail on interior, yard, pets or availability.",
-    "pros": [
-     "3bd/2ba matches the bedroom and bathroom needs",
-     "$6,500 is within budget and the normal Redwood City range",
-     "Residential 2-lane street, about 1.25 mi from a freeway and nearly 1 km from Woodside Road",
-     "Well-kept exterior and front landscaping",
-     "Townhouse, not an apartment complex"
-    ],
-    "cons": [
-     "No square footage given",
-     "No interior photos, so kitchen and condition are unknown",
-     "No private yard visible; only front landscaping, back area unknown",
-     "Pet policy not stated",
-     "Availability date not given",
-     "Not a cul-de-sac",
-     "Rail line about 800 m away may add some noise"
-    ],
-    "red_flags": [
-     "Listing is extremely thin: the description is just the price and address, with no details",
-     "Pet policy unknown; a weight limit could affect Willy (~50 lb)"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight/breed limit or pet deposit/rent? Willy is ~50 lb.",
-     "What is the square footage and layout?",
-     "Is there a private yard, patio or fenced outdoor space?",
-     "Can you share photos of the kitchen and interior, or is a tour available?",
-     "When is it available, and is a move-in around Feb 1 possible?",
-     "What is the lease length and are there HOA rules?",
-     "Which utilities are included, and is there garage parking?",
-     "How much train or road noise is there at the property?"
-    ],
-    "v": 3
-   },
-   "score": 53.8,
-   "breakdown": {
-    "quiet_location": 18.9,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 6.5,
-    "yard": 0.0,
-    "walkability": 5.0,
-    "price": 7.0,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 2.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6500,
-   "notified": true
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-bd-ba-sq-ft/aDNziFRmRicWD7sF3cJmnr",
    "address": "",
    "unit": "",
@@ -9411,6 +9282,139 @@
    },
    "scored_price": 2500,
    "notified": false
+  },
+  {
+   "key": "2798 washington ave||",
+   "address": "2798 Washington Avenue",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 6500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "[TEMPORARY SUBLET SUMMER 2027] Enjoy your summer in the Silicon Valley foothills (Chesterton Ave x Alameda de las Pulgas) with this spacious 3-bedroom, 2-bathroom mid-century family home in Redwood City, available for sublet from June 5 to August 10. Designed for seamless indoor-outdoor living, the 1,520 sq. ft. residence offers top amenities including an updated kitchen with double ovens and a wine fridge, solar panels, central air/heating, an EV charger, in-home laundry, a 2-car garage, and a private multi-level backyard with a wrap-around deck and mature fruit trees, all close to local parks, Roosevelt Plaza, and downtown Redwood City.\n\nTwo months' rent (whole stay) is due upon signing. No pet and smoking policy.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ebccf09371159a460db1799e6d49d2a3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ebccf09371159a460db1799e6d49d2a3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3fa4c180094fe7985f584a4c5c149466-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5a887fc474d89fa009424fced22533a9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/026f3c7b81b8bf5b3ef12d65457824f9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e3b4c69b2d2be0af5f5c3adbb896f1c4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/424015d2a490f51088fecbe9679eefad-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4fb8419a882f304bc9a53dca56070e02-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/63dddfe94237386c8a4f1169579ab03d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d8e712056408661221c33b384438cb8a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/22ed7db77c95c42e0c405f4f281ff399-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1d6b18e40249a62ce594dc325e3d1e9e-full.jpg",
+    "https://img.zumpercdn.com/940018078/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/D9i9-7T5tTbKW6401w3ENg~~/AAPDZhA~/7_g2MRXvNvdp1PaPSqcDWrhcYIg32v1aa9M-eAYjUq9IREaUJmofEiItECqAeiqRW2tWHoh8OYzUi_Q19JfLWQJ0EU2QP34e8s0pQFEAYTGps9TPireAsJuy92esk_WVmUPSBNbqsBtQ8StrTK2uv91PHd-tQjeQ8DqvZFqW5fhyVRA0QQI0BxzPiglSVbFKmjPXo7ygyxM9HCkxOUWRmdDo80EoDRyhCb7nqAHItjciZQvIQVOsC63MHb_NN0Opy2OEQF84nnvNGcbZqxYPFmpy3yN6bgmqTYaIpskcLWtMGL3we05tokpa8BPH7KnCZ3Ct4YOLMA7FAZ2W5OIIhVkW6bXFDXQoDQ2A5A1f8tGK_TqoeM_lVrETn5677SQ2KuV5TtsTbyopo7Mni5MRhw~~",
+    "trulia": "https://click.prop.trulia.com/f/trulia/Ow8t5N4lAzkcGzN7xMZLMA~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252Faddress-not-disclosed-redwood-city-ca-94061-15575141%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349"
+   },
+   "sources": [
+    "zumper",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.457645005671,
+   "lon": -122.239367972196,
+   "first_seen": "2026-12-04T02:33:09+00:00",
+   "last_seen": "2026-12-20T23:17:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 6500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "short-term or furnished lease only",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 1.25,
+    "freeway_name": "",
+    "arterial_meters": 988,
+    "arterial_name": "Woodside Road",
+    "rail_meters": 800,
+    "street_name": "Washington Avenue",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photo shows an updated eat-in kitchen with cherry cabinets, granite counters and backsplash, stainless appliances, double wall ovens, an island/peninsula, a skylight and hardwood floors. The description adds a wine fridge. Good storage and counter space.",
+    "overall_quality": 8,
+    "quality_notes": "Well-kept mid-century home with a landscaped front, updated kitchen, tiled bathroom, hardwood floors, skylight, solar, central air/heat, EV charger and in-home laundry. The floor plan is a sensible open layout with a large family room. Interior photos are limited, but the ones shown look clean and bright.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": true,
+    "available_by_feb1": "no",
+    "on_busy_road": false,
+    "summary": "A mid-century 3-bed, 2-bath single-family home of about 1,520 sq ft in Redwood City with an updated kitchen and a large, lush multi-level backyard with a deck. It is only offered as a summer sublet from June 5 to August 10, 2027, so it does not suit Cole and Mia's February move-in.",
+    "pros": [
+     "Updated kitchen with double ovens, granite counters and a wine fridge",
+     "Large private backyard with lawn, deck and mature fruit trees",
+     "Real single-family home with 3 bed, 2 bath, about 1,520 sq ft",
+     "Quiet residential street, 2 lanes, not a cul-de-sac but away from busy roads",
+     "Solar, central AC/heat, EV charger, in-home laundry, 2-car garage",
+     "Rent of $6,500 is within the normal range for Redwood City"
+    ],
+    "cons": [
+     "Only available as a temporary sublet June 5 to August 10, 2027, not for February",
+     "Pet policy is unclear (\"No pet and smoking policy\" is ambiguous)",
+     "Two months' rent is due at signing",
+     "Sublet means no long-term housing security",
+     "Listing is for a landlord who is subletting, so approval from the owner or master tenant may be needed",
+     "The yard is not clearly fully fenced for a dog, though it appears to have fencing in places"
+    ],
+    "red_flags": [
+     "Temporary summer sublet only, which does not match the February move-in or a long-term lease",
+     "Pet policy wording is ambiguous: \"No pet and smoking policy\" could mean no pets allowed",
+     "Full two months' rent due at signing for a sublet, so confirm the lease and subletting rights first"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is there any chance of a longer lease starting around Feb 1, 2027, or is this strictly a June 5 to Aug 10 sublet?",
+     "Does \"No pet and smoking policy\" mean pets are not allowed, or that there is no restriction?",
+     "Is a ~50 lb dog allowed, and are there any breed, weight or deposit requirements?",
+     "Is the master tenant authorized by the owner to sublet, and can I see the lease?",
+     "Is the backyard fully fenced and secure for a dog?",
+     "Can we tour the home in person before paying any rent or deposit?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6500,
+   "notified": true
   },
   {
    "key": "1625 meadowlark ln||sunnyvale",
@@ -29864,7 +29868,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 5520,
+   "price": 5500,
    "beds": 2,
    "baths": 2,
    "sqft": 1120,
@@ -29891,7 +29895,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-17T20:17:43+00:00",
+   "last_seen": "2026-12-20T23:17:08+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -29922,6 +29926,11 @@
      "date": "2026-12-17",
      "price": 5520,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 5500,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -48050,61 +48059,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4575:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4540,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "SPECIALS. Avalon Silicon Valley, Sunnyvale. Call (408) 585-5885.",
-   "photos": [
-    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v12c6rck0d9904?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=573f14a3-4c7c-488e-ad94-cad121c23026&mid=7b16457d-5d33-482a-b687-3d9a22a3e5f4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-16T23%3A38%3A26Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=420&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-17T02:22:53+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "price": 4575,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-19",
-     "price": 4540,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:2885:",
    "address": "",
    "unit": "",
@@ -49795,66 +49749,6 @@
     {
      "date": "2026-12-17",
      "price": 5519,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:sunnyvale:2:4589:",
-   "address": "6tenEast",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4589,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "6tenEast (SPECIALS)",
-   "photos": [
-    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v62o6hcv0jyj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7e330370-f40c-4088-a04f-8a9db3f08c36&mid=a3b849de-c272-4a3b-ad36-446f312902be&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-17T18%3A35%3A25Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=443&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T20:20:55+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 4587,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 4593,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-17",
-     "price": 4589,
      "source": "zumper"
     }
    ],
@@ -57111,10 +57005,10 @@
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Avalon Silicon Valley, Sunnyvale. SPECIALS. Call (408) 585-5885",
+   "description": "SPECIALS. Avalon Silicon Valley, Sunnyvale. Call (408) 585-5885.",
    "photos": [
     "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -57129,9 +57023,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T20:21:08+00:00",
+   "first_seen": "2026-12-17T02:22:53+00:00",
    "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4575,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-19",
+     "price": 4540,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-20",
      "price": 4545,
@@ -57203,7 +57107,7 @@
   },
   {
    "key": "fp:sunnyvale:2:4594:",
-   "address": "",
+   "address": "6tenEast",
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
@@ -57229,9 +57133,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T20:21:08+00:00",
+   "first_seen": "2026-12-14T20:20:55+00:00",
    "last_seen": "2026-12-20T20:21:08+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4587,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4593,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-17",
+     "price": 4589,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-20",
      "price": 4594,
@@ -57420,6 +57339,177 @@
    "geo": {
     "place_checked": true
    },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1172 judson dr||mountain view",
+   "address": "1172 Judson Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "**Open House Sunday, December 20th 11am-1pm**\n\nVaulted ceilings and abundant natural light give the living room an airy feel, while fresh interior and exterior paint bring a clean look throughout. The three-bedroom home has a straightforward layout, with room to settle in and make daily routines easy. Drought-resistant landscaping in both the front and back yards adds greenery while keeping water use in mind. A driveway and garage provide convenient off-street parking. Set in Mountain View, the home is near Cuesta Park, a local spot for outdoor recreation. The landscaped front yard and welcoming entry give the home a pleasant first impression, and the bright living space offers a comfortable place to gather or unwind.\n\nTenant pays all utilities - Water& Garbage (City of Mountain View) and PG&E",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/bd8ddb79305f289126b54a71c0ea8e6a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bd8ddb79305f289126b54a71c0ea8e6a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f94c629a7464b5c64e27954a4f7e3a0a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/04fc3feb49465bbf509edc65340a4d89-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/iuLlJCXKs7mcsEo8tNcCvA~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F1172-judson-dr-mountain-view-ca-94040-19524517%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T23:17:08+00:00",
+   "last_seen": "2026-12-20T23:17:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 5500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "119 brenton ct|b|mountain view",
+   "address": "119 Brenton Ct",
+   "unit": "B",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 4752,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Granite Counter Tops throughout and Quality Stainless Steel Appliances.\nPergo and tile floor downstairs.\nCarpets in all 3 bedrooms.\nAC and wood burning Fireplace.\nDishwasher, Refrigerator, Washer and dryer included.\nClose to downtown Mountain View and cal train.\n20 minute bike-ride to Google.\nWalking distance to the Woods Google Daycare Center.\nMust have good credit history and stable employment history.\n\nOwner pays for gardener, Tenant pays for utilities",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/58f04aaeef04647896ba2b42cb9af113-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58f04aaeef04647896ba2b42cb9af113-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/eea5466f343b7f1f6feb8f2943c93bab-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/035781622c285da9778bd0325ac2844d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3f2744da9a36288992c9133aa70d286d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/251670e9d01f2ab5723c89455f12bbf6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/196845d5f85799dd1f512f99c8a924ba-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/02de4372b74d1c08449c9b553ee2df7e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2318aeb5720831080620a288914ab059-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d214d1d70822f8090bb72fa275e64239-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/350c2bc843ada03872f079143a252743-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/32d9efdc17e5189bc82d24214d6c72f8-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/SazSf5oC-6adYMEdduYToQ~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F119-brenton-ct-b-mountain-view-ca-94043-153175424%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T23:17:08+00:00",
+   "last_seen": "2026-12-20T23:17:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4752,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "750 n shoreline blvd||mountain view",
+   "address": "750 N Shoreline Blvd",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 3695,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Shadows offers 1-3 bedroom rentals starting at $3,695/month. The Shadows is located at 750 N Shoreline Blvd, Mountain View, CA 94043 in the Rex Manor neighborhood. See 5 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/0c2ed92bdaa778f0acdb77c655b327e8-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c2ed92bdaa778f0acdb77c655b327e8-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/gmO8c17YF0C0b6Qv5Ddc8Q~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-shadows-750-n-shoreline-blvd-mountain-view-ca-94043-1001486073%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T23:17:08+00:00",
+   "last_seen": "2026-12-20T23:17:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 3695,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
    "walk": {},
    "details_checked": [
     "trulia"
