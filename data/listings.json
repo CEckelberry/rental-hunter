@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-19T23:15:19+00:00",
+  "last_run": "2026-12-20T02:20:21+00:00",
   "last_counts": {
-   "raw": 11,
-   "new": 3,
-   "updated": 2,
+   "raw": 38,
+   "new": 5,
+   "updated": 3,
    "delisted": 1
   },
   "active": 38
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -4081,7 +4081,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -6575,7 +6575,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -6626,7 +6626,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-19T02:21:32+00:00",
+   "listed_checked_at": "2026-12-20T02:20:19+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "The kitchen photo shows a U-shaped layout with a peninsula, a fair amount of counter space, a white electric range, a dishwasher and a stainless sink. The dark brown cabinets, white laminate counters and older fixtures look dated, though it is clean and roomy. It is functional, not updated.",
@@ -9599,7 +9599,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -10108,7 +10108,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -13764,7 +13764,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-29T23:38:53+00:00",
-   "last_seen": "2026-12-17T02:22:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -14137,7 +14137,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -14374,7 +14374,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -15537,7 +15537,7 @@
    "unit": "B",
    "city": "Mountain View",
    "zip": "94040",
-   "price": 3838,
+   "price": 3844,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -15570,7 +15570,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T15:18:45+00:00",
-   "last_seen": "2026-12-16T02:19:51+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -15585,6 +15585,11 @@
     {
      "date": "2026-12-16",
      "price": 3838,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 3844,
      "source": "zumper"
     }
    ],
@@ -22800,7 +22805,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "95129",
-   "price": 5495,
+   "price": 5295,
    "beds": 3,
    "baths": 2,
    "sqft": 1496,
@@ -22826,16 +22831,21 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 5495,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 5295,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "outside search area (San Jose)",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {
     "place_checked": true
@@ -23162,7 +23172,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -24004,7 +24014,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24532,7 +24542,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -28289,7 +28299,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-12T23:17:52+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -30891,7 +30901,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. 3 Beds | 2 Baths. Foothill Heights, Cupertino",
+   "description": "3D TOURS. 3 Beds | 2 Baths. Foothill Heights, Cupertino.",
    "photos": [
     "https://img.zumpercdn.com/798893744/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -30907,7 +30917,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -35657,7 +35667,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -35684,7 +35694,7 @@
    "unit": "1-ID1946",
    "city": "Palo Alto",
    "zip": "94301",
-   "price": 5260,
+   "price": 7150,
    "beds": 2,
    "baths": null,
    "sqft": null,
@@ -35712,7 +35722,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-17T02:22:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -35727,6 +35737,11 @@
     {
      "date": "2026-12-17",
      "price": 5260,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 7150,
      "source": "hotpads"
     }
    ],
@@ -38319,7 +38334,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-12T02:27:33+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -39648,7 +39663,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39704,7 +39719,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40407,7 +40422,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43649,7 +43664,7 @@
    "lat": 37.3182088,
    "lon": -121.9549788,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -46427,7 +46442,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T02:19:51+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -50564,7 +50579,7 @@
    "lat": 37.317867487177,
    "lon": -121.994215970817,
    "first_seen": "2026-12-17T23:15:01+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -53485,9 +53500,10 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments, Mountain View. 2 Beds | 1 Bath. Specials.",
+   "description": "SPECIALS. 2 Beds | 2 Baths. Avalon Mountain View, Mountain View. Call (650) 935-7255.",
    "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vz226vck0n4f04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=14d32c15-2ea0-435f-8d33-1b63293d0840&mid=ff7e203e-db35-4601-8669-7b933dfc6d32&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2026-12-18T23%3A40%3A53Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
@@ -53501,7 +53517,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -54531,11 +54547,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b231ce4a3cba8658a0f87ebcd5f47e0c-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5758d7f7f80c3bf7b73f2aac6855f6af-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/54b2f5daa90cff647109cdfcad3b1357-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3941fecf50aea6dafdc60405f3946e01-full.jpg",
-    "https://photos.zillowstatic.com/fp/34cc0e6a964396c18e7a39e773a39352-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/34cc0e6a964396c18e7a39e773a39352-p_d.jpg",
-    "https://img.zumpercdn.com/942555473/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/54a2e6baa41d8cc32d7c36eb4d71e911-full.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3941fecf50aea6dafdc60405f3946e01-full.jpg"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vj2c69cq0yck04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45a672a0-4b1d-4f0d-9e91-57b848367e97&mid=eff99437-ba13-4c22-b320-42683c4000dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-18T18%3A24%3A08Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61",
@@ -54554,7 +54566,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -54872,7 +54884,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54925,7 +54937,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54978,7 +54990,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -56129,6 +56141,259 @@
    ],
    "status": "filtered",
    "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4098:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4098,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS. 2 Beds | 2 Baths. Americana Apartments, Mountain View.",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4098,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4178:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4178,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,178 Total Monthly Price. 2 Beds | 1 Bath. Central Park at Whisman Station, Mountain View.",
+   "photos": [
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vr2r60c0081y04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4178,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "707 continental cir|2321|mountain view",
+   "address": "707 Continental Cir",
+   "unit": "2321",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5417,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1345,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Multiple Tour Options Available Self-Guided, Virtual, and Video Tours Available. There's no wrong way to kick back at Americana Apartments in Mountain View, CA. Find comfort in our spacious, newly renovated one, two and three bedroom apartments for rent. Here, you'll find modern, resort-style amenities on a sprawling estate. And for the few hours a day that don't count as leisure time, we're neighbors with just about every tech company in the valley. Our Mountain View, CA apartments are your gateway to modern luxury and everyday convenience. Call today and visit Americana to see for yourself!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/dbfef430b1ac1e21391f14ef34ed84c6-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/dbfef430b1ac1e21391f14ef34ed84c6-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/UrS6eJIR28ESm6g_oqhopA~~/AAAAARA~/_s-h-UXBKIGWrNkKwMRFFqVkA3UPPC0Rt6ve-SKl_7ZM51PD8nI9oifmYo68xDb3eq_JFvJ_zfzj5rfgPwJVa7f_2XzbbgmQz_xjdGjA9N8gJmY0wAVYMgYSXbLdQUGA6erojGftiEFONFYESAOM0A~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fmountain-view-ca%2Famericana-apartments%2F5hGhMy%2F%3FaToken%3DatrProdV1.1797727116954._F2gJedsuCpSC-SfnNCpgA.RDMv1pQKW9Nwa5NXwxxcTg.iUsd7iwX8mED0N2FyY8S8YKjzhoVCSyZ2KTNZeEH3Rc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261220-21dec03b-1a47-41cf-aba1-7e322f872302%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 5417,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-travelling-by-bus-were-near-the/sJZrNvyKZ6GFp543XzVUXs",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3056,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Travelling by bus? We're near the line! 2 br / 2.5 ba!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-travelling-by-bus-were-near-the/sJZrNvyKZ6GFp543XzVUXs"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 3056,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4637:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4637,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Pointe at Cupertino. Call (408) 317-4196",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v6256zco03o804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3193b99a-bbe7-4230-9779-d13ebff48c4c&mid=fc53b682-1903-47c8-888b-ca76a034121e&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block2&bsft_ek=2026-12-20T00%3A53%3A42Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=266&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-20T02:20:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-20",
+     "price": 4637,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
