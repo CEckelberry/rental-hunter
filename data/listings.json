@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-20T23:17:29+00:00",
+  "last_run": "2026-12-21T02:23:18+00:00",
   "last_counts": {
-   "raw": 5,
-   "new": 3,
-   "updated": 2,
-   "delisted": 0
+   "raw": 33,
+   "new": 5,
+   "updated": 3,
+   "delisted": 1
   },
-  "active": 35
+  "active": 36
  },
  "listings": [
   {
@@ -214,7 +214,7 @@
    "lat": 37.312011993846,
    "lon": -122.016815568915,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -3947,7 +3947,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -6565,7 +6565,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -6616,7 +6616,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T02:20:19+00:00",
+   "listed_checked_at": "2026-12-21T02:23:14+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "The kitchen photo shows a U-shaped layout with a peninsula, a fair amount of counter space, a white electric range, a dishwasher and a stainless sink. The dark brown cabinets, white laminate counters and older fixtures look dated, though it is clean and roomy. It is functional, not updated.",
@@ -7605,6 +7605,124 @@
     "scam_penalty": -10.0
    },
    "scored_price": 4800,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/lC3929j88RG30PqafKjSqg",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4650,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious 3-Bedroom Sunnyvale Townhome with 2-Car Garage. 3br - 1552ft 2.\"beds\":3,\"sqft\":1552,\"property_type\":\"townhouse\"}",
+   "photos": [
+    "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-spacious-bedroom-sunnyvale/lC3929j88RG30PqafKjSqg"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4650,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "beds not listed",
+    "no street address, quiet-street check skipped",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-21T02:23:14+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and no kitchen description, so no evidence either way. Neutral score.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo (townhome facade, garage, wood fence, cracked asphalt in the foreground). Exterior alone says little about the interior, so capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bedroom, 1,552 sq ft townhome in Sunnyvale with a 2-car garage, in what looks like a planned townhome community. It could suit Cole and Mia on size, price and layout, but the listing says nothing about pets, the kitchen, the yard or availability.",
+    "pros": [
+     "3 bedrooms and 1,552 sq ft meets the size requirement",
+     "Rent of $4,650 is well within the $7,000 budget",
+     "2-car garage",
+     "Townhome in Sunnyvale, a target area",
+     "Wood-fenced side area visible, which may be a private patio or yard"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "No kitchen or interior photos",
+     "Yard or patio not confirmed",
+     "Only one photo and a very short description",
+     "Shared parking court or private street appears to have cracked pavement, which suggests mediocre upkeep of the common area",
+     "Bath count and exact address not given"
+    ],
+    "red_flags": [
+     "Description is very thin and has stray formatting text (broken JSON fragment), suggesting a copy-pasted or auto-generated post",
+     "No street address, only the city name"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Is there a private fenced yard or patio, and how big is it?",
+     "Can you share interior photos, especially the kitchen, and describe its appliances and condition?",
+     "What is the exact address, and is the unit on a quiet street away from busy roads?",
+     "How many bathrooms are there?",
+     "When is it available, and is a lease starting around Feb 1 possible? What lease term is offered?",
+     "What are the HOA rules, and are there any restrictions on dogs?",
+     "What is the parking arrangement beyond the 2-car garage, and what utilities are included?"
+    ],
+    "v": 3
+   },
+   "score": 46.9,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 3.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 4650,
    "notified": false
   },
   {
@@ -9797,7 +9915,7 @@
    "lat": 37.331349109187,
    "lon": -121.995109434484,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -10306,7 +10424,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -12362,104 +12480,6 @@
    "notified": false
   },
   {
-   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-mountain-view-paradise/cngBuzH7CdQ1pC6X69eH9U",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3700,
-   "beds": 3,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$3,700 - 3br - Mountain View Paradise (Mountain View)",
-   "photos": [
-    "https://images.craigslist.org/00t0t_fY44NSGxavn_0CI0pM_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/mountain-view-mountain-view-paradise/cngBuzH7CdQ1pC6X69eH9U"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-11-29T23:38:53+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-29",
-     "price": 3700,
-     "source": "craigslist"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "likely scam (Claude: high risk)",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral score.",
-    "overall_quality": 6,
-    "quality_notes": "The only photo is a bathroom that looks recently renovated: frameless-style black-framed glass shower, quartz or marble vanity, wood cabinetry, new fixtures, a skylight and good light. One room can't speak for the whole unit, so the score is modest.",
-    "yard": 5,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "unknown",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A vague Craigslist listing for a 3-bedroom in Mountain View at $3,700 with one photo of a nicely updated bathroom, and no address, square footage, pet policy or property type. It could suit Cole and Mia only if it turns out to be a real, legitimately listed home, which can't be confirmed from this listing.",
-    "pros": [
-     "Bathroom looks updated, bright and well finished",
-     "Stated rent of $3,700 is well under the $7,000 budget",
-     "3 bedrooms listed in Mountain View, a good location for tech commuters"
-    ],
-    "cons": [
-     "No address, cross streets or neighborhood, so street quiet and walkability can't be judged",
-     "No square footage, bath count, property type or availability date",
-     "No pet policy stated and no yard info",
-     "No kitchen photos or details",
-     "Description is just 'Mountain View Paradise' with no real content"
-    ],
-    "red_flags": [
-     "Price is far below market: 3-bedroom homes in Mountain View typically rent for roughly $5,500-8,000+, so $3,700 is suspiciously low",
-     "Extremely sparse, generic listing text with no address, sqft or bath count",
-     "Posted on Craigslist, a common venue for rental scams",
-     "A single photo, possibly stock or copied from another listing; reverse image search it",
-     "Could be a room rental, a shared unit or a mislabeled listing rather than a whole 3bd home",
-     "Do not send any deposit or wire money before an in-person tour and verifying the owner"
-    ],
-    "scam_risk": "high",
-    "questions_for_landlord": [
-     "What is the exact address, and can we tour in person before any payment?",
-     "Is this the entire 3bd home, or a room or shared unit?",
-     "What is the property type (single-family, townhome, condo, apartment)?",
-     "What are the square footage and bath count?",
-     "Are dogs allowed, and are there weight or breed limits for a ~50 lb dog and pet deposit or rent?",
-     "Is there a yard, and is it fenced?",
-     "Can you share photos of the kitchen, living areas and exterior?",
-     "What is the lease term, move-in date and deposit?",
-     "Can you verify ownership or property manager credentials?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 3700,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-beautiful-fully-renovated/9WXy3zd6LMT16zLcZThyn6",
    "address": "",
    "unit": "",
@@ -14200,7 +14220,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "95051",
-   "price": 4689,
+   "price": 4687,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -14226,7 +14246,7 @@
    "lat": 37.344151822874,
    "lon": -121.977731747363,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -14301,6 +14321,11 @@
     {
      "date": "2026-12-19",
      "price": 4689,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 4687,
      "source": "zumper"
     }
    ],
@@ -14463,7 +14488,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -15626,10 +15651,10 @@
    "unit": "B",
    "city": "Mountain View",
    "zip": "94040",
-   "price": 3844,
+   "price": 3841,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1088,
    "property_type": "apartment",
    "pets": "dogs_ok",
    "available_date": "",
@@ -15642,15 +15667,18 @@
     "https://photos.zillowstatic.com/fp/d3d4ad58214a06226b450eac33ccc31f-rentals_large_1200_1200.webp",
     "https://photos.zillowstatic.com/fp/d6788bdef8a24ad3218386b682436ba7-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00X0X_byFT2mYnDKk_0CI0pO_300x300.jpg"
    ],
    "urls": {
     "hotpads": "https://hotpads.com/2004-jardin-dr-mountain-view-ca-94040-1m76feb/b/pad?nid=e9ff2c68-ec7c-11f1-9a13-728a417f89f1&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
-    "zumper": "https://links.zumper.com/z/vg2l63cl0qnp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=aa3ad552-eed4-47d8-84a6-28a4a32b8fde&mid=1e921c81-9a1f-4232-a7a4-6237c1745ec3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-01T23%3A40%3A20Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vg2l63cl0qnp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=aa3ad552-eed4-47d8-84a6-28a4a32b8fde&mid=1e921c81-9a1f-4232-a7a4-6237c1745ec3&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-01T23%3A40%3A20Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-your-new-home-awaits-2br/buJBrnmzrPQdWVxCieGUKz"
    },
    "sources": [
     "hotpads",
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
     "search",
@@ -15659,7 +15687,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T15:18:45+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -15680,10 +15708,15 @@
      "date": "2026-12-20",
      "price": 3844,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 3841,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
-   "filter_reason": "apartment complex",
+   "filter_reason": "1088 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -22206,101 +22239,6 @@
    "notified": false
   },
   {
-   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-gorgeous-mountain-view/9vESe4VrDb4bW4kExzyeL1",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3700,
-   "beds": 3,
-   "baths": null,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Gorgeous Mountain View Home",
-   "photos": [
-    "https://images.craigslist.org/00t0t_fY44NSGxavn_0CI0pM_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/mountain-view-gorgeous-mountain-view/9vESe4VrDb4bW4kExzyeL1"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-02T15:22:30+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "price": 3700,
-     "source": "craigslist"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "likely scam (Claude: high risk)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description. Only a bathroom photo is provided, so no evidence about the kitchen; neutral 5.",
-    "overall_quality": 6,
-    "quality_notes": "The single bathroom photo shows a recently renovated bath: marble-look tile tub/shower with black framed glass door, wood vanity with marble top, black fixtures, skylight and good lighting. That suggests updated finishes in at least this room, but there is no evidence about the rest of the home, layout, or upkeep.",
-    "yard": 5,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "unknown",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A Craigslist listing for a 3-bedroom 'Gorgeous Mountain View Home' at $3,700/mo with only one photo of a nicely renovated bathroom and almost no details. It could suit Cole and Mia only if the missing facts (size, type, yard, pet policy) check out, so treat it as unverified.",
-    "pros": [
-     "Bathroom appears recently renovated with modern finishes and a skylight",
-     "3 bedrooms listed",
-     "Mountain View location is convenient for Silicon Valley tech commutes",
-     "Rent is well under the $7,000 budget"
-    ],
-    "cons": [
-     "No square footage, bath count, or property type given",
-     "No pet policy stated",
-     "No information about yard, street, or noise",
-     "No kitchen or exterior photos",
-     "Vague address (city only) and one-line description"
-    ],
-    "red_flags": [
-     "Rent of $3,700 for a 3-bedroom 'home' in Mountain View is far below typical market (roughly $5,500-$8,000+), a classic scam pricing pattern",
-     "Address is only 'Mountain View' with no street, and the description is a generic one-liner",
-     "Posted on Craigslist only, with a single photo that may be copied from another listing (reverse image search recommended)",
-     "Pet policy unknown; no confirmation that a ~50 lb dog is OK",
-     "Do not send any deposit or wire money before an in-person viewing and verifying ownership"
-    ],
-    "scam_risk": "high",
-    "questions_for_landlord": [
-     "What is the exact address, and can we tour in person before any payment?",
-     "Is it a single-family home, townhouse, condo, or an apartment/unit in a complex?",
-     "What is the square footage and how many bathrooms?",
-     "Are dogs allowed, and are there any weight or breed restrictions for a ~50 lb dog? What is the pet deposit or rent?",
-     "Is there a yard, and is it fenced and private?",
-     "What is the street like (cul-de-sac, traffic, proximity to freeways)?",
-     "Can you share kitchen and exterior photos and confirm the kitchen appliances?",
-     "What is the available move-in date (early February) and lease term?",
-     "Can you verify ownership or property management and provide proof you are authorized to rent it?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 3700,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/san-jose-beautifully-updated-single/8SxN8X6whPufRUu5YXeAxe",
    "address": "",
    "unit": "",
@@ -22920,7 +22858,7 @@
    "lat": 37.319530538633,
    "lon": -121.987704304064,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -23261,7 +23199,7 @@
    "lat": 37.335576428351,
    "lon": -121.945729614145,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -24103,7 +24041,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -24631,7 +24569,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -31419,7 +31357,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Call (408) 317-4196 listed for 280 Easy St",
    "photos": [
     "https://img.zumpercdn.com/929662586/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -31435,7 +31373,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T01:34:37+00:00",
-   "last_seen": "2026-12-07T01:34:37+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35408,7 +35346,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -39409,7 +39347,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39465,7 +39403,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40168,7 +40106,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43422,7 +43360,7 @@
    "lat": 37.3182088,
    "lon": -121.9549788,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -46155,7 +46093,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-16T02:19:51+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-16",
@@ -50177,7 +50115,7 @@
    "lat": 37.317867487177,
    "lon": -121.994215970817,
    "first_seen": "2026-12-17T23:15:01+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -53220,7 +53158,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T02:21:11+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54228,7 +54166,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -57484,22 +57422,36 @@
    "description": "The Shadows offers 1-3 bedroom rentals starting at $3,695/month. The Shadows is located at 750 N Shoreline Blvd, Mountain View, CA 94043 in the Rex Manor neighborhood. See 5 floorplans, review amenities, and request a tour of the building today.",
    "photos": [
     "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/0c2ed92bdaa778f0acdb77c655b327e8-f_b.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c2ed92bdaa778f0acdb77c655b327e8-f_b.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0c2ed92bdaa778f0acdb77c655b327e8-f_b.jpg",
+    "https://images.craigslist.org/00t0t_fY44NSGxavn_0CI0pM_300x300.jpg"
    ],
    "urls": {
-    "trulia": "https://click.prop.trulia.com/f/trulia/gmO8c17YF0C0b6Qv5Ddc8Q~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-shadows-750-n-shoreline-blvd-mountain-view-ca-94043-1001486073%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349"
+    "trulia": "https://click.prop.trulia.com/f/trulia/gmO8c17YF0C0b6Qv5Ddc8Q~~/AAAAARA~/K1_keQEKRK67W4-TVc29mlRwca2v4k6_4zIRqLKR6xlIBYvHhpgOHATiprYLn1p5qwmr4-dNo9J3zo9NQhJp7A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-shadows-750-n-shoreline-blvd-mountain-view-ca-94043-1001486073%253Fnav_ids%253Dm%253A2082717658%252Cm%253A2082707066%252Cm%253A2082737655%252Cm%253A1001486073%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273349",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-mountain-view-paradise/cngBuzH7CdQ1pC6X69eH9U"
    },
    "sources": [
-    "trulia"
+    "trulia",
+    "craigslist"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-20T23:17:08+00:00",
+   "first_seen": "2026-11-29T23:22:40+00:00",
    "last_seen": "2026-12-20T23:17:08+00:00",
    "price_history": [
+    {
+     "date": "2026-11-29",
+     "price": 3700,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3700,
+     "source": "craigslist"
+    },
     {
      "date": "2026-12-20",
      "price": 3695,
@@ -57514,6 +57466,257 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos or description, so there is no evidence either way. Neutral score.",
+    "overall_quality": 6,
+    "quality_notes": "The only photo is a bathroom that looks recently renovated: frameless-style black-framed glass shower, quartz or marble vanity, wood cabinetry, new fixtures, a skylight and good light. One room can't speak for the whole unit, so the score is modest.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "summary": "A vague Craigslist listing for a 3-bedroom in Mountain View at $3,700 with one photo of a nicely updated bathroom, and no address, square footage, pet policy or property type. It could suit Cole and Mia only if it turns out to be a real, legitimately listed home, which can't be confirmed from this listing.",
+    "pros": [
+     "Bathroom looks updated, bright and well finished",
+     "Stated rent of $3,700 is well under the $7,000 budget",
+     "3 bedrooms listed in Mountain View, a good location for tech commuters"
+    ],
+    "cons": [
+     "No address, cross streets or neighborhood, so street quiet and walkability can't be judged",
+     "No square footage, bath count, property type or availability date",
+     "No pet policy stated and no yard info",
+     "No kitchen photos or details",
+     "Description is just 'Mountain View Paradise' with no real content"
+    ],
+    "red_flags": [
+     "Price is far below market: 3-bedroom homes in Mountain View typically rent for roughly $5,500-8,000+, so $3,700 is suspiciously low",
+     "Extremely sparse, generic listing text with no address, sqft or bath count",
+     "Posted on Craigslist, a common venue for rental scams",
+     "A single photo, possibly stock or copied from another listing; reverse image search it",
+     "Could be a room rental, a shared unit or a mislabeled listing rather than a whole 3bd home",
+     "Do not send any deposit or wire money before an in-person tour and verifying the owner"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before any payment?",
+     "Is this the entire 3bd home, or a room or shared unit?",
+     "What is the property type (single-family, townhome, condo, apartment)?",
+     "What are the square footage and bath count?",
+     "Are dogs allowed, and are there weight or breed limits for a ~50 lb dog and pet deposit or rent?",
+     "Is there a yard, and is it fenced?",
+     "Can you share photos of the kitchen, living areas and exterior?",
+     "What is the lease term, move-in date and deposit?",
+     "Can you verify ownership or property manager credentials?"
+    ]
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 3700,
+   "notified": false
+  },
+  {
+   "key": "fp:cupertino:3:4687:",
+   "address": "",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4687,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Pointe at Cupertino. 3D TOURS. Call (408) 317-4196",
+   "photos": [
+    "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v82j69cd0s7g04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e5750fe-2da5-4097-8ed3-f3e2b2be5582&mid=15087911-8b6d-427c-81e0-7fef2bd327c2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-20T23%3A48%3A48Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4687,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:north fair oaks:2:3095:",
+   "address": "",
+   "unit": "",
+   "city": "North Fair Oaks",
+   "zip": "",
+   "price": 3095,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Berkshire, North Fair Oaks",
+   "photos": [
+    "https://img.zumpercdn.com/935815624/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vt2h63cu0g6604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e5750fe-2da5-4097-8ed3-f3e2b2be5582&mid=15087911-8b6d-427c-81e0-7fef2bd327c2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-20T23%3A48%3A48Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 3095,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:3787:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3787,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Magnolia Square, Sunnyvale. SPECIALS, 3D TOURS. Call (562) 330-2464",
+   "photos": [
+    "https://img.zumpercdn.com/932200647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vn2e68cg0vwd04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e5750fe-2da5-4097-8ed3-f3e2b2be5582&mid=15087911-8b6d-427c-81e0-7fef2bd327c2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-20T23%3A48%3A48Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 3787,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4229:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4242,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avalon Mountain View, SPECIALS. Call (650) 935-7255",
+   "photos": [
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vm2167cd0v5304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8e5750fe-2da5-4097-8ed3-f3e2b2be5582&mid=15087911-8b6d-427c-81e0-7fef2bd327c2&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-20T23%3A48%3A48Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T02:23:04+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4229,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 4242,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
