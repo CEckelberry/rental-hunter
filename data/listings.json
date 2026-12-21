@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-21T02:23:18+00:00",
+  "last_run": "2026-12-21T05:19:11+00:00",
   "last_counts": {
-   "raw": 33,
-   "new": 5,
-   "updated": 3,
-   "delisted": 1
+   "raw": 6,
+   "new": 4,
+   "updated": 1,
+   "delisted": 3
   },
-  "active": 36
+  "active": 33
  },
  "listings": [
   {
@@ -1118,7 +1118,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows a galley kitchen with cherry-toned shaker cabinets, granite counters and backsplash, stainless fridge and dishwasher, and new wood-look flooring. It is updated and has decent cabinet storage, but it is narrow (galley) and not especially spacious. It opens to a dining area with a window.",
@@ -2350,7 +2350,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -2749,7 +2749,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -4258,7 +4258,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about the kitchen, so there is no evidence either way.",
@@ -4376,8 +4376,8 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "confirm Feb 1 availability"
@@ -4398,7 +4398,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a remodeled open kitchen with white shaker cabinets, dark counters, stainless Samsung fridge, dishwasher, electric range, microwave and a glass island hood. Peninsula counter with drawers adds storage. Looks modern and clean, though not huge.",
@@ -4614,6 +4614,153 @@
    "notified": false
   },
   {
+   "key": "1919 newbury dr||mountain view",
+   "address": "1919 Newbury Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6700,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1759,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1919 Newbury Drive, Mountain View, CA 94043 (Rengstorff/Old Middlefield)\n\nSpacious 3-story end unit townhome located in a desirable Mountain View location. The home was built in 2010 and offers modern living with tasteful designs by including a smart thermostat, ring camera, central air conditioning, high ceilings, recessed lights, lots of windows, large closets, and lots of storage. The large kitchen includes lots of wood cabinets with granite counters, stainless steel appliances, a gas cooktop, and a large pantry. The master bedroom includes a double sink, stall shower, and a large walk in closet. 2 Car tandem garage with additional space. \n\nThe complex is very well maintained with a neighborhood park. The location is close to costco, safeway, restaurants, shopping and a walking trail to google at the end of the street. The location is a centrally located with easy access to 101 and 85. One year lease required. \n\nSchools include Monta Loma Elementary, Crittenden Middle, and Los Altos High School. (Resident to verify). Tenant also have a chance at Stevenson Elementary School through a lottery. \n\nCal DRE# 01998337",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/ec90d61c9cc478e58cc613392793f734-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ec90d61c9cc478e58cc613392793f734-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b4ea1fd30ed65f5217f0562c6c31460f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d9e6ef676e199f9466e1243eddd253f6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7dc78f896f3894f18043c9ae3c26d4c9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/46ad435a143f00f147abbe2cdceeaeb1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4f8f7f828b0d9f29a26785f1485a82d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/18d13213de5712bbeffcac7a1c0df23c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/40ff64aec3c2faa7d71bebc93c0cd298-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5c3e0eff9fe18a9abeb7cb9a93806fcc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7fa3c93f275ab7ba4ffd3affcf575232-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9dddfd7ef3924e933e75acee86999833-full.jpg",
+    "https://img.zumpercdn.com/941311781/1280x960?fit=crop&h=592&w=888",
+    "https://images.craigslist.org/00W0W_edHq5kdJNs1_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/pSWOHKhp8xpp6SnU0_C6CA~~/AAPDZhA~/9BOQZGt62QTBz7THKqLUx0Y6FFSqgiIVICSi_S_veXNRmbMQb6nL1KG-LVlneGIksbkqRG6Fo_FYSedjxUjXUIT7rurw3ctb2MCELWVv3g7Q5ZcyHfIVEgL6XzB7413aOYfNN9uZvb7G5TnBMBSgq_KchF3ZfPgIgW9GAx1sNF-AKvzb6HLQF3M-hEiHnc2-ali_b113wTe6wTuIuqHYLen7kFP1nWkiyUMLtn56MKozs4IHcwi7Vp98kKcjHXaxk8VfbW14zhuTzMkgIYgK9GQoBNZMjqj3RIvkfkNBhlMp3cSPRcCVTO2DvkK_AkFQSeccZLu-0O2B47madQTGp7ZS4fkZphRe2Lt9s02QgtRWEkH-oBLkGfGCCH2j3158",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-spacious-and-stunning/bXM2ZanHqzYTmNFo6ZHfGU",
+    "trulia": "https://click.prop.trulia.com/f/trulia/eu5WmOa_2c4KJ0XXKHFFYg~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F1919-newbury-dr-mountain-view-ca-94043-112093170%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460"
+   },
+   "sources": [
+    "zumper",
+    "craigslist",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.415964934599,
+   "lon": -122.088067084746,
+   "first_seen": "2026-12-11T23:19:11+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 6700,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.09,
+    "freeway_name": "US 101",
+    "arterial_meters": 918,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 800,
+    "street_name": "Colony Street",
+    "street_class": "tertiary",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Photos and text show a large kitchen with maple cabinets, granite counters, stainless appliances (French-door fridge), gas cooktop, peninsula and a large pantry. Well equipped and roomy. The finishes are 2010-era rather than brand new.",
+    "overall_quality": 7,
+    "quality_notes": "Built in 2010 and well kept. Interior photos show hardwood floors, recessed lighting, large windows with plenty of light, and an open layout. Described as having central AC, high ceilings and lots of storage. The photos show no bedrooms or bathrooms.",
+    "yard": 2,
+    "yard_type": "shared",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 1,759 sq ft, 3-bed, 2-bath end-unit townhome built in 2010 in a managed Mountain View complex, with a large updated kitchen and a 2-car garage. It suits a couple wanting space and storage near the Google trail and shopping, provided the HOA/landlord allows a 50 lb dog.",
+    "pros": [
+     "Spacious 1,759 sq ft, 3 bed / 2 bath end unit",
+     "Large kitchen with granite, stainless appliances, gas cooktop and pantry",
+     "Bright, open living area with hardwood floors and many windows",
+     "Central AC, smart thermostat, high ceilings, lots of storage",
+     "2-car tandem garage",
+     "On a cul-de-sac with a 25 mph street, and a complex park",
+     "Walking trail to Google at the end of the street, near Costco, Safeway and restaurants",
+     "Rent of $6,700 is within the normal range, under the $7,000 budget"
+    ],
+    "cons": [
+     "Pet policy not stated, so dog approval is uncertain",
+     "No private yard seen, only a front porch and a shared complex park",
+     "US 101 is only about 0.09 miles away, so freeway noise is likely",
+     "Three stories with many stairs",
+     "Complex or HOA rules may restrict dogs",
+     "Availability date not stated, and a one-year lease is required"
+    ],
+    "red_flags": [
+     "Pet policy is not stated, so confirm that a 50 lb dog is allowed and check for breed or weight limits",
+     "The freeway is very close (about 0.09 mi to US 101), so expect noise despite the cul-de-sac"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit that would affect a 50 lb mixed breed? What are the pet deposit and rent?",
+     "Does the HOA impose any pet restrictions?",
+     "Is there any private outdoor space, such as a patio or small yard, and where is the neighborhood park?",
+     "How much freeway noise is audible inside and out, and are the windows double-pane?",
+     "When is it available, and can the move-in be around Feb 1?",
+     "Which utilities are included, and what is the security deposit?",
+     "Can the 2-car tandem garage be used for parking and storage?"
+    ],
+    "v": 3
+   },
+   "score": 57.1,
+   "breakdown": {
+    "quiet_location": 6.8,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 6.5,
+    "yard": 2.0,
+    "walkability": 5.0,
+    "price": 6.4,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0
+   },
+   "scored_price": 6700,
+   "notified": false
+  },
+  {
    "key": "230 serena way||santa clara",
    "address": "230 Serena Way",
    "unit": "",
@@ -4680,7 +4827,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -4958,7 +5105,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
@@ -5074,7 +5221,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or description shows the kitchen, so there is no evidence either way. Neutral 5.",
@@ -5445,8 +5592,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "no street address, quiet-street check skipped",
@@ -5457,7 +5604,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral score.",
@@ -5563,8 +5710,8 @@
      "source": "craigslist"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "no street address, quiet-street check skipped",
@@ -5575,7 +5722,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -5964,7 +6111,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence to rate it. Neutral 5.",
@@ -7017,7 +7164,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
+   "listed_checked_at": "2026-12-21T05:18:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -7723,134 +7870,6 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 4650,
-   "notified": false
-  },
-  {
-   "key": "1919 newbury dr||mountain view",
-   "address": "1919 Newbury Dr",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 6700,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1759,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "** Spacious and Stunning Home, Open Floor Plan, Lots of Windows, A/C!*",
-   "photos": [
-    "https://img.zumpercdn.com/941311781/1280x960?fit=crop&h=592&w=888",
-    "https://images.craigslist.org/00W0W_edHq5kdJNs1_09G07g_300x300.jpg"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/pSWOHKhp8xpp6SnU0_C6CA~~/AAPDZhA~/9BOQZGt62QTBz7THKqLUx0Y6FFSqgiIVICSi_S_veXNRmbMQb6nL1KG-LVlneGIksbkqRG6Fo_FYSedjxUjXUIT7rurw3ctb2MCELWVv3g7Q5ZcyHfIVEgL6XzB7413aOYfNN9uZvb7G5TnBMBSgq_KchF3ZfPgIgW9GAx1sNF-AKvzb6HLQF3M-hEiHnc2-ali_b113wTe6wTuIuqHYLen7kFP1nWkiyUMLtn56MKozs4IHcwi7Vp98kKcjHXaxk8VfbW14zhuTzMkgIYgK9GQoBNZMjqj3RIvkfkNBhlMp3cSPRcCVTO2DvkK_AkFQSeccZLu-0O2B47madQTGp7ZS4fkZphRe2Lt9s02QgtRWEkH-oBLkGfGCCH2j3158",
-    "craigslist": "https://www.craigslist.org/view/d/mountain-view-spacious-and-stunning/bXM2ZanHqzYTmNFo6ZHfGU"
-   },
-   "sources": [
-    "zumper",
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.415964934599,
-   "lon": -122.088067084746,
-   "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-17T14:19:08+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 6700,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.09,
-    "freeway_name": "US 101",
-    "arterial_meters": 918,
-    "arterial_name": "North Shoreline Boulevard",
-    "rail_meters": 800,
-    "street_name": "Colony Street",
-    "street_class": "tertiary",
-    "street_lanes": "",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": true
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "2026-12-20T14:23:39+00:00",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo: a well-kept porch, trimmed hedges and newer-looking siding. That says little about the interior, so capped at 5.",
-    "yard": 3,
-    "yard_type": "patio",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba attached home in Mountain View, likely a newer townhome-style unit in a planned community, with a covered front porch and landscaped entry. The listing has almost no detail, so it suits Cole and Mia only if a call confirms dogs, size, yard and the kitchen.",
-    "pros": [
-     "3 bed / 2 bath matches the target",
-     "$6,700 is within the normal Mountain View range for a 3-bed",
-     "Covered front porch with tidy landscaping",
-     "Looks like a townhome or attached home, not a large apartment complex",
-     "Residential street with attached garages visible nearby"
-    ],
-    "cons": [
-     "No description, square footage or interior photos",
-     "Pet policy not stated",
-     "No private yard visible, only a front entry and landscaping",
-     "Rent is near the top of the budget",
-     "Availability date not given",
-     "Tightly packed units suggest an HOA-style community with possible pet rules"
-    ],
-    "red_flags": [
-     "Listing is almost empty, so nothing can be verified about size, interior, pets or availability"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
-     "What is the square footage?",
-     "Is there a private yard, patio or fenced space for the dog?",
-     "Is it available around Feb 1, and what lease terms are offered?",
-     "Can we see interior photos or tour it, especially the kitchen?",
-     "Is this part of an HOA with pet rules, and what is the street like for traffic and noise?",
-     "Which utilities are included, and how many garage or parking spaces come with it?"
-    ],
-    "v": 3
-   },
-   "score": 46.1,
-   "breakdown": {
-    "quiet_location": 6.8,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 6.4,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6700,
    "notified": false
   },
   {
@@ -54968,7 +54987,8 @@
    "description": "Public transportation close by! Great commuter location. 2 bed, 2.5 ba",
    "photos": [
     "https://images.craigslist.org/00M0M_kQ8ByX1Xive_0iO0ea_300x300.jpg",
-    "https://images.craigslist.org/00h0h_6iDL2bi1kWS_0kJ0cE_300x300.jpg"
+    "https://images.craigslist.org/00h0h_6iDL2bi1kWS_0kJ0cE_300x300.jpg",
+    "https://images.craigslist.org/00I0I_i9fA1bcECDi_0kE0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-public-transportation-close-by/mZ4HLkVekezMdEqEPdqCTM"
@@ -54982,7 +55002,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -57717,6 +57737,225 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1415 mccandless dr|111|milpitas",
+   "address": "1415 McCandless Dr",
+   "unit": "111",
+   "city": "Milpitas",
+   "zip": "95035",
+   "price": 5740,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1543,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Sophisticated Living at The Fields\n\nThe five-story Graham features a collection of intimate studio, one, two, and three-bedroom residences showcasing contemporary finishes and details. Alexander Graham Bell, the scientist, engineer, and innovator who invented and patented the first telephone, inspires the building's name. Inventive works of art influenced by algorithmic formulas accent the community, a fitting tribute to this luminary genius of computer science.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/37122305ec688fb81f3f86d167d49147-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/37122305ec688fb81f3f86d167d49147-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/jQG76uI_CFZRSLRvJ-MACQ~~/AAAAARA~/G7x3HHgbTfy-VK5L0XPgdH134GoN4XIVIWdk-zyAclgLit1-2JvKsF49IytbkrS_rR-947wgDnuLdQFGhF3Shwl3eMHEZa7f4l9h89QF8xGGx51oqSCV1aFOnFwPbo4sYMJeEaEeJrTajijDgltskA~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fmilpitas-ca%2Fgraham-at-the-fields%2FCv9MBr%2F%3Fz%26rtoken%3Df3b4dbab-d6c6-41ca-8db3-b810fd1ef18e%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122104002178ae39e2ff1406a1%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.411238199145,
+   "lon": -121.899730255532,
+   "first_seen": "2026-12-21T05:18:15+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 5740,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "392 n rengstorff ave||mountain view",
+   "address": "392 N Rengstorff Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Rengstorff 7 Mountain View LLC offers 3 bedroom rentals starting at $5,000/month. Rengstorff 7 Mountain View LLC is located at 392 N Rengstorff Ave, Mountain View, CA 94043 in the Monta Loma neighborhood. See 1 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/be3c052abed96483ebfacb495f593346-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/be3c052abed96483ebfacb495f593346-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/oU6Dt2hJBXVeT6-5NsCg1Q~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Frengstorff-7-mountain-view-llc-392-n-rengstorff-ave-mountain-view-ca-94043-1004151697%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T05:18:15+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 5000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1355 el camino real||redwood city",
+   "address": "1355 El Camino Real",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4190,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Huxley offers 1-2 bedroom rentals starting at $4,275/month. Huxley is located at 1355 El Camino Real, Redwood City, CA 94063 in the Downtown neighborhood. See 2 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/a0d1f872ce9b3eefb9a47941969f5fda-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a0d1f872ce9b3eefb9a47941969f5fda-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/SHO7LvgzhCd-uFbtHs_8OQ~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fhuxley-1355-el-camino-real-redwood-city-ca-94063-2758526521%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T05:18:15+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4190,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1348 gilmore st||mountain view",
+   "address": "1348 Gilmore St",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 6600,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Very nice home with new stainless appliances, all double pane windows, white tile counters, hardwood floors throughout, and light and bright with floor-to-ceiling windows! Beautiful hall bath and updated master bath, full 2 car garage, low-water front yard with butterflies and hummingbirds, open backyard, prime location with top Los Altos schools: Springer, Blach, and Los Altos High. Walk to Castro St restaurants and nightlife, walk/bike to Caltrain, bike to Google, Apple, Meta, Intuit, Nvidia, and to all of the great companies!\n\nClean quiet\nlease to Jan 31, 2027 at $6100 then $6600 \n1st + last + $6600\nOwner pays gardener",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/90d24010ac11e5803ee8ff7cb09be79c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/90d24010ac11e5803ee8ff7cb09be79c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0373d49838764a921469604b457ccc9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5b3cba0abd2febf155da583ae83f6ce1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e522a6793808c84b5415a63ad8095e4e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/524114c8bd02374ea7e4fb3368bb6fdb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9d0029a33cefbdbaa38a9841e16b8d58-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/0U32S-SOG-icoJXQDIvtOw~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F1348-gilmore-st-mountain-view-ca-94040-19531147%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T05:18:15+00:00",
+   "last_seen": "2026-12-21T05:18:15+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 6600,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
