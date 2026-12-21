@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-21T05:19:11+00:00",
+  "last_run": "2026-12-21T14:22:48+00:00",
   "last_counts": {
-   "raw": 6,
-   "new": 4,
-   "updated": 1,
-   "delisted": 3
+   "raw": 46,
+   "new": 9,
+   "updated": 13,
+   "delisted": 0
   },
-  "active": 33
+  "active": 35
  },
  "listings": [
   {
@@ -245,7 +245,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Photos show a functional but dated kitchen: wood louvered cabinets, laminate counters, brick backsplash, white appliances (glass cooktop, wall oven, microwave, dishwasher, bottom-freezer fridge). Clean with hardwood floors and a window over the sink, but not updated and counter space looks modest.",
@@ -1087,7 +1087,7 @@
    "lat": 37.339807157196,
    "lon": -122.019510263302,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -1409,7 +1409,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1813,7 +1813,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2948,6 +2948,129 @@
    "notified": false
   },
   {
+   "key": "3292 colgate ave||santa clara",
+   "address": "3292 Colgate Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5600,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1500,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Open house Sunday, 12/20 2-3 pm \n\nBeautiful 2-Bedroom, 2.5-Bath Home in Menlo Park's Allied Arts Neighborhood\n\nExceptional location! Walk or bike to Stanford University, downtown Menlo Park, downtown Palo Alto, and Caltrain stations.\n\nThis charming, private two-story home features quality finishes, abundant natural light, and a thoughtfully designed layout.\n\n- Two spacious bedroom suites with private bathrooms and built-in closet organizers\n- Designer kitchen with Bosch gas range, butcher-block countertops, stainless steel appliances, and skylights\n- Cozy Jotul gas fireplace\n- Bamboo hardwood floors downstairs and carpeted bedrooms upstairs\n- Heated stone tile bathroom floors\n- Dual-pane windows throughout\n- In-unit full-size washer and dryer with storage cabinets\n- Private backyard and patio, perfect for outdoor entertaining\n- Secure outdoor storage shed\n- Carport with space for two cars and bicycles",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/d2dbfe1c1dd3786a64ca94a6f7d945e8-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/d2dbfe1c1dd3786a64ca94a6f7d945e8-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/x5PYR8-6RZ_bdNUKnO1T4w~~/AAAAARA~/oZUmf70QGKpVPSz2EeICttri_s25W92zZBZiYPlyuHmcISNv5A2dSCgfuhiIm42zv_RGzj8_dEVFkOtKNTz86fkWiVeQbQJEUpadvbwN4zoAeKTENkQb683J8d5_PqkAhh5lOwCd2UHXye2n2EIKew~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F2096360766_zpid%2F%3Frtoken%3D275ef8a0-1d3c-44c2-a22c-b67350179822%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dbc3f58f5-a107-31b2-aaf0-5f166fdb8512%26utm_medium%3Demail%26utm_content%3Dforrentimage-_rid-hX75wPsnGqZMjkev3t8S3o_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.331271827348,
+   "lon": -121.987096327237,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 5600,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "The description calls it a designer kitchen with a Bosch gas range, butcher-block counters, stainless appliances and skylights. No kitchen photo was provided, so this is based on text only.",
+    "overall_quality": 7,
+    "quality_notes": "Two interior photos show hardwood floors, a nice staircase, good light and a tidy, well-kept interior. The text mentions quality finishes, dual-pane windows and heated bathroom floors. Only one area of the home is shown.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 6,
+    "pets_policy": "dogs_ok",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "This is a charming two-story home with a private backyard and patio, described as being in Menlo Park's Allied Arts neighborhood, though the listing header says Santa Clara with 4 beds and 1500 sq ft. It could suit Cole and Mia if it is really a 3+ bedroom, but the listing details conflict and it looks like a 2-bedroom.",
+    "pros": [
+     "Dogs OK per the listing, with no weight limit stated",
+     "Private backyard and patio",
+     "Updated designer kitchen with gas range and skylights",
+     "Bright, well-kept interior with hardwood floors",
+     "In-unit washer and dryer",
+     "Walkable location by the description, near downtown Menlo Park, Palo Alto and Caltrain",
+     "Carport for two cars and a storage shed"
+    ],
+    "cons": [
+     "Description says 2 bedrooms (2 suites), which is less than the 3 bedrooms they want",
+     "Header data (4 bed, 2 bath, Santa Clara) conflicts with the text (2 bed, 2.5 bath, Menlo Park)",
+     "Property type is unclear; it may be a unit or a rear/shared-lot home",
+     "Availability for Feb 1 is not stated",
+     "Backyard fencing is not confirmed",
+     "Rent of $5,600 is on the low side for Menlo Park, but still within range",
+     "Street quietness is not documented"
+    ],
+    "red_flags": [
+     "The address (3292 Colgate Ave, Santa Clara) does not match the description (Menlo Park, Allied Arts), which could mean a mislabeled or reused listing",
+     "Bed and bath counts differ between the data (4/2) and the text (2/2.5)",
+     "The open house date of 12/20 does not line up with a February move-in, so the listing may be stale"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the actual address and city, and how many bedrooms does the home have?",
+     "Is this a standalone house, a townhome or a unit on a shared lot?",
+     "Is the listing still available, and can it be leased starting around Feb 1?",
+     "Are there any dog weight or breed limits, and what are the pet deposit and pet rent for a ~50 lb dog?",
+     "Is the backyard fully fenced and private to this unit?",
+     "What is the street like for traffic and noise?",
+     "Are utilities included, and what are the lease length and deposit?",
+     "Can we tour the home in person before applying?"
+    ],
+    "v": 3
+   },
+   "score": 63.8,
+   "breakdown": {
+    "quiet_location": 16.5,
+    "kitchen": 9.6,
+    "overall_quality": 8.4,
+    "home_type": 5.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 9.7,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 3.4,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 5600,
+   "notified": true
+  },
+  {
    "key": "513 granger ter|1|sunnyvale",
    "address": "513 Granger Ter",
    "unit": "1",
@@ -3315,7 +3438,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4118,7 +4241,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Described only, not shown in photos. Black speckled granite counters with a generous peninsula, wood cabinetry, stainless appliances (gas cooktop with hood, built-in wall oven, dishwasher, double-door fridge). Terracotta-style tile floor and wood cabinets may feel somewhat dated, so 7 rather than higher.",
@@ -4327,6 +4450,141 @@
    },
    "scored_price": 6000,
    "notified": true
+  },
+  {
+   "key": "1081 konstanz ter||sunnyvale",
+   "address": "1081 Konstanz Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94089",
+   "price": 6250,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 1725,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Charming 3bd/1ba Gardener's Paradise in Menlo Park near 101 + Move-In Special\nWelcome to this charming 3 bedroom, 1 bathroom home with beautiful light oak floors throughout and and a bright, clean kitchen. Enjoy a peaceful neighborhood while remaining close to the best of Silicon Valley.\n\n**Move-In Special: $1,000 off first month's rent if lease is signed by December 31st, 2026 and property is occupied/possession is taken by January 15th, 2027.**\n\nThe heart of the home welcomes you when you first step inside the living room with a wood burning fireplace and dinning complemented by the large windows and light oak hardwood floors. \n\nStep out to the large backyard patio and enjoy the peace and quiet while roaming your raised bed garden and enjoying the abundance of mature fruit trees, fruit vines and shade. There is even room for a play structure or playhouse out in the corner and large storage shed already assembled. Access the PUC Open space through a back gate and to play catch or throw the ball for your dog. \n\nThe home is also equipped with solar panels and a back-up battery, providing increased energy efficiency, backup power, and potential savings on utility costsan exceptional feature that combines modern technology with environmental responsibility. Additionally, the owners thoughtfully designed gray water irrigation from the washing machine to irrigate the front yard during the dry summer months, reducing overall water consumption. \n\nLocated in one of Menlo Park's most desirable neighborhoods, this home offers convenient access to parks, shopping, dining, major commuter routes, and some of the Peninsula's leading employers. Near Marsh Road & 101 and less than 2 miles from Menlo Atherton High School. Enjoy a walk to the newly renovated Atherton library and enjoy a pastry from Mademoiselle Collette under beautiful mature oak trees. \n\nHome Features:\n* Beautifully maintained single-family home\n*Light oak hardwood floors throughout\n*Washer and Dryer in Unit\n* Large eat-in kitchen with abundant cabinetry and storage\n* Raised beds, mature trees, large patio and set-up for market lights in the back yard\n* Owned solar panel system\n* Back-up battery power and energy efficiency\n*Garage is ready to become a home gym or flex work space with finished cement floors, and sound proofing. \n* Peaceful residential neighborhood\n* Convenient access to Stanford University, downtown Menlo Park, Palo Alto, Meta, and major Silicon Valley employers\n\nEnjoy the perfect combination of elegant indoor living, exceptional outdoor spaces, and energy-efficient modern amenities in one of the Peninsula's most sought-after communities. This is a home you'll truly enjoy living in.\n\nThis property is professionally managed by PMI Redwood Realty.\n\nRent: $6,250\nDeposit: $12,500\nRent may be paid electronically via Tenant RentVine portal or mailed check.\nUtilities that are tenant's responsibility include Water, PG&E, internet, cable, house cleaning.\nAnnual charge to tenant for gutter cleaning.\nRenters Insurance is required and may be obtained at the Tenant's expense or for ~$15/mo. from PMI Redwood Realty.\n\n**Available Now**\n\nApplication Fee: $60/adult (all adults living on the premises must complete an application)\n\n**Registered Service Animals**\nPet Screening Fee: $30/pet unless a verified registered assistance animal",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/f6sRHxidPQ75bBGAjmDY4g~~/AAAAARA~/-lEq_pXbXA_xmY62sPMacGS-H_2QwPkS9NwS_Lk21tRd8tXbNJTBm18-rpEUjg0pSuHpUbACQKhq2MQydwKKxjrbFlVK08Hg58eCShIi8O8RHzY6qnwvLbTYLX5zbtpICPvn9unr1dN2rx36VezknhHTL3hAdrXZHy0z_yai0cc~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15568650_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D3cb47c5d-ceca-457c-b1a9-ed907d1a26e6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122112351722577ab1d467701b%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_2-_rid-2H8bTN9b6xyUWJJK7mRG3j_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.399877482729,
+   "lon": -122.013336837734,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 6250,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.27,
+    "freeway_name": "US 101",
+    "arterial_meters": 1216,
+    "arterial_name": "North Mathilda Avenue",
+    "rail_meters": 441,
+    "street_name": "Kiel Court",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
+    "overall_quality": 5,
+    "quality_notes": "Only exterior photos (the same front shot twice), which show a tidy stucco ranch with a mature maple and a nice facade. The text mentions light oak floors, a maintained home, owned solar and a battery, but the interior is unverified, so capped at 5.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A single-family house, described as a 3 bed/1 bath, on a residential cul-de-sac. It has a large backyard with a gate to PUC open space and owned solar. It would suit Cole and Mia and Willy if the conflicting address and size details check out.",
+    "pros": [
+     "Single-family home on a residential cul-de-sac, which fits the quiet-street preference",
+     "Large backyard with patio, mature trees and a shed",
+     "Back gate to PUC open space, good for playing fetch with Willy",
+     "Dogs appear to be accepted: the pet screening fee is $30/pet, no weight limit is stated, and the text mentions throwing a ball for your dog",
+     "Eat-in kitchen with abundant cabinetry, in-unit washer/dryer, light oak floors",
+     "Owned solar with battery backup",
+     "Rent of $6,250 is within budget and normal for the area, and the $1,000 move-in special still applies for a Jan 15 move-in",
+     "Available now, so a Feb 1 move-in works"
+    ],
+    "cons": [
+     "Only exterior photos, so the interior and kitchen can't be verified",
+     "US 101 is only about 0.27 miles away, so there may be highway noise",
+     "Rail line about 440 m away",
+     "Only 1 bath if the 3bd/1ba description is right",
+     "Tenant pays water, PG&E, internet and an annual gutter cleaning charge, with a $12,500 deposit",
+     "Walkability is unknown"
+    ],
+    "red_flags": [
+     "The listing data conflicts with itself: the address is in Sunnyvale, the description says Menlo Park, and the street data says Kiel Court",
+     "The house number in the photos is 851, but the address is 1081 Konstanz Ter",
+     "The data says 4 bed/4 bath at 1725 sq ft, but the description says 3bd/1ba, which is a big discrepancy",
+     "The photos or description may be copied or misattributed, so verify the property before paying anything",
+     "The pet policy is only implied by the pet screening fee; no explicit dogs-OK statement or weight limit appears in the text"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the true address, and why do the listing address, description city and photo house number (851) differ?",
+     "Is it 3 bed/1 bath or 4 bed/4 bath, and what is the actual square footage?",
+     "Can we tour in person before paying any application fee or deposit?",
+     "Are dogs explicitly allowed, and are there any breed or weight limits, pet deposit or pet rent for a ~50 lb dog?",
+     "Is the backyard fully fenced, and is the back gate to the PUC open space secure and allowed for dog use?",
+     "How loud is US 101 noise at the house?",
+     "Can you send interior photos, especially of the kitchen and bathroom?",
+     "Is the $1,000 move-in special available for a Feb 1 move-in, and how long is the lease term?",
+     "Is the $12,500 deposit refundable, and what are typical monthly utility costs given the solar?"
+    ],
+    "v": 3
+   },
+   "score": 57.8,
+   "breakdown": {
+    "quiet_location": 11.0,
+    "kitchen": 7.2,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 7.8,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 6250,
+   "notified": false
   },
   {
    "key": "1662 hollenbeck ave||sunnyvale",
@@ -5821,7 +6079,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -5860,7 +6118,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about it. The one photo shows only the living and dining area, so the kitchen gets a neutral 5.",
@@ -7016,7 +7274,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description lists an electric range, refrigerator, dishwasher and disposal, but there are no kitchen photos. Size, counters, finishes and update level are unknown, so this stays at a neutral 5.",
@@ -7934,7 +8192,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-20T17:20:10+00:00",
+   "listed_checked_at": "2026-12-21T14:22:20+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -17576,14 +17834,14 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 4097,
+   "price": 4089,
    "beds": 2,
    "baths": 2,
    "sqft": 1051,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. Sage at Cupertino, San Jose",
+   "description": "Sage at Cupertino, San Jose. 3D tour. Call (408) 317-4219.",
    "photos": [
     "https://img.zumpercdn.com/763213873/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/932202458/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -17600,7 +17858,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -17610,6 +17868,11 @@
     {
      "date": "2026-12-19",
      "price": 4097,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 4089,
      "source": "zumper"
     }
    ],
@@ -20139,7 +20402,7 @@
    "unit": "103961",
    "city": "San Jose",
    "zip": "",
-   "price": 5330,
+   "price": 5315,
    "beds": 3,
    "baths": 2,
    "sqft": 1325,
@@ -20163,7 +20426,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -20174,6 +20437,11 @@
      "date": "2026-12-09",
      "price": 5330,
      "source": "zillow"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 5315,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
@@ -20182,7 +20450,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -20245,7 +20514,7 @@
    "unit": "103971",
    "city": "San Jose",
    "zip": "",
-   "price": 5780,
+   "price": 5815,
    "beds": 3,
    "baths": 2,
    "sqft": 1325,
@@ -20269,7 +20538,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -20280,6 +20549,11 @@
      "date": "2026-12-09",
      "price": 5780,
      "source": "zillow"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 5815,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
@@ -20288,7 +20562,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -29933,7 +30208,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -34748,7 +35023,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -34806,7 +35081,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-17T20:17:43+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -34864,7 +35139,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-12T20:20:27+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -38342,26 +38617,32 @@
    "zip": "94025",
    "price": 5800,
    "beds": 2,
-   "baths": null,
-   "sqft": null,
+   "baths": 3,
+   "sqft": 1200,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New! 2 beds 662 Cambridge Ave Menlo Park, CA 94025. Matches saved search: Los Altos Hills 2 Beds Up to $7300.",
-   "photos": [],
+   "description": "Open house Sunday, 12/20 2-3 pm \n\nBeautiful 2-Bedroom, 2.5-Bath Home in Menlo Park's Allied Arts Neighborhood\n\nExceptional location! Walk or bike to Stanford University, downtown Menlo Park, downtown Palo Alto, and Caltrain stations.\n\nThis charming, private two-story home features quality finishes, abundant natural light, and a thoughtfully designed layout.\n\n- Two spacious bedroom suites with private bathrooms and built-in closet organizers\n- Designer kitchen with Bosch gas range, butcher-block countertops, stainless steel appliances, and skylights\n- Cozy Jotul gas fireplace\n- Bamboo hardwood floors downstairs and carpeted bedrooms upstairs\n- Heated stone tile bathroom floors\n- Dual-pane windows throughout\n- In-unit full-size washer and dryer with storage cabinets\n- Private backyard and patio, perfect for outdoor entertaining\n- Secure outdoor storage shed\n- Carport with space for two cars and bicycles",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/d2dbfe1c1dd3786a64ca94a6f7d945e8-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/d2dbfe1c1dd3786a64ca94a6f7d945e8-p_d.jpg"
+   ],
    "urls": {
-    "hotpads": "https://hotpads.com/662-cambridge-ave-menlo-park-ca-94025-1sb028t/pad?nid=1bd71f3f-f647-11f1-9fad-2ad9efdd841a&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/662-cambridge-ave-menlo-park-ca-94025-1sb028t/pad?nid=1bd71f3f-f647-11f1-9fad-2ad9efdd841a&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "zillow": "https://click.mail.zillow.com/f/a/SFFFOvG75mAo6pXqrGKzfw~~/AAAAARA~/Ymxv6W-eZLy-0cs2VIZo-8waeP17RboAns4uEQbiCdT6TvOudJyznAMHufbrdtQdWNNp9GpSRPV8yzk2rNq-Lly9OS-HBWUneCTlFlRpDR_C71NnviNCI3Iv5BMQPnbyn2IZ5N7BG1sA118QLCSTAQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F2096360766_zpid%2F%3Frtoken%3D275ef8a0-1d3c-44c2-a22c-b67350179822%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dbc3f58f5-a107-31b2-aaf0-5f166fdb8512%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hX75wPsnGqZMjkev3t8S3o_"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T17:16:39+00:00",
-   "last_seen": "2026-12-17T02:22:53+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -38375,7 +38656,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "hotpads"
+    "hotpads",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -39422,7 +39704,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -39657,9 +39939,9 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 3000,
+   "price": 2995,
    "beds": 2,
-   "baths": null,
+   "baths": 2,
    "sqft": null,
    "property_type": "single_family",
    "pets": "unknown",
@@ -39669,23 +39951,31 @@
     "https://images.craigslist.org/00101_c5wZVKXfSHu_0ak06b_300x300.jpg"
    ],
    "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/san-jose-very-unique-property-cute/jxhUGWNKGkLvntk7CkvUdp"
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-very-unique-property-cute/jxhUGWNKGkLvntk7CkvUdp",
+    "zumper": "https://links.zumper.com/z/vc2w6jc601v304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
    },
    "sources": [
-    "craigslist"
+    "craigslist",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 3000,
      "source": "craigslist"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 2995,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -40604,7 +40894,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 3369,
+   "price": 3397,
    "beds": 2,
    "baths": 1,
    "sqft": null,
@@ -40627,11 +40917,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-13T14:20:07+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 3369,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 3397,
      "source": "zumper"
     }
    ],
@@ -40661,7 +40956,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Balmoral, Santa Clara",
+   "description": "Balmoral, Santa Clara.",
    "photos": [
     "https://img.zumpercdn.com/918603088/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -40677,7 +40972,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41908,7 +42203,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -42772,7 +43067,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -45495,7 +45790,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -53759,7 +54054,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54293,7 +54588,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54327,7 +54622,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. City Gate at Cupertino, San Jose",
+   "description": "City Gate at Cupertino, San Jose. 3D tour. Call (559) 282-2380.",
    "photos": [
     "https://img.zumpercdn.com/238068749/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -54343,7 +54638,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54608,12 +54903,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.344739606157,
    "lon": -122.01132714485,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -54629,7 +54925,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {
@@ -55160,7 +55457,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -56134,12 +56431,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": 37.463727298721,
    "lon": -122.154203232093,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -56346,7 +56644,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Arbor Terrace, Sunnyvale. Call (831) 704-8522",
+   "description": "Arbor Terrace, Sunnyvale. 3D tour. Call (831) 704-8522.",
    "photos": [
     "https://img.zumpercdn.com/843547313/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -56363,7 +56661,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -56872,12 +57170,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -57955,6 +58254,360 @@
    "walk": {},
    "details_checked": [
     "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1364 laurel st||san carlos",
+   "address": "1364 Laurel St",
+   "unit": "",
+   "city": "San Carlos",
+   "zip": "",
+   "price": 1745,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1020,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "welcome home 2bd 1bth",
+   "photos": [
+    "https://images.craigslist.org/00C0C_hBQsEOKvHBY_0aE0dy_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-carlos-welcome-home-2bd-1bth/3dotZt6Pk8L5rJpP5gEiHy"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 1745,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1020 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "851 15th ave||menlo park",
+   "address": "851 15th Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 6250,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1168,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Charming 3bd/1ba Gardener's Paradise in Menlo Park near 101 + Move-In Special\nWelcome to this charming 3 bedroom, 1 bathroom home with beautiful light oak floors throughout and and a bright, clean kitchen. Enjoy a peaceful neighborhood while remaining close to the best of Silicon Valley.\n\n**Move-In Special: $1,000 off first month's rent if lease is signed by December 31st, 2026 and property is occupied/possession is taken by January 15th, 2027.**\n\nThe heart of the home welcomes you when you first step inside the living room with a wood burning fireplace and dinning complemented by the large windows and light oak hardwood floors. \n\nStep out to the large backyard patio and enjoy the peace and quiet while roaming your raised bed garden and enjoying the abundance of mature fruit trees, fruit vines and shade. There is even room for a play structure or playhouse out in the corner and large storage shed already assembled. Access the PUC Open space through a back gate and to play catch or throw the ball for your dog. \n\nThe home is also equipped with solar panels and a back-up battery, providing increased energy efficiency, backup power, and potential savings on utility costsan exceptional feature that combines modern technology with environmental responsibility. Additionally, the owners thoughtfully designed gray water irrigation from the washing machine to irrigate the front yard during the dry summer months, reducing overall water consumption. \n\nLocated in one of Menlo Park's most desirable neighborhoods, this home offers convenient access to parks, shopping, dining, major commuter routes, and some of the Peninsula's leading employers. Near Marsh Road & 101 and less than 2 miles from Menlo Atherton High School. Enjoy a walk to the newly renovated Atherton library and enjoy a pastry from Mademoiselle Collette under beautiful mature oak trees. \n\nHome Features:\n* Beautifully maintained single-family home\n*Light oak hardwood floors throughout\n*Washer and Dryer in Unit\n* Large eat-in kitchen with abundant cabinetry and storage\n* Raised beds, mature trees, large patio and set-up for market lights in the back yard\n* Owned solar panel system\n* Back-up battery power and energy efficiency\n*Garage is ready to become a home gym or flex work space with finished cement floors, and sound proofing. \n* Peaceful residential neighborhood\n* Convenient access to Stanford University, downtown Menlo Park, Palo Alto, Meta, and major Silicon Valley employers\n\nEnjoy the perfect combination of elegant indoor living, exceptional outdoor spaces, and energy-efficient modern amenities in one of the Peninsula's most sought-after communities. This is a home you'll truly enjoy living in.\n\nThis property is professionally managed by PMI Redwood Realty.\n\nRent: $6,250\nDeposit: $12,500\nRent may be paid electronically via Tenant RentVine portal or mailed check.\nUtilities that are tenant's responsibility include Water, PG&E, internet, cable, house cleaning.\nAnnual charge to tenant for gutter cleaning.\nRenters Insurance is required and may be obtained at the Tenant's expense or for ~$15/mo. from PMI Redwood Realty.\n\n**Available Now**\n\nApplication Fee: $60/adult (all adults living on the premises must complete an application)\n\n**Registered Service Animals**\nPet Screening Fee: $30/pet unless a verified registered assistance animal",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/I-Pgdx8U0Q949ETxSJCc7w~~/AAAAARA~/Ymxv6W-eZLy-0cs2VIZo-8waeP17RboAns4uEQbiCdT6TvOudJyznAMHufbrdtQdWNNp9GpSRPV8yzk2rNq-Lly9OS-HBWUneCTlFlRpDR_C71NnviNCI3Iv5BMQPnbyn2IZ5N7BG1sA118QLCSTAQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F15568650_zpid%2F%3Frtoken%3D275ef8a0-1d3c-44c2-a22c-b67350179822%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dbc3f58f5-a107-31b2-aaf0-5f166fdb8512%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hX75wPsnGqZMjkev3t8S3o_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 6250,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1168 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1119 prescott ave||sunnyvale",
+   "address": "1119 Prescott Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4850,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1238,
+   "property_type": "unknown",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "Welcome to Your Next Home in the Heart of Silicon Valley!\n\nThis beautifully maintained residence offers modern comfort and sustainable living in one of the Bay Area's most sought-after locations.\n\nStandout Feature Extra Bonus Room!\n- 4th Room for Office or Play: In addition to 3 spacious bedrooms, this home includes a valuable BONUS ROOM perfect as a dedicated home office for remote work professionals OR as a fun, separate playroom for kids. This versatile space gives families the flexibility they need, whether you're working from home, need a space for the children to play and learn, or want a quiet retreat. The possibilities are endless home gym, guest room, or creative studio!\n\nPrime Location:\n- Tech Hub Convenience: Situated at the intersection of Highway 101 and Lawrence Expressway, with major tech campuses just minutes away Google, Apple, and Nvidia are all nearby, making your commute a breeze\n- Walkable Neighborhood: Enjoy the convenience of walking to nearby grocery stores and exploring excellent local restaurants\n- Everything You Need Nearby: Multiple supermarkets, shopping centers, and amenities within just a few miles\n- Community Atmosphere: Located in a friendly, welcoming neighborhood perfect for families and professionals alike\n\nAdditional Home Features:\n- 3 Bedrooms + 2 Full Bathrooms: Generous living space for the whole family\n- BRAND NEW ROOF Just Installed Summer 2025! Complete peace of mind with a freshly installed roof no repairs or concerns for decades to come. This major upgrade saves you thousands and provides worry-free protection!\n- Energy-Efficient Solar Roof System: Newly installed solar panels dramatically reduce your energy costs eco-friendly and budget-smart! Enjoy the benefits immediately!\n- Quality Throughout: The kitchen features stylish tile flooring that's easy to maintain, while elegant hardwood floors grace the living areas, adding warmth and character\n- Pet-Friendly: We welcome your furry family members! Up to 2 pets are allowed\n\nThis turnkey home features major upgrades completed THIS YEAR move in and enjoy without worrying about costly roof replacements!\n\nReady to make this your home? Contact us today to schedule a viewing!\n\nTenant cover water, garbage, gas and electricity. No smoking is allowed. Up to two pets total allowed. \n\n12 month lease term, then month to month. \n\nGardening cost is paid by owner.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/52f9fe72fb0e6960b3a0a4ba2e84ae3d-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/52f9fe72fb0e6960b3a0a4ba2e84ae3d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/F_h4wlCb8sSFrmr0eSq4yg~~/AAAAARA~/Ymxv6W-eZLy-0cs2VIZo-8waeP17RboAns4uEQbiCdT6TvOudJyznAMHufbrdtQdWNNp9GpSRPV8yzk2rNq-Lly9OS-HBWUneCTlFlRpDR_C71NnviNCI3Iv5BMQPnbyn2IZ5N7BG1sA118QLCSTAQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19491166_zpid%2F%3Frtoken%3D275ef8a0-1d3c-44c2-a22c-b67350179822%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dbc3f58f5-a107-31b2-aaf0-5f166fdb8512%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hX75wPsnGqZMjkev3t8S3o_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4850,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:3439:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3439,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Riley Square, Sunnyvale. Specials. 3D tour. Call (408) 317-4146.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vg2v6bce0ajg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 3439,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4617:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4617,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Bristol Commons, Sunnyvale. 3D tour. Call (408) 317-4236.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vl2z6lc007eu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4617,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:4287:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4287,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Villa Granada, Santa Clara. 3D tour. Call (408) 317-4277.",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vj266bcq0kj104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 4287,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "851 fifteenth ave||menlo park",
+   "address": "851 Fifteenth Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 6250,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1168,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://ap.rdcpix.com/4fce0a6aed7cbc4f353a0ad69ca0a39el-m1741049970od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612211400:6b0ca2745060756ffc0587e4:1/33379ed0?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTc4NjIxNjYsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjI5MzFlZTI4OGEzYzk5ZWMwZWY3YmUiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzg1MS0xNXRoLUF2ZV9NZW5sby1QYXJrX0NBXzk0MDI1X00xMTE5MC03OTIxND9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjIxMTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=D1aEbRJ6laxBjSlRIfUdxctY007Wv20sZ2WPjNeUiKM#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-21T14:21:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 6250,
+     "source": "realtor"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1168 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
    ],
    "listed_checked_at": "",
    "ai": {},
