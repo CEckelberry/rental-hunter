@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-22T20:17:21+00:00",
+  "last_run": "2026-12-22T23:16:09+00:00",
   "last_counts": {
-   "raw": 13,
+   "raw": 3,
    "new": 2,
-   "updated": 7,
-   "delisted": 1
+   "updated": 1,
+   "delisted": 0
   },
-  "active": 32
+  "active": 34
  },
  "listings": [
   {
@@ -3687,6 +3687,141 @@
    "notified": true
   },
   {
+   "key": "458 poppy pl||mountain view",
+   "address": "458 Poppy Pl",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$6,200 \u00b7 3 Beds | 2 Baths",
+   "photos": [
+    "https://img.zumpercdn.com/943237661/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/fdSRKl-gY-CNbDk4EQrTnA~~/AAPDZhA~/w5pxDlm2naMkxVl-3N2FV1e-EzvqX7W3j86iqA2bd6BVgfsfNKztQ5mpo4PTEYY4SlGe-dJhHqwFm5xWBgLm14cOJP77tBm5FX1nnUWrrtOIRYQfq2Lij0Td5K4JqN0Zhnhju5GFKFmbBF3h0InSSpexkYWw0znRq1zo73ng4BH1jpu7xMqNPPZwW6HGpKzom6oQfszwG21KXo4H_wePxIDvm1SLm6VYxaFwQnJKG-XqqzF_auzGjjURtiNPy0oigxnnKsY4ta0K7AOuKvqjYPSCHA0ZOHPEycFYPoJqVw4nIyfz_logzYsJMSSe0JAVGNyu31btYJBmA75qLV6K9yWYAciRjsEJ9S29AKa2vKLVQzI2m4s5xa7zhs4ZTWzYmTMJTcfdwzpF7FNW2nE4Ov1QZYRBXT5XHkeppF8qU7U~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.402563499901,
+   "lon": -122.083336405831,
+   "first_seen": "2026-12-22T23:15:46+00:00",
+   "last_seen": "2026-12-22T23:15:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 6200,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.7,
+    "freeway_name": "US 101",
+    "arterial_meters": 349,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 516,
+    "street_name": "Montecito Avenue",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so there is no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The two-story gray house looks tidy, with a mowed lawn and young trees, but that says little about the interior. Capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed, 2-bath two-story house in Mountain View with an attached garage and a grassy front lawn, listed at $6,200 with almost no detail. It could suit Cole and Mia if the pet policy, yard and interior check out, but there is too little information to judge yet.",
+    "pros": [
+     "Looks like a detached single-family house, not an apartment complex",
+     "3 bed / 2 bath meets the bedroom requirement",
+     "$6,200 is within the normal Mountain View range",
+     "Residential street with 2 lanes and a 25 mph limit, not a cul-de-sac but quiet in character",
+     "Corner-lot look with a front lawn and mature trees",
+     "Attached garage"
+    ],
+    "cons": [
+     "Pet policy not stated",
+     "Square footage not stated, so 1200+ sq ft is unconfirmed",
+     "No interior photos, so kitchen and condition are unknown",
+     "No visible fenced backyard, so yard usability is unknown",
+     "US 101 is about 0.7 mi away, which may bring some noise",
+     "North Shoreline Blvd is about 350 m away",
+     "Rail line about 500 m away may add some noise",
+     "Not a cul-de-sac",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Listing is extremely thin: one exterior photo and just a price/bed/bath line",
+     "Pet policy unknown, so dog acceptance and any weight limit need confirming"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Is there a fenced backyard, and how big is it?",
+     "What is the square footage?",
+     "Can you share interior photos, especially the kitchen?",
+     "What is the move-in date, and can it be around Feb 1?",
+     "What is the lease length, and are 12 months available?",
+     "Is it a detached single-family home?",
+     "How much road, freeway or train noise is there from US 101, Shoreline Blvd or the rail line?",
+     "Which utilities are included?",
+     "Can we tour in person before paying any deposit?"
+    ],
+    "v": 3
+   },
+   "score": 62.3,
+   "breakdown": {
+    "quiet_location": 18.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.9,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6200,
+   "notified": true
+  },
+  {
    "key": "1064 el capitan ter||sunnyvale",
    "address": "1064 El Capitan Ter",
    "unit": "",
@@ -6642,6 +6777,146 @@
     "scam_penalty": -10.0
    },
    "scored_price": 3250,
+   "notified": false
+  },
+  {
+   "key": "10067 judy ave|1519|cupertino",
+   "address": "10067 Judy Ave",
+   "unit": "1519",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 4890,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1600,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$4,890 \u00b7 4 Beds | 2 Baths. Call (844) 310-9632 ext. 5348",
+   "photos": [
+    "https://img.zumpercdn.com/768543358/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/768543358/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vb2s69b30gqr04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.321993937768,
+   "lon": -122.005477410296,
+   "first_seen": "2026-11-30T00:31:45+00:00",
+   "last_seen": "2026-12-22T23:15:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 4800,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4890,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.22,
+    "freeway_name": "I 280",
+    "arterial_meters": 109,
+    "arterial_name": "Stevens Creek Boulevard",
+    "rail_meters": 800,
+    "street_name": "Judy Avenue",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description. Only the living room is shown, so there is no evidence either way.",
+    "overall_quality": 6,
+    "quality_notes": "The living room looks clean and bright, with tile floors, recessed lighting and a nice front door. That is only one room, and it appears staged or furnished, so the rest of the home's condition is unknown.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 4-bed, 2-bath, 1,600 sq ft home in Cupertino with a bright, furnished-looking living room. The listing is very thin, and the property type, yard, pet policy and availability are all unknown, so it only suits Cole and Mia if the questions below check out.",
+    "pros": [
+     "4 beds and 2 baths at 1,600 sq ft exceeds their size needs",
+     "$4,890 is well under the $7,000 budget and within the normal Cupertino range",
+     "Bright living room with tile floors and recessed lighting",
+     "Residential street (Judy Avenue)",
+     "Flexible 1-12+ month term shown on the photo overlay"
+    ],
+    "cons": [
+     "I-280 is only about 0.22 miles away, so freeway noise is likely",
+     "Stevens Creek Blvd, a busy arterial, is about 109 m away",
+     "No kitchen photos",
+     "No yard information",
+     "Pet policy not stated",
+     "Property type unclear, and the '#1519' unit number suggests an apartment or managed unit",
+     "Not a cul-de-sac",
+     "Availability not stated"
+    ],
+    "red_flags": [
+     "The unit number '#1519' and the 'Call (844)' toll-free number suggest a corporate or large-operator listing, possibly an apartment complex or furnished/corporate housing",
+     "The photo overlay says 'ACTUAL HOME 1-12+ months', and the furnished staging suggests a furnished or short-term corporate rental, which may not fit a standard lease",
+     "The description is only a price and a phone number",
+     "Pet policy unknown, with no confirmation that a 50 lb dog is OK",
+     "Close to a freeway and a busy arterial"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is this a single-family home, townhome, condo or part of an apartment complex?",
+     "Is it furnished, and is a standard unfurnished 12-month lease available?",
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Is there a private or fenced yard?",
+     "What is the move-in date, and can it be Feb 1?",
+     "How loud is freeway and Stevens Creek Blvd noise inside the home?",
+     "Can you send photos of the kitchen, bedrooms and bathrooms?",
+     "What are the total move-in costs and the security deposit?"
+    ],
+    "v": 3
+   },
+   "score": 52.6,
+   "breakdown": {
+    "quiet_location": 8.0,
+    "kitchen": 6.0,
+    "overall_quality": 7.2,
+    "home_type": 5.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 4890,
    "notified": false
   },
   {
@@ -12668,123 +12943,6 @@
    "score": null,
    "breakdown": {},
    "scored_price": 5500,
-   "notified": false
-  },
-  {
-   "key": "10067 judy ave||cupertino",
-   "address": "10067 Judy Ave",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "95014",
-   "price": 4800,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1600,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "4 Beds | 2 Baths | 1600 sqft",
-   "photos": [
-    "https://img.zumpercdn.com/768543358/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vb2s69b30gqr04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": 37.321993937768,
-   "lon": -122.005477410296,
-   "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 4800,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [
-    "pet policy not stated, ask about Willy"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.22,
-    "freeway_name": "I 280",
-    "arterial_meters": 109,
-    "arterial_name": "Stevens Creek Boulevard",
-    "rail_meters": 800,
-    "street_name": "Judy Avenue",
-    "street_class": "residential",
-    "street_lanes": "",
-    "street_maxspeed": "",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral score.",
-    "overall_quality": 6,
-    "quality_notes": "The one photo shows a bright living room with recessed lighting, tile floors, a large window and tidy staging. It looks clean and well kept, but one room is not enough to judge the whole house. The 'ACTUAL HOME' banner and '1-12+ months' suggest a furnished or flexible-term rental, possibly managed by a corporate or mid-term operator.",
-    "yard": 5,
-    "yard_type": "unknown",
-    "dog_friendliness": 4,
-    "pets_policy": "unknown",
-    "property_type": "unknown",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "summary": "A 4 bed, 2 bath, 1600 sq ft home in Cupertino listed at $4,800/mo, which is well under budget. It appears to be a furnished, flexible-term rental, but it sits very close to I-280 and Stevens Creek Blvd, so it is likely noisy and the pet policy and yard are unconfirmed.",
-    "pros": [
-     "4 beds and 1600 sq ft exceed the 3bd/1200 sq ft minimum",
-     "$4,800 is well under the $7,000 budget",
-     "Bright, clean-looking living room with a large window",
-     "Residential street, not a through arterial",
-     "Flexible lease terms (1-12+ months)",
-     "Likely a house or townhome rather than an apartment complex, based on the photo and 'Actual Home' label",
-     "Cupertino location with strong schools and a good tech commute"
-    ],
-    "cons": [
-     "About 0.22 miles from I-280, so likely freeway noise",
-     "Only 109 m from Stevens Creek Blvd, a busy arterial",
-     "Not a cul-de-sac and not a dead end",
-     "Pet policy not stated",
-     "Yard not mentioned and not visible",
-     "No kitchen information",
-     "Only 2 baths for 4 beds",
-     "No walk score",
-     "Furnished or corporate-style listing may carry a premium or limit lease flexibility"
-    ],
-    "red_flags": [
-     "Pet policy unknown. Dogs must be confirmed, including any weight limit for a ~50 lb dog, before touring.",
-     "Very close to I-280 and Stevens Creek Blvd, which conflicts with the quiet-street requirement.",
-     "Listing text is just a bed/bath/sqft line, with no property type, availability date or amenities.",
-     "Price of $4,800 for a 4bd in Cupertino is below typical market, which can signal a scam or a mid-term furnished listing. Verify the landlord and do not pay anything before a viewing."
-    ],
-    "scam_risk": "medium",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What pet deposit or rent applies?",
-     "Is there a fenced yard or any private outdoor space?",
-     "Is it a single-family home, townhome or condo, and is there an HOA?",
-     "Is it furnished, and can it be rented unfurnished with a standard 12-month lease?",
-     "Is the $4,800 price accurate, and what are the deposit and fees?",
-     "Is it available in early February?",
-     "How loud is traffic from I-280 and Stevens Creek Blvd inside the house?",
-     "What is the kitchen like (appliances, counters, dishwasher)?",
-     "Are laundry, parking and utilities included?",
-     "Can I tour in person and verify ownership or management before sending money?"
-    ]
-   },
-   "score": null,
-   "breakdown": {},
-   "scored_price": 4800,
    "notified": false
   },
   {
@@ -50336,66 +50494,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4745:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4745,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Silicon Valley, Sunnyvale. SPECIALS. Call (408) 585-5885",
-   "photos": [
-    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v92q6scg0fct04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3b037aa8-1292-473c-a548-cf313d239cad&mid=8d272bcb-52e8-4c52-b5ea-e1dbc838a512&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2026-12-17T23%3A48%3A21Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=420&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T20:20:55+00:00",
-   "last_seen": "2026-12-18T02:21:43+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 4790,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 4785,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-18",
-     "price": 4745,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:palo alto:2:3995:",
    "address": "",
    "unit": "",
@@ -59763,9 +59861,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-22T20:17:02+00:00",
+   "first_seen": "2026-12-14T20:20:55+00:00",
    "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 4790,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4785,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-18",
+     "price": 4745,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-22",
      "price": 4790,
@@ -59828,6 +59941,59 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "504 hickory pl||santa clara",
+   "address": "504 Hickory Pl",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5395,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1302,
+   "property_type": "unknown",
+   "pets": "cats_only",
+   "available_date": "",
+   "description": "To view this property, please visit our public showing schedule on our website for available days and times. No appointment needed.\n\n- Gorgeous 3 Bedroom, 2 Bath Santa Clara Home Near Apple Park\n- Home Features Hardwood Flooring, New Interior Paint (Not Pictured), Double-Pane Windows, Recessed Lighting, Crown Molding, Updated Kitchen & Bathrooms\n- Spacious Living Room w/ Recessed Lighting\n- Family Room w/ Ceiling Fan & Decorative Fireplace\n- Eat-In Kitchen Features Beautiful Cabinetry, Granite Counters, Tile Backsplash, Refrigerator, Gas Range/Oven, Dishwasher, Built-In Microwave & Garbage Disposal\n- Main Bedroom Suite w/ Remodeled Bathroom\n- Hall Bath w/ Tile Shower/Tub\n- Central Heat & Central Air Conditioning\n- Nicely Landscaped Yards\n- Gardening Service Included\n- Storage Shed\n- Attached Two-Car Garage w/ Remotes\n- Washer/Dryer Hook-Ups In Garage\n- Water Softener (Tenant Responsible For Filling Salt)\n- ADT Home Security System Available (Tenant Responsible For Monthly Cost)\n- 2.2 Miles To Apple Park\n- Schools: Sutter Elementary School, Buchser Middle School, Santa Clara High School (Tenant To Verify)\n- Close Proximity To Maywood Park\n- Easy Access To Lawrence Expressway & Highway 280\n- Tenant Responsible For Utilities\n- One Cat Okay w/ Additional $395 Deposit\n- No Smoking \n- Minimum One Year Lease \n- Renter's Insurance Required \n\nRental Requirements: Household monthly gross income of at least three times the rent, good standing credit history, and positive rental references. Applicants must view the property in person prior to approval. Please note, we can hold a property for a maximum of two weeks from the date of approval.\n\nDRE # 01498174",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/60ebf5b66971393bcfcf8f1a36854ea8-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/60ebf5b66971393bcfcf8f1a36854ea8-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/qCMD9RE5St7qeQB1tfETug~~/AAAAARA~/kzfkeUHbPJAI221EAu3E74_Nf-6HKAij23zDcc7Nd2jP8_GuxUHoWLRA2u_ZT3aTr3aFUnee9dcTLX_Q8M9rm9QO1VZSR7CNFVUzGGhRZa2TXgo1jnddE5m-VwFPtnDMfdMcFmpqM8z4u7RhkzuCzw~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19598180_zpid%2F%3Frtoken%3D81268f17-d15a-408e-88cb-4b2e5a7622b7%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122220455626d134e4a913bf40%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hJQVF2sE6ZhdbHaeRRp5DB_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T23:15:46+00:00",
+   "last_seen": "2026-12-22T23:15:46+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 5395,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
