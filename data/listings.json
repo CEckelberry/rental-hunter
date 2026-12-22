@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-22T14:20:13+00:00",
+  "last_run": "2026-12-22T17:14:40+00:00",
   "last_counts": {
-   "raw": 32,
-   "new": 7,
-   "updated": 7,
-   "delisted": 1
+   "raw": 4,
+   "new": 2,
+   "updated": 1,
+   "delisted": 0
   },
   "active": 32
  },
@@ -16544,56 +16544,6 @@
    "notified": false
   },
   {
-   "key": "zumper:https://links.zumper.com/z/v52d6wbh0wqs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=0f385942-ba2c-4ca2-8dd5-7833f8212485&mid=11f32250-5796-450a-b5cf-f10b96b201a7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T13%3A29%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
-   "address": "Marina Cove",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 3599,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Marina Cove. Call (408) 317-4530. Specials.",
-   "photos": [
-    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v52d6wbh0wqs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=0f385942-ba2c-4ca2-8dd5-7833f8212485&mid=11f32250-5796-450a-b5cf-f10b96b201a7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T13%3A29%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-11-30T15:18:45+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 3599,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "0798 - 721 / 723 menker ave||san jose",
    "address": "0798 - 721 / 723 Menker Ave",
    "unit": "",
@@ -20225,56 +20175,6 @@
     {
      "date": "2026-12-01",
      "price": 4237,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "zumper:https://links.zumper.com/z/vp2p6dc80uds04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
-   "address": "",
-   "unit": "",
-   "city": "Santa Clara",
-   "zip": "",
-   "price": 3539,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Marina Cove, Santa Clara. Call (408) 317-4530. 3D TOURS",
-   "photos": [
-    "https://img.zumpercdn.com/932200596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vp2p6dc80uds04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=faaba580-cc99-40f1-a674-ceb23fd72e9a&mid=708681e0-4fd0-420d-b632-a1b8e5367064&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-01T13%3A21%3A36Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-01T15:24:50+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "price": 3539,
      "source": "zumper"
     }
    ],
@@ -52827,7 +52727,7 @@
    "unit": "",
    "city": "Redwood City",
    "zip": "94063",
-   "price": 5080,
+   "price": 4310,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -52851,11 +52751,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-22T17:14:33+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
      "price": 5080,
+     "source": "trulia"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4310,
      "source": "trulia"
     }
    ],
@@ -58887,7 +58792,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T20:18:09+00:00",
-   "last_seen": "2026-12-21T20:18:09+00:00",
+   "last_seen": "2026-12-22T17:14:33+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -59668,7 +59573,9 @@
    "available_date": "",
    "description": "Marina Cove, Santa Clara. SPECIALS. 3D TOURS. 2 Beds | 2 Baths. Call (408) 317-4530.",
    "photos": [
-    "https://img.zumpercdn.com/932200715/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932200715/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932197373/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/932200596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2b60cd0dqi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=dd6b7faf-80e5-4a2e-8117-c06d2791684e&mid=e550587f-bcd4-42eb-917d-539e9ee47764&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-22T13%3A01%3A10Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -59681,9 +59588,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-22T14:18:29+00:00",
+   "first_seen": "2026-11-30T15:18:45+00:00",
    "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 3599,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3539,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-22",
      "price": 3569,
@@ -59696,6 +59613,125 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "327 hazel ave||san bruno",
+   "address": "327 Hazel Ave",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 6000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Freshly painted spacious home with newer appliances. Plenty of living space with a large living room, dining room, and huge family room. Well-designed home with privacy for bedrooms. Downstairs includes a separate area with two bedrooms and a bathroom and closets in between them. One downstairs bedroom has a sliding door to a deck in the backyard. Upstairs has a third bedroom and a 2nd bathroom. \n\nWonderful neighborhood within walking minutes of San Bruno Park and the San Bruno Recreation and Aquatic Center. Ideal location for commuting to SF, South Bay, East Bay and more.\n\nRenter is responsible for all utilities, garbage and landscaping services.\n\nPlease submit an application online, upload two months of paystubs, and provide the supervisor and property manager's work phone numbers and email addresses.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/a1ad619976373c4a48fb5baefad6459e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a1ad619976373c4a48fb5baefad6459e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d39214c76f5eb177d22c13c7097fcae0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7b5c0c6b0f4307470ff87b128082d69e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1674021b00ed7d8534ef22280591663f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ae66422e4c698c65dbfb473d5973f238-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1d5b1fdcbb752f698ac40c54ff9461b2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5c563c8e3d4b982c8f77c881b0e6f3b8-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/GLU77xDVQ9vgTCZl4HclLw~~/AAAAARA~/M0eFwGBzXyIwZ7pMv92tTBoAS0ilxKCMxDNTDdxHavnJJl68O4Wlmen4hBGlyM6GkInnR9_kXp49ziMHHujl7Q~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F327-hazel-ave-san-bruno-ca-94066-15498318%253Fnav_ids%253Dm%253A1006049218%252Cm%253A1001479518%252Cm%253A2765851547%252Cm%253A1021561569%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797928198758"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T17:14:33+00:00",
+   "last_seen": "2026-12-22T17:14:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 6000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2 brigantine ln||redwood city",
+   "address": "2 Brigantine Ln",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94065",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Property Representative: Donald Kung\n\nBeautiful Redwood Shores Townhome for Lease 3 Bedrooms, 2.5 Bathrooms, 1,610 Sqft. Welcome to this beautiful, light-filled townhome in the highly desirable Cove at California Bayside community in Redwood Shores. Offering approximately 1,610 sq. ft. of living space, this spacious 3-bedroom, 2.5-bath residence combines comfort, convenience & Peninsula living. The inviting split-level floor plan features soaring ceilings, abundant natural light, a spacious living room with fireplace, formal dining area & kitchen with casual dining space. All three bedrooms are upstairs, including a generous primary suite with vaulted ceilings, dual sinks & ample closet space. Additional highlights include in-unit laundry, an attached two-car garage with generous storage & a private outdoor patio perfect for relaxing or entertaining. Enjoy the community swimming pool, landscaped surroundings, scenic waterways & nearby walking and biking trails. Conveniently located near highly regarded Belmont-Redwood Shores schools, parks, shopping & dining, with easy access to Highway 101, Silicon Valley, San Francisco & major employment centers. An exceptional rental opportunity to experience the tranquil waterfront lifestyle of Redwood Shores. Welcome home!",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f63655f4049c01501e81cbc7249039a0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f63655f4049c01501e81cbc7249039a0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/198f2909fdfca12487167995f8b79031-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f99b3d7e20743ed4d869d99cc3951bea-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a3872c2a7e809e326e1bb946a3df1a2c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/806de10285725d5163a05229552df5a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/60f31fc7177b66d744fa4cfeafb710b4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/203032f90f095e134671d4b401df4c1b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0b8e64b879c7fe9df92e31f22f88d0c4-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/ab17DJF15fU-OOdksOZLMA~~/AAAAARA~/M0eFwGBzXyIwZ7pMv92tTBoAS0ilxKCMxDNTDdxHavnJJl68O4Wlmen4hBGlyM6GkInnR9_kXp49ziMHHujl7Q~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F2-brigantine-ln-redwood-city-ca-94065-15638371%253Fnav_ids%253Dm%253A1006049218%252Cm%253A1001479518%252Cm%253A2765851547%252Cm%253A1021561569%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797928198758"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T17:14:33+00:00",
+   "last_seen": "2026-12-22T17:14:33+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 5000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
