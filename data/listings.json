@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-22T05:17:43+00:00",
+  "last_run": "2026-12-22T14:20:13+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
-   "updated": 0,
-   "delisted": 3
+   "raw": 32,
+   "new": 7,
+   "updated": 7,
+   "delisted": 1
   },
-  "active": 31
+  "active": 32
  },
  "listings": [
   {
@@ -1112,8 +1112,8 @@
      "source": "trulia"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Zillow: off market; Trulia: off market)",
    "flags": [
     "confirm Feb 1 availability"
    ],
@@ -1135,7 +1135,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows a galley kitchen with cherry-toned shaker cabinets, granite counters and backsplash, stainless fridge and dishwasher, and new wood-look flooring. It is updated and has decent cabinet storage, but it is narrow (galley) and not especially spacious. It opens to a dining area with a window.",
@@ -2327,7 +2327,7 @@
    "lat": 37.331271827348,
    "lon": -121.987096327237,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-21T17:15:02+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -2500,7 +2500,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -2899,7 +2899,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -2969,6 +2969,144 @@
     "thin_listing_penalty": -2.0
    },
    "scored_price": 6999,
+   "notified": true
+  },
+  {
+   "key": "12 iris ln||menlo park",
+   "address": "12 Iris Ln",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 6475,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1310,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Charming 3bd/1ba Gardener's Paradise in Menlo Park near 101 + Move-In Special\nWelcome to this charming 3 bedroom, 1 bathroom home with beautiful light oak floors throughout and and a bright, clean kitchen. Enjoy a peaceful neighborhood while remaining close to the best of Silicon Valley.\n\n**Move-In Special: $1,000 off first month's rent if lease is signed by December 31st, 2026 and property is occupied/possession is taken by January 15th, 2027.**\n\nThe heart of the home welcomes you when you first step inside the living room with a wood burning fireplace and dinning complemented by the large windows and light oak hardwood floors. \n\nStep out to the large backyard patio and enjoy the peace and quiet while roaming your raised bed garden and enjoying the abundance of mature fruit trees, fruit vines and shade. There is even room for a play structure or playhouse out in the corner and large storage shed already assembled. Access the PUC Open space through a back gate and to play catch or throw the ball for your dog. \n\nThe home is also equipped with solar panels and a back-up battery, providing increased energy efficiency, backup power, and potential savings on utility costsan exceptional feature that combines modern technology with environmental responsibility. Additionally, the owners thoughtfully designed gray water irrigation from the washing machine to irrigate the front yard during the dry summer months, reducing overall water consumption. \n\nLocated in one of Menlo Park's most desirable neighborhoods, this home offers convenient access to parks, shopping, dining, major commuter routes, and some of the Peninsula's leading employers. Near Marsh Road & 101 and less than 2 miles from Menlo Atherton High School. Enjoy a walk to the newly renovated Atherton library and enjoy a pastry from Mademoiselle Collette under beautiful mature oak trees. \n\nHome Features:\n* Beautifully maintained single-family home\n*Light oak hardwood floors throughout\n*Washer and Dryer in Unit\n* Large eat-in kitchen with abundant cabinetry and storage\n* Raised beds, mature trees, large patio and set-up for market lights in the back yard\n* Owned solar panel system\n* Back-up battery power and energy efficiency\n*Garage is ready to become a home gym or flex work space with finished cement floors, and sound proofing. \n* Peaceful residential neighborhood\n* Convenient access to Stanford University, downtown Menlo Park, Palo Alto, Meta, and major Silicon Valley employers\n\nEnjoy the perfect combination of elegant indoor living, exceptional outdoor spaces, and energy-efficient modern amenities in one of the Peninsula's most sought-after communities. This is a home you'll truly enjoy living in.\n\nThis property is professionally managed by PMI Redwood Realty.\n\nRent: $6,250\nDeposit: $12,500\nRent may be paid electronically via Tenant RentVine portal or mailed check.\nUtilities that are tenant's responsibility include Water, PG&E, internet, cable, house cleaning.\nAnnual charge to tenant for gutter cleaning.\nRenters Insurance is required and may be obtained at the Tenant's expense or for ~$15/mo. from PMI Redwood Realty.\n\n**Available Now**\n\nApplication Fee: $60/adult (all adults living on the premises must complete an application)\n\n**Registered Service Animals**\nPet Screening Fee: $30/pet unless a verified registered assistance animal",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-p_d.jpg",
+    "https://img.zumpercdn.com/937645892/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vx256lcc0ba004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=305bbe29-2f0c-4ccb-8b19-b983bd53bdac&mid=44a60fb8-5fe0-4139-b721-cde8a75d264f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-13T18%3A08%3A15Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60",
+    "zillow": "https://www.zillow.com/routing/email/property-notifications/zpid_target/15568650_zpid/X1-SS5sggbav4kyzl1000000000_b04cf_sse/"
+   },
+   "sources": [
+    "zumper",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.475647571904,
+   "lon": -122.168400544688,
+   "first_seen": "2026-12-13T20:22:11+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 6475,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.05,
+    "freeway_name": "US 101",
+    "arterial_meters": 831,
+    "arterial_name": "Bayfront Expressway",
+    "rail_meters": 402,
+    "street_name": "Iris Lane",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
+    "overall_quality": 6,
+    "quality_notes": "Exterior photos show a tidy, well-kept stucco ranch with a lawn. The description mentions light oak hardwood floors, solar with battery backup, a fireplace and a finished garage, and says the home is beautifully maintained. No interior photos, so the condition is unverified.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 7,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": false,
+    "summary": "A 3 bed/1 bath, 1310 sq ft single-family ranch in Menlo Park with a large backyard, solar, and a back gate to PUC open space. It suits Cole, Mia and Willy well, apart from the location near US 101.",
+    "pros": [
+     "Single-family home, 3 bed/1 bath, 1310 sq ft",
+     "Large backyard with patio, mature fruit trees, raised beds and a shed",
+     "Back gate opens to PUC open space for playing ball with the dog",
+     "Dogs OK with no stated weight limit; the pet screening fee is only $30",
+     "Light oak hardwood floors, large eat-in kitchen, in-unit washer/dryer",
+     "Owned solar and battery backup",
+     "Garage with finished floors and soundproofing for a gym or work space",
+     "Residential street, with a library and cafe within walking distance",
+     "Move-in special of $1,000 off the first month if the lease is signed by Dec 31 and possession is taken by Jan 15, 2027",
+     "Professionally managed by PMI Redwood Realty"
+    ],
+    "cons": [
+     "About 0.05 miles from US 101, so freeway noise is likely",
+     "Not on a cul-de-sac",
+     "Fireplace is wood-burning",
+     "No interior photos to confirm condition or the kitchen",
+     "Rail line about 400 m away",
+     "Tenant pays water, PG&E, internet and an annual gutter cleaning charge",
+     "Rent is listed as $6,475 in the data but $6,250 in the text, and the deposit is $12,500"
+    ],
+    "red_flags": [
+     "Rent mismatch between the listing data ($6,475) and the description ($6,250)",
+     "Very close to US 101 (about 0.05 mi), which conflicts with the 'peaceful' claim and with the quiet-street requirement",
+     "The move-in special requires possession by Jan 15, which is earlier than the Feb 1 target, so the discount may be lost",
+     "Pet policy text only mentions service animals and a screening fee; dog breed and weight limits are not stated"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Which rent is correct, $6,250 or $6,475, and does the move-in special still apply if possession is Feb 1?",
+     "How loud is the freeway noise in the house and the backyard?",
+     "Is the backyard fully fenced, and is the back gate to PUC open space secure and lockable?",
+     "Is there a dog weight or breed limit, any pet deposit or monthly pet rent?",
+     "Can we see interior photos or a tour of the kitchen and appliances?",
+     "Is the lease 12 months, and can it start Feb 1?",
+     "What are typical PG&E bills given the solar and battery?",
+     "What is the annual gutter cleaning charge?"
+    ],
+    "v": 3
+   },
+   "score": 64.4,
+   "breakdown": {
+    "quiet_location": 9.4,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 8.0,
+    "walkability": 5.0,
+    "price": 7.1,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 2.3,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6475,
    "notified": true
   },
   {
@@ -4566,7 +4704,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about the kitchen, so there is no evidence either way.",
@@ -4667,7 +4805,7 @@
    "lat": 37.399877482729,
    "lon": -122.013336837734,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -5134,7 +5272,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos and text show a large kitchen with maple cabinets, granite counters, stainless appliances (French-door fridge), gas cooktop, peninsula and a large pantry. Well equipped and roomy. The finishes are 2010-era rather than brand new.",
@@ -5270,7 +5408,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -5548,7 +5686,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
@@ -5664,7 +5802,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or description shows the kitchen, so there is no evidence either way. Neutral 5.",
@@ -6554,7 +6692,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence to rate it. Neutral 5.",
@@ -7447,7 +7585,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-21T20:19:29+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -7678,7 +7816,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-08T14:19:23+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -7686,7 +7824,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "stale",
+   "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -7697,7 +7835,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-13T05:19:17+00:00",
+   "listed_checked_at": "2026-12-22T14:19:40+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -26070,7 +26208,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4960,
+   "price": 4990,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -26095,7 +26233,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-15T20:21:57+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26115,6 +26253,11 @@
     {
      "date": "2026-12-15",
      "price": 4960,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4990,
      "source": "zumper"
     }
    ],
@@ -30026,14 +30169,14 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4470,
+   "price": 4480,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS. 2 Beds | 2 Baths. 20200 Lucille Avenue, Cupertino",
+   "description": "20200 Lucille Avenue, Cupertino. 3D TOURS. 2 Beds | 2 Baths.",
    "photos": [
     "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/941788491/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -30050,7 +30193,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T20:44:33+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -30065,6 +30208,11 @@
     {
      "date": "2026-12-19",
      "price": 4470,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4480,
      "source": "zumper"
     }
    ],
@@ -35081,14 +35229,14 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 5633,
+   "price": 5620,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Nineteen800 Apartments, Cupertino. SPECIALS. Total Monthly Price.",
+   "description": "Nineteen800 Apartments, Cupertino. SPECIALS. $5,620 Total Monthly Price. 2 Beds | 2 Baths.",
    "photos": [
     "https://img.zumpercdn.com/156218578/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -35104,11 +35252,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-09T20:20:36+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
      "price": 5633,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 5620,
      "source": "zumper"
     }
    ],
@@ -35155,7 +35308,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -35213,7 +35366,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -38450,7 +38603,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T17:16:39+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -40161,12 +40314,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40180,7 +40334,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -40813,14 +40968,14 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 6830,
+   "price": 6950,
    "beds": 2,
    "baths": 2,
    "sqft": 1165,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "20380 Stevens Creek Blvd, Cupertino. 3D TOURS. 2 Beds | 2 Baths | 1165 sqft.",
    "photos": [
     "https://img.zumpercdn.com/730965348/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/941714918/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -40837,7 +40992,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40852,6 +41007,11 @@
     {
      "date": "2026-12-19",
      "price": 6830,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 6950,
      "source": "zumper"
     }
    ],
@@ -41230,56 +41390,6 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "12 iris ln||menlo park",
-   "address": "12 Iris Ln",
-   "unit": "",
-   "city": "Menlo Park",
-   "zip": "",
-   "price": 6475,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1310,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/937645892/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vx256lcc0ba004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=305bbe29-2f0c-4ccb-8b19-b983bd53bdac&mid=44a60fb8-5fe0-4139-b721-cde8a75d264f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-13T18%3A08%3A15Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-13T20:22:11+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 6475,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -44584,7 +44694,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Enclave at Lawrence, Santa Clara",
+   "description": "The Enclave at Lawrence, Santa Clara. 2 Beds | 2 Baths.",
    "photos": [
     "https://img.zumpercdn.com/937356216/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -44600,7 +44710,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44634,9 +44744,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "AE98 - 1127-1129 White Dr, Santa Clara",
+   "description": "AE98 - 1127-1129 White Dr, Santa Clara. 2 Beds | 1 Bath.",
    "photos": [
-    "https://img.zumpercdn.com/871425106/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/871425106/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/940637931/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vt206acb0aqp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
@@ -44650,7 +44761,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -44684,9 +44795,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "923 Tamarack, Sunnyvale",
+   "description": "923 Tamarack, Sunnyvale. 2 Beds | 1 Bath.",
    "photos": [
-    "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/853342894/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/871425106/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vs2u6ecg0imc04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=82d8a3b5-0816-4746-b0cf-286455bf918b&mid=6145b88a-7db1-4f0c-886e-21782ad8a149&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-15T13%3A05%3A51Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=425&bsft_lx=59"
@@ -44700,7 +44812,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -51681,14 +51793,14 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 3577,
+   "price": 3587,
    "beds": 2,
    "baths": 1,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Windsor Ridge. 3D tours.",
+   "description": "Windsor Ridge, Sunnyvale. 3D TOURS. 2 Beds | 1 Bath. Call (408) 317-4136.",
    "photos": [
     "https://img.zumpercdn.com/932205306/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -51704,11 +51816,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-18T14:20:04+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
      "price": 3577,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 3587,
      "source": "zumper"
     }
    ],
@@ -57091,7 +57208,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -58203,9 +58320,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f4d12644efe3eabde81abf5d2e2932f3-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d257c433ec1936e72260ecf876ff8e6b-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2995edccedb91800ce771289fc2ef002-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0cd174b849259abd3cc0a2a19d721b74-full.jpg",
-    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/6ce49176895c62eb340eecadeb8dc9c0-p_d.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0cd174b849259abd3cc0a2a19d721b74-full.jpg"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/I-Pgdx8U0Q949ETxSJCc7w~~/AAAAARA~/Ymxv6W-eZLy-0cs2VIZo-8waeP17RboAns4uEQbiCdT6TvOudJyznAMHufbrdtQdWNNp9GpSRPV8yzk2rNq-Lly9OS-HBWUneCTlFlRpDR_C71NnviNCI3Iv5BMQPnbyn2IZ5N7BG1sA118QLCSTAQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F15568650_zpid%2F%3Frtoken%3D275ef8a0-1d3c-44c2-a22c-b67350179822%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dbc3f58f5-a107-31b2-aaf0-5f166fdb8512%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hX75wPsnGqZMjkev3t8S3o_",
@@ -58222,7 +58337,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-21T20:18:09+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -58277,7 +58392,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-21T17:15:02+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -58417,7 +58532,9 @@
    "pets": "unknown",
    "available_date": "",
    "description": "Villa Granada, Santa Clara. 3D tour. Call (408) 317-4277.",
-   "photos": [],
+   "photos": [
+    "https://img.zumpercdn.com/932204806/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vj266bcq0kj104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
    },
@@ -58430,7 +58547,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -59227,6 +59344,358 @@
    "details_checked": [
     "hotpads"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "10419 melvich dr||st. louis",
+   "address": "10419 Melvich Dr",
+   "unit": "",
+   "city": "St. Louis",
+   "zip": "63137",
+   "price": 1350,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,350, 3 Beds, 1 Bath, Single-Family Home",
+   "photos": [
+    "https://images1.apartments.com/i2/mSoRK8fU5KJ0aaampSQIOf1MI9Ic7YAdj2y7WMcGw-o/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTgsInQiOjEyMzY2LCJzIjoxfQABAAAAAAM2Ltq6FjhRjlie0ySMkILPOMgmrBvAiY0YVjio2YDCqAregBr-ZIitnLl7GugwHEbp4Cqdfr-HLxVPKzcgN7IJ15k1BE3QGq1bVDdXjqBL"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 38.754576490246,
+   "lon": -90.209153800047,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 1350,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (St. Louis)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "520 ridgeline dr||fort mill",
+   "address": "520 Ridgeline Dr",
+   "unit": "",
+   "city": "Fort Mill",
+   "zip": "29708",
+   "price": 1319,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Vintage Wilson Farms. $1,319 - $2,339, 12 Month Lease, 1 Bed - 3 Beds, 1 - 2 Baths",
+   "photos": [
+    "https://images1.apartments.com/i2/GGSHglPyfZ5Tyo6pVmHa_4xAg8-xP81maBiI-V7dvUc/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTgsInQiOjEyMzY2LCJzIjoxfQABAAAAAAM2Ltq6GMG_PwbrFUfGmXtClez4Mku9KF1dR95ZbNDyaNykVqbSxe_HRWkjOJQDVMXZeYMo8CdRgJhGrB15dDGlbq2t86VgaPtnOnRvO0sn"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 1319,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "343 moon river pl||vacaville",
+   "address": "343 Moon River Pl",
+   "unit": "",
+   "city": "Vacaville",
+   "zip": "95687",
+   "price": 3425,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Montessa. $3,425, 12 Month Lease, 1 Bed - 3 Beds, 1 - 2.5 Baths",
+   "photos": [
+    "https://images1.apartments.com/i2/iDhZxyIMOWc7yEWL7D6WycqrkyFSs96dF2ACpeZ-CWA/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTgsInQiOjEyMzY2LCJzIjoxfQABAAAAAAM2Ltq6GujbDs38lxMFqh4NUX-6FR5K7r3KN5mKi6rDwTVDG02OXM1J2jrA6pFH-ccyM7gTygIPHtVjGXK6I_y2X_F7xCBvaOQYGrxiuaD8"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 3425,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4066 coco ave||los angeles",
+   "address": "4066 Coco Ave",
+   "unit": "",
+   "city": "Los Angeles",
+   "zip": "90008",
+   "price": 1820,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,820, 2 Beds, 2 Baths",
+   "photos": [
+    "https://images1.apartments.com/i2/mSoRK8fU5KJ0aaampSQIOf1MI9Ic7YAdj2y7WMcGw-o/110/image.jpg"
+   ],
+   "urls": {
+    "apartments": "https://click.email.apartments.com/?qs=ABp7ImQiOjUwOTgsInQiOjEyMzY2LCJzIjoxfQABAAAAAAM2Ltq6HAnTUiIa9P49isTVkM9s8025Oa5R_WiLTnnUJiDp84JM2Vk1ZjqSb1f0wAL5wyyy80M9qA1_tQmvlkAJwCYWKCQ_Q2e2E2T46ZJGZw"
+   },
+   "sources": [
+    "apartments"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 1820,
+     "source": "apartments"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4077:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4077,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Reed Square, Sunnyvale. 3D TOURS. 2 Beds | 2 Baths. Call (408) 317-4535.",
+   "photos": [
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=dd6b7faf-80e5-4a2e-8117-c06d2791684e&mid=e550587f-bcd4-42eb-917d-539e9ee47764&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-22T13%3A01%3A10Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4077,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "946 tamarack ln||sunnyvale",
+   "address": "946 Tamarack Ln",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3995,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1175,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "946 Tamarack Ln, Sunnyvale. 2 Beds | 1 Bath | 1175 sqft.",
+   "photos": [
+    "https://img.zumpercdn.com/943036862/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v32j6gci0ycp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=dd6b7faf-80e5-4a2e-8117-c06d2791684e&mid=e550587f-bcd4-42eb-917d-539e9ee47764&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block2&bsft_ek=2026-12-22T13%3A01%3A10Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 3995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1175 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:3569:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3569,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Marina Cove, Santa Clara. SPECIALS. 3D TOURS. 2 Beds | 2 Baths. Call (408) 317-4530.",
+   "photos": [
+    "https://img.zumpercdn.com/932200715/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2b60cd0dqi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=dd6b7faf-80e5-4a2e-8117-c06d2791684e&mid=e550587f-bcd4-42eb-917d-539e9ee47764&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-22T13%3A01%3A10Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T14:18:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 3569,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
