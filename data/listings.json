@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-22T17:14:40+00:00",
+  "last_run": "2026-12-22T20:17:21+00:00",
   "last_counts": {
-   "raw": 4,
+   "raw": 13,
    "new": 2,
-   "updated": 1,
-   "delisted": 0
+   "updated": 7,
+   "delisted": 1
   },
   "active": 32
  },
@@ -99,7 +99,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -1426,7 +1426,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1830,7 +1830,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2357,7 +2357,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The description calls it a designer kitchen with a Bosch gas range, butcher-block counters, stainless appliances and skylights. No kitchen photo was provided, so this is based on text only.",
@@ -3127,7 +3127,8 @@
     "https://img.zumpercdn.com/938227213/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/939848530/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://images.craigslist.org/00Z0Z_3DKoHl6udos_0co0gw_300x300.jpg",
-    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/941433331/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/938332601/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vv2p6cbz0xck04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=1f5206c7-4d56-4226-85d1-09a053f0c30c&mid=77cfdbfa-8df4-414f-ba2c-30736e9b7558&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-11-30T00%3A10%3A46Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=383&bsft_lx=59",
@@ -3144,7 +3145,7 @@
    "lat": 37.35070729796,
    "lon": -122.005627918227,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-22T02:21:49+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -3199,7 +3200,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-22T02:22:07+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The first photo shows a dated kitchen with dark brown cabinets, white laminate counters, a white glass-top range and a peninsula. It is clean and has decent counter space, but it is not updated. The photos may also be from different units, so this is only moderate evidence.",
@@ -3761,7 +3762,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4833,7 +4834,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6441,7 +6442,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo and the description says nothing about it. The one photo shows only the living and dining area, so the kitchen gets a neutral 5.",
@@ -8355,7 +8356,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-22T05:17:10+00:00",
+   "listed_checked_at": "2026-12-22T20:17:02+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -23718,7 +23719,7 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 5760,
+   "price": 6040,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -23741,11 +23742,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-17T20:17:43+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 5740,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5996,
      "source": "zumper"
     },
     {
@@ -23766,6 +23772,11 @@
     {
      "date": "2026-12-17",
      "price": 5760,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 6040,
      "source": "zumper"
     }
    ],
@@ -23844,7 +23855,7 @@
    "unit": "",
    "city": "Santa Clara",
    "zip": "",
-   "price": 5017,
+   "price": 4972,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -23853,7 +23864,8 @@
    "available_date": "",
    "description": "3D TOURS | $5,017 | 2 Beds | 2 Baths | Call (408) 317-4525",
    "photos": [
-    "https://img.zumpercdn.com/800848280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/800848280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/867840784/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vt2g6jcr0l3404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8f8a52ce-86a5-4702-99d3-0b6fcd4050ae&mid=661515f1-1966-433e-b39a-b7264192e61e&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-02T18%3A23%3A03Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -23867,7 +23879,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -23877,6 +23889,11 @@
     {
      "date": "2026-12-02",
      "price": 5017,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4972,
      "source": "zumper"
     }
    ],
@@ -26133,7 +26150,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -30135,7 +30152,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4737,
+   "price": 4829,
    "beds": 2,
    "baths": 2,
    "sqft": 1336,
@@ -30165,7 +30182,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-22T02:21:49+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -30245,6 +30262,11 @@
     {
      "date": "2026-12-22",
      "price": 4737,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4829,
      "source": "zumper"
     }
    ],
@@ -32598,54 +32620,6 @@
    "notified": false
   },
   {
-   "key": "fp:san jose:2:5996:",
-   "address": "",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 5996,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vm2s6oct03qj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-07T20:18:23+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "price": 5996,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:santa clara:2:5415:",
    "address": "",
    "unit": "",
@@ -32674,7 +32648,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35152,7 +35126,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -49656,7 +49630,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3086,
+   "price": 3056,
    "beds": 2,
    "baths": null,
    "sqft": 1004,
@@ -49666,7 +49640,8 @@
    "description": "Just the place you're looking for! Come and see!",
    "photos": [
     "https://images.craigslist.org/00M0M_kQ8ByX1Xive_0iO0ea_300x300.jpg",
-    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg"
+    "https://images.craigslist.org/00707_c1fnJnWZzxE_0kU0cE_300x300.jpg",
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-just-the-place-youre-looking/mZ4HLkVekezMdEqEPdqCTM"
@@ -49680,11 +49655,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
      "price": 3086,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 3056,
      "source": "craigslist"
     }
    ],
@@ -55697,14 +55677,14 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 4678,
+   "price": 4698,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "City Gate at Cupertino, San Jose. 3D TOURS. Call (559) 282-2380",
+   "description": "3D TOURS. City Gate at Cupertino, San Jose. 2 Beds | 2 Baths. Call (559) 282-2380",
    "photos": [
     "https://img.zumpercdn.com/238068749/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -55720,7 +55700,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -55745,6 +55725,11 @@
     {
      "date": "2026-12-20",
      "price": 4678,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4698,
      "source": "zumper"
     }
    ],
@@ -57730,14 +57715,14 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4687,
+   "price": 4727,
    "beds": 3,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "The Pointe at Cupertino. 3D TOURS. Call (408) 317-4196",
+   "description": "The Pointe at Cupertino, Cupertino. 3D TOURS. 3 Beds | 1 Bath. Call (408) 317-4196",
    "photos": [
     "https://img.zumpercdn.com/932204046/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -57753,11 +57738,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T02:23:04+00:00",
-   "last_seen": "2026-12-21T02:23:04+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
      "price": 4687,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4727,
      "source": "zumper"
     }
    ],
@@ -58374,16 +58364,17 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 4617,
+   "price": 4659,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Bristol Commons, Sunnyvale. 3D tour. Call (408) 317-4236.",
    "photos": [
-    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/932198560/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vl2z6lc007eu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6885970b-ed0f-41f9-aeb3-c8b4feca7dff&mid=d9afe701-63d0-49a5-9a1d-93c5a27f6441&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-21T13%3A04%3A41Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
@@ -58397,7 +58388,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -58407,6 +58398,11 @@
     {
      "date": "2026-12-21",
      "price": 4617,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-22",
+     "price": 4659,
      "source": "zumper"
     }
    ],
@@ -59732,6 +59728,106 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4790:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4790,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avalon Silicon Valley, Sunnyvale. SPECIALS. 2 Beds | 2 Baths. Call (408) 585-5885",
+   "photos": [
+    "https://img.zumpercdn.com/487529622/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v9226vc400eg04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8917ee9d-a0bb-4e84-8a9a-aef1c26b0acf&mid=b705826c-c4e4-4a63-9bed-343bbdcc2d6b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-22T18%3A08%3A21Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T20:17:02+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4790,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:3:3895:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3895,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Ranchero, Sunnyvale. 3 Beds | 2 Baths",
+   "photos": [
+    "https://img.zumpercdn.com/942263858/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vy2b6qc70jts04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8917ee9d-a0bb-4e84-8a9a-aef1c26b0acf&mid=b705826c-c4e4-4a63-9bed-343bbdcc2d6b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-22T18%3A08%3A21Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-22T20:17:02+00:00",
+   "last_seen": "2026-12-22T20:17:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 3895,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
