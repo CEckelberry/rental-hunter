@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-23T14:28:11+00:00",
+  "last_run": "2026-12-23T17:15:17+00:00",
   "last_counts": {
-   "raw": 82,
-   "new": 10,
-   "updated": 21,
+   "raw": 5,
+   "new": 1,
+   "updated": 2,
    "delisted": 0
   },
-  "active": 36
+  "active": 35
  },
  "listings": [
   {
@@ -1514,8 +1514,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5436c0044df854825fd1a51ea212c11e-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e64c8c8cf743f78294f66a918c864b58-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f3f0233eb73b5e96224aa300418ff0f1-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e6b6cfe5676a3a3140a43a6989bc3d5e-full.jpg",
-    "https://img.zumpercdn.com/938678244/1280x960?fit=crop&h=592&w=888"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e6b6cfe5676a3a3140a43a6989bc3d5e-full.jpg"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/vptIYnh5F_pW2FoEEh9DWQ~~/AAPDZhA~/ykV1z0VFZRYPl8nPYYDriSxV40PatiW5tgan171FSO8ziVdP9e4l3lqjW-lqIL6csMCmAlvjlN1v7YQYGdpRGIFnaotLQMQX46SIQYmQOxiydKprTVLIHJ04o_gGXIK-NUNPUr6Hgjmzs3bROtv720GSC2LuuSrjlMg2wylr0uodYaCKU3HR6mb6Pf8Ioq4H5R4CCRSCUCT--g8i5VBjF9J8amBjKMO0zAorSnnQwZYSSuWKKCerNAf4kWsg_kOUiXwAND7cnrFqXHiDiF5PdrFypi1HVum23nbrRVSkiCK0v-ALQj1D17NyN6k7yASVpnboHNij7nfvKGEexniG4WWGDRwY4GkFlqDXmRz-NvKTewuUr5Af9c0sSgzoYgADYI-tXhxkh4n_5XBmewo5zA~~",
@@ -1532,7 +1531,7 @@
    "lat": 37.464324851603,
    "lon": -122.227324684282,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-16T14:18:13+00:00",
+   "last_seen": "2026-12-23T17:15:09+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -4085,141 +4084,6 @@
     "size": 4.0
    },
    "scored_price": 6500,
-   "notified": true
-  },
-  {
-   "key": "458 poppy pl||mountain view",
-   "address": "458 Poppy Pl",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 6200,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "$6,200 \u00b7 3 Beds | 2 Baths",
-   "photos": [
-    "https://img.zumpercdn.com/943237661/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/fdSRKl-gY-CNbDk4EQrTnA~~/AAPDZhA~/w5pxDlm2naMkxVl-3N2FV1e-EzvqX7W3j86iqA2bd6BVgfsfNKztQ5mpo4PTEYY4SlGe-dJhHqwFm5xWBgLm14cOJP77tBm5FX1nnUWrrtOIRYQfq2Lij0Td5K4JqN0Zhnhju5GFKFmbBF3h0InSSpexkYWw0znRq1zo73ng4BH1jpu7xMqNPPZwW6HGpKzom6oQfszwG21KXo4H_wePxIDvm1SLm6VYxaFwQnJKG-XqqzF_auzGjjURtiNPy0oigxnnKsY4ta0K7AOuKvqjYPSCHA0ZOHPEycFYPoJqVw4nIyfz_logzYsJMSSe0JAVGNyu31btYJBmA75qLV6K9yWYAciRjsEJ9S29AKa2vKLVQzI2m4s5xa7zhs4ZTWzYmTMJTcfdwzpF7FNW2nE4Ov1QZYRBXT5XHkeppF8qU7U~"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": 37.402563499901,
-   "lon": -122.083336405831,
-   "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-22T23:15:46+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 6200,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "sq ft not listed",
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.7,
-    "freeway_name": "US 101",
-    "arterial_meters": 349,
-    "arterial_name": "North Shoreline Boulevard",
-    "rail_meters": 516,
-    "street_name": "Montecito Avenue",
-    "street_class": "residential",
-    "street_lanes": "2",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description, so there is no evidence. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo. The two-story gray house looks tidy, with a mowed lawn and young trees, but that says little about the interior. Capped at 5.",
-    "yard": 5,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3-bed, 2-bath two-story house in Mountain View with an attached garage and a grassy front lawn, listed at $6,200 with almost no detail. It could suit Cole and Mia if the pet policy, yard and interior check out, but there is too little information to judge yet.",
-    "pros": [
-     "Looks like a detached single-family house, not an apartment complex",
-     "3 bed / 2 bath meets the bedroom requirement",
-     "$6,200 is within the normal Mountain View range",
-     "Residential street with 2 lanes and a 25 mph limit, not a cul-de-sac but quiet in character",
-     "Corner-lot look with a front lawn and mature trees",
-     "Attached garage"
-    ],
-    "cons": [
-     "Pet policy not stated",
-     "Square footage not stated, so 1200+ sq ft is unconfirmed",
-     "No interior photos, so kitchen and condition are unknown",
-     "No visible fenced backyard, so yard usability is unknown",
-     "US 101 is about 0.7 mi away, which may bring some noise",
-     "North Shoreline Blvd is about 350 m away",
-     "Rail line about 500 m away may add some noise",
-     "Not a cul-de-sac",
-     "Availability date not given"
-    ],
-    "red_flags": [
-     "Listing is extremely thin: one exterior photo and just a price/bed/bath line",
-     "Pet policy unknown, so dog acceptance and any weight limit need confirming"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and pet rent?",
-     "Is there a fenced backyard, and how big is it?",
-     "What is the square footage?",
-     "Can you share interior photos, especially the kitchen?",
-     "What is the move-in date, and can it be around Feb 1?",
-     "What is the lease length, and are 12 months available?",
-     "Is it a detached single-family home?",
-     "How much road, freeway or train noise is there from US 101, Shoreline Blvd or the rail line?",
-     "Which utilities are included?",
-     "Can we tour in person before paying any deposit?"
-    ],
-    "v": 3
-   },
-   "score": 62.3,
-   "breakdown": {
-    "quiet_location": 18.0,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 5.0,
-    "walkability": 5.0,
-    "price": 7.9,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 2.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6200,
    "notified": true
   },
   {
@@ -10632,6 +10496,91 @@
    },
    "scored_price": 2500,
    "notified": false
+  },
+  {
+   "key": "458 poppy pl||mountain view",
+   "address": "458 Poppy Pl",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6200,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Bright clean 3 bedroom 2.5 bath home with update kitchen in the desirable area. Enjoy an open living room/dining room space, inside laundry, central heating, newer appliances, backdoor leads to patio/ backyard area-perfect for entertaining and outdoor lounging. Just moments from Stevenson Park, Theuerkauf & Stevenson Elementary Schools, Caltrain station and downtown, Crittenden Middle Schools, Rex Manor Tot Playground and conveniently located near all that Silicon Valley has to offer, just a short drive to from Google, Linkedln, Apple, and only 1.5mi to downtown Mountain View. Sorry no pets or smoking allowed. \n\nRental Application Requirements:\n\nMinimum gross household income of 2.5 times the monthly rent.\n\nMinimum credit score of 670.\n\nMinimum of two years of verifiable rental history or mortgage payment history, or acceptable alternative documentation where applicable.\n\nApplicants should generally be prepared to begin their lease within 30 days of submitting their application. Longer timeframes may be considered depending on property availability and owner approval.\n\nVerifiable employment and/or proof of qualifying income.\n\nAll prospective occupants 18 years of age or older must submit a separate rental application.\n\nAll applications are subject to credit, background, income and rental history screening in accordance with applicable laws.\n\nApplicants must provide all required supporting documentation to complete the screening process.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/b0f24a3815a200a05fd7430e22eb8a20-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b0f24a3815a200a05fd7430e22eb8a20-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8817b8fce0c96085eed3411fb67bc4ad-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/52dea4db731217ebfc510fdf98864544-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e274ab507834aa7c8d0f47fef6738c4f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c01c131565e4db9a581984f893c724a5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/05ac6a215fea9d00279d0f75ad1bb656-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5efccc7f0146bb49f292d36eae6f520-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6e7e2127b427bb861ddffe09b761d1d8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ae9f7ee654319b191838f8cf984f6147-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/931ea95c0b940b01d45ba3cd14b35b52-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1839268b53f4678b93add7875a086b4d-full.jpg",
+    "https://img.zumpercdn.com/943237661/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/fdSRKl-gY-CNbDk4EQrTnA~~/AAPDZhA~/w5pxDlm2naMkxVl-3N2FV1e-EzvqX7W3j86iqA2bd6BVgfsfNKztQ5mpo4PTEYY4SlGe-dJhHqwFm5xWBgLm14cOJP77tBm5FX1nnUWrrtOIRYQfq2Lij0Td5K4JqN0Zhnhju5GFKFmbBF3h0InSSpexkYWw0znRq1zo73ng4BH1jpu7xMqNPPZwW6HGpKzom6oQfszwG21KXo4H_wePxIDvm1SLm6VYxaFwQnJKG-XqqzF_auzGjjURtiNPy0oigxnnKsY4ta0K7AOuKvqjYPSCHA0ZOHPEycFYPoJqVw4nIyfz_logzYsJMSSe0JAVGNyu31btYJBmA75qLV6K9yWYAciRjsEJ9S29AKa2vKLVQzI2m4s5xa7zhs4ZTWzYmTMJTcfdwzpF7FNW2nE4Ov1QZYRBXT5XHkeppF8qU7U~",
+    "trulia": "https://www.trulia.com/home/458-poppy-pl-mountain-view-ca-94043-19511790"
+   },
+   "sources": [
+    "zumper",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.402563499901,
+   "lon": -122.083336405831,
+   "first_seen": "2026-12-22T23:15:46+00:00",
+   "last_seen": "2026-12-23T17:15:09+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 6200,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.7,
+    "freeway_name": "US 101",
+    "arterial_meters": 349,
+    "arterial_name": "North Shoreline Boulevard",
+    "rail_meters": 516,
+    "street_name": "Montecito Avenue",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6200,
+   "notified": true
   },
   {
    "key": "2798 washington ave||",
@@ -26923,7 +26872,7 @@
    "unit": "",
    "city": "Cupertino",
    "zip": "",
-   "price": 4490,
+   "price": 4498,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -26947,7 +26896,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
+   "last_seen": "2026-12-19T20:15:41+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26967,6 +26916,11 @@
     {
      "date": "2026-12-10",
      "price": 4480,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4498,
      "source": "zumper"
     },
     {
@@ -37411,56 +37365,6 @@
    "notified": false
   },
   {
-   "key": "fp:cupertino:2:4498:",
-   "address": "",
-   "unit": "",
-   "city": "Cupertino",
-   "zip": "",
-   "price": 4498,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Aviare (SPECIALS, total monthly price)",
-   "photos": [
-    "https://img.zumpercdn.com/934289518/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vz2u6zc60ezk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e21a9cfe-490e-4bc8-a0f7-22a0fef5c0a3&mid=c0f83011-fb71-4034-bf6b-c5b384f434f1&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2026-12-10T23%3A49%3A39Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-11T02:28:38+00:00",
-   "last_seen": "2026-12-19T20:15:41+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 4498,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:north fair oaks:2:3150:",
    "address": "",
    "unit": "",
@@ -40459,14 +40363,14 @@
    "unit": "",
    "city": "San Jose",
    "zip": "",
-   "price": 2995,
+   "price": 3000,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
-   "description": "Very unique property! Cute bungalow. Pet OK. secure, clean + huge yard (san jose west)",
+   "description": "$3,000 - 2br - Very unique property! Cute bungalow. Pet OK. secure, clean + huge yard (san jose west)",
    "photos": [
     "https://images.craigslist.org/00101_c5wZVKXfSHu_0ak06b_300x300.jpg"
    ],
@@ -40485,7 +40389,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-23T17:15:09+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40496,6 +40400,11 @@
      "date": "2026-12-21",
      "price": 2995,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-23",
+     "price": 3000,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
@@ -59248,7 +59157,7 @@
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Calderon offers 2 bedroom rentals starting at $4,695/month. Calderon is located at 465 Calderon Ave, Mountain View, CA 94041 in the Old Mountain View neighborhood. See 1 floorplans, review amenities, and request a tour of the building today.",
@@ -59268,7 +59177,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T20:18:09+00:00",
-   "last_seen": "2026-12-21T20:18:09+00:00",
+   "last_seen": "2026-12-23T17:15:09+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -59977,56 +59886,6 @@
      "date": "2026-12-22",
      "price": 1820,
      "source": "apartments"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:sunnyvale:2:4077:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4077,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Reed Square, Sunnyvale. 3D TOURS. 2 Beds | 2 Baths. Call (408) 317-4535.",
-   "photos": [
-    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=dd6b7faf-80e5-4a2e-8117-c06d2791684e&mid=e550587f-bcd4-42eb-917d-539e9ee47764&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-22T13%3A01%3A10Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-22T14:18:29+00:00",
-   "last_seen": "2026-12-22T14:18:29+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 4077,
-     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -61151,7 +61010,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Reed Square, Sunnyvale",
+   "description": "Reed Square, Sunnyvale. 3D TOURS. 2 Beds | 2 Baths. Call (408) 317-4535.",
    "photos": [
     "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -61166,9 +61025,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-23T14:23:33+00:00",
+   "first_seen": "2026-12-22T14:18:29+00:00",
    "last_seen": "2026-12-23T14:23:33+00:00",
    "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4077,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-23",
      "price": 4057,
@@ -61232,6 +61096,59 @@
    "walk": {},
    "details_checked": [
     "realtor"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "299 franklin st||redwood city",
+   "address": "299 Franklin St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 3523,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Franklin 299 Apartments offers Studio-2 bedroom rentals starting at $3,523/month. Franklin 299 Apartments is located at 299 Franklin St, Redwood City, CA 94063 in the Downtown neighborhood. See 7 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/1a74c1582fc06349ed26ab17465f7b74-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1a74c1582fc06349ed26ab17465f7b74-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/franklin-299-apartments-299-franklin-st-redwood-city-ca-94063-1150396059"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T17:15:09+00:00",
+   "last_seen": "2026-12-23T17:15:09+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 3523,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
