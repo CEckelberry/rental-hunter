@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-23T02:23:04+00:00",
+  "last_run": "2026-12-23T05:17:02+00:00",
   "last_counts": {
-   "raw": 48,
-   "new": 7,
-   "updated": 9,
+   "raw": 7,
+   "new": 2,
+   "updated": 0,
    "delisted": 0
   },
   "active": 34
@@ -3015,7 +3015,7 @@
    "lat": 37.475647571904,
    "lon": -122.168400544688,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -4951,7 +4951,7 @@
    "lat": 37.399877482729,
    "lon": -122.013336837734,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -7081,7 +7081,7 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "sq ft not listed",
@@ -8577,6 +8577,121 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 4650,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-beautiful-santa-clara/22tk5dyxuT94FrRJFRb3KU",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3500,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful Santa Clara 3-edeoom home",
+   "photos": [
+    "https://images.craigslist.org/00I0I_5IhjXV1L5uV_0CI0pM_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-beautiful-santa-clara/22tk5dyxuT94FrRJFRb3KU"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T05:16:49+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 3500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-23T05:16:59+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one photo, of a patio. It looks pleasant and well kept, but it shows no interior, so quality is capped at 5.",
+    "yard": 6,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A Santa Clara listing for a '3-bedroom home' at $3,500 with one photo of a landscaped, fenced-looking patio and almost no other details. It could suit Cole and Mia only if the basics (pets, size, home type, availability) check out.",
+    "pros": [
+     "Photo shows a private-looking patio with landscaping and a wood fence, which is a usable outdoor space",
+     "Sliding glass doors open onto the patio",
+     "Rent is well under the $7,000 budget"
+    ],
+    "cons": [
+     "Almost no details: no sqft, bath count, property type, pet policy or availability date",
+     "No interior photos, so kitchen and condition are unknown",
+     "The patio may belong to a small unit such as an in-law or backyard cottage rather than a full 3-bed home",
+     "Street and noise level are unknown"
+    ],
+    "red_flags": [
+     "Rent of $3,500 is about 22% below the typical $4,500 low end for a 3-bed in Santa Clara. That is close to, but not past, the 25% threshold, so it is a soft warning only",
+     "Listing text is a single line with a typo ('3-edeoom') and no address beyond the city",
+     "The photo may show a different or smaller structure than a full 3-bed house"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "What is the full address, and is this a whole single-family home, townhouse or condo?",
+     "Are dogs allowed, and are there weight or breed limits for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "What is the square footage, and how many bathrooms are there?",
+     "Is the patio or yard private and fenced, and is it for the sole use of the tenant?",
+     "Is the kitchen updated, and can you share interior photos?",
+     "Is it available around Feb 1, and what lease terms are offered (12 months)?",
+     "Is the street quiet, and is it away from major roads?",
+     "Can we tour in person before any deposit?"
+    ],
+    "v": 3
+   },
+   "score": 46.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 3500,
    "notified": false
   },
   {
@@ -38041,6 +38156,11 @@
     },
     {
      "date": "2026-12-23",
+     "price": 3595,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-23",
      "price": 3579,
      "source": "zumper"
     }
@@ -41199,7 +41319,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T17:20:09+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -56007,77 +56127,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:4098:",
-   "address": "2110-2120 W Middlefield Rd",
-   "unit": "2125",
-   "city": "Mountain View",
-   "zip": "94043",
-   "price": 4098,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "dogs_ok",
-   "available_date": "",
-   "description": "MOVE-IN BONUS: Move in during the month of December, get FEBRUARY 2027 RENT FREE! (after 1 month move in; upon approval based on application requirements) \n\nCompletely remodeled 2BD townhouse is located in a well-maintained community with a large pool in the heart of Mountain View. Just minutes away from Google, Yahoo, Microsoft, LinkedIn l and other major technology employers!\n\nTERMS: \n4,095 - monthly rent / 12-month lease (included: 1 designated parking space, water, sewer, and trash)\n1,500 - deposit\n500 - pet deposit\n50 - monthly pet rent \n\nThis unit is renovated with a new kitchen, new hardwood floors, full-sized bathtub & shower upstairs, half bath downstairs, and brand new appliances, including a dishwasher, stove, and refrigerator. The living room and bedroom have brand new flooring, with ample closet spaces for storage. There is a large patio area in the front and another larger patio area outside facing the pool. Perfect for entertaining guests. Parking includes one designated carport space, and one uncovered parking space.\n\nLocated directly across the street from Monta Loma Plaza, which includes stores and services such as: Safeway, Starbucks, Western Union Bank, and more. Other nearby shopping centers include the San Antonio Center and Rengstorff Center, with stores and services such as Costco, UPS, Walmart, Trader Joes, and 24 Hour Fitness.\n\nWorking in the Mountain View area or Stanford / Palo Alto area? Easy commute by car or public transportation! Major Silicon Valley tech companies such as Google and LinkedIn are just a short drive from the property. This apartment has a strong sense of community among the neighbors and perfect for young professionals, couples, or anyone looking for a new home!\n\nSimilar photos but may not be exact.",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-cc_ft_1152.jpg",
-    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-rentals_large_1200_1200.webp"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vf2l6gch0wgp04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=2a0d103f-c651-4629-88e8-2e339cb694c3&mid=6295c222-6058-4b29-9c25-75e09215b701&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-19T23%3A39%3A59Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60",
-    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=92e63fd1-f819-11f1-a0eb-c67d59eeec49&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
-   },
-   "sources": [
-    "zumper",
-    "hotpads"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "price": 4069,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-09",
-     "price": 4101,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-15",
-     "price": 4095,
-     "source": "hotpads"
-    },
-    {
-     "date": "2026-12-20",
-     "price": 4098,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:4178:",
    "address": "Central Park at Whisman Station",
    "unit": "",
@@ -58277,7 +58326,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -58332,7 +58381,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -60004,56 +60053,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:3595:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3595,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vr2m6zca0xok04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8bfc8edc-4d7d-4e04-ba08-7eec340c5d2f&mid=923f8151-81fe-4cd5-b3cb-403bb70cef47&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2026-12-22T23%3A49%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-23T02:22:29+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-23",
-     "price": 3595,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "230 - atherton park forest||menlo park",
    "address": "230 - Atherton Park Forest",
    "unit": "",
@@ -60161,35 +60160,62 @@
   },
   {
    "key": "fp:mountain view:2:4095:",
-   "address": "",
-   "unit": "",
+   "address": "2110-2120 W Middlefield Rd",
+   "unit": "2125",
    "city": "Mountain View",
-   "zip": "",
+   "zip": "94043",
    "price": 4095,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
+   "property_type": "apartment",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "",
+   "description": "MOVE-IN BONUS: Move in during the month of December, get FEBRUARY 2027 RENT FREE! (after 1 month move in; upon approval based on application requirements) \n\nCompletely remodeled 2BD townhouse is located in a well-maintained community with a large pool in the heart of Mountain View. Just minutes away from Google, Yahoo, Microsoft, LinkedIn l and other major technology employers!\n\nTERMS: \n4,095 - monthly rent / 12-month lease (included: 1 designated parking space, water, sewer, and trash)\n1,500 - deposit\n500 - pet deposit\n50 - monthly pet rent \n\nThis unit is renovated with a new kitchen, new hardwood floors, full-sized bathtub & shower upstairs, half bath downstairs, and brand new appliances, including a dishwasher, stove, and refrigerator. The living room and bedroom have brand new flooring, with ample closet spaces for storage. There is a large patio area in the front and another larger patio area outside facing the pool. Perfect for entertaining guests. Parking includes one designated carport space, and one uncovered parking space.\n\nLocated directly across the street from Monta Loma Plaza, which includes stores and services such as: Safeway, Starbucks, Western Union Bank, and more. Other nearby shopping centers include the San Antonio Center and Rengstorff Center, with stores and services such as Costco, UPS, Walmart, Trader Joes, and 24 Hour Fitness.\n\nWorking in the Mountain View area or Stanford / Palo Alto area? Easy commute by car or public transportation! Major Silicon Valley tech companies such as Google and LinkedIn are just a short drive from the property. This apartment has a strong sense of community among the neighbors and perfect for young professionals, couples, or anyone looking for a new home!\n\nSimilar photos but may not be exact.",
    "photos": [
-    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5a32da0e30516af5ed2a3dbd27b08f49-rentals_large_1200_1200.webp"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8bfc8edc-4d7d-4e04-ba08-7eec340c5d2f&mid=923f8151-81fe-4cd5-b3cb-403bb70cef47&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block1&bsft_ek=2026-12-22T23%3A49%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+    "zumper": "https://links.zumper.com/z/vt2j6xcs04gs04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=8bfc8edc-4d7d-4e04-ba08-7eec340c5d2f&mid=923f8151-81fe-4cd5-b3cb-403bb70cef47&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block1&bsft_ek=2026-12-22T23%3A49%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60",
+    "hotpads": "https://hotpads.com/2110-2120-w-middlefield-rd-mountain-view-ca-94043-1zzzvph/2125/pad?nid=92e63fd1-f819-11f1-a0eb-c67d59eeec49&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-23T02:22:29+00:00",
+   "first_seen": "2026-12-02T02:41:54+00:00",
    "last_seen": "2026-12-23T02:22:29+00:00",
    "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 4069,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4101,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-15",
+     "price": 4095,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-20",
+     "price": 4098,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-23",
      "price": 4095,
@@ -60299,6 +60325,60 @@
    ],
    "status": "filtered",
    "filter_reason": "apartment complex (listing text)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1 vista montana|1417|san jose",
+   "address": "1 Vista Montana",
+   "unit": "1417",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5404,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1426,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Elegance and Grace at Domain Apartments\n\nDomain Apartments is located in San Jose/Silicon Valley, home to the world's leading technology companies. This community is minutes from the Tasman Light Rail conveniently close to major freeways. With shopping and restaurants just outside your door, Domain Apartments is where you want to be. Our stunning apartments feature 9-foot ceilings, beautiful kitchens with granite counters and in-home washer and dryers. Residents can work out in our cutting-edge fitness center, mingle in the indoor/outdoor resident lounge or relax in one of the poolside cabanas. This is the perfect place to call homethis is your Domain.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/9e2b8c4373f5726cef32bd943b33043c-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/9e2b8c4373f5726cef32bd943b33043c-p_d.jpg",
+    "https://click.mail.zillow.com/f/a/qPT-k1H_bFr8i2rDiZjybA~~/AAAAARA~/0jF1O4493mM9DkzeERRiJUC7ncA2_jtbbkmISL_VDHMZ72MPLoibAGXjA9Q6g3wesJ9pk4rOGOajkl7L6_DjcPCRqEFdVR_lwxqP2rwGhnogivJymU1sHcpr64BZHyBLKuBgoUysfwyC-uMh6i9i_g~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fdomain-apartments%2F5Xj7Kj%2F%3Fz%26rtoken%3Dfec146b1-5af7-4689-af50-27564b4ff8d0%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612230405231ca4c7ab77d80891%26utm_medium%3Demail%26utm_content%3Dforrentimage"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/LgzrBo9MniFsoYliVx66sg~~/AAAAARA~/0BdrCUMAJ6SmNUEZFdnUGW1H0EDYlACTAKWhPc3PpBiqgv_Io55OgvyOWY5k32PUA9GfuzjOkJSrpn0atEOrjyJqpoNHKF7Ha1mw3l6acpo-TlBbHgy-JSEp6KHX6AB1FeaaJOeIIvuakzdE6YUZkQ~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fdomain-apartments%2F5Xj7Kj%2F%3Fz%26rtoken%3Dfec146b1-5af7-4689-af50-27564b4ff8d0%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612230405231ca4c7ab77d80891%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T05:16:49+00:00",
+   "last_seen": "2026-12-23T05:16:49+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 5404,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
