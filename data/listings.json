@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-23T20:16:56+00:00",
+  "last_run": "2026-12-23T23:16:48+00:00",
   "last_counts": {
-   "raw": 14,
-   "new": 4,
-   "updated": 6,
+   "raw": 8,
+   "new": 5,
+   "updated": 0,
    "delisted": 0
   },
-  "active": 34
+  "active": 36
  },
  "listings": [
   {
@@ -7807,7 +7807,8 @@
    "photos": [
     "https://photos.zillowstatic.com/fp/ac0fe5deae6048dbd7d4077557c80706-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/ac0fe5deae6048dbd7d4077557c80706-p_d.jpg",
-    "https://img.zumpercdn.com/943333921/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/943333921/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/943333921/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/LTPtm7X7X7qPw-vJz8yp7w~~/AAAAARA~/xz88moSjtQI42U-kSEH6Amlap5FPx-NgNrnfM2Wm8KqidN5Zj8MVS-yqKI5yS8KCxfQ7i3cVtc1pIBDR0j7BjBMgA3LaqybxF4ni2FK9UrEYOFPkjzJaDfhbUSONk10fPtt1oUPgtqOzWvDmDph6gkqUOsniUbX8jaUc-603cqk~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F121043020_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dadfd25a1-295c-4a4a-a6ff-d4e9194e6f0d%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261217082515763cb73365a08d61%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-5CXw52H5B575cv8Em7rRX5_",
@@ -7824,7 +7825,7 @@
    "lat": 37.38178001454,
    "lon": -122.051943588886,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -9073,6 +9074,123 @@
    "notified": false
   },
   {
+   "key": "fp:santa clara:3:4900:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Spacious 3 bedroom in Santa Clara close to Central Park",
+   "photos": [
+    "https://img.zumpercdn.com/943355002/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/tYv1KIwEBqW6uiCv58KUoA~~/AAPDZhA~/BuEQh5yUrgwogZAw7g-21Nfe_jaOHSiFZOZw0mKj87PAw_h2AS8UHa07x0Ag6icIwOLoHl_3llzO8WF5zSrU9VSBvzqfHpASXvYswfqWZfOkcAkD8PU-rAv4EgyySlImdD5jylpvFfKALljRgY9bF6isg59x6sFi4neIrYSwNQp7bUZA1Av_SGAKWUANhdvTjULui3h5kPzpj0NtRwhVp8etAac9zssD2RV4xkocia38zKwl280UfyvgkXHp--Ua7vbtBXvy4eNVjAv83FMMIPtBRLzPr-Yh7CpIPqBgecst4EZMZHA3s1uVnCkZVLAj0qFhyM2ov_MWHorVXod64-3XGslhxAxJweQ5J5EZ70rFiPLX1MeIHOsiPppofjho"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 4900,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description of the kitchen, so neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "The one photo is a bedroom with new-looking carpet, clean walls and older wood closet doors. That is only a partial view, and the description is one line, so I'm keeping it at 5.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3 bed, 2 bath rental in Santa Clara near Central Park, listed at $4,900 by Cal-Western Property Management, with just one bedroom photo and a one-line description. It could suit Cole and Mia on price and bedroom count, but the home type, yard, pet policy and kitchen are all unknown.",
+    "pros": [
+     "$4,900 is within the normal range for a 3-bed in Santa Clara",
+     "3 bedrooms and 2 baths",
+     "Near Central Park, which could be good for walks with Willy",
+     "Managed by a property management company, and the photo watermark has a phone number",
+     "Bedroom has fresh-looking carpet"
+    ],
+    "cons": [
+     "Property type unknown, could be an apartment or condo",
+     "No yard info",
+     "Pet policy not stated",
+     "No square footage",
+     "No kitchen photo or description",
+     "Availability date not given",
+     "Street and traffic conditions unknown"
+    ],
+    "red_flags": [
+     "No pet policy stated, so Willy (~50 lb) is unconfirmed",
+     "Unclear whether this is a single-family home or an apartment unit"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
+     "Is this a single-family home, townhouse, condo or apartment unit?",
+     "Is there a yard or patio, and is it fenced?",
+     "What is the square footage?",
+     "Can we see the kitchen and the rest of the home, in photos or in person?",
+     "Is it available around Feb 1, and what lease terms are offered?",
+     "Is the street quiet, and how close is it to major roads or freeways?"
+    ],
+    "v": 3
+   },
+   "score": 43.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 5.0,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 10.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 4900,
+   "notified": false
+  },
+  {
    "key": "fp:palo alto:3:3109:",
    "address": "",
    "unit": "",
@@ -10255,6 +10373,134 @@
     "scam_penalty": -10.0
    },
    "scored_price": 3120,
+   "notified": false
+  },
+  {
+   "key": "331 w evelyn ave||mountain view",
+   "address": "331 W Evelyn Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 6085,
+   "beds": 3,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/636526114/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/vjh8VIqb1_2ewi4t7w16sA~~/AAPDZhA~/hbOowyEsSibPIkRRI4uFwKcoxzKZ0ZMRSndp9SPxArtL_lAG3KOLnIXKjEy1PzQZTmZ8tBUad9gKFIE6zAzJmayicWLOztR9QYD4tng3CWJwOvLCUv1DzIVe4mSXnYr30RFhrDzuyPwSE1TrpX3m4uxN-GFRgEIq1w8WT3p_E8vKYrYWDLdaynt1y5Hucswd8TuSIS2yTuEVwAmIR48VmsYhB40BG2Asca82qCvQ0lhHUcL7OSXgQpN8DIS-sGCXzVcXxbEKQzVoAVkkvBnMd7CSuAmHjpNOXAnLNfTJUwxYzuuePuinhjFUaHm4s1itpb8bXjAA8Z0ROvWY8Pr-sOtRJsnFJccoAVGfJu4IMeQ235mdlWMa41uYMA9cDGW7I-2ie7pKN9tlf4rT9Kur3g~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.392498659268,
+   "lon": -122.07282240127,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 6085,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.24,
+    "freeway_name": "CA 85",
+    "arterial_meters": 100,
+    "arterial_name": "Central Expressway",
+    "rail_meters": 66,
+    "street_name": "West Evelyn Avenue",
+    "street_class": "secondary",
+    "street_lanes": "4",
+    "street_maxspeed": "35 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo showing a modern stucco townhome facade in good shape. The interior is unseen, so capped at 5.",
+    "yard": 0,
+    "yard_type": "none",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 3-bed, 3-bath multi-level townhome in a newer-looking stucco development in Mountain View, listed through Belong at $6,085/mo. Its position near CA 85, Central Expressway and rail makes it a poor fit for a quiet-street search, and it has no visible yard.",
+    "pros": [
+     "3 bedrooms and 3 baths",
+     "Townhome in a newer-looking development with a tidy exterior",
+     "Rent of $6,085 is within the normal Mountain View range",
+     "Managed by Belong, a known property management company",
+     "Mountain View location with likely decent walkability"
+    ],
+    "cons": [
+     "Only 0.24 mi from CA 85 and about 100 m from Central Expressway",
+     "Rail line only about 66 m away, so likely noise",
+     "Street is a 4-lane secondary road, not a quiet cul-de-sac",
+     "No yard visible, only a small strip of landscaping at the front",
+     "No interior photos, no description and no square footage",
+     "Pet policy not stated"
+    ],
+    "red_flags": [
+     "Very little listing information: no description, no sqft, one exterior photo",
+     "Rail line and expressway very close, so noise is likely a deal-breaker for a quiet-street search",
+     "Pet policy not stated, and townhome communities may have pet restrictions"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
+     "What is the square footage and layout?",
+     "Is there any private outdoor space such as a patio or balcony?",
+     "How much noise comes from the rail line, Central Expressway and CA 85?",
+     "Is it available around Feb 1, and what lease terms are offered?",
+     "Can you share interior photos of the kitchen and living areas?",
+     "Is there a garage or assigned parking, and are there HOA rules?"
+    ],
+    "v": 3
+   },
+   "score": 37.5,
+   "breakdown": {
+    "quiet_location": 1.4,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 6.5,
+    "yard": 0.0,
+    "walkability": 5.0,
+    "price": 8.2,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6085,
    "notified": false
   },
   {
@@ -14490,7 +14736,7 @@
    "lat": 37.355082721284,
    "lon": -121.966299701424,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-18T20:16:14+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -60292,7 +60538,8 @@
    "photos": [
     "https://photos.zillowstatic.com/fp/60ebf5b66971393bcfcf8f1a36854ea8-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/60ebf5b66971393bcfcf8f1a36854ea8-p_d.jpg",
-    "https://img.zumpercdn.com/943262963/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/943262963/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/943262963/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/qCMD9RE5St7qeQB1tfETug~~/AAAAARA~/kzfkeUHbPJAI221EAu3E74_Nf-6HKAij23zDcc7Nd2jP8_GuxUHoWLRA2u_ZT3aTr3aFUnee9dcTLX_Q8M9rm9QO1VZSR7CNFVUzGGhRZa2TXgo1jnddE5m-VwFPtnDMfdMcFmpqM8z4u7RhkzuCzw~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19598180_zpid%2F%3Frtoken%3D81268f17-d15a-408e-88cb-4b2e5a7622b7%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122220455626d134e4a913bf40%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hJQVF2sE6ZhdbHaeRRp5DB_",
@@ -60309,7 +60556,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -61394,6 +61641,159 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "707 continental cir||mountain view",
+   "address": "707 Continental Cir",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 3213,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Americana Apartments offers 1-3 bedroom rentals starting at $3,217/month. Americana Apartments is located at 707 Continental Cir, Mountain View, CA 94040. See 18 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/dbfef430b1ac1e21391f14ef34ed84c6-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dbfef430b1ac1e21391f14ef34ed84c6-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/o-WSsndCTTkjrlbqdNMoKQ~~/AAAAARA~/C0D9ZGcw8FYvBLikqugVaThf-0RFWgFCeobCgNhr_bNt_C1K4QPnSMzy87ASW8OdQk5N2aVGy-W1j6zAF6UWRg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%26alrt%3D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Famericana-apartments-707-continental-cir-mountain-view-ca-94040-1044923283%253Fnav_ids%253Dm%253A1044923283%2526alat%253Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%2526alrt%253D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798014823323"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 3213,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/oZPE-VPobcI6UGvHHeSAPQ~~/AAPDZhA~/-PjmMm9FvXKKQ1o89SauaEXpCU8VzOnJVEJzSEA095vcVj0MbaQ-qI_X2n9d2JqV50LQSzilLlof1kZYdmFM0vB54ok0um7iMGNbED1sbNrrjYLRn04uVR-Yj_eu6pTiiTk3LhQDi03y8O70ndnd8EUiVcGYlX5v1D59Z0FuLJNgdGCyu7KM0xcUsvzwKT-kGUaooFSF5dGZWng0O1g8Oph28gNDP5FYAHIbWNH8RXxQQp3vKkQaYOy16NVOJTpGN62ujWrpozEKyaDJW0kfGyjbPRw66NRvhyKPX0m2K61t971Pa_sUTy1mtlE6fwQSYm5CQOHr7OmDUY03p0XSgP-760pOqz50R_IHIQzdzQNSdQLA8qtIcJXVk3eHNGqW",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 1350,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Duplicate of Clean, Affordable Single Bedroom available for rent that is a 4-minute drive from Santana Row",
+   "photos": [
+    "https://img.zumpercdn.com/926788620/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/oZPE-VPobcI6UGvHHeSAPQ~~/AAPDZhA~/-PjmMm9FvXKKQ1o89SauaEXpCU8VzOnJVEJzSEA095vcVj0MbaQ-qI_X2n9d2JqV50LQSzilLlof1kZYdmFM0vB54ok0um7iMGNbED1sbNrrjYLRn04uVR-Yj_eu6pTiiTk3LhQDi03y8O70ndnd8EUiVcGYlX5v1D59Z0FuLJNgdGCyu7KM0xcUsvzwKT-kGUaooFSF5dGZWng0O1g8Oph28gNDP5FYAHIbWNH8RXxQQp3vKkQaYOy16NVOJTpGN62ujWrpozEKyaDJW0kfGyjbPRw66NRvhyKPX0m2K61t971Pa_sUTy1mtlE6fwQSYm5CQOHr7OmDUY03p0XSgP-760pOqz50R_IHIQzdzQNSdQLA8qtIcJXVk3eHNGqW"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 1350,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1845 palm view pl|211|santa clara",
+   "address": "1845 Palm View Pl",
+   "unit": "211",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 2950,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943366726/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/SxcGFTO1u69cdYpxKN80iw~~/AAPDZhA~/l1oCBk0xiY2rPNWjTkgrt6njR1QJasctGcK0k-q17XC6s-zOQ8ZHJ3RRS7r4tcbhvYCpMPxBcXfpf81KZDBIEi5fGZDJbpLyaJH9ZMwq2W-eyld-BNk47D667iTqDLQQaQvq5edLuRkOAhFRDS5LEEMkH8ovOGHpNm-QHumX67WryK7YWOG1xCIANj4LhqzFiqEQgbfqRB-0g4q0XKiBnBHOla9awIT4UUHKtZNsmHx6LYJnQvCd6NbhSCskq7Fn81gRC4z72fM6LygK9Q5pfHZrbmywIZXHmHKt_3ctOuRwuPhqLFob3we1yhhK52K-RNEI8gnY8ySLduiIkMS80peLqAR9FBkkFCNmaGBHcrHnnX61iX_zyf9C2Wi_WZyO"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-23T23:16:29+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 2950,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
