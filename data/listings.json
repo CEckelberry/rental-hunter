@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-24T02:23:40+00:00",
+  "last_run": "2026-12-24T05:17:19+00:00",
   "last_counts": {
-   "raw": 54,
-   "new": 21,
-   "updated": 10,
+   "raw": 3,
+   "new": 3,
+   "updated": 0,
    "delisted": 0
   },
-  "active": 36
+  "active": 37
  },
  "listings": [
   {
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -985,7 +985,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "No kitchen photo, but the description is detailed: designer kitchen with Bosch gas range, butcher-block counters, stainless appliances and skylights. Sounds updated, though size and storage are not stated.",
@@ -1406,7 +1406,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1698,7 +1698,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1966,7 +1966,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -2241,7 +2241,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2768,7 +2768,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The description calls it a designer kitchen with a Bosch gas range, butcher-block counters, stainless appliances and skylights. No kitchen photo was provided, so this is based on text only.",
@@ -2911,7 +2911,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3310,7 +3310,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -3444,7 +3444,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4047,7 +4047,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4987,7 +4987,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -5424,7 +5424,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos and text show a large kitchen with maple cabinets, granite counters, stainless appliances (French-door fridge), gas cooktop, peninsula and a large pantry. Well equipped and roomy. The finishes are 2010-era rather than brand new.",
@@ -5560,7 +5560,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -5838,7 +5838,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
@@ -5954,7 +5954,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or description shows the kitchen, so there is no evidence either way. Neutral 5.",
@@ -7734,7 +7734,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -7879,7 +7879,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -8129,7 +8129,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -8764,7 +8764,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-23T14:27:17+00:00",
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -9647,6 +9647,121 @@
     "scam_penalty": -10.0
    },
    "scored_price": 3400,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-downtown-sunnyvale-bedroom-15/m6nc47ZBLSrJGyA7tMMgMQ",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 900,
+   "beds": 3,
+   "baths": 1.5,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Downtown Sunnyvale 3-bedroom, 1.5-bath home offers for rent!!",
+   "photos": [
+    "https://images.craigslist.org/00Y0Y_jWif8EfzhgS_0gw0b1_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-downtown-sunnyvale-bedroom-15/m6nc47ZBLSrJGyA7tMMgMQ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T05:16:08+00:00",
+   "last_seen": "2026-12-24T05:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 900,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-24T05:16:27+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence; neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo showing a freshly renovated-looking facade with new landscaping; capped at 5 since the interior is not shown.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3-bed, 1.5-bath house in downtown Sunnyvale shown with one exterior photo and a one-line description. It could suit Cole and Mia if the rent is real, but the price makes that very doubtful.",
+    "pros": [
+     "Looks like a detached single-story house with a fenced side and front landscaping",
+     "3 bedrooms and 1.5 baths match the wanted layout",
+     "Downtown Sunnyvale location is likely walkable"
+    ],
+    "cons": [
+     "Almost no listing information: no sqft, pet policy, availability or interior photos",
+     "Pet policy is unknown",
+     "Yard size and usability are unclear",
+     "Street type and noise level are unknown"
+    ],
+    "red_flags": [
+     "Rent of $900/mo is about 80% below the $4,500-$7,000 range for a 3-bed house in Sunnyvale; likely a typo or a bait listing",
+     "Craigslist listing with minimal text and a polished exterior photo, a classic pattern for copied photos",
+     "Possibly a misprint (e.g. $9,000), so confirm the real price before anything else"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Is the $900/mo rent correct? What is the actual monthly rent?",
+     "Can we tour the home in person before any payment, and who is showing it?",
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "What is the square footage, and is the yard fenced and private?",
+     "Is it available around Feb 1, and what are the lease term and deposit?",
+     "What is the exact street, and is it quiet and away from busy roads?",
+     "Can we see interior photos of the kitchen and bathrooms?"
+    ],
+    "v": 3
+   },
+   "score": 40.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 900,
    "notified": false
   },
   {
@@ -10533,6 +10648,21 @@
     {
      "date": "2026-11-29",
      "price": 5640,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 5300,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-21",
+     "price": 5290,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-23",
+     "price": 5240,
      "source": "zumper"
     },
     {
@@ -24506,33 +24636,49 @@
    "unit": "917",
    "city": "Mountain View",
    "zip": "94043",
-   "price": 4150,
+   "price": 4177,
    "beds": 2,
-   "baths": null,
+   "baths": 2,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "New rental at 905 W Middlefield Rd #917 in Los Altos Hills (from $4.15K). $4,150/mo, 2 beds, 905 W Middlefield Rd #917 Mountain View, CA 94043.",
-   "photos": [],
+   "description": "Enjoy lake and fountain views from this recently renovated 2-bedroom, 2-bathroom ground-floor condo at The Waters of Mountain View. With approximately 998 square feet of living space, this home features a new kitchen, updated bathrooms, luxury vinyl plank floors in the main living area, new carpet, and fresh interior paint. Step onto your deck overlooking the community's lake and fountains, a welcoming spot to relax outdoors.\n\nHome Features:\n- Newly renovated kitchen\n- Updated bathrooms\n- Luxury vinyl plank floors in main living area\n- New carpet and fresh interior paint\n- In-unit washer and dryer\n- Wood-burning fireplace\n- Radiant electric heating in the ceiling\n- Deck overlooking the lake and fountains\n- Rented unfurnished\n\nParking:\n- 1 car detached garage\n- 1 parking permit for the community's open parking lot\n\nCommunity Amenities:\n- Swimming pool\n- Spa\n- Tennis courts\n- Landscaped grounds with lake and fountain features\n\nLocated near Shoreline Boulevard and West Middlefield Road, this home offers convenient access to downtown Mountain View's Castro Street restaurants, cafes, and shopping.\n\nNearby destinations include Shoreline at Mountain View for trails and outdoor recreation, Shoreline Amphitheatre, and the Computer History Museum.\n\nConvenient access to major Silicon Valley employers, including Google and Intuit in Mountain View.\n\nHospitals within an approximately 10-mile radius include:\n- El Camino Health Mountain View Hospital\n- Stanford Hospital\n\nConvenient access to Highways 101, 85, and 237, along with Central Expressway. Downtown Mountain View's Caltrain station is less than one mile away, with connections to Caltrain and VTA light rail.\n\nThe assigned schools currently listed for the property are:\n- Theuerkauf Elementary School\n- Crittenden Middle School\n- Mountain View High School\n\nSchool enrollment and attendance boundaries should be independently verified with the applicable school district. Distances to employers, medical facilities, and transit stations are approximate and may vary by route.\n\nPet Information:\n- One dog weighing 40 pounds or less considered with additional $500 deposit, and pet insurance.\n- No cats\n\nDirections:\nEnter the community from West Middlefield Road, not Shoreline Boulevard.\n\nRENTAL INFORMATION & LEASING POLICIES\n\nLEASE TERM\nAll properties are offered with an initial 12-month lease unless otherwise stated.\n\nSCHEDULE A VIEWING\nZillow: Click \"Request a Tour\" and provide your cell phone number to receive a scheduling link.\n360 Virtual Tour: If unavailable, visit our website.\n Appointments are not scheduled by email.\n\nA GSPM manager or agent will be present for all showings.\n\nAPPLICATION & VIEWING POLICIES\n Applications submitted through Zillow or other third-party platforms will not be processed. If website links are unavailable, search \"Golden State Property Management\" online.\nApplication Fees: Screening fees are collected through GSPM's official application process.\nPayments: GSPM will never request a holding deposit, security deposit, or rent payment before application approval.\nViewing Requirement: Applicants must view the property in person, through our 360 virtual tour, or by video call with an agent before applying, unless a reasonable accommodation is required by law.\n\nSCREENING REQUIREMENTS\nGSPM applies objective screening criteria consistently and in accordance with applicable fair housing laws.\nProperties Renting for $3,000/Month or More:\nMinimum credit score: 710.\nMinimum gross household income: Three (3) times the monthly rent.\nProperties Renting for Less Than $3,000/Month:\nMinimum credit score: 650.\nMinimum gross household income: 2.5 times the monthly rent.\n\nHouseholds With Multiple Adults: Income from all adult applicants is combined. More than half of the adult applicants must meet the minimum credit score (for example, 2 of 2, 2 of 3, or 3 of 4).\nApplicants Without Credit Scores: Applicants without an established credit score may qualify by either:\n1.Providing an approved co-signer who meets GSPM's co-signer requirements; or\n2.Providing all of the following:\noSuccessful completion of GSPM's identity verification process.\noVerified lawful income, combined with any other adult applicants, meeting GSPM's household income requirements.\noEither twelve (12) months of verifiable rental payment history meeting GSPM's rental history requirements, or verified financial reserves equal to at least three (3) months' rent.\n\nCo-Signer Requirements:\nHouseholds that do not meet GSPM's credit or income requirements may qualify with one (1) approved co-signer per household who meets the following criteria:\nMinimum credit score: 720.\nMinimum gross monthly income: Five (5) times the monthly rent.\nMust satisfy GSPM's applicable identity, credit, and rental history requirements.\nFor applicants receiving government housing subsidies, co-signer income requirements are based on the applicant's portion of the rent.\nAll screening requirements are subject to applicable law and reasonable accommodations.\n\nRENTAL HISTORY REQUIREMENTS\nAvailable rental history from the past four (4) years will be reviewed, if applicable.\nNo more than three (3) documented late rent payments within the past twelve (12) months.\nNo outstanding balances owed to previous landlords, excluding debts prohibited from consideration by law.\nNo unresolved property damage charges beyond normal wear and tear.\nNo documented material lease violations remaining unresolved after written notice and an opportunity to cure, where required by law.\nEviction History: Eviction judgments for possession entered against an applicant within the past seven (7) years may be considered, subject to applicable law. Applicants are evaluated individually, and an eviction judgment does not automatically result in denial.\nRental history screening excludes records and debts prohibited from consideration under applicable law.\n\nSOURCE OF INCOME & REASONABLE ACCOMMODATIONS\nGSPM accepts all lawful income sources, including ",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/4b352f2d355de45ecf13ecc198ffd0f4-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/4b352f2d355de45ecf13ecc198ffd0f4-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/df59feaffc33f1a9961cbc99862b33d1-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/8e4fdf3b14813084b96a6fad318252e0-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/860610b10d4af081793a413dfae2e73a-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/5f817a22fc23ceb7faaabfbc4bf74b31-rentals_large_1200_1200.webp",
+    "https://img.zumpercdn.com/932202238/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
-    "hotpads": "https://hotpads.com/905-w-middlefield-rd-mountain-view-ca-94043-snbegy/917/pad?nid=8f33dcfc-ee6e-11f1-8912-ba0a3cec80fe&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/905-w-middlefield-rd-mountain-view-ca-94043-snbegy/917/pad?nid=8f33dcfc-ee6e-11f1-8912-ba0a3cec80fe&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "zumper": "https://links.zumper.com/z/vk246xc40z0m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T20:46:49+00:00",
-   "last_seen": "2026-12-02T20:46:49+00:00",
+   "last_seen": "2026-12-24T02:23:29+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 4150,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 4177,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -24540,7 +24686,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -43731,61 +43879,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4229:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4229,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Reed Square, Sunnyvale. 3D TOURS. Call (408) 317-4535",
-   "photos": [
-    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v02h6fc0033m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=62da5b64-7d03-40b5-9160-f0234f31052c&mid=25c6dde3-31d6-4c5f-a196-08f506b1fa09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-14T13%3A26%3A15Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-14T14:23:52+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-13",
-     "price": 4247,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-14",
-     "price": 4229,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:san jose:2:4234:",
    "address": "",
    "unit": "",
@@ -44173,66 +44266,6 @@
    ],
    "status": "filtered",
    "filter_reason": "880 sq ft < 1200",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "108 bryant st||mountain view",
-   "address": "108 Bryant St",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5240,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1381,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/760811568/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vl2v6vcr01q604?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=974f81a5-41c3-4c73-b25c-2f83e0447a33&mid=0e824954-2a49-484b-bd8b-eafe7f51f4df&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-14T20%3A00%3A50Z&T=email&C=no-fee-listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=412&bsft_lx=59"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-14T20:20:55+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 5300,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-21",
-     "price": 5290,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-23",
-     "price": 5240,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -59782,56 +59815,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:4778:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4778,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Mountain View. SPECIALS. Call (650) 935-7255",
-   "photos": [
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32y6bce04jx04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=3ff2d7ac-5a0d-48dd-be20-cd6d97e245f9&mid=24664573-d6ec-4705-8517-544a1c987390&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-21T23%3A50%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-22T02:21:49+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 4778,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:4118:",
    "address": "Americana Apartments",
    "unit": "",
@@ -61899,7 +61882,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Avalon Mountain View. SPECIALS",
+   "description": "Avalon Mountain View. SPECIALS. Call (650) 935-7255",
    "photos": [
     "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -61914,9 +61897,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-24T02:23:29+00:00",
+   "first_seen": "2026-12-22T02:21:49+00:00",
    "last_seen": "2026-12-24T02:23:29+00:00",
    "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4778,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-24",
      "price": 4775,
@@ -62037,56 +62025,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:2:4177:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4177,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Regency at Mountain View. 3D TOURS. Call (650) 600-0259",
-   "photos": [
-    "https://img.zumpercdn.com/932202238/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vk246xc40z0m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 4177,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:sunnyvale:2:4225:",
    "address": "",
    "unit": "",
@@ -62099,9 +62037,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Briarwood. 3D TOURS. Call (559) 384-3363",
+   "description": "Reed Square, Sunnyvale. 3D TOURS. Call (408) 317-4535",
    "photos": [
-    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/238064278/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/931151096/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v32g6ocs0my004?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
@@ -62114,9 +62053,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-24T02:23:29+00:00",
+   "first_seen": "2026-12-13T14:20:07+00:00",
    "last_seen": "2026-12-24T02:23:29+00:00",
    "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 4247,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-14",
+     "price": 4229,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-24",
      "price": 4225,
@@ -62908,6 +62857,193 @@
    "score": null,
    "breakdown": {},
    "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-bed-bath/tZzKMLZZQkUksSngYEu5L7",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 980,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3-Bed -----------1-Bath",
+   "photos": [],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-bed-bath/tZzKMLZZQkUksSngYEu5L7"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T05:16:08+00:00",
+   "last_seen": "2026-12-24T05:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 980,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No photos or description of the kitchen, so no evidence; neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "No photos and only a bare description; no evidence about condition, finishes or layout, so neutral 5.",
+    "yard": 0,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "unknown",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A nearly empty Craigslist listing for a 3-bed, 1-bath place in Sunnyvale at an implausibly low $980/mo. It tells us almost nothing, and the price points to a likely scam or a mislabeled room rental, so it suits no one until verified.",
+    "pros": [
+     "3 bed / 1 bath matches the desired layout",
+     "Sunnyvale is a target city"
+    ],
+    "cons": [
+     "No photos or real description",
+     "No address, square footage, property type, pet policy, or availability date",
+     "No yard information"
+    ],
+    "red_flags": [
+     "Rent of $980 for a 3-bed in Sunnyvale is roughly 75-80% below the normal $4,500-$7,000 range, a classic bait price",
+     "Description is just filler text ('3-Bed -----------1-Bath') with no details",
+     "Only the city is given as the address, so the home can't be verified",
+     "Could be a single room mislabeled as a 3-bed"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before any payment?",
+     "Is the $980 rent for the whole home or a single room?",
+     "Are dogs allowed, and are there any weight limits or pet deposits?",
+     "What is the property type, square footage, and is there a yard?",
+     "When is it available and what is the lease term?",
+     "Who is the owner or manager and can you verify ownership?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 980,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-bedroom-for-rent/bETZg3UrRcbSDH8C3uK3HU",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 1200,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3-Bedroom For Rent!!! $$$$",
+   "photos": [
+    "https://images.craigslist.org/00Y0Y_jWif8EfzhgS_0gw0b1_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-bedroom-for-rent/bETZg3UrRcbSDH8C3uK3HU"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T05:16:08+00:00",
+   "last_seen": "2026-12-24T05:16:08+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 1200,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The home looks freshly renovated outside, with white board-and-batten siding, new landscaping and a wood fence, but the interior is unknown. Capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bedroom that looks like a renovated single-story house in Sunnyvale, with a very thin Craigslist listing. The $1,200 rent is far too low for the area and looks like bait, so it only suits Cole and Mia if the landlord can prove the listing is real.",
+    "pros": [
+     "Looks like a single-story single-family house with a fenced side area and a driveway",
+     "Fresh exterior and landscaping suggest recent renovation",
+     "3 bedrooms in Sunnyvale"
+    ],
+    "cons": [
+     "No interior photos, square footage, bath count or pet policy",
+     "Description is just \"3-Bedroom For Rent!!! $$$$\"",
+     "Yard size and usability are unknown (side fence and front landscaping only)",
+     "No availability date"
+    ],
+    "red_flags": [
+     "Rent of $1,200 is about 75% below the $4,500-$7,000 Sunnyvale range for a 3-bed house",
+     "Description is minimal and spammy, with dollar signs and no real details",
+     "Craigslist-only listing with no address, only the city",
+     "The photo may be copied from another listing, so a reverse image search is worth doing"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before sending any money?",
+     "Is the $1,200/mo rent correct, and what does it include?",
+     "Are dogs allowed, and is there a weight limit for a 50 lb dog?",
+     "What is the square footage, and how many bathrooms are there?",
+     "Is the yard fenced and private?",
+     "When is it available, and what is the lease term?",
+     "Who is the owner or manager, and can they verify ownership?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 1200,
    "notified": false
   }
  ]
