@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-24T14:18:55+00:00",
+  "last_run": "2026-12-24T17:15:03+00:00",
   "last_counts": {
-   "raw": 44,
-   "new": 13,
-   "updated": 9,
-   "delisted": 0
+   "raw": 19,
+   "new": 6,
+   "updated": 2,
+   "delisted": 1
   },
   "active": 37
  },
@@ -4679,7 +4679,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -10132,6 +10132,127 @@
    "notified": false
   },
   {
+   "key": "1645 alma st||palo alto",
+   "address": "1645 Alma St",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94301",
+   "price": 2250,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1645 Alma St 3-bedroom, 1-bathroom home!",
+   "photos": [
+    "https://images.craigslist.org/00u0u_cOOR7QeZwxL_0gs0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-1645-alma-st-bedroom-bathroom/nj4zr3cuTmVEKdAjW8zRkA"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.434515337129,
+   "lon": -122.14968584505,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 2250,
+     "source": "craigslist"
+    }
+   ],
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-24T17:15:00+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo and the description doesn't mention the kitchen, so there is no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo. The home looks well kept, with a metal roof, fresh stucco and a brick paver driveway, but that says little about the interior. Capped at 5.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A small detached-looking 3-bed, 1-bath house on Alma St in Palo Alto, advertised at an unusually low rent with almost no detail. It only suits Cole and Mia if the listing proves real, and the Alma St location is a concern for the quiet street they want.",
+    "pros": [
+     "Looks like a detached single-family house with a front porch and paved front area",
+     "3 bed / 1 bath matches their needs",
+     "Exterior looks well kept and recently refreshed",
+     "Price is well under their $7,000 budget"
+    ],
+    "cons": [
+     "Alma St runs alongside the Caltrain tracks and is a fairly busy through street, so it is probably not the quiet cul-de-sac they want",
+     "No interior photos and no kitchen information",
+     "Square footage not stated",
+     "Pet policy not stated",
+     "Availability date not stated",
+     "No visible fenced yard, only a front paver area"
+    ],
+    "red_flags": [
+     "Rent of $2,250 is roughly 60% below the typical $5,500-$8,500 for a 3-bed in Palo Alto, a classic too-good-to-be-true scam signal",
+     "One-line description with no details, on Craigslist, where rental scams are common",
+     "No sqft, pet policy or availability date given",
+     "Pet policy unknown, so a weight limit for a 50 lb dog is possible"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Can we tour the home in person before sending any money, and who is the owner or property manager?",
+     "Is the $2,250 rent correct, and what is the lease term?",
+     "Are dogs allowed, and is there a weight limit or pet deposit for a ~50 lb dog?",
+     "Is there a fenced yard or private outdoor space?",
+     "What is the square footage, and what is the kitchen like (appliances, counters)?",
+     "How much traffic or train noise is there from Alma St and the nearby Caltrain tracks?",
+     "When is it available, and can it be ready for a Feb 1 move-in?",
+     "Are utilities included, and what are the deposit and application requirements?"
+    ],
+    "v": 3
+   },
+   "score": 39.4,
+   "breakdown": {
+    "quiet_location": 8.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 2250,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-remodeled-old-mountain/qus5G6BFSH6bbUB8iTw78u",
    "address": "",
    "unit": "",
@@ -10643,7 +10764,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -10925,7 +11046,7 @@
    "lat": 37.402563499901,
    "lon": -122.083336405831,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -11579,16 +11700,30 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Americana Apartments, Mountain View. Specials.",
+   "description": "For more information and a tour, Please call OMarshall, Inc. \n\n2306 Jane Lane\nMountain View, CA 94043\n\nThis lovely 3-bedroom, 2-bath ranch-style home is nestled in the beautiful Thompson neighborhood. It's recently updated with new laminate flooring, updated bathroom vanities and fixtures, blinds, new kitchen sink, counter tops and backsplash, new roof, and has been freshly painted. The backyard boasts lavish green trees and grass, making it perfect to enjoy a warm weekend with friends and family. Rounding out the home is a 1-car garage and storage shed. Easy access to freeways, restaurants, shopping centers, parks, and schools. Tenant pays all utilities. \n\nRenters Insurance Required, proof of income required for application.\n\nRent: $5,000 per month\nSecurity Deposit: $5,000\n\nOMarshall, Inc.\n683 Jenevein Ave\nSan Bruno, CA 94066\nDRE# 02066937\n\nA charming Ranch Style Home in a Great Location!\nOne year Lease\nRenters Insurance Required\nTenant pays all utilities",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/cd373f86bfbbe8d155370af5ab9ed092-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cd373f86bfbbe8d155370af5ab9ed092-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/255595c9eca41b74b657f74f35b3664f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ad6ac760cfc3e67548a5853e8f7ebd39-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d7bc02bd1f705c70cb3954bb8b24edce-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8659b1a8328a303d346328d4cd5de014-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ec720b9af3b5c1cf28c62d56e5b8da56-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e83ff5dd2eb8da73848d1841ce313851-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6123b1bc9a8eaf0362c84caaf2e713f5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0ad53c1f216c63d1ff39bda6269ab1a0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/244101ab3a22bde9e9eaeceecc0e1bb4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5c214b9e05a8555122bb1ae9a3fa4cc0-full.jpg",
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/927594473/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/73isWkJs1-iFMB0DhsnieA~~/AAPDZhA~/vyVUnSSVtXKUqbwMn7btA8nLoWBTATWi-FcuFp93tXa6U0hMfNnH1nCN-OmKnDg3se7bYkfBDOZDcVGW6jOvunBtg7PnxKSuRLnDG0IcJoEz2cBhXrEFc2dJ6PuyphNyZeOZ_cS0F4f4gLIAwvD7r9Hbwd9AgqCPJ5gHuqYCbWVBwnuKhIwFGMxM94RVJwWaPFnr1oZesiW319k7Ah1mVHTGlu1p6C2Hm2YKD1XL31qsXMbG7YadXsaqrGCOms_vxW1r4GMoAcyBaQQ4Jl-tL4w32ar23H0ytTWbED0aQHCYFrMnI5zxTOJGHev4C9Y6BeKXfMR3kef-av2ya7fJXZrrRSKfNt6bvGAzC-PCuiSmCwgmGrrjRYhm_4EaGTfc45-PPiZt4bIWoEVf3AWJIA~~"
+    "zumper": "https://clicks.zumper.com/f/a/73isWkJs1-iFMB0DhsnieA~~/AAPDZhA~/vyVUnSSVtXKUqbwMn7btA8nLoWBTATWi-FcuFp93tXa6U0hMfNnH1nCN-OmKnDg3se7bYkfBDOZDcVGW6jOvunBtg7PnxKSuRLnDG0IcJoEz2cBhXrEFc2dJ6PuyphNyZeOZ_cS0F4f4gLIAwvD7r9Hbwd9AgqCPJ5gHuqYCbWVBwnuKhIwFGMxM94RVJwWaPFnr1oZesiW319k7Ah1mVHTGlu1p6C2Hm2YKD1XL31qsXMbG7YadXsaqrGCOms_vxW1r4GMoAcyBaQQ4Jl-tL4w32ar23H0ytTWbED0aQHCYFrMnI5zxTOJGHev4C9Y6BeKXfMR3kef-av2ya7fJXZrrRSKfNt6bvGAzC-PCuiSmCwgmGrrjRYhm_4EaGTfc45-PPiZt4bIWoEVf3AWJIA~~",
+    "trulia": "https://www.trulia.com/home/2306-jane-ln-mountain-view-ca-94043-19507927"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "trulia"
    ],
    "alert_kinds": [
     "search",
@@ -11597,7 +11732,7 @@
    "lat": 37.40861238404,
    "lon": -122.094476891545,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -11644,55 +11779,11 @@
     "dead_ends": 0
    },
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "trulia"
+   ],
    "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No photos or description show the kitchen, so there is no evidence either way. Neutral score.",
-    "overall_quality": 5,
-    "quality_notes": "No description and no photos provided, so condition, finishes and light cannot be judged. Neutral score.",
-    "yard": 0,
-    "yard_type": "unknown",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "unknown",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A 3bd/2ba rental at 2306 Jane Ln in Mountain View for $5,000/mo, with no description, photos, square footage, property type or pet policy. The location data suggests a quiet residential two-lane street, so it could suit Cole and Mia if the home turns out to be a house or townhome that allows dogs.",
-    "pros": [
-     "Rent of $5,000 is well within the $7,000 budget and normal for a Mountain View 3-bed",
-     "3 bed / 2 bath matches the requirement",
-     "Residential two-lane street, not a through arterial",
-     "US 101 is 0.7 mi away and Central Expressway about 645 m away, so likely not directly on a busy road"
-    ],
-    "cons": [
-     "No description or photos, so nothing is known about the kitchen, condition or yard",
-     "Pet policy not stated",
-     "Square footage and property type unknown, could be an apartment or unit in a complex",
-     "Not a cul-de-sac",
-     "Central Expressway and the rail line are within roughly 650-680 m, so some noise is possible",
-     "No availability date given"
-    ],
-    "red_flags": [
-     "Listing is essentially empty, so it cannot be verified that it meets the requirements (dogs, yard, 1200+ sq ft, not an apartment complex)"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Is this a single-family home, townhome, condo or unit in a complex?",
-     "Are dogs allowed, and is there any weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
-     "Is there a yard or patio, and is it fenced?",
-     "What is the square footage?",
-     "When is it available, and can it be ready for a Feb 1 move-in?",
-     "Can you share photos of the kitchen and interior, and is a viewing possible?",
-     "What is the lease term and which utilities are included?"
-    ],
-    "v": 3
-   },
+   "ai": {},
    "score": null,
    "breakdown": {},
    "scored_price": 5000,
@@ -25858,7 +25949,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -32778,7 +32869,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -40576,7 +40667,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -50683,7 +50774,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -56906,21 +56997,25 @@
    "description": "Multiple Tour Options Available Self-Guided, Virtual, and Video Tours Available. There's no wrong way to kick back at Americana Apartments in Mountain View, CA. Find comfort in our spacious, newly renovated one, two and three bedroom apartments for rent. Here, you'll find modern, resort-style amenities on a sprawling estate. And for the few hours a day that don't count as leisure time, we're neighbors with just about every tech company in the valley. Our Mountain View, CA apartments are your gateway to modern luxury and everyday convenience. Call today and visit Americana to see for yourself!",
    "photos": [
     "https://photos.zillowstatic.com/fp/dbfef430b1ac1e21391f14ef34ed84c6-cc_ft_384.webp",
-    "https://photos.zillowstatic.com/fp/dbfef430b1ac1e21391f14ef34ed84c6-p_d.jpg"
+    "https://photos.zillowstatic.com/fp/dbfef430b1ac1e21391f14ef34ed84c6-p_d.jpg",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/UrS6eJIR28ESm6g_oqhopA~~/AAAAARA~/_s-h-UXBKIGWrNkKwMRFFqVkA3UPPC0Rt6ve-SKl_7ZM51PD8nI9oifmYo68xDb3eq_JFvJ_zfzj5rfgPwJVa7f_2XzbbgmQz_xjdGjA9N8gJmY0wAVYMgYSXbLdQUGA6erojGftiEFONFYESAOM0A~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fmountain-view-ca%2Famericana-apartments%2F5hGhMy%2F%3FaToken%3DatrProdV1.1797727116954._F2gJedsuCpSC-SfnNCpgA.RDMv1pQKW9Nwa5NXwxxcTg.iUsd7iwX8mED0N2FyY8S8YKjzhoVCSyZ2KTNZeEH3Rc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261220-21dec03b-1a47-41cf-aba1-7e322f872302%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+    "zillow": "https://click.mail.zillow.com/f/a/UrS6eJIR28ESm6g_oqhopA~~/AAAAARA~/_s-h-UXBKIGWrNkKwMRFFqVkA3UPPC0Rt6ve-SKl_7ZM51PD8nI9oifmYo68xDb3eq_JFvJ_zfzj5rfgPwJVa7f_2XzbbgmQz_xjdGjA9N8gJmY0wAVYMgYSXbLdQUGA6erojGftiEFONFYESAOM0A~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fmountain-view-ca%2Famericana-apartments%2F5hGhMy%2F%3FaToken%3DatrProdV1.1797727116954._F2gJedsuCpSC-SfnNCpgA.RDMv1pQKW9Nwa5NXwxxcTg.iUsd7iwX8mED0N2FyY8S8YKjzhoVCSyZ2KTNZeEH3Rc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261220-21dec03b-1a47-41cf-aba1-7e322f872302%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "zumper": "https://links.zumper.com/z/vu2h6vcg096s04"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T02:20:16+00:00",
-   "last_seen": "2026-12-20T02:20:16+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -57549,7 +57644,8 @@
    "available_date": "",
    "description": "SWIMMING POOL MODERN DECOR GOLF COURSE",
    "photos": [
-    "https://img.zumpercdn.com/760811600/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/760811600/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vy2z6ec106wk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
@@ -57565,7 +57661,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -62641,7 +62737,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "SPECIALS",
+   "description": "6tenEast, Sunnyvale",
    "photos": [
     "https://img.zumpercdn.com/252267788/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -62657,7 +62753,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -62847,7 +62943,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Rengstorff 7 Mountain View LLC",
+   "description": "Rengstorff 7 Mountain View LLC, Mountain View",
    "photos": [
     "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -62863,7 +62959,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -63738,6 +63834,292 @@
    "details_checked": [
     "realtor"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "434 lakeview way|b|redwood city",
+   "address": "434 Lakeview Way",
+   "unit": "B",
+   "city": "Redwood City",
+   "zip": "94062",
+   "price": 4500,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Private showings will begin on January 18, 2027, by appointment only; please respect the privacy of the current residents and do not disturb them.\n\nUnfurnished Modern Emerald Hills luxury detached dwelling with eye-popping views to the East Bay and Mount Diablo.\n- Secluded off-street setting with private gated entrance.\n- Easy access to 280.\n- Walk to Edgewood Park.\n- 2020 construction\n- Fleetwood commercial windows and doors throughout including 18-ft 6-panel bi-fold doors.\n- 14-foot beam ceilings.\n- Off-street parking for 1 car\n- EV charging-ready (230V, Level 2)\n- Solid hardwood floors.\n- 3-sided Ortel gas fireplace .\n- Miele appliances: Washer, dryer, dishwasher, stove, range-hood and speed oven.\n- Built-in side by side 42\" refrigerator .\n- Granite counter-tops.\n- Stainless steel farm sink.\n- Laundry room pantry with Elfie organizers.\n- Bedroom walk-in closet with Elfie organizers.\n- Duravit bidet toilet.\n- Full custom window and door coverings with blackout linings.\n- Central heating and air conditioning.\n- Natural gas-powered emergency generator with transfer switch.\n- Prewired for both AT&T internet 1000 and Comcast (tenant pays for internet service).\n- Beautifully landscaped gardens with automated disappearing - fountain, irrigation, and lighting.\n- High-end outdoor furniture (included).\n- Gardening services included. No chemical gardening. Five working rain barrels.\n- Productive and delicious pomegranate (2), plum, cherry, apple, and citrus trees.\n- Three enclosed storage spaces: Large under deck room and two indoor lofts.\n- 55\" 4K TV on articulating wall mount with soundbar and subwoofer.\n- 42 bottle wine refrigerator.\n- On-demand water heater.\n- Rev-A-Shelf in many kitchen cabinets.\n- Video surveillance system with wired cameras.\n- No pets\n\n- Professional gardening services included in the rent.\n - Tenant pays all utilities.\n - One dedicated off-street parking space included with EV charging.\n - No smoking or vaping anywhere on the property.\n - No subletting, lease assignment, or short-term rentals, including Airbnb and VRBO.\n - Renter's insurance required.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f381464b84735532366ae2c065d2134e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f381464b84735532366ae2c065d2134e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a9a8febc19b790f00cbf287349774a1b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c93cea0033887bd5666e92c9ae2aab5d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9f50cdd5300c32512d7f118bc0534172-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e2c0555c523cebd06f44bafa26300cc2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2a269993cf34d633bb4c0bb80ec217a1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e15b41a3bc9b9936be84517db67934d6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b34688916baac31531e59654cb10bbf0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/59630a99f6cd10c1257c24834de6488c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ee5a0ef8aced939359648cdf01553f17-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6d3107ae004931ad50c71d4bc4ad2d1f-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/434-lakeview-way-b-redwood-city-ca-94062-2060716192"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 4500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "808 sonia way||mountain view",
+   "address": "808 Sonia Way",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 6000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Welcome to 808 Sonia Way, a beautiful modern single-family home in a fantastic location!\n\nJust 1 block from downtown Mountain View, enjoy 3 bright bedrooms and 2 contemporary bathrooms including a spacious primary suite. The remodeled kitchen features quartz countertops and modern shaker-style cabinets, as well as an enormous peninsula. Outside is a nice backyard with lush lawn, border gardens, and an auto sprinkler system for the front and back. \n\nNear excellent schools including Bubb Elementary, Graham Middle, and Mountain View High, and easy access to various restaurants, markets, library, parks, freeways, and high-tech companies.\n\nList of Amenities: \nExpanded kitchen with huge peninsula\nContemporary bathrooms\nDouble-pane windows and insulations\nFrench Oak style vinyl hardwood floors\nCentral Air/Heat\nElectrical wiring and panels\nCopper water pipes and new sewer lines\nHigh-tech Nest thermostat and front door lock\nRecessed lights throughout \nBlinds and shades\nTwo car garage\n\nOwner pays for gardening services. Tenant responsible for all other utilities. No pets allowed. Yearly lease only.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/11297b285eaf938b46634c525a0de1fc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/11297b285eaf938b46634c525a0de1fc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bdea1a2bb6626ebaa61c557662ea6264-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1cf198e248b9cb8cf7abf88be02cd0e4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d6dfbe3336c356ddd801489a018480b2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cb093af7a9267a4bc8096b44284ddd65-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3ba1d748087c444ecffd12f389b0c359-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/281f1b3b79382ce2a2a775f7bbdaadbf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8da524f18ba788ece84cea5e56ed75fd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/71445fd04c6645fea23205c5abbd0cc9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5ddd04b2d7bf11515158135ab7e70d09-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6230eda9cd1f3c4e3ab7e39189c63334-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/808-sonia-way-mountain-view-ca-94040-19529367"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 6000,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "803 emily dr||mountain view",
+   "address": "803 Emily Dr",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 5995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "PHOTO NOTE: These are earlier photos. The home is being freshly cleaned and prepared, and current photos will be added as soon as possible.\n\nFully furnished 3-bedroom, 2-bathroom home in Mountain View with ductless heating and air conditioning in every room, solar panels, a Tesla Wall Connector EV charger, and a private landscaped backyard. Bring your suitcase and move right in.\n\nINSIDE\n- Ductless mini-split heating and air conditioning in every room, with each room controlled separately\n- Bright living room with wood-beam ceilings, hardwood floors, track lighting, and a large wall-mounted TV\n- Modern kitchen: black cabinetry with glass-front uppers, quartz countertops, textured white tile backsplash, gas range, built-in microwave, dishwasher, and stainless refrigerator\n- Dining set included\n\nBEDROOMS\n- Primary bedroom: queen bed, wall-mounted TV, mirrored wardrobes plus extra wardrobe storage, and a sliding glass door straight to the backyard\n- Bedrooms 2 and 3: each has a daybed that works as a twin or converts to a king\n\nBATHROOMS\n- Primary bathroom with bidet\n- Guest bathroom with smart toilet\n\nFULLY STOCKED KITCHEN\n- Cutlery for 8; plates, mugs, and dishware for 10; cookware and everyday essentials\n\nOUTDOORS\n- Fenced backyard with covered wood pergola, patio furniture, stepping-stone path, and stamped-concrete patio\n\nENERGY AND EV\n- Solar panels for lower energy costs\n- Tesla Wall Connector EV charger at the home\n\nUpdated photos coming soon. Contact us to schedule a showing!\n\nRENTAL CRITERIA (applied equally to all applicants):\n- Every adult (18+) who will live in the home must submit a rental application and complete a credit and background check through our screening service.\n- Combined household income of at least 2.5x the monthly rent (pay stubs, offer letter, tax returns, or bank statements). Applicants with a housing voucher or other rental assistance may provide alternative proof of ability to pay their portion of the rent.\n- Minimum credit score of 680, or other evidence of reliable payment history.\n- Verifiable rental history and landlord references.\n- Valid government-issued photo ID, matching the application, shown in person.\n- Renters insurance required.\n- Complete applications are reviewed in the order received; we offer the home to the first applicant who meets all criteria.\n- No pets. Assistance animals are accommodated as required by law.\n- Lease term 12 to 18 months. Security deposit and first month's rent due at lease signing by traceable payment (no cash).\n\nWe comply with all fair housing laws and do not discriminate on any protected basis, including source of income.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/a8171ab6fe3365399b5fbf842c053ce6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a8171ab6fe3365399b5fbf842c053ce6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/38614e6f0603c18b9b01c106715231f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e779afa1b97d6879bf8a46c4e7e14d9a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/28fd6b2ec7ce5bb1c0fd2d59be5325a7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d337ae9761a44375b02ef790803cc8ce-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ed4d2392108fa579979adf2ac4199d60-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3332c63228f194f2876a76ef21f3bbf2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/173ff1e161dc7b5009d0b7a4135aced2-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/803-emily-dr-mountain-view-ca-94043-19516818"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5995,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/mountain-view-bedroom-and-bathroom-and/jS3xhAYbdz4xXuhT5KxhFd",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1600,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2 bedroom and 2 bathroom and a bonus!",
+   "photos": [
+    "https://images.craigslist.org/00404_g2NTjsEJShQ_0g00g0_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-bedroom-and-bathroom-and/jS3xhAYbdz4xXuhT5KxhFd"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 1600,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/santa-clara-home-with-your-own-private/8FK4fp9rERfbts4dmjDBFV",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 1560,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Home with your own private yard!",
+   "photos": [
+    "https://images.craigslist.org/00v0v_lhCQnqoCcHA_0ak07K_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/santa-clara-home-with-your-own-private/8FK4fp9rERfbts4dmjDBFV"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T17:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 1560,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
