@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-24T20:18:27+00:00",
+  "last_run": "2026-12-24T23:15:44+00:00",
   "last_counts": {
-   "raw": 22,
-   "new": 6,
-   "updated": 5,
-   "delisted": 1
+   "raw": 6,
+   "new": 4,
+   "updated": 2,
+   "delisted": 0
   },
   "active": 36
  },
@@ -7950,6 +7950,154 @@
    "notified": false
   },
   {
+   "key": "331 w evelyn ave||mountain view",
+   "address": "331 W Evelyn Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 6085,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1704,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Self-guided tours are available for this home. Visit the Belong listing to schedule your tour. Booking and verification are required.\n\nCharming 3-bedroom townhouse in a fantastic location, now ready to be your home! Enjoy living where you love - walk to Downtown Mountain View, Farmer's Market, and CalTrain. Moments to remarkable restaurants and shops. Minutes to Google, Microsoft, LinkedIn, Symantec, and many other Silicon Valley companies!\n\nCome home to a bright and spacious floor plan made perfect for entertaining! A carpeted living room with instant access to the charming patio allows you to enjoy indoor and outdoor lounging. An open kitchen with an island extending to a dining bar awaits your cooking - cook up any feast with ease with your stainless steel, fine wood cabinetry with a walk-in pantry, and generous granite countertops. \n\n3 bedroom suites await, ready to give you a good night's sleep. The master bedroom showcases a walk-in closet and a 4-piece ensuite, including a sleek double vanity.\n\nYour home comes with central air conditioning, an in-unit washer and dryer, and a two-car garage. Welcome home!",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ec018380d2c42695bc71c67eea662740-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5df3180e1d8c00c935440e89f9fa30c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3ad9099aa8fc3d0a3be48c365484a29f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/242a0fa1b4fb75ddf60119cd0b34efb1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a45b5854c8a814dae9f253b029230863-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/711102ed4f7ede1c8db6c2067d79d7de-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d3ff058330e2700e4599a47d495c0a14-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6be5a57bc5c7e2d14176e7a7cf3b6c1d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff8e4462b81ae81243dd31411e1284e9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e68867c35b4608709cc3376c37772872-full.jpg",
+    "https://img.zumpercdn.com/636526114/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/636526114/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/vjh8VIqb1_2ewi4t7w16sA~~/AAPDZhA~/hbOowyEsSibPIkRRI4uFwKcoxzKZ0ZMRSndp9SPxArtL_lAG3KOLnIXKjEy1PzQZTmZ8tBUad9gKFIE6zAzJmayicWLOztR9QYD4tng3CWJwOvLCUv1DzIVe4mSXnYr30RFhrDzuyPwSE1TrpX3m4uxN-GFRgEIq1w8WT3p_E8vKYrYWDLdaynt1y5Hucswd8TuSIS2yTuEVwAmIR48VmsYhB40BG2Asca82qCvQ0lhHUcL7OSXgQpN8DIS-sGCXzVcXxbEKQzVoAVkkvBnMd7CSuAmHjpNOXAnLNfTJUwxYzuuePuinhjFUaHm4s1itpb8bXjAA8Z0ROvWY8Pr-sOtRJsnFJccoAVGfJu4IMeQ235mdlWMa41uYMA9cDGW7I-2ie7pKN9tlf4rT9Kur3g~~",
+    "trulia": "https://www.trulia.com/home/331-w-evelyn-ave-mountain-view-ca-94041-122064696"
+   },
+   "sources": [
+    "zumper",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.392498659268,
+   "lon": -122.07282240127,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 6085,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.24,
+    "freeway_name": "CA 85",
+    "arterial_meters": 100,
+    "arterial_name": "Central Expressway",
+    "rail_meters": 66,
+    "street_name": "West Evelyn Avenue",
+    "street_class": "secondary",
+    "street_lanes": "4",
+    "street_maxspeed": "35 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "2026-12-24T23:15:42+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "No kitchen photo, but the description and floor plan show an open kitchen with an island and dining bar, stainless appliances, wood cabinetry, a walk-in pantry and granite counters. The floor plan shows a roomy 14x9 kitchen. Likely good, but I could not see it.",
+    "overall_quality": 6,
+    "quality_notes": "Only exterior photos and a floor plan. The building looks newer and well kept with nice landscaping, and the description mentions central AC, in-unit laundry and a 2-car garage. Interior condition and finishes are unseen, so I'm holding this near the middle. The living room is carpeted.",
+    "yard": 3,
+    "yard_type": "balcony",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 3-bed, 3-bath, 1,704 sq ft townhouse in a newer planned community in downtown Mountain View, walkable to restaurants, the farmers market and Caltrain. It suits a couple who put walkability and commuting first and can accept a balcony instead of a yard and a noisy location.",
+    "pros": [
+     "Walkable to downtown Mountain View, the farmers market and Caltrain",
+     "1,704 sq ft with 3 bedrooms and 3 baths, all with bath access, which exceeds the size target",
+     "Open kitchen with island, granite counters, walk-in pantry and stainless appliances (per text)",
+     "Central AC, in-unit washer/dryer and a 2-car garage",
+     "Rent of $6,085 is within the normal range for Mountain View",
+     "Tree-lined, well-landscaped frontage, not an apartment complex",
+     "Self-guided tours available"
+    ],
+    "cons": [
+     "No real yard: only small balconies (5x7 and 7x4 per floor plan) and a 'patio' that appears to be a balcony",
+     "Very close to CA-85 (about 0.24 mi), Central Expressway (about 100 m) and the rail line (about 66 m), so noise is likely",
+     "W Evelyn Ave is a 4-lane secondary street, not a quiet cul-de-sac",
+     "Pet policy is not stated",
+     "Three-level layout with stairs, and one bedroom is on the entry level",
+     "No interior photos",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Pet policy not stated, so dogs are unconfirmed; ask about breed or weight limits and pet rent or deposit",
+     "Very close to the freeway, expressway and railway tracks, so likely noise that conflicts with the quiet-street goal",
+     "Floor plan shows balconies only, with no ground-level yard for the dog"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a 50 lb mixed breed? What are the pet deposit and pet rent?",
+     "When is it available, and can the lease start around Feb 1?",
+     "How loud is it inside from the trains, Central Expressway and CA-85 at night?",
+     "Is there any private ground-level outdoor space, or only the balconies?",
+     "Are there interior photos or a video walkthrough, particularly of the kitchen?",
+     "What is the lease length, and are there HOA rules limiting pets?",
+     "Which utilities are included, and what is the parking arrangement for the 2-car garage?",
+     "Is there a nearby park or dog-friendly area within the community?"
+    ],
+    "v": 3
+   },
+   "score": 50.1,
+   "breakdown": {
+    "quiet_location": 1.4,
+    "kitchen": 8.4,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 8.2,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6085,
+   "notified": false
+  },
+  {
    "key": "221 dali ave||mountain view",
    "address": "221 Dali Ave",
    "unit": "",
@@ -9881,135 +10029,6 @@
     "scam_penalty": -10.0
    },
    "scored_price": 3200,
-   "notified": false
-  },
-  {
-   "key": "331 w evelyn ave||mountain view",
-   "address": "331 W Evelyn Ave",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94041",
-   "price": 6085,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1704,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "3D TOURS",
-   "photos": [
-    "https://img.zumpercdn.com/636526114/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/636526114/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/vjh8VIqb1_2ewi4t7w16sA~~/AAPDZhA~/hbOowyEsSibPIkRRI4uFwKcoxzKZ0ZMRSndp9SPxArtL_lAG3KOLnIXKjEy1PzQZTmZ8tBUad9gKFIE6zAzJmayicWLOztR9QYD4tng3CWJwOvLCUv1DzIVe4mSXnYr30RFhrDzuyPwSE1TrpX3m4uxN-GFRgEIq1w8WT3p_E8vKYrYWDLdaynt1y5Hucswd8TuSIS2yTuEVwAmIR48VmsYhB40BG2Asca82qCvQ0lhHUcL7OSXgQpN8DIS-sGCXzVcXxbEKQzVoAVkkvBnMd7CSuAmHjpNOXAnLNfTJUwxYzuuePuinhjFUaHm4s1itpb8bXjAA8Z0ROvWY8Pr-sOtRJsnFJccoAVGfJu4IMeQ235mdlWMa41uYMA9cDGW7I-2ie7pKN9tlf4rT9Kur3g~~"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.392498659268,
-   "lon": -122.07282240127,
-   "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-23",
-     "price": 6085,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.24,
-    "freeway_name": "CA 85",
-    "arterial_meters": 100,
-    "arterial_name": "Central Expressway",
-    "rail_meters": 66,
-    "street_name": "West Evelyn Avenue",
-    "street_class": "secondary",
-    "street_lanes": "4",
-    "street_maxspeed": "35 mph",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photo or description, so no evidence either way; neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only one exterior photo showing a modern stucco townhome facade in good shape. The interior is unseen, so capped at 5.",
-    "yard": 0,
-    "yard_type": "none",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": true,
-    "summary": "A 3-bed, 3-bath multi-level townhome in a newer-looking stucco development in Mountain View, listed through Belong at $6,085/mo. Its position near CA 85, Central Expressway and rail makes it a poor fit for a quiet-street search, and it has no visible yard.",
-    "pros": [
-     "3 bedrooms and 3 baths",
-     "Townhome in a newer-looking development with a tidy exterior",
-     "Rent of $6,085 is within the normal Mountain View range",
-     "Managed by Belong, a known property management company",
-     "Mountain View location with likely decent walkability"
-    ],
-    "cons": [
-     "Only 0.24 mi from CA 85 and about 100 m from Central Expressway",
-     "Rail line only about 66 m away, so likely noise",
-     "Street is a 4-lane secondary road, not a quiet cul-de-sac",
-     "No yard visible, only a small strip of landscaping at the front",
-     "No interior photos, no description and no square footage",
-     "Pet policy not stated"
-    ],
-    "red_flags": [
-     "Very little listing information: no description, no sqft, one exterior photo",
-     "Rail line and expressway very close, so noise is likely a deal-breaker for a quiet-street search",
-     "Pet policy not stated, and townhome communities may have pet restrictions"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb dog? What are the pet deposit and rent?",
-     "What is the square footage and layout?",
-     "Is there any private outdoor space such as a patio or balcony?",
-     "How much noise comes from the rail line, Central Expressway and CA 85?",
-     "Is it available around Feb 1, and what lease terms are offered?",
-     "Can you share interior photos of the kitchen and living areas?",
-     "Is there a garage or assigned parking, and are there HOA rules?"
-    ],
-    "v": 3
-   },
-   "score": 39.5,
-   "breakdown": {
-    "quiet_location": 1.4,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 6.5,
-    "yard": 0.0,
-    "walkability": 5.0,
-    "price": 8.2,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6085,
    "notified": false
   },
   {
@@ -19350,56 +19369,6 @@
    "details_checked": [
     "hotpads"
    ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-updated-3br-2ba-single-family/oSrFfiKEzmwovtQiw5Zuvn",
-   "address": "",
-   "unit": "",
-   "city": "San Jose",
-   "zip": "",
-   "price": 3800,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Updated 3BR/2BA Single-Family Home",
-   "photos": [
-    "https://images.craigslist.org/00H0H_gOqNFvVlIp5_0t20CI_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/san-jose-updated-3br-2ba-single-family/oSrFfiKEzmwovtQiw5Zuvn"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "price": 3800,
-     "source": "craigslist"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "outside search area (San Jose)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -58910,13 +58879,16 @@
    "description": "Rengstorff 7 Mountain View LLC offers 3 bedroom rentals starting at $5,000/month. Rengstorff 7 Mountain View LLC is located at 392 N Rengstorff Ave, Mountain View, CA 94043 in the Monta Loma neighborhood. See 1 floorplans, review amenities, and request a tour of the building today.",
    "photos": [
     "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/be3c052abed96483ebfacb495f593346-f_b.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/be3c052abed96483ebfacb495f593346-f_b.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/be3c052abed96483ebfacb495f593346-f_b.jpg",
+    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "trulia": "https://click.prop.trulia.com/f/trulia/oU6Dt2hJBXVeT6-5NsCg1Q~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Frengstorff-7-mountain-view-llc-392-n-rengstorff-ave-mountain-view-ca-94043-1004151697%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460"
+    "trulia": "https://click.prop.trulia.com/f/trulia/oU6Dt2hJBXVeT6-5NsCg1Q~~/AAAAARA~/6AYA94A_1mTn9DQINHAI6TDwJWPMjw9-Vrj4rWxhM8P3U_rdOokpmrKOWWL48hi7P7gYe-pvtd2Soph5oksWEQ~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%26alrt%3D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Frengstorff-7-mountain-view-llc-392-n-rengstorff-ave-mountain-view-ca-94043-1004151697%253Fnav_ids%253Dm%253A2758526521%252Cm%253A1004151697%252Cm%253A2082707696%252Cm%253A2082719418%2526alat%253D87d8f510aa6bbc230260af35e187fc3938a2e9c27d20dafc6374276266096b5a%2526alrt%253D604cb1cd23c5c87c501904127b88a26e9901791d828ce6240b7152c315651a8d%2526guid%253Df7523b4ba985633942d5aa97e7adeed31797755273460",
+    "zumper": "https://links.zumper.com/z/vt2h6jce0hey04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=609b14eb-eff8-4bef-8a44-33b99bb8a02c&mid=936f1215-3a19-4c68-a666-b13e7933dc88&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-24T13%3A22%3A09Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
    },
    "sources": [
-    "trulia"
+    "trulia",
+    "zumper"
    ],
    "alert_kinds": [
     "recommendation"
@@ -58924,12 +58896,17 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T05:18:15+00:00",
-   "last_seen": "2026-12-21T05:18:15+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
      "price": 5000,
      "source": "trulia"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5000,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
@@ -62962,16 +62939,17 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5000,
+   "price": 5002,
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Rengstorff 7 Mountain View LLC, Mountain View",
    "photos": [
-    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vp2967cr0m8204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=07f2c4f1-e406-4118-ab9a-c3b6941cf9f2&mid=e0f0c934-c324-40ff-b678-ecf1f3e8b791&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-24T00%3A42%3A50Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=266&bsft_lx=60"
@@ -62985,8 +62963,13 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-24T20:17:37+00:00",
    "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5002,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-24",
      "price": 5000,
@@ -62994,7 +62977,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -63711,56 +63694,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:5000:llc rengstorff",
-   "address": "Rengstorff 7 Mountain View LLC",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vt2h6jce0hey04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=609b14eb-eff8-4bef-8a44-33b99bb8a02c&mid=936f1215-3a19-4c68-a666-b13e7933dc88&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-24T13%3A22%3A09Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 5000,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/san-jose-west-san-jose-3br-2ba-home/kUHZY5gDd7Qnbi2yi7UkxJ",
    "address": "Amstutz Dr",
    "unit": "",
@@ -63828,15 +63761,18 @@
    "description": "Beautiful European style condo 2 Beds/2 Full Bath Bright and Cheerful Gated, quiet, private and safe Convenient location, 3.5 miles from Stanford University Around 3 miles to Google, Facebook,...",
    "photos": [
     "https://ssl.cdn-redfin.com/photo/rent/f8b301f0-4fbe-46d5-bb03-1f3d481e6c71/ruphoto/genRu.0_2.jpg",
-    "https://ap.rdcpix.com/7ab811fd2aa413fd3e199b3bf9000890l-m556515414od-r4_w560_h300.jpg"
+    "https://ap.rdcpix.com/7ab811fd2aa413fd3e199b3bf9000890l-m556515414od-r4_w560_h300.jpg",
+    "https://img.zumpercdn.com/943517334/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADTn2ZM7yzeqcY04T7it0vo_zJD3_MGJHMao6zC1U26I1lvDcqIVHQ4NbMwtD7Lyt78lFV6rA3L_dEdCuVttRCnP5p7tkxAMHbzdKPb13dn-KVR05YRGqLjbOTpVEqCb8IZD53db3hLf8O-c37eguEONkGPES-HLQ2h0mTgIN9Z1KHEOO04Sr-e-vVjF1rjB60Fwr1aN_ZDAF7fCQNEOCUaH8vaC9zn604FVlaZM6B4dlmTFFaUS94a1tAsSSBNSZUBpJxk0RXIve3SHqru0U1IbvWi_Vbn-cA7E4E2Zg15MjlQyqfpC-qJlZGhk3pYBh5x7MHujnf1nv7haON9EXnw975GyEoUrbLAG_LJrNYdeJ9u8997u2BnhDqb5qnXgpuRgs8schdrP2iP-Q9hX4h7Cj1tEmqie5yZOkPe84m6cVzrzFBzKbVeFFVkcGEEb6q7otvjeM-GRysyL4OXTtUuIUqRdxw_d3TLbJXdxihSNhReeqtK3A3kcDniXDybPZAYANdxUtF1Ydkpu-4Iw_66w6_e0hRC7KNqYYXC9HYd6ZsannnlhvbkWVCiJa_gQc5Z3od5FVl01XxMhFWFb7XaDxMrwU5OffOf2qgkNxNBumSLvf6dEMi96FLZvUyiAOntjLv3ssM1iFTM_LvJTe9aT",
-    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612241400:6b0ca2745060756ffc0587e4:1/ed43f547?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTgxMjEyODYsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjJkMjY3NjkyMjUxMmY3N2EwNGMwZjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzQxNTEtRWwtQ2FtaW5vLVdheS1BcHQtTF9QYWxvLUFsdG9fQ0FfOTQzMDZfTTI3NDIzLTc2MjcwP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMjQxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=ovzc1mGh43W-VYdMcSj6fylaAvj4VZmliBe4W9jOk6Q#app"
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612241400:6b0ca2745060756ffc0587e4:1/ed43f547?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTgxMjEyODYsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjJkMjY3NjkyMjUxMmY3N2EwNGMwZjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzQxNTEtRWwtQ2FtaW5vLVdheS1BcHQtTF9QYWxvLUFsdG9fQ0FfOTQzMDZfTTI3NDIzLTc2MjcwP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMjQxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=ovzc1mGh43W-VYdMcSj6fylaAvj4VZmliBe4W9jOk6Q#app",
+    "zumper": "https://clicks.zumper.com/f/a/Hgrxrgcm6rMcU1Ju9wliWA~~/AAPDZhA~/UP1doaez8atCaawcHIg0u6MpycROeAJsAS9Pv8Tam8Vg59FnzHCxf7ZTrTGwdEpIkO2GpGAHRLLd3jVgei4xUbBMGdg9atGQgNIamC2ONAFjP2sIoba7zsi50-87AQPz42b5imnzJ06i4zrdpSu-F9j2OzCueCe6eX3LBa4VbCTxtgajH9VY7JyoTuiyKcOtVLHElIsBbdDVoH9oBQVKtyMuKtsTluByY6tQxCcUz6-YUSkBwq3VwNUz_OBe7jlM0IhukkMgq2qaPmOEgcjzz4PY8thzr2eWrDep11CopcMee3AK-qC4tEsZ9c2TbiyB_RvVOxaxa6vnjb-rl9wt7GIu_2NWOvOsZ2hzKfygAIHhx-8xstwYaT4rPSicD3rJXQL2KJUL9xdqKaQrV2YOQA~~"
    },
    "sources": [
     "redfin",
-    "realtor"
+    "realtor",
+    "zumper"
    ],
    "alert_kinds": [
     "search"
@@ -63844,7 +63780,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64154,56 +64090,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:5002:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5002,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments, Mountain View. SPECIALS",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v22t6pce0r2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=5a2723b6-cc7f-47d3-b607-3259a6caeaef&mid=3515f858-25c5-4a86-8b99-e5c5d3fc996b&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-24T18%3A09%3A49Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 5002,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "437 kent dr||mountain view",
    "address": "437 Kent Dr",
    "unit": "",
@@ -64442,6 +64328,219 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1146 oakbluff ct||san jose",
+   "address": "1146 Oakbluff Ct",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95131",
+   "price": 3800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1600,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "This property is available. Please inquire on this site to schedule a showing. \n\nWelcome to 1146 Oakbluff Ct, a charming main house rental located in the desirable neighborhood of San Jose, CA 95131. This inviting property features a well-lit living area with a cozy fireplace, seamlessly flowing into a spacious kitchen equipped with modern cabinetry, granite countertops, and sleek stainless steel appliances, including a refrigerator, stove, and microwave. The home offers comfortable bedrooms, including a primary suite with its own private bath, along with an additional bathroom featuring a convenient combination tub and shower. \nStep outside to discover a private, low-maintenance backyard patio accented by a thriving orange tree, perfect for outdoor relaxation or entertaining. Additional conveniences include a spacious two-car garage complete with built-in shelving, a workbench, and laundry hookups for a washer and dryer. Situated in a peaceful San Jose cul-de-sac, this home provides easy access to local amenities, parks, and major commuter routes, making it an ideal choice for comfortable living.\n\nAvailable: NOW\nHeating: ForcedAir\nCooling: None\nAppliances: Refrigerator, Range Oven, Microwave, Dishwasher\nLaundry: In Unit\nParking: Attached Garage, 2 spaces\nPets: Dogs Allowed, Cats Allowed\n\nSecurity deposit: $3,990.00\nIncluded Utilities: Water, Garbage, Sewage, Electricity, HotWater, Gas, Internet\n\nAdditional Deposit/Pet: $500.00\n\nDisclaimer: Ziprent is acting as the agent for the owner. Information Deemed Reliable but not Guaranteed. All information should be independently verified by renter.\n\nThis property is listed by Ziprent on behalf of the property owner for tenant placement services only.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/deed70dc35ee0c74db23336c87169836-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/deed70dc35ee0c74db23336c87169836-p_d.jpg",
+    "https://images.craigslist.org/00H0H_gOqNFvVlIp5_0t20CI_300x300.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/84_1KF9MUianf0V0UMAmJg~~/AAAAARA~/PwfIMMpMRTwIYmvaxkPBDzsfc_kZT9wMjwAcAv3KCtKRTypmi9cBAe-XrgGNO_yNQLWPVjTqm9VT1O2thb5Rz-TWHIwVkUenYRKTnNiejWvwqW2i6rybAnsNdv4_WFAf8arHzeKYq7Tu1nbh_ly0Fg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19564446_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D83bf94be-af02-44de-9aea-f8477c55ccdd%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612242026218cabecf6230f2c90%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-updated-3br-2ba-single-family/oSrFfiKEzmwovtQiw5Zuvn"
+   },
+   "sources": [
+    "zillow",
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.380947960299,
+   "lon": -121.867667454008,
+   "first_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "price": 3800,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 3800,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1883 agnew rd|218|santa clara",
+   "address": "1883 Agnew Rd",
+   "unit": "218",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 2745,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D TOURS. Call (844) 325-4840 ext. 3710",
+   "photos": [
+    "https://img.zumpercdn.com/665134341/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/wzGe3jKkXoTTkIEW5JFhww~~/AAPDZhA~/-thI83L3ocNxp8YUKllEN7YP4K8S4qAJJbQlouObNf__8VvL4peHsEJ8mJFK9nlrQWM8ZVI0E9BjkHgt06apXfv-TwDn8RYmxe794QCfrGIPeX51tMjQBvg3LXj06IgYhnPKLdEXzqpK4IWsGSnyfrjcF6u6v8Cyi2q4vix6K6KxBRmcAQJi14zrNZRMSg1n4KM7vz4pv8db-_dn22ITWpAKUh_dvAfuT7_yNKHlBgJLlLG2g2k7EFFvxhpQOHnX9fXPKvPYhrde-3vgeXaszFwJaJrYguoeaJXEOVqd-WzukhiY7zrM05BdPxTRNHDLNJ2NgDlrdFHQUA68itdJmHY-JxCv4qKNwPmG1PaN37VqdaFDGd2FMPn2SndZsbslP29N_mcsHS8InITQaiiFy3Nnp65FdMwE8qAxLI9zTvo~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T23:15:24+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 2745,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1402 valota rd||redwood city",
+   "address": "1402 Valota Rd",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 4495,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/936066937/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/z9RxrSsZCW9boDkBuD7WWw~~/AAPDZhA~/SXwSwBYj9QVjKao_eS9J-J1OGCYu-7YFgS6jAAAU6IJu5m-hrmSJi3ghkPQVCEFuVTugUAglRjvZ7L2TYRHF8jzK6nHDh_M5PMJTGIgstzgxjbHafBwxrSxcbRc5-h-LVKlQl69Pd2_IW3rUZx7B--Aq-1TcpozTbiDCOPGgAaB28BvT3csLeXTTVD4yYxdJusueljQfwZUqWqlrX6pJuu0cxegdf7T1rqSqIY4PTLpjQoKPGtPxUb1miSHJ70KJB1am0QGnm9sG4gW3sEQWbKtslyNcKdAEr57fR7mqoa9Rk_ikXw4ROy-FRgGFh5M1HtTOKvKCuRtacmGINx7uhGNzMs4o4C6PtkXjPw2vmVLOSok18nyQtMSNuoBTIc_YGnc7Y9YlqmwCthwJ3OgSkQ~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T23:15:24+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 4495,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "500 w middlefield rd|7|mountain view",
+   "address": "500 W Middlefield Rd",
+   "unit": "7",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 1614,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943517631/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/ZaK9NscqAtI2VyLDSXQxEg~~/AAPDZhA~/7Ga_T9n0Cjw3NYd_4_UYJ5pxonRe3gYVxWHytsJsxZROi4a5FwW9OY2OaPoJsTJQMuRfZI4jJfhGsaP2ytKnc4KCBrYIZ65DC2YmXq7ti09bjyLGTfYux6nS_utqnBE_L0EMpayYJGF61d4D4mH1b0n-1CxK9u3oZnPeuahX8lrCCrEjtSF-cUwsZ1vpJxnvDbZ-7DA3DBCYIpQs3MUXS0Fqqp7BBF9JtHHCWexAkVU6lIDWnbab3If-gcQ9-E3gb_Be_Bj5mgNIgiOYShaZSp6XwmpoWrz3zMNVlf7I1IjcNv-iz9xemszNdbmnjkbo-q2OPICfFBSdDR3p7YCwlwo5FA0jDIuMfZ1-O326DHYR9ReWwOSKAKuHllk3WGUR"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T23:15:24+00:00",
+   "last_seen": "2026-12-24T23:15:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 1614,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
    "flags": [],
    "geo": {},
    "walk": {},
