@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-24T05:17:19+00:00",
+  "last_run": "2026-12-24T14:18:55+00:00",
   "last_counts": {
-   "raw": 3,
-   "new": 3,
-   "updated": 0,
+   "raw": 44,
+   "new": 13,
+   "updated": 9,
    "delisted": 0
   },
   "active": 37
@@ -955,7 +955,7 @@
    "lat": 37.426973460466,
    "lon": -122.199218883979,
    "first_seen": "2026-12-23T14:23:33+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -1929,7 +1929,7 @@
    "lat": 37.353773481772,
    "lon": -122.134917511258,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -8637,7 +8637,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-23T20:16:54+00:00",
+   "listed_checked_at": "2026-12-24T14:18:53+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
@@ -9914,7 +9914,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -10643,7 +10643,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12826,7 +12826,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -18275,7 +18275,8 @@
    "available_date": "",
    "description": "$3,795-$3,995/mo. 2 Beds \u00b7 1-2 Baths \u00b7 920-1,000 Sq. Ft. Price shown is the low end of the range.",
    "photos": [
-    "https://ssl.cdn-redfin.com/photo/rent/066d4014-38f1-4da9-b663-d27471095dff/ruphoto/genRu.0_9.jpg"
+    "https://ssl.cdn-redfin.com/photo/rent/066d4014-38f1-4da9-b663-d27471095dff/ruphoto/genRu.0_9.jpg",
+    "https://ssl.cdn-redfin.com/photo/rent/0aaa015f-42e0-437a-a12e-432ccaedac1c/ruphoto/genRu.0_8.jpg"
    ],
    "urls": {
     "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=c912a7d7a5414ef48baef1d2c9d4d363&_e=Nm_JSvbBVll9IDrBdKsETZLJZ75ZkXU1q_dU-4jPAsHVTKvpAImW1vqJ3_FUYNImLgHH_bkFxYNjO2yIeY1HzLorkUOTPK05YzoOPJyDJkI2yc8JgZ_q_OFv04aL_sr6vsKUkwjlI1hYJ5yyLdUTgx2H6_2WiTnXn5YONv8oPccHe72aahxrDNOyJmDXmJj4aeNgOLpDmy_Nza8tbRVamMeNWVvhYJqgcdrAMqDyATB7UFrLfuRagIX258xvF6yKIKifW2yhQG3uoVwwoKpv6hU7gRLtYCrdsAyiXLgcDKTe8zzxaoWLQFCJKgSvoqNQpdr1VbL5yab-uiLfui6BAgqG14OdRp30YMe2EEK5JwMZyJMhg4ZCE1HcevJ0xeankiNYeunLXJyjtZNyphUucq8U45aCDYeAcAuRhaMLljvzvUyPRqOlzb8gnDIPZqiDnYUgTqCFl4FQ-TW5AjzR-ecf-WRSp1_mms5xkwF5iFhHXzw9At-SkI8MYTBJUHgpdsZKiNd1eA5Rf9ZEbxiW-Cdtf-MdyD5ZvnbSenpPkzU7b3uMnW91bLC0VigDdwFg2sct8t0_nQsQoLAiNeCGf--k9GtOXL30h1e0IBPYwf8rxUiVtcUzbPqhw4L7WCO9xosFqyixZJcFOAf3xIJNpW0VJHZ-ERYj4uD65c2AM5TaYyWc1njmD0ZT4Ztrn_jMhjGXV_gHI6-EVo2NXx5nlg%3D%3D"
@@ -18289,7 +18290,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-11-30T20:45:54+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -22092,7 +22093,7 @@
    "unit": "1734",
    "city": "Sunnyvale",
    "zip": "94088",
-   "price": 4860,
+   "price": 4840,
    "beds": 3,
    "baths": 3,
    "sqft": 2010,
@@ -22118,7 +22119,7 @@
    "lat": 37.3579702,
    "lon": -122.0145903,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-16T20:18:44+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -22143,6 +22144,11 @@
     {
      "date": "2026-12-16",
      "price": 4860,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 4840,
      "source": "zumper"
     }
    ],
@@ -23900,7 +23906,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -25852,7 +25858,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -29725,16 +29731,17 @@
    "unit": "1598",
    "city": "Palo Alto",
    "zip": "94306",
-   "price": 6200,
+   "price": 6290,
    "beds": 3,
    "baths": 3,
-   "sqft": null,
+   "sqft": 1300,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "3 Beds | 3 Baths. Call (844) 329-3784 ext. 9557.",
    "photos": [
-    "https://img.zumpercdn.com/787175851/1280x960?fit=crop&h=592&w=888"
+    "https://img.zumpercdn.com/787175851/1280x960?fit=crop&h=592&w=888",
+    "https://img.zumpercdn.com/787175851/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/-xjn1u2mP9iCg17IKl3oYA~~/AAPDZhA~/Yr3e7W7k1Bs1FD1kXGHwYKHi4hNDxYjINr3LPMbO3pMYoYn_Uicm20q6_4jPijoiJOdxE1bHlCsNbD6pn2msCWSUsmwyf-3EECh-QKnWzWlxVAm6E1CWsPtStssBXfCRE8aJcNs-TXZJxgpn9y7D3XZDa-5tG5LTF3vFI_kl02EATUyl1FJpcGbnKX6w6850VUyvq-X9VxlBfvBtjjEKyEE4sYZI0P9OrfTkEjocs3HSnX3i_AxnHlTXyAxpD3qKD6_gMNbChxUmOmGuVe1AJckRpmt8kTPqQUtPA_YDe-ctODn-S0xEj7LenHrNIOCJtJNeta77IlxEnjBjkKgY8elX85NK0wMe-FS0KAOOSQvlMcxudH5Rj7BaAx_Dsrj7"
@@ -29743,16 +29750,22 @@
     "zumper"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.418325598954,
    "lon": -122.130918470858,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 6200,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 6290,
      "source": "zumper"
     }
    ],
@@ -32765,7 +32778,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -40993,7 +41006,7 @@
    "lat": 37.364034987024,
    "lon": -122.108531514435,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -41281,7 +41294,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43559,7 +43572,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-16T17:14:08+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -45313,7 +45326,7 @@
    "lat": 37.3558759,
    "lon": -121.9345402,
    "first_seen": "2026-12-15T05:22:39+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -50670,7 +50683,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -53088,7 +53101,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -56247,7 +56260,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5420,
+   "price": 5430,
    "beds": 4,
    "baths": 3,
    "sqft": 1450,
@@ -56272,11 +56285,16 @@
    "lat": 37.476851039846,
    "lon": -122.155931077908,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
      "price": 5420,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5430,
      "source": "zillow"
     }
    ],
@@ -56303,10 +56321,10 @@
    "listed_checked_at": "",
    "ai": {
     "kitchen": 5,
-    "kitchen_notes": "Description only says 'fully equipped kitchen'; no kitchen photo, so no evidence of updates or quality.",
+    "kitchen_notes": "No photo or description shows the kitchen beyond 'fully equipped kitchen', so there is no evidence on quality. Neutral 5.",
     "overall_quality": 6,
-    "quality_notes": "The living room photo shows hardwood floors, recessed lighting, a fireplace, good natural light and a clean, well-kept look. It is a single interior photo of a furnished unit, so the rest of the home is unseen.",
-    "yard": 0,
+    "quality_notes": "The one living room photo shows hardwood floors, recessed lighting, a fireplace, good natural light and tidy staging. That is decent, but it is furnished corporate decor and the rest of the house is unseen.",
+    "yard": 5,
     "yard_type": "unknown",
     "dog_friendliness": 5,
     "pets_policy": "dogs_ok",
@@ -56318,50 +56336,50 @@
     "short_term_or_furnished_only": true,
     "available_by_feb1": "unknown",
     "on_busy_road": false,
-    "summary": "A furnished four-bedroom, three-bath Blueground corporate-style house in Belle Haven, Menlo Park, with flexible 1-12+ month terms. It suits someone who wants a turnkey furnished stay, but it is a poor fit for Cole and Mia if they want an unfurnished long-term lease with a yard.",
+    "summary": "A furnished 4-bed, 3-bath Blueground corporate-rental house in Menlo Park's Belle Haven, with flexible lease terms of 1 to 12+ months. It suits someone wanting a turnkey furnished stay, but it is a poor fit for Cole and Mia if they want an unfurnished long-term lease with a clear dog policy.",
     "pros": [
-     "Whole house with 4 bed / 3 bath, more room than needed",
-     "Dogs listed as allowed",
-     "Hardwood floors, fireplace and good natural light in the living room",
-     "In-unit laundry",
-     "Flexible lease lengths, including a 12-month option",
-     "Quiet residential-looking street in the photo"
+     "Four bedrooms and 3 baths, so there is room for home offices",
+     "About 1450 sq ft, above the 1200 minimum",
+     "Rent of about $5,430 is well under the $7,000 budget",
+     "Hardwood floors, a fireplace and good natural light in the living room",
+     "Residential street, not a cul-de-sac",
+     "Pets are allowed and the listing says dogs OK",
+     "Flexible lease lengths up to 12+ months"
     ],
     "cons": [
-     "Furnished-only Blueground product, so they would pay for furniture they don't need",
-     "Pet weight limits, breed restrictions and fees apply but are not specified",
-     "Listed price is based on a May 10, 2027 move-in, not February",
-     "Parking costs extra and depends on availability",
-     "Yard not mentioned or shown",
-     "The description says 'walk up building', which is odd for a house",
-     "Square footage of 1450 for 4 beds means smaller rooms",
-     "Rate rises with a shorter stay or if billed in installments"
+     "Furnished corporate rental, not a standard unfurnished lease",
+     "Quoted price is for a May 10, 2027 move-in, not early February",
+     "Pet weight limits and breed restrictions apply but are not stated, and may add fees",
+     "Yard is not mentioned or shown",
+     "US 101 is about 0.42 miles away and Willow Road about 283 m, so some road noise is possible",
+     "The listing says 'walk up building', which is odd for a house",
+     "Photos may differ from the actual furnishings",
+     "Rail line about 600 m away"
     ],
     "red_flags": [
-     "Pet weight limits and breed restrictions apply but are unspecified, so a 50 lb mixed breed may not qualify",
-     "Advertised price is the lowest rate for a May 2027 move-in; a Feb 1 start may cost more",
-     "Furnished corporate rental, not a standard unfurnished lease",
-     "Description mentions a 'walk up building', which conflicts with a single-family house and suggests templated text",
-     "Photos may differ from the actual furnishings",
-     "Belle Haven is near Highway 101 and Bayfront Expressway, so traffic noise is possible"
+     "Pets allowed 'though weight limits and breed restrictions apply': the limit is unstated and could be under 50 lb for Willy",
+     "Rate is for a May 2027 start, so the price for Feb 1 may differ",
+     "Furnished-only corporate lease, and billed-upfront pricing may be higher if paid in installments",
+     "Listing says 'walk up building' and 'building amenities', which conflicts with a single-family house",
+     "Unclear whether you get a yard"
     ],
     "scam_risk": "low",
     "questions_for_landlord": [
-     "What is the exact dog weight limit, and are there breed restrictions? Willy is a ~50 lb mixed breed.",
-     "What are the pet deposit and monthly pet fee?",
-     "What is the total monthly price for a Feb 1, 2027 move-in on a 12-month term?",
-     "Is there a yard, and is it fenced?",
-     "Can the home be rented unfurnished, or can the furniture be removed?",
-     "Is this a standalone house or part of a multi-unit building?",
-     "How close is it to Highway 101 or the Bayfront Expressway, and is there traffic noise?",
-     "What are the parking fees, and is a spot guaranteed?",
-     "Can we tour in person before booking?"
+     "What is the dog weight limit and are there breed restrictions? Is a ~50 lb mixed breed OK?",
+     "What are the pet deposit, pet rent and fees?",
+     "What is the total monthly cost for a Feb 1, 2027 move-in at 12 months, including all fees?",
+     "Is there a yard, and is it fenced and private?",
+     "Is an unfurnished lease possible, or can the furniture be removed?",
+     "Is the house truly a standalone single-family home, or part of a multi-unit building?",
+     "How much noise comes from US 101 and Willow Road?",
+     "Can we tour the home in person before signing?",
+     "Can we see photos of the kitchen and bedrooms?"
     ],
     "v": 3
    },
    "score": null,
    "breakdown": {},
-   "scored_price": 5420,
+   "scored_price": 5430,
    "notified": false
   },
   {
@@ -60574,7 +60592,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -61464,25 +61482,30 @@
    "baths": 2,
    "sqft": 1167,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "no_pets",
    "available_date": "",
-   "description": "",
+   "description": "3 bedrooms 2 full bathroom over 1167 sq feet with an attached 2 car garage. This home has been freshly paint inside & out, new carpet in the living room & bedrooms, kitchen offers new appliances (fridge, dishwasher, gas range) with LVP hardwood flooring, spacious dining room, central heating & air conditioning, Living room has vaulted ceilings, track lighting and fireplace. Washer & dryer hookups are in the garage.\n\nUtilities: Gardener included; tenant pays all other utilities\n1 year lease; income 3x monthly rent with good credit.\nNo pets, no smoking\n\nLocated close to Central Park, schools, Google, Facebook, LinkedIn, Cisco, Nvidia, Adobe, Hitachi, Intel, Ebay, Microsoft, Netflix, the New Apple Campus, and Santa Clara University.\n\nSchools - Pomeroy Elementary, Carrillo Middle & Santa Clara High - Tenant to verify with school district",
    "photos": [
+    "https://photos.zillowstatic.com/fp/d92217cb7871b8b7737ca4135b2d4c61-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/d92217cb7871b8b7737ca4135b2d4c61-p_d.jpg",
     "https://img.zumpercdn.com/943354995/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vp2u6lcj072j04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=74e0af86-209e-4577-9079-f06f0d7220e9&mid=cf4c7c89-acf5-4e15-b0f9-f7578bb6bc5f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-23T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+    "zumper": "https://links.zumper.com/z/vp2u6lcj072j04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=74e0af86-209e-4577-9079-f06f0d7220e9&mid=cf4c7c89-acf5-4e15-b0f9-f7578bb6bc5f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-23T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61",
+    "zillow": "https://www.zillow.com/homedetails/19594805_zpid/"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T20:16:23+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -61495,7 +61518,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -61848,7 +61873,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -61898,7 +61923,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -63044,6 +63069,680 @@
    "score": null,
    "breakdown": {},
    "scored_price": 1200,
+   "notified": false
+  },
+  {
+   "key": "redfin:https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADSCM7cnRdm8QQPS0Q4p_xMAMgJv3WTAcrxKHgdk4UH20pC41ezcohLkLSM4xQxJFg72floQ44GjDqYnMz0lnRvbJJVWGBJHmPkCiSc6zO07GI5ryboPUOUXxhL9ww4sHPlmw9KRQmug-vfUzPdXxCvtSpCQ-ofrC7nhnv9SbIhILLZLpUf6IAl1sIhtIH-PJg4u4N4iUsoBmwJgHpQWVPvTIiIs75pV80H6L6KEETSW5s4uVT6z12t0CpEHdsQCrmawYUJd51JlwRhZbpQc5RMBFXMcnpH5V7q7j1x36YUJxLBmWFIKiiULJtWKLQGQY3dxmZssBApEY2xkFv4aPyacLZ44TrfQHKmwCDv3G38HEH9fObY3cZy5Q19EsXaVAkB1t1X5Ksu4Oc-lCuL63lTyFQuQfBZTVnZbv06WjeI17BHRUrFD-qOp71RNvxDnpLH_X40yljcjG9khLYNo3TY38CrXULIWIhoqTlQJcdlyUSq8axVhWM1_cSj5KXGfmiXR6gBDudAcrjwO9ZnZjJt2mJ1817kkBKTkR_76vmTeRAkIxVeTJ-ShBKD_1Fad_Ua-JHY1ado6SPIECot_tf6sj1Qeq6G_7PdyeILdy9EU-zU4dKTDlzbKVKCoMSs40Jf19YwQDmGTzpD5FK8KJh4N",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D WALKTHROUGH Contact for Price 2 Beds \u00b7 1 Bath \u00b7 \u2014 Sq. Ft. Oak Manor",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/de9b59af-ab61-4ef9-a463-472aae6b8402/ruphoto/genRu.0_1.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADSCM7cnRdm8QQPS0Q4p_xMAMgJv3WTAcrxKHgdk4UH20pC41ezcohLkLSM4xQxJFg72floQ44GjDqYnMz0lnRvbJJVWGBJHmPkCiSc6zO07GI5ryboPUOUXxhL9ww4sHPlmw9KRQmug-vfUzPdXxCvtSpCQ-ofrC7nhnv9SbIhILLZLpUf6IAl1sIhtIH-PJg4u4N4iUsoBmwJgHpQWVPvTIiIs75pV80H6L6KEETSW5s4uVT6z12t0CpEHdsQCrmawYUJd51JlwRhZbpQc5RMBFXMcnpH5V7q7j1x36YUJxLBmWFIKiiULJtWKLQGQY3dxmZssBApEY2xkFv4aPyacLZ44TrfQHKmwCDv3G38HEH9fObY3cZy5Q19EsXaVAkB1t1X5Ksu4Oc-lCuL63lTyFQuQfBZTVnZbv06WjeI17BHRUrFD-qOp71RNvxDnpLH_X40yljcjG9khLYNo3TY38CrXULIWIhoqTlQJcdlyUSq8axVhWM1_cSj5KXGfmiXR6gBDudAcrjwO9ZnZjJt2mJ1817kkBKTkR_76vmTeRAkIxVeTJ-ShBKD_1Fad_Ua-JHY1ado6SPIECot_tf6sj1Qeq6G_7PdyeILdy9EU-zU4dKTDlzbKVKCoMSs40Jf19YwQDmGTzpD5FK8KJh4N"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "420 james rd||palo alto",
+   "address": "420 James Road",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 3995,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Apartment View Details",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/81da3f11-75a9-45ab-bcbe-9f77872dda2e/ruphoto/genRu.0_8.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADQslwhHrw5A2yfLT4ENfSCly5mzqfhHPBeENUDC7fkpr5ktRL7b2DQIJ7_3B3CYl8B4If0X1-LmxoHz8QBxSLQ9DFLVgCvfROBsxjk1eoU_dT7avdWpbTkJrDmT2D1yX2J0Fi5VAwDN-kJnZYEAgGB-ai-VZ9OH5KYvW6qSd1GOUUdI2LyMvoN_a0CDTN-Q_Ezn-TeuJ-SjS3NRd30zyAS1Y-8hhmK9whe9DQ7wlmbCDyBqH3ubmWIDhBJsGJqkOgghgytigHH1W78ydjzu7O9wgcObkzibGzVSCVqApw5ZDM3YrIJcJti4JdFX8kw0ntzMzzjbCGSzauckBDVhRqBEA99IFiTrw8Z4kE2i_iHn-us1XGIEPPie9scU77xyeiU0ucxZdcTOqheZaqQC0LszPWR65I_dKaJHnxhEVoT3nxuAk83QcjaHpgXH4hb2VwjTxOyHL0WzgDEYKSbfuflACGTv9vXctX8gbBF-yRRXtocTvBtQLmorgEYjAdvZIipYmD8CgYwJMS1_alzhqWkWnINOjhONf2oiohS8dYus94ptAb7S5JLHEAcAQKpB77aHIjS7gfMKBSjFz3cPuI6xj1dugL2VttYTj-uD41xBG1ml0k_B0uyWl1m4CTG9hIjrBsN-iEsQpkDJY9XIUdSydvOsYbu_4qX11RwYPzg5mw"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 3995,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:palo alto:2:5645:",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 5595,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1344,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Montage Apartments, $5,595/mo 2 Beds \u00b7 2 Baths \u00b7 1,000 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/d073a296-d40b-4615-ac87-293167159214/ruphoto/genRu.0_7.jpg",
+    "https://ssl.cdn-redfin.com/photo/rent/6da27de0-277a-4a03-bf3e-74c809e42121/ruphoto/genRu.0_13.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADQ2jxdVY8TFdWTset4A86M_i0CkGpZ-OzOppiZyvG8UkcTHsUhQYrXniV9jNXtflDrB0WGYouFKvI0_earn0AjKNv8BH3nSM6ZZwS5xeK3qM9rLibBC5vrp4RH6UWT1cfdGejhWK193zdlS4ECqCGnEo0jZrkG2YcRxRaHC1wbpcC2uXWUUlzjaTbJEaDQRhH_LhkkrIIiIFjhaSpQV8HpS07J8SSAEEANAqiHJL-1wl766l2yns9UraEijysXZGvv7_KPH69QYd4iL4ZIhfVlIu2ge5S5nhWqfbBKdbCXO8957acQuWTCHtIcmRy1OAodm8oxTo5uE46XSx36uApDobvAKzP17aTk1HtOq6scI-Nyp7CJJaedsYCIdBtPNiLExUSwfwljDZx1rOrptNtdKe0a1XCrVnQCKozwjGoxLvZjGvOTREUaPlHs0lttApEpzYx2GvRZNZsdlkqp5VrnOQ3v9C-bluoF8e7wLHOVX9qZe15wwDCqan7fuKmGiYQsTMrIxQgs0Pa1WsaTG3Aly6AZsP7vB2sO-qWoSGT36ZYnCoi53amNbKp8lvFerK0m_yPRpdMj_a9-Q-yzqT7zY6EtmTmogI27v69cDQ0Z8Y2asInza7bT2FuDQvOEAEVG1UhKQYXTe6OtqH1cb6uWL"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5645,
+     "source": "redfin"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5595,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:palo alto:0:3420:",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 3420,
+   "beds": 0,
+   "baths": 1,
+   "sqft": 477,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Palo Alto Place, DEAL $3,420/mo 0 Beds \u00b7 1 Bath \u00b7 477 Sq. Ft.",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/2854f9a5-93ca-4f99-b342-db020d00bbe2/ruphoto/genRu.0_13.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADRPrGnaqfDtw0ft00iLGSE5u1FOTEtB5vhxyi5-ChSiONEMdkAR95rmfoX2Q0FH1bLD4LR-abv392XqVdHbia2gLtBTUHiOslLjxoHOrAEWnPj4QwGwoSPHVuT6iD8PTKGuWF0y8OOmVTMxqLdwbVV8nf-rMKjtHPF1Bc0gFapf_JzOYIWH_wtwum9bxQlVKR9QE_hRLDQOcl_E9QGr4ce_FqXC_m-In6qachIaZ9nVV00inC898Km2TC0smXcEMVnPFCzsY6d4NYkazk8oJQnOMuY3tTrwyN5EWTOF8ob45Wk6h67C70kSwYykL6YdsL0mP-BRCveVy3szArVWDyhBTKIrfBKG43vY9lFtOuqQnk5PdF-Kjxr-RrF-2AxqaPmphXqxujXQAWiOlGg5tnUIqK92G-VTA5XDGg6IgUZFh7v3biG7zVntB6l-qo6HkzrllzJwTZ9CSkjup8bwMQf44q0cLcdHuRKdxFz8IyNl5X8tfyTid8Kecw_rpFoW7a3pGTuPgW9IroVvL87f35FsaFTyFV2jMI_DG9GHAwYk76i2cCcOFo8vbDqTm7ecio3szxbHKUPFHo2rTg2gLDI8YY7qVayNu8KMDiQpWuS7Fz2c4s4ZH6HnSyfMhpLJ7XtTLPLUB2WUvtMrnWmg2OQqDrAxOkur76LtxunFNSzI9w"
+   },
+   "sources": [
+    "redfin"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 3420,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "477 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "662 barcelona loop||milpitas",
+   "address": "662 Barcelona Loop",
+   "unit": "",
+   "city": "Milpitas",
+   "zip": "95035",
+   "price": 5300,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1643,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Spacious 3-bedroom, 3-bath, 3-level townhome in Milpitas featuring a tandem garage, two walk-in closets with built-in shelving, and full appliances (washer/dryer, refrigerator with freezer, oven, and microwave). Enjoy walkability to Great Mall and the Milpitas Transit Center (BART, bus, light rail, and VTA parking), plus convenient access to I-680, I-880, and SR-237.\n\nMonthly HOA dues ($350) are included in the base rent, and the HOA handles exterior maintenance (such as painting and upkeep of covered areas) per the association's governing documents. Utilities(water, gas, and electricity) are not included in rent; Tenant must set up, manage, and pay all utility accounts directly in their own name based on usage. No smoking is permitted inside the house.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/cb3a3c685c34b4b4f36a4b157d0813f3-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/cb3a3c685c34b4b4f36a4b157d0813f3-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Q2AJEcyn8MpAnVSAkhRDzA~~/AAAAARA~/j_IZGzC5VH8mfW_ZU7qM9JBvRzYXZPJLuw4Q9MCYw1e5KxzBcQALCKeWCN8zg-C9p1rwDCuOd6mai6mVndSO_7Efs7PqX0OraMedi1FbpiNsLo_Bqv3vjz-qwGW_MfbA-ShpLE4Mhavp9eM7FwReeQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F166728024_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D0b499e61-89b2-47da-b274-c8e9e840a7a2%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122405353945470aa0066c79fa%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.413946393599,
+   "lon": -121.891841407235,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-amazing-bedroom-bathroom-house/mEnd3WwLpvUeNFDoAL12iN",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 900,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 860,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Amazing 2 Bedroom, 1 Bathroom House",
+   "photos": [
+    "https://images.craigslist.org/00e0e_ct1R0ytgpIp_0iA0oM_300x300.jpg",
+    "https://images.craigslist.org/00X0X_hgJKNlGh9ns_05r07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-amazing-bedroom-bathroom-house/mEnd3WwLpvUeNFDoAL12iN"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 900,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "860 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-inviting-bedroom-bath-980-sq/mGYDS3HGbUTxLaJoxGHzSo",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1020,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 980,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Inviting 2-bedroom, 1-bath 980 sq. ft. Home",
+   "photos": [
+    "https://images.craigslist.org/00U0U_7XRjDmroX5U_0ne0fv_300x300.jpg",
+    "https://images.craigslist.org/00I0I_lgKvY9EieJu_09G06s_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-inviting-bedroom-bath-980-sq/mGYDS3HGbUTxLaJoxGHzSo"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 1020,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "980 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1112 rhinette ave||burlingame",
+   "address": "1112 Rhinette Ave",
+   "unit": "",
+   "city": "Burlingame",
+   "zip": "94010",
+   "price": 6510,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1650,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This home has been listed for rent at $6,510 per month. New. $6,510/mo 3 bd | 2 ba | 1,650 sqft | Pets. Matches your RH: Peninsula 3bd dogs saved search.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/9v-rgskglROVD1fG6Mvu4g~~/AAAAARA~/HQEpXzDZO_U2lt_OWlSfxYGbRRJwfDI2I9JqgxI67PnT0iA-NbovWOUB7dzoAQKUc8C6fXqETel9l8MCgPFXJMOnHZ0xJGliC7jgch1d3_M7QNNq1uatxjcsSX9Qd_J5JwbD6PLmT7y7EYRuFEp4AQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15513406_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dd9848a02-19e3-4d53-9faf-b3fd63e0e316%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261224061255e57a8fd729f8edf0%26utm_medium%3Demail%26utm_content%3Dforrentaddress>"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.587768479442,
+   "lon": -122.364598632421,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 6510,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Burlingame)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3430 tracy dr||santa clara",
+   "address": "3430 Tracy Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5100,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "3430 Tracy Drive, Coming soon: 3 bedrooms, 2 baths, single family home in the Cupertino School District and close to Apple Campus. This home features a Living room complete with fireplace and wood floors. The remodeled kitchen includes; Granite counter tops, a glass electric cook top, a dishwasher and refrigerator. The kitchen connects to a well lit dining nook. Bedroom suite includes shower stall. There is washer* and dryer* located in the 2-Car Garage. Private fenced yard with storage shed, Close to Parks, shopping and easy high way access. * As-is appliance \nCross Street: Pruneridge Ave\n\nTerms: Year Lease, Rent: $5100, Deposit is equal to one months rent, No Smoking, No Pets, Available February 1, 2027 (PTO)",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f37d59307b0162171981083147532ad4-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/f37d59307b0162171981083147532ad4-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19601391_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "679 torreya ave||sunnyvale",
+   "address": "679 Torreya Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1838,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "OPEN HOUSE SATURDAY, DECEMBER 26 FROM 12 - 3 PM \n\nThis stunning single-family residence offers the perfect blend of luxury and convenience. Boasting 5 spacious bedrooms and 3 elegant full bathrooms, including 2 master suites with private baths, this home has been meticulously renovated to meet all your modern needs.\n\nSituated in a highly sought-after neighborhood, you'll enjoy the ease of walking to Ponderosa Elementary School and a short drive to Peterson Middle School and Wilcox High School. Don't miss the opportunity to make this beautifully updated home yours schedule a viewing today!\n\nAll utilities will be paid by the renter. Landscaping will also be required to be covered by the renter. Smoking is not allowed inside the house.\n\n**PLEASE NOTE** Listing is for a 18 month lease, unfortunately Zillow does not have a 18 month option to select when listing.\n\nAll utilities will be paid by the renter. Landscaping will also be required to be covered by the renter. Smoking is not allowed inside the house.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/ba314cdf060dde0dc5cc3db269e01d7d-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/ba314cdf060dde0dc5cc3db269e01d7d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19548472_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 6000,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:5000:llc rengstorff",
+   "address": "Rengstorff 7 Mountain View LLC",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vt2h6jce0hey04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=609b14eb-eff8-4bef-8a44-33b99bb8a02c&mid=936f1215-3a19-4c68-a666-b13e7933dc88&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-24T13%3A22%3A09Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-west-san-jose-3br-2ba-home/kUHZY5gDd7Qnbi2yi7UkxJ",
+   "address": "Amstutz Dr",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95129",
+   "price": 3900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "West San Jose 3BR/2BA Home with Solar & 2-Car Garage",
+   "photos": [
+    "https://images.craigslist.org/00V0V_g6jCfL7fQ88_0jm0cU_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-west-san-jose-3br-2ba-home/kUHZY5gDd7Qnbi2yi7UkxJ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.3098107,
+   "lon": -121.9827592,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 3900,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4151 el camino way|l|palo alto",
+   "address": "4151 El Camino Way",
+   "unit": "L",
+   "city": "Palo Alto",
+   "zip": "94306",
+   "price": 2581,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 980,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Beautiful European style condo 2 Beds/2 Full Bath Bright and Cheerful Gated, quiet, private and safe Convenient location, 3.5 miles from Stanford University Around 3 miles to Google, Facebook,...",
+   "photos": [
+    "https://ssl.cdn-redfin.com/photo/rent/f8b301f0-4fbe-46d5-bb03-1f3d481e6c71/ruphoto/genRu.0_2.jpg",
+    "https://ap.rdcpix.com/7ab811fd2aa413fd3e199b3bf9000890l-m556515414od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADTn2ZM7yzeqcY04T7it0vo_zJD3_MGJHMao6zC1U26I1lvDcqIVHQ4NbMwtD7Lyt78lFV6rA3L_dEdCuVttRCnP5p7tkxAMHbzdKPb13dn-KVR05YRGqLjbOTpVEqCb8IZD53db3hLf8O-c37eguEONkGPES-HLQ2h0mTgIN9Z1KHEOO04Sr-e-vVjF1rjB60Fwr1aN_ZDAF7fCQNEOCUaH8vaC9zn604FVlaZM6B4dlmTFFaUS94a1tAsSSBNSZUBpJxk0RXIve3SHqru0U1IbvWi_Vbn-cA7E4E2Zg15MjlQyqfpC-qJlZGhk3pYBh5x7MHujnf1nv7haON9EXnw975GyEoUrbLAG_LJrNYdeJ9u8997u2BnhDqb5qnXgpuRgs8schdrP2iP-Q9hX4h7Cj1tEmqie5yZOkPe84m6cVzrzFBzKbVeFFVkcGEEb6q7otvjeM-GRysyL4OXTtUuIUqRdxw_d3TLbJXdxihSNhReeqtK3A3kcDniXDybPZAYANdxUtF1Ydkpu-4Iw_66w6_e0hRC7KNqYYXC9HYd6ZsannnlhvbkWVCiJa_gQc5Z3od5FVl01XxMhFWFb7XaDxMrwU5OffOf2qgkNxNBumSLvf6dEMi96FLZvUyiAOntjLv3ssM1iFTM_LvJTe9aT",
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612241400:6b0ca2745060756ffc0587e4:1/ed43f547?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTgxMjEyODYsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjJkMjY3NjkyMjUxMmY3N2EwNGMwZjAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzQxNTEtRWwtQ2FtaW5vLVdheS1BcHQtTF9QYWxvLUFsdG9fQ0FfOTQzMDZfTTI3NDIzLTc2MjcwP2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMjQxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=ovzc1mGh43W-VYdMcSj6fylaAvj4VZmliBe4W9jOk6Q#app"
+   },
+   "sources": [
+    "redfin",
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-24T14:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 2581,
+     "source": "redfin"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "980 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
    "notified": false
   }
  ]
