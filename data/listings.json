@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-25T14:18:08+00:00",
+  "last_run": "2026-12-25T17:15:02+00:00",
   "last_counts": {
-   "raw": 34,
-   "new": 1,
+   "raw": 16,
+   "new": 2,
    "updated": 0,
-   "delisted": 1
+   "delisted": 0
   },
   "active": 34
  },
@@ -5662,7 +5662,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8000,7 +8000,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -8791,7 +8791,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-25T02:22:07+00:00",
+   "listed_checked_at": "2026-12-25T17:15:00+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
@@ -11071,7 +11071,7 @@
    "lat": 37.402563499901,
    "lon": -122.083336405831,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -11556,7 +11556,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -12940,7 +12940,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -32862,7 +32862,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -40671,7 +40671,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -40932,7 +40932,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-23T17:15:09+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -50783,7 +50783,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51475,7 +51475,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -51775,7 +51775,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T05:16:31+00:00",
-   "last_seen": "2026-12-18T05:16:31+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -57675,7 +57675,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -61991,7 +61991,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -62725,7 +62725,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64873,6 +64873,122 @@
    "walk": {},
    "details_checked": [
     "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "464 lotus ln||mountain view",
+   "address": "464 Lotus Ln",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 6200,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Live like a single-family home in this beautifully updated 3-bedroom, 2.5-bath end-unit townhome in Mountain View. The main level features an expansive living room with a wood-burning fireplace, a separate dining area, a large walk-out patio, and an updated kitchen with brand-new stainless steel appliances. Upstairs offers a generous primary suite, two freshly renovated bathrooms, and two spacious secondary bedrooms. Fresh paint, newly refinished hardwood floors, in-unit laundry, and an attached 2-car garage complete the interior. Unlike many new-construction townhomes, this unit backs up to wide-open green space for added privacy, and community perks include a pool, clubhouse, and playground. Ideally situated for commuters near major tech campuses, downtown Mountain View, Caltrain, Hwy 101, Hwy 85, and the Stevens Creek Trail.\n\nRenter is responsible of Utility charges such as water, gas and garbage disposal, no smoking, 12 month + lease",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/6d872fdfdeeb85617d379602f552ff45-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6d872fdfdeeb85617d379602f552ff45-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c7a9a078e5b4d9bff68d55707a8b30a1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e0ec51f86bab4d53237c03c99958e485-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1ddf4866cda049a0477e89a7bbabd063-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b34393b6ccadb806e5d799014a24c976-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5961a1f0c74d9ae9725f328f3141c31c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2824d4997f2cc1f7d65f4136c3994b13-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ba17c18d7eb8bb0f7b591a074d9aa7b2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ad415d479aac1b93a1f858c0fe763d78-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/67af475cca7861a735487611f85e2a79-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/60221a4e2795eb3f092478b811fcf461-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/xPN0QCljnuXOy-knUBt7WA~~/AAAAARA~/U5YSMN8rMgtUDd6zIZWxCtjuvcBHE6cuB8C0ugRrABKWbu186_ff7FmA2aJHRsWnV1qehKBna3qAQBSgJ-BtrA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%26alrt%3D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F464-lotus-ln-mountain-view-ca-94043-19511781%253Fnav_ids%253Dm%253A2734176672%252Cm%253A2082744616%252Cm%253A2082722857%2526alat%253Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%2526alrt%253D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798187352211"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T17:14:54+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 6200,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "100 n whisman station rd||mountain view",
+   "address": "100 N Whisman Station Rd",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 3597,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Central Park offers 1-3 bedroom rentals starting at $3,597/month. Central Park is located at 100 N Whisman Station Rd, Mountain View, CA 94043 in the Slater neighborhood. See 5 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/850ca670d83104c2f6fb3abd3725067c-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/850ca670d83104c2f6fb3abd3725067c-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/gkuyqh_leRpmKQfcziiw7A~~/AAAAARA~/U5YSMN8rMgtUDd6zIZWxCtjuvcBHE6cuB8C0ugRrABKWbu186_ff7FmA2aJHRsWnV1qehKBna3qAQBSgJ-BtrA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%26alrt%3D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fbuilding%252Fcentral-park-100-n-whisman-station-rd-mountain-view-ca-94043-2734176672%253Fnav_ids%253Dm%253A2734176672%252Cm%253A2082744616%252Cm%253A2082722857%2526alat%253Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%2526alrt%253D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798187352211"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T17:14:54+00:00",
+   "last_seen": "2026-12-25T17:14:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 3597,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
