@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-25T17:15:02+00:00",
+  "last_run": "2026-12-25T20:17:46+00:00",
   "last_counts": {
-   "raw": 16,
-   "new": 2,
-   "updated": 0,
+   "raw": 32,
+   "new": 8,
+   "updated": 6,
    "delisted": 0
   },
   "active": 34
@@ -11556,7 +11556,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-25T17:14:54+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -20266,7 +20266,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5900,
+   "price": 5150,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -20290,7 +20290,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -20360,6 +20360,11 @@
     {
      "date": "2026-12-25",
      "price": 5900,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5150,
      "source": "zumper"
     }
    ],
@@ -21553,7 +21558,7 @@
    "unit": "103961",
    "city": "San Jose",
    "zip": "",
-   "price": 5315,
+   "price": 5280,
    "beds": 3,
    "baths": 2,
    "sqft": 1325,
@@ -21577,7 +21582,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -21592,6 +21597,11 @@
     {
      "date": "2026-12-21",
      "price": 5315,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5280,
      "source": "zillow"
     }
    ],
@@ -21665,7 +21675,7 @@
    "unit": "103971",
    "city": "San Jose",
    "zip": "",
-   "price": 5815,
+   "price": 5840,
    "beds": 3,
    "baths": 2,
    "sqft": 1325,
@@ -21689,7 +21699,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -21704,6 +21714,11 @@
     {
      "date": "2026-12-21",
      "price": 5815,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5840,
      "source": "zillow"
     }
    ],
@@ -25932,7 +25947,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -28548,7 +28563,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-04T02:33:09+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -36199,7 +36214,7 @@
    "unit": "103967",
    "city": "San Jose",
    "zip": "",
-   "price": 6770,
+   "price": 6700,
    "beds": 3,
    "baths": 2,
    "sqft": 1405,
@@ -36223,11 +36238,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
      "price": 6770,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 6700,
      "source": "zillow"
     }
    ],
@@ -36237,7 +36257,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -41389,7 +41410,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -42401,7 +42422,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43101,7 +43122,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -43667,7 +43688,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -55937,12 +55958,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55956,7 +55978,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -60710,7 +60733,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -61623,7 +61646,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T20:16:23+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -63640,7 +63663,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -63694,7 +63717,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64142,7 +64165,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64176,7 +64199,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS",
+   "description": "3D tour available.",
    "photos": [
     "https://img.zumpercdn.com/858139182/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -64192,7 +64215,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64219,14 +64242,14 @@
    "unit": "",
    "city": "Palo Alto",
    "zip": "",
-   "price": 6820,
+   "price": 6830,
    "beds": 2,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "3D TOURS",
+   "description": "3D tour available.",
    "photos": [
     "https://img.zumpercdn.com/762704666/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -64242,11 +64265,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
      "price": 6820,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 6830,
      "source": "zumper"
     }
    ],
@@ -64990,6 +65018,409 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "679 torreya ave||santa clara",
+   "address": "679 Torreya Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 6000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1838,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Orlo & Alba set life in motion. \n\nSituated within Gateway Crossing, a new enclave at the crossroads of San Jose and Santa Clara, Orlo & Alba presents studio, one, two, and three-bedroom residences that set the tone for what a living experience should offer. \n\nLocated within one of the most innovative regions in the world and pairing highly refined amenities with layered, eclectic design, Orlo & Alba truly stands at an intersection all its own. \n\nHolland Residential California DRE License # 01378119",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/cojDAJhwKKYY4kZGFzI45w~~/AAAAARA~/-2YtLu6Z3S9GbDLZlsqU5xFu9usTcfEWgOUalnpila9Pi3qf_0KsuZhKlDl9kIBPib419RtJJ36ZwehbE27PxZASiuVNtW_jT65k-nHJwbkz0pC9bxCsgbQf4Iyi1ZAZ4fWHx7-xAp5H58f9_qwjtv1SQWEB9CLMMTW7aqsjKUg~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsanta-clara-ca%2Forlo-%2B-alba%2FCkCPmk%2F%3Frtoken%3D88ebf485-6cfa-4fa9-b292-ddc95301852a%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261225173533c5af52fda8275997%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_6-_rid-premium-property_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 6000,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:5002:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5002,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Americana Apartments, Mountain View. Specials.",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v22t6pce0r2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 5002,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:5551:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5551,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Revela, Mountain View. Specials. Total Monthly Price $5,551.",
+   "photos": [
+    "https://img.zumpercdn.com/435668812/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vp2k6mc50ps704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 5551,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2400 w el camino real||mountain view",
+   "address": "2400 West El Camino Real",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 6720,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "3D tour available.",
+   "photos": [
+    "https://img.zumpercdn.com/930801558/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v82g6vcl0cfk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 6720,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:4975:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4975,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Naya, Sunnyvale. Specials. Total Monthly Price $4,975.",
+   "photos": [
+    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vu2562ct0duy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 4975,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:palo alto:2:5650:",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 5650,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Tan Plaza Apartments, Palo Alto. Total Monthly Price $5,650.",
+   "photos": [
+    "https://img.zumpercdn.com/823208644/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v82d6lct0bsk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 5650,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:5839:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5839,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Solstice, Sunnyvale. 3D tour available. Call (562) 330-1895.",
+   "photos": [
+    "https://img.zumpercdn.com/932202851/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vv2w6vcl0qml04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=11&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 5839,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/i81SCLrStCibtVp9DD4Lh9",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Woof! Bark! Meow! Pets Allowed Here! Check us out!",
+   "photos": [
+    "https://images.craigslist.org/00I0I_ixZ84M7tYKa_0kJ0cE_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/i81SCLrStCibtVp9DD4Lh9"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
