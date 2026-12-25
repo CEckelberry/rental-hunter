@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-25T20:17:46+00:00",
+  "last_run": "2026-12-25T23:14:39+00:00",
   "last_counts": {
-   "raw": 32,
-   "new": 8,
-   "updated": 6,
+   "raw": 2,
+   "new": 2,
+   "updated": 0,
    "delisted": 0
   },
-  "active": 34
+  "active": 33
  },
  "listings": [
   {
@@ -3153,7 +3153,7 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -56613,56 +56613,6 @@
    "notified": false
   },
   {
-   "key": "fp:sunnyvale:2:4961:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4961,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Naya, Sunnyvale. SPECIALS. Total Monthly Price $4,961",
-   "photos": [
-    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vu2q61cx0v6p04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=748907e4-943b-4f36-96ed-94e1921bb933&mid=17e83cee-04cf-4de9-a646-a9fb1edfeba7&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-19T18%3A19%3A39Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 4961,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:san jose:2:4643:",
    "address": "",
    "unit": "",
@@ -62981,14 +62931,14 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5000,
+   "price": 5002,
    "beds": 3,
    "baths": 2,
    "sqft": null,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Rengstorff 7 Mountain View LLC, Mountain View",
+   "description": "Americana Apartments, Mountain View. Specials.",
    "photos": [
     "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
@@ -63005,7 +62955,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -63015,6 +62965,11 @@
     {
      "date": "2026-12-24",
      "price": 5000,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5002,
      "source": "zumper"
     },
     {
@@ -63306,62 +63261,6 @@
    ],
    "status": "filtered",
    "filter_reason": "1100 sq ft < 1200",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:palo alto:2:5645:",
-   "address": "",
-   "unit": "",
-   "city": "Palo Alto",
-   "zip": "94306",
-   "price": 5595,
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1344,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Montage Apartments, $5,595/mo 2 Beds \u00b7 2 Baths \u00b7 1,000 Sq. Ft.",
-   "photos": [
-    "https://ssl.cdn-redfin.com/photo/rent/d073a296-d40b-4615-ac87-293167159214/ruphoto/genRu.0_7.jpg",
-    "https://ssl.cdn-redfin.com/photo/rent/6da27de0-277a-4a03-bf3e-74c809e42121/ruphoto/genRu.0_13.jpg"
-   ],
-   "urls": {
-    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADQ2jxdVY8TFdWTset4A86M_i0CkGpZ-OzOppiZyvG8UkcTHsUhQYrXniV9jNXtflDrB0WGYouFKvI0_earn0AjKNv8BH3nSM6ZZwS5xeK3qM9rLibBC5vrp4RH6UWT1cfdGejhWK193zdlS4ECqCGnEo0jZrkG2YcRxRaHC1wbpcC2uXWUUlzjaTbJEaDQRhH_LhkkrIIiIFjhaSpQV8HpS07J8SSAEEANAqiHJL-1wl766l2yns9UraEijysXZGvv7_KPH69QYd4iL4ZIhfVlIu2ge5S5nhWqfbBKdbCXO8957acQuWTCHtIcmRy1OAodm8oxTo5uE46XSx36uApDobvAKzP17aTk1HtOq6scI-Nyp7CJJaedsYCIdBtPNiLExUSwfwljDZx1rOrptNtdKe0a1XCrVnQCKozwjGoxLvZjGvOTREUaPlHs0lttApEpzYx2GvRZNZsdlkqp5VrnOQ3v9C-bluoF8e7wLHOVX9qZe15wwDCqan7fuKmGiYQsTMrIxQgs0Pa1WsaTG3Aly6AZsP7vB2sO-qWoSGT36ZYnCoi53amNbKp8lvFerK0m_yPRpdMj_a9-Q-yzqT7zY6EtmTmogI27v69cDQ0Z8Y2asInza7bT2FuDQvOEAEVG1UhKQYXTe6OtqH1cb6uWL"
-   },
-   "sources": [
-    "redfin"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 5645,
-     "source": "redfin"
-    },
-    {
-     "date": "2026-12-24",
-     "price": 5595,
-     "source": "redfin"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -65079,56 +64978,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:5002:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5002,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments, Mountain View. Specials.",
-   "photos": [
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v22t6pce0r2h04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-25",
-     "price": 5002,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:5551:",
    "address": "",
    "unit": "",
@@ -65256,9 +65105,14 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-25T20:17:38+00:00",
+   "first_seen": "2026-12-19T20:15:41+00:00",
    "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4961,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-25",
      "price": 4975,
@@ -65283,32 +65137,47 @@
    "address": "",
    "unit": "",
    "city": "Palo Alto",
-   "zip": "",
+   "zip": "94306",
    "price": 5650,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1344,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Tan Plaza Apartments, Palo Alto. Total Monthly Price $5,650.",
+   "description": "Montage Apartments, $5,595/mo 2 Beds \u00b7 2 Baths \u00b7 1,000 Sq. Ft.",
    "photos": [
-    "https://img.zumpercdn.com/823208644/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/823208644/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://ssl.cdn-redfin.com/photo/rent/d073a296-d40b-4615-ac87-293167159214/ruphoto/genRu.0_7.jpg",
+    "https://ssl.cdn-redfin.com/photo/rent/6da27de0-277a-4a03-bf3e-74c809e42121/ruphoto/genRu.0_13.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/v82d6lct0bsk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+    "zumper": "https://links.zumper.com/z/v82d6lct0bsk04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=fd30e5a1-37c9-44f2-86c5-7106f940fd5a&mid=5a2ecab8-c2cb-4655-b54c-4f8656bc5091&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-25T18%3A13%3A40Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61",
+    "redfin": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=91fc2ccb815b41608cc44431625838bc&_e=pyVkuii98Q9_Ow9ZFYJxWOd3hGKWZG623tL-QdsyADQ2jxdVY8TFdWTset4A86M_i0CkGpZ-OzOppiZyvG8UkcTHsUhQYrXniV9jNXtflDrB0WGYouFKvI0_earn0AjKNv8BH3nSM6ZZwS5xeK3qM9rLibBC5vrp4RH6UWT1cfdGejhWK193zdlS4ECqCGnEo0jZrkG2YcRxRaHC1wbpcC2uXWUUlzjaTbJEaDQRhH_LhkkrIIiIFjhaSpQV8HpS07J8SSAEEANAqiHJL-1wl766l2yns9UraEijysXZGvv7_KPH69QYd4iL4ZIhfVlIu2ge5S5nhWqfbBKdbCXO8957acQuWTCHtIcmRy1OAodm8oxTo5uE46XSx36uApDobvAKzP17aTk1HtOq6scI-Nyp7CJJaedsYCIdBtPNiLExUSwfwljDZx1rOrptNtdKe0a1XCrVnQCKozwjGoxLvZjGvOTREUaPlHs0lttApEpzYx2GvRZNZsdlkqp5VrnOQ3v9C-bluoF8e7wLHOVX9qZe15wwDCqan7fuKmGiYQsTMrIxQgs0Pa1WsaTG3Aly6AZsP7vB2sO-qWoSGT36ZYnCoi53amNbKp8lvFerK0m_yPRpdMj_a9-Q-yzqT7zY6EtmTmogI27v69cDQ0Z8Y2asInza7bT2FuDQvOEAEVG1UhKQYXTe6OtqH1cb6uWL"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "redfin"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-25T20:17:38+00:00",
+   "first_seen": "2026-12-24T14:18:24+00:00",
    "last_seen": "2026-12-25T20:17:38+00:00",
    "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5645,
+     "source": "redfin"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5595,
+     "source": "redfin"
+    },
     {
      "date": "2026-12-25",
      "price": 5650,
@@ -65417,6 +65286,106 @@
    ],
    "status": "filtered",
    "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-wonderful-family-home-located/u3owbPRb6jjvW9LxFHf4R5",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 2850,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$2,850 - 3br - Wonderful family home located in West San Jose (West San Jose)",
+   "photos": [
+    "https://images.craigslist.org/00U0U_7Bc1mIAskOD_0CI0t2_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-wonderful-family-home-located/u3owbPRb6jjvW9LxFHf4R5"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T23:14:39+00:00",
+   "last_seen": "2026-12-25T23:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 2850,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3770 edgefield dr||santa clara",
+   "address": "3770 Edgefield Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3500,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943608029/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/Y3NH2IVsLnj2fgSX86kqYA~~/AAPDZhA~/Rup25VufteaPptcWA63iE-m1UOpQ6wiUwURJu1yI4keWpl7mIIYXfS4kJdyx71NjkEN3Uz9W-Z55_Ehqyj-l9sPicqfF8mG6cFXqSf8lQnxA7HQ2IykOYIfijLfWrvNw33Mrpxl3efcUattBgzDlhXxpkxCMHaPgZq6OgbOi8petUkmRGzrwJaZKw0gHWS8UJCk3o8wn58G-fbWEFLUEBrTpIBn_OLm3ZmRKPnheh6bbLtgRyPVCdxa8O_uj2AlS6q68-NG7A-_eLuWvYpXEubv_QMxIolWo8m2XdeI9l9ZB5p-SuoU5DL4-1j1-Q3-2fUQyQztgNE8qJ9N_kuRf8oTwb3bYgHwQbVQu9RKsaebEqRe3bTq4q869k8-0zXHG"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-25T23:14:39+00:00",
+   "last_seen": "2026-12-25T23:14:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price": 3500,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
    "flags": [],
    "geo": {},
    "walk": {},
