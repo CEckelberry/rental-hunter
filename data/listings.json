@@ -1,9 +1,9 @@
 {
  "meta": {
-  "last_run": "2026-12-26T20:15:40+00:00",
+  "last_run": "2026-12-26T23:13:35+00:00",
   "last_counts": {
-   "raw": 15,
-   "new": 2,
+   "raw": 0,
+   "new": 0,
    "updated": 0,
    "delisted": 0
   },
@@ -63155,77 +63155,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:5000:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 5000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Americana Apartments, Mountain View. Specials.",
-   "photos": [
-    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vp2967cr0m8204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=07f2c4f1-e406-4118-ab9a-c3b6941cf9f2&mid=e0f0c934-c324-40ff-b678-ecf1f3e8b791&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-24T00%3A42%3A50Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=266&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 5002,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-24",
-     "price": 5000,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-25",
-     "price": 5002,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-25",
-     "price": 5000,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-26",
-     "price": 5000,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-bed-bath/tZzKMLZZQkUksSngYEu5L7",
    "address": "",
    "unit": "",
@@ -66285,11 +66214,14 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "Americana Apartments, Mountain View. Specials.",
+   "photos": [
+    "https://img.zumpercdn.com/941122188/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v82x6hcd0u3l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f139fe49-19b1-475a-883b-4db9b923c90b&mid=58e50e38-0098-4f62-9ce7-36e37828a2b6&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-26T17%3A43%3A07Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=426&bsft_lx=60"
    },
@@ -66301,9 +66233,34 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-26T20:15:37+00:00",
+   "first_seen": "2026-12-24T02:23:29+00:00",
    "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 5002,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 5000,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5002,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 5000,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-26",
+     "price": 5000,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-26",
      "price": 5002,
@@ -66311,7 +66268,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
