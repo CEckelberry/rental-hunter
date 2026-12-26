@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-26T02:22:55+00:00",
+  "last_run": "2026-12-26T05:15:08+00:00",
   "last_counts": {
-   "raw": 38,
-   "new": 3,
-   "updated": 6,
-   "delisted": 1
+   "raw": 2,
+   "new": 1,
+   "updated": 1,
+   "delisted": 0
   },
-  "active": 33
+  "active": 32
  },
  "listings": [
   {
@@ -8391,7 +8391,7 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
+   "status": "stale",
    "filter_reason": "",
    "flags": [
     "sq ft not listed",
@@ -8791,7 +8791,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-25T17:15:00+00:00",
+   "listed_checked_at": "2026-12-26T05:15:06+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
@@ -50697,7 +50697,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3056,
+   "price": 3027,
    "beds": 2,
    "baths": null,
    "sqft": 1004,
@@ -50722,7 +50722,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-22T20:17:02+00:00",
+   "last_seen": "2026-12-26T05:15:06+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -50732,6 +50732,11 @@
     {
      "date": "2026-12-22",
      "price": 3056,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-26",
+     "price": 3027,
      "source": "craigslist"
     }
    ],
@@ -65645,6 +65650,56 @@
    "details_checked": [
     "zillow@2"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-youll-love-our-bed-25-bath-full/sJZrNvyKZ6GFp543XzVUXs",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "You'll love our 2 Bed, 2.5 bath! Full size washer and dryer included",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-youll-love-our-bed-25-bath-full/sJZrNvyKZ6GFp543XzVUXs"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T05:15:06+00:00",
+   "last_seen": "2026-12-26T05:15:06+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
