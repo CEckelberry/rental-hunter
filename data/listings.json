@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-26T14:17:42+00:00",
+  "last_run": "2026-12-26T17:15:10+00:00",
   "last_counts": {
-   "raw": 55,
-   "new": 5,
-   "updated": 8,
+   "raw": 7,
+   "new": 2,
+   "updated": 1,
    "delisted": 0
   },
-  "active": 33
+  "active": 34
  },
  "listings": [
   {
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -985,7 +985,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "No kitchen photo, but the description is detailed: designer kitchen with Bosch gas range, butcher-block counters, stainless appliances and skylights. Sounds updated, though size and storage are not stated.",
@@ -1406,7 +1406,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1698,7 +1698,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -1966,7 +1966,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -2241,7 +2241,7 @@
    "details_checked": [
     "zillow"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Only the description shows the kitchen (no interior photos): white cabinets, marble-patterned counters, stainless appliances, skylights and large windows. It sounds updated and bright, but counter and storage space are unconfirmed.",
@@ -2768,7 +2768,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "The description calls it a designer kitchen with a Bosch gas range, butcher-block counters, stainless appliances and skylights. No kitchen photo was provided, so this is based on text only.",
@@ -2911,7 +2911,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3310,7 +3310,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -3444,7 +3444,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4047,7 +4047,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -4929,6 +4929,148 @@
    "notified": false
   },
   {
+   "key": "121 broadway st||redwood city",
+   "address": "121 Broadway St",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94063",
+   "price": 4080,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "duplex",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "- Ready to move in. \n\n- 4 parking spots on lot, with EV charging.\n\n- Duplex building, unit at back top floor\n\n- By appointment, email/text if contacting first time, will call your number so mention your number, don't leave voice message. Email with employment details and your reason, why you want to rent this house.\n\n- Car parking on the property and also on street. 4 car reserved parking on property. No garage. multiple reserved outdoor parking . No yard as this is on top floor. Only large deck.\n\n- Gas stove & oven, refrigerator.\n\n- Washer, dryer available on premises\n\n- Convenient location near Redwood City down town (1 mile), Facebook (3.7 miles, 10 min), Google (8.4 miles, 15 min), Stanford University (4.8 miles, Stanford shuttle nearby) , San Francisco (30 min train, shuttle from house to train station, every 20 min, 10 min ride), Menlo Park, Palo Alto all within 7 miles (10 min), nature trail within 2 mile (good for jogging/walking).\n\n- Easy access to highway 101 (less than 1/2 mile away). Hwy 84 in less than 5 mins away. \n\n- Close to East Bay locations (14 miles), \n\n- Beach within 40 mile, Mountains/hills within 10 miles \n\n- Sufficient renter's insurance is must \n\n- Credit check required for each adult resident, will need income, prior rental reference verification \n\n- Don't leave voice message or call, only email/text, after that we call you \n\n- Reserve right to change without notice.\n\nUtilities additional. No garage, 4 reserved outdoor parking . Top floor, so no yard. Large deck/patio.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/58f53336469cfba37a61e6d6898327a8-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/58f53336469cfba37a61e6d6898327a8-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/58f53336469cfba37a61e6d6898327a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/58f53336469cfba37a61e6d6898327a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/455b920f6d5f9001504a46cd2583ac95-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/29dfc029a681b594b082271493a11300-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/86cdd3883a5754d61255f6e0abef7ca2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f4b779c189f2a6a4f2f94f6ab8faef1f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a3134985a053b7f0960da76c24a698dd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1b016c60a78e8c0978e769cb529a548d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/32f19e34619d4e3ff957c29905a94ed0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8fe50fac2046ddda20cf7bf009a106b7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2134aecd3e733b30e106503a6977e494-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dff430edc699576014ca8198f361410a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/455b920f6d5f9001504a46cd2583ac95-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/h6hpqP-7_-K_2NQLbVZW8w~~/AAAAARA~/n_qZFS7EPMvKy8UdH8mnPikiUEAJBtppJzM0nayhqboZj73LJiHlc0qqAVJHjpxej7Nnte_WPvloU-fHj_f-8A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%26alrt%3D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F121-broadway-st-redwood-city-ca-94063-2097261336%253Falat%253D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%2526alrt%253D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1798294955560",
+    "zillow": "https://click.mail.zillow.com/f/a/-rYAxoPiDlJkXqz7PZk7Hg~~/AAAAARA~/-MbgDl3Al_PAqNUoWaIRaKga4-URI00g0SFFl-K94998LgIYh1Ueg71o8PJydbwKTrRJqmZZs2mNA9WHsegam7eQQk-MY5AvrA2R_mEWjQlQNtMnFBUgyWS1_S8TdIfVrFyJtw--z_omUoCnwg8_0Q~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F2097261336_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D42f98a2d-97c2-4fb3-a00e-64f1da0f4537%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261226142237b864a7a3cc4c599b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.4845851358,
+   "lon": -122.198751999179,
+   "first_seen": "2026-12-26T17:13:56+00:00",
+   "last_seen": "2026-12-26T17:13:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 4080,
+     "source": "trulia"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "price unusually low for a 3-bed, verify"
+   ],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
+    "overall_quality": 6,
+    "quality_notes": "Interior photos show only the kitchen and an open dining/living area: laminate-style flooring, fresh paint, a window with leafy views, and a clean look. Bedrooms, bathrooms and the rest of the unit are not shown. Walls look a bit scuffed and the finishes are mid-grade, so it's decent but not special.",
+    "yard": 3,
+    "yard_type": "patio",
+    "dog_friendliness": 6,
+    "pets_policy": "dogs_ok",
+    "property_type": "duplex",
+    "is_apartment_complex": false,
+    "evidence": "photos_and_text",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "yes",
+    "on_busy_road": true,
+    "summary": "A top-floor, back unit in a duplex in Redwood City with 3 beds and 2 baths, an updated kitchen, and a large deck instead of a yard. It suits a couple who can live without a private yard and want a reasonably priced place near downtown and the train.",
+    "pros": [
+     "Dogs listed as OK with no weight limit stated",
+     "Updated kitchen with quartz-style counters, shaker cabinets and gas range",
+     "Rent of $4,080 is well under the $7,000 budget",
+     "3 bed / 2 bath in a duplex, not a large apartment complex",
+     "4 reserved parking spots with EV charging",
+     "Washer and dryer available on premises",
+     "About 1 mile to downtown Redwood City, with a shuttle to the train",
+     "Large deck gives dog some outdoor space",
+     "Ready to move in, so a Feb 1 start looks feasible"
+    ],
+    "cons": [
+     "No yard; top-floor unit with only a deck, so the dog has no ground-level outdoor space and must use stairs",
+     "Less than 1/2 mile from Highway 101, so there may be road noise",
+     "Square footage not listed, so the 1200+ sq ft requirement is unverified",
+     "No garage",
+     "Utilities extra",
+     "Washer/dryer are only 'available on premises', so it's unclear if they're in the unit",
+     "Only kitchen and living area photos; bedrooms and baths not shown",
+     "Landlord asks for employment details and a personal reason for renting, and wants the application before a viewing"
+    ],
+    "red_flags": [
+     "Rent of $4,080 is on the low side for a 3-bed/2-bath in Redwood City but within about 10-20% of the range, so not a scam sign on its own",
+     "Contact only by email/text with no voicemail, though the landlord offers appointments and showings",
+     "Listing says 'Reserve right to change without notice'"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "What is the square footage of the unit?",
+     "Is there a dog weight, breed or number limit, and what are the pet deposit and pet rent?",
+     "Are the washer and dryer in the unit or shared?",
+     "How much traffic noise is there from Highway 101 and the surrounding streets, and which direction do the windows and deck face?",
+     "Is the deck safe and sturdy for a dog, and are there any restrictions on its use?",
+     "What is the lease length and the exact move-in date?",
+     "Which utilities are extra, and what is the typical monthly cost?",
+     "Is there a dishwasher, and what are the bedroom and bathroom conditions like?",
+     "Can we tour in person before submitting employment details?"
+    ],
+    "v": 3
+   },
+   "score": 58.3,
+   "breakdown": {
+    "quiet_location": 8.0,
+    "kitchen": 8.4,
+    "overall_quality": 7.2,
+    "home_type": 7.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 4.2,
+    "layout": 6.0,
+    "size": 2.0
+   },
+   "scored_price": 4080,
+   "notified": false
+  },
+  {
    "key": "1081 konstanz ter||sunnyvale",
    "address": "1081 Konstanz Ter",
    "unit": "",
@@ -4987,7 +5129,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -5415,7 +5557,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -5846,7 +5988,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a gourmet-style kitchen with a central granite island, gray shaker cabinets, stainless steel fridge, gas range and microwave, and a tile backsplash. It is open to the dining and living area with plenty of cabinets. It looks updated and well kept, though not huge.",
@@ -7742,7 +7884,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -7887,7 +8029,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -8031,7 +8173,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No kitchen photo, but the description and floor plan show an open kitchen with an island and dining bar, stainless appliances, wood cabinetry, a walk-in pantry and granite counters. The floor plan shows a roomy 14x9 kitchen. Likely good, but I could not see it.",
@@ -8283,7 +8425,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -8918,7 +9060,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description in the listing, so no evidence; neutral 5.",
@@ -9180,7 +9322,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T17:14:18+00:00",
    "ai": {
     "kitchen": 4,
     "kitchen_notes": "Only a partial glimpse through the pass-through: dark wood cabinets, a tiled counter edge and a ceiling fan in the dining nook. It looks dated rather than updated, and appliances and storage are not visible.",
@@ -52915,7 +53057,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T17:15:11+00:00",
-   "last_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-26T17:13:56+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -53847,7 +53989,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T23:14:24+00:00",
-   "last_seen": "2026-12-18T23:14:24+00:00",
+   "last_seen": "2026-12-26T17:13:56+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -56104,7 +56246,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T17:13:18+00:00",
-   "last_seen": "2026-12-19T17:13:18+00:00",
+   "last_seen": "2026-12-26T17:13:56+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -66014,6 +66156,56 @@
    "details_checked": [
     "realtor"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-2br-1ba-charming-cozy-house/kN8msgKDiTwyeV2VF7edkk",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 1050,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "2BR/1BA - Charming Cozy House (San Jose, CA)",
+   "photos": [
+    "https://images.craigslist.org/00202_jNTeR4SICtl_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-2br-1ba-charming-cozy-house/kN8msgKDiTwyeV2VF7edkk"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T17:13:56+00:00",
+   "last_seen": "2026-12-26T17:13:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 1050,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
