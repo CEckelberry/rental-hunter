@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-26T17:15:10+00:00",
+  "last_run": "2026-12-26T20:15:40+00:00",
   "last_counts": {
-   "raw": 7,
+   "raw": 15,
    "new": 2,
-   "updated": 1,
+   "updated": 0,
    "delisted": 0
   },
   "active": 34
@@ -4988,7 +4988,18 @@
     "price unusually low for a 3-bed, verify"
    ],
    "geo": {
-    "place_checked": true
+    "place_checked": true,
+    "freeway_miles": 0.14,
+    "freeway_name": "US 101;CA 84",
+    "arterial_meters": 1296,
+    "arterial_name": "Woodside Road",
+    "rail_meters": 800,
+    "street_name": "Broadway",
+    "street_class": "residential",
+    "street_lanes": "",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
    },
    "walk": {},
    "details_checked": [
@@ -5804,7 +5815,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8142,7 +8153,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -8933,7 +8944,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-26T05:15:06+00:00",
+   "listed_checked_at": "2026-12-26T20:15:38+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
@@ -11083,7 +11094,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -13234,7 +13245,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -20458,7 +20469,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -30038,7 +30049,7 @@
    "lat": 37.418325598954,
    "lon": -122.130918470858,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -33082,7 +33093,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -47034,7 +47045,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T23:20:23+00:00",
-   "last_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -51708,7 +51719,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -53440,7 +53451,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -62966,7 +62977,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -63173,7 +63184,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -66178,7 +66189,8 @@
    "available_date": "",
    "description": "2BR/1BA - Charming Cozy House (San Jose, CA)",
    "photos": [
-    "https://images.craigslist.org/00202_jNTeR4SICtl_09G07g_300x300.jpg"
+    "https://images.craigslist.org/00202_jNTeR4SICtl_09G07g_300x300.jpg",
+    "https://images.craigslist.org/00s0s_3tMJeLDoeqE_0aR08i_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/san-jose-2br-1ba-charming-cozy-house/kN8msgKDiTwyeV2VF7edkk"
@@ -66192,7 +66204,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T17:13:56+00:00",
-   "last_seen": "2026-12-26T17:13:56+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -66202,6 +66214,104 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3u9vLPArWR9HeVsFSzn4ad",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Dream Bigger, Live Better: Move in Today!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3u9vLPArWR9HeVsFSzn4ad"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:5002:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5002,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v82x6hcd0u3l04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=f139fe49-19b1-475a-883b-4db9b923c90b&mid=58e50e38-0098-4f62-9ce7-36e37828a2b6&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-26T17%3A43%3A07Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=426&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-26T20:15:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 5002,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
