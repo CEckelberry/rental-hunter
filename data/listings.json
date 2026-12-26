@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-26T05:15:08+00:00",
+  "last_run": "2026-12-26T14:17:42+00:00",
   "last_counts": {
-   "raw": 2,
-   "new": 1,
-   "updated": 1,
+   "raw": 55,
+   "new": 5,
+   "updated": 8,
    "delisted": 0
   },
-  "active": 32
+  "active": 33
  },
  "listings": [
   {
@@ -3416,7 +3416,7 @@
    "lat": 37.475647571904,
    "lon": -122.168400544688,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -5662,7 +5662,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -5675,8 +5675,8 @@
      "source": "zumper"
     }
    ],
-   "status": "delisted",
-   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "status": "active",
+   "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
     "confirm Feb 1 availability"
@@ -5698,7 +5698,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-26T02:22:04+00:00",
+   "listed_checked_at": "2026-12-26T14:17:40+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -7705,7 +7705,7 @@
    "lat": 37.38178001454,
    "lon": -122.051943588886,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -8000,7 +8000,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -10941,7 +10941,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12261,7 +12261,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-23T02:22:29+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -13092,7 +13092,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -24126,7 +24126,7 @@
    "unit": "2-1411",
    "city": "San Jose",
    "zip": "",
-   "price": 5300,
+   "price": 5140,
    "beds": 3,
    "baths": 2,
    "sqft": 1325,
@@ -24150,7 +24150,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -24170,6 +24170,11 @@
     {
      "date": "2026-12-23",
      "price": 5300,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-26",
+     "price": 5140,
      "source": "zillow"
     }
    ],
@@ -24219,7 +24224,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -24326,7 +24331,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -29891,7 +29896,7 @@
    "lat": 37.418325598954,
    "lon": -122.130918470858,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -32152,41 +32157,58 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 4495,
+   "price": 4585,
    "beds": 2,
-   "baths": null,
-   "sqft": null,
+   "baths": 2,
+   "sqft": 1010,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "$4,495/mo 2 beds 1242 University Dr Menlo Park, CA 94025",
-   "photos": [],
+   "description": "University Gardens (1220 1244 University Drive) is a mixed-use condominium community in Menlo Park's quiet, tree-lined Allied Arts / Downtown neighborhood. The property pairs a two-story front commercial building at 1220 University Drive with a low-rise residential condominium enclave tucked just behind it (1222 1244 University Drive) featuring single-level, 2- and 3-bedroom condo units (~1,010 to 1,240 sq. ft.) with in-unit laundry. Elevator available on-site!\n\nIdeally situated for convenience and walkability, the community is just 1 to 2 blocks south of Santa Cruz Avenue placing downtown Menlo Park's cafes, dining, grocery stores, and boutique shops within a 2- to 5-minute walk, and the Menlo Park Caltrain station within a 10-minute walk. It is also located roughly 1 mile south of the Menlo College campus, offering a quick 3- to 5-minute drive or 5-minute bike ride.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/06dc3a52a2dbac64a4337944b5112159-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/06dc3a52a2dbac64a4337944b5112159-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/67313cedf7652cfab6562bf67819e5bf-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/71792f0254c1614bc17675e3d14baff6-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/e7ca8c74c19f570dc25e3a489d176bf9-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/940b8f323159fdcd93b632a69b48f671-rentals_large_1200_1200.webp"
+   ],
    "urls": {
-    "hotpads": "https://hotpads.com/1242-university-dr-menlo-park-ca-94025-1m75ny8/pad?nid=7db9ea02-f15b-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/1242-university-dr-menlo-park-ca-94025-1m75ny8/pad?nid=7db9ea02-f15b-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "zillow": "https://www.zillow.com/homedetails/15638078_zpid/"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-06T15:16:26+00:00",
-   "last_seen": "2026-12-06T15:16:26+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-06",
      "price": 4495,
      "source": "hotpads"
+    },
+    {
+     "date": "2026-12-26",
+     "price": 4585,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "1010 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -32918,7 +32940,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-25T17:14:54+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -36449,7 +36471,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -36513,7 +36535,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -41393,7 +41415,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43158,12 +43180,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -43177,7 +43200,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -43729,7 +43753,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -46652,7 +46676,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-21T14:21:14+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -50850,7 +50874,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51542,7 +51566,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -52499,7 +52523,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -53195,7 +53219,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3056,
+   "price": 3027,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -53204,7 +53228,8 @@
    "available_date": "",
    "description": "Central Fremont beckons! Secure this 2 bed, 2.5 bath now!",
    "photos": [
-    "https://images.craigslist.org/00I0I_ixZ84M7tYKa_0kJ0cE_300x300.jpg"
+    "https://images.craigslist.org/00I0I_ixZ84M7tYKa_0kJ0cE_300x300.jpg",
+    "https://images.craigslist.org/00A0A_dNX5aotrilV_0kJ0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-central-fremont-beckons-secure/i81SCLrStCibtVp9DD4Lh9"
@@ -53218,11 +53243,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-23T20:16:23+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
      "price": 3056,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-26",
+     "price": 3027,
      "source": "craigslist"
     }
    ],
@@ -53268,7 +53298,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -57450,7 +57480,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -58024,7 +58054,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -59485,7 +59515,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T17:15:02+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -61994,7 +62024,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Central Park at Whisman Station; Total Monthly Price",
+   "description": "Central Park at Whisman Station, Mountain View. Total Monthly Price $6,876",
    "photos": [
     "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -62010,7 +62040,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -62044,7 +62074,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Avalon Mountain View. SPECIALS. Call (650) 935-7255",
+   "description": "Avalon Mountain View, Mountain View. SPECIALS. Call (650) 935-7255",
    "photos": [
     "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -62060,7 +62090,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -63001,7 +63031,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65700,6 +65730,290 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "157 fulton st||campbell",
+   "address": "157 Fulton St",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "95008",
+   "price": 6500,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1950,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Welcome to this bright, spacious 3-bedroom, 2.5-bathroom standalone single-family residence offering 1,941 sq. ft. of comfortable, modern living space in a prime Campbell neighborhood. Built in the mid-2000s and upgraded with a brand-new, high-efficiency heat pump water heater (installed December 2025), this home delivers an open floor plan flow, low-maintenance living, and effortless South Bay commuting.\n\nInterior Highlights:\n Spacious Open Layout: 1,941 sq. ft. featuring an airy, light-filled floor plan with seamless flow between the living, dining, and kitchen areas ideal for everyday living and entertaining.\n Full Kitchen: Well-appointed kitchen equipped with a gas range, oven, refrigerator, and dishwasher, plus generous counter and cabinet space.\n\nComfortable Bedrooms & Baths: Three upstairs bedrooms, including a spacious primary suite with a private en-suite bath and walk-in closet, plus a convenient downstairs half-bath for guests.\n\nUpstairs Laundry & Modern Comforts: Dedicated upstairs laundry area with washer and dryer included, central heating and air conditioning, dual-pane windows, and a brand-new December 2025 heat pump water heater.\n\nOutdoor Space & Parking:\nLow-Maintenance Exterior: Front yard landscaping is professionally maintained by the HOA, paired with a private backyard space for relaxing or weekend dining outdoors.\n\nParking: Attached 2-car garage with direct interior access, plus private driveway parking.\n\nUnbeatable Campbell Location:\nPrime South Bay Access: Walking distance from the Westgate Mall, El Paseo de Saratoga; minutes from Downtown Campbell's shops, restaurants, and Sunday Farmers Market, as well as The Pruneyard and Los Gatos Creek Trail.\n\nEasy Commute: Quick access to San Tomas Expressway, Hwy 17, I-280, and Hwy 85 for effortless commuting across Silicon Valley.\n\nLease, Utility & Screening Terms:\n Specs: 3 Bed | 2.5 Bath | 1,941 sq. ft.\n Monthly Rent: $6,500/month | Security Deposit: $6,500 (refundable)\n\nPet Policy: Pets considered with landlord approval; $100/month pet month per pet.\nUtilities & Yard Care: Tenant pays all utilities. Water and trash accounts are placed in Tenant's name; PG&E (electricity and natural gas) remains in Landlord's name and is billed monthly to Tenant based on actual household usage at standard PG&E tariff rates. Front yard maintained by HOA; Tenant maintains private backyard area.\n\nPolicies: Minimum 6-month lease. Non-smoking property. Tenant agrees to abide by applicable HOA community rules.\n\nQualifications: Minimum credit score of 650, verifiable gross monthly income of at least 2.5x monthly rent, and positive rental history.\n\nSpecs: 3 Bed | 2.5 Bath | 1,941 sq. ft.\nMonthly Rent: $6,500/month | Security Deposit: $6,500 (refundable)\nPet Policy: Pets considered with landlord approval; $100/month pet month per pet.\nUtilities & Yard Care: Tenant pays all utilities. Water and trash accounts are placed in Tenant's name; PG&E (electricity and natural gas) remains in Landlord's name and is billed monthly to Tenant based on actual household usage at standard PG&E tariff rates.\nFront yard maintained by HOA; Tenant maintains private backyard area.\nPolicies: Minimum 6-month lease. Non-smoking property. Tenant agrees to abide by applicable HOA community rules.\n Qualifications: Minimum credit score of 650, verifiable gross monthly income of at least 2.5x monthly rent ($16,250/month), and positive rental history.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/9f2f53a3134d78c42ef1850ab363f0e7-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/9f2f53a3134d78c42ef1850ab363f0e7-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/9f2f53a3134d78c42ef1850ab363f0e7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9f2f53a3134d78c42ef1850ab363f0e7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4492119e18b80a5a444dffe80f9cfb4d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c167b8097a05f5b8368e5dab919a66eb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4e282d6439b2e10ae2de3bf18692f438-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4ca89c31e26b6d9c248b4842e6065bdf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/666fef143bca23e3aa0c173ccd463526-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cc584de666c8a8d5c72a360b0d503dff-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/54c20e58265d00770977800aa261dc14-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/babe671b4482b8c5734c2413135da987-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f8b84396ccf2fe3a37a0fccde86a1303-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/072b3a7e0e94126f0ebd14d40d1d183f-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.alerts.trulia.com/f/trulia/VP9z4PMFA46edmmnIDKWkA~~/AAAAARA~/EnYKPHDOwvFTrJRtcSlPj2fziuF2br3VWzumqSqR_W2c4fP28n-NOZzL75y193EDGBczyWkp27iR35xhbKBBOw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%26alrt%3D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F157-fulton-st-campbell-ca-95008-79847315%253Falat%253Dfc330d0fc8fb3965bf5ce84435c5b69a3acb03f50f751d9f6acd345267942ece%2526alrt%253D847f41bc51ce76331a9f55cd84f371bad114eb59fd531a50d09688ef22c0338a%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1798265792623",
+    "zillow": "https://click.mail.zillow.com/f/a/F6Bo077cw7R3Y21EjHQhjg~~/AAAAARA~/befj_gP545aR_Xoh90A_HX64a9PVxFMiwm816jQvfnXFaHSyL8RyYeVYA8OSQtrXnoeW-x2G3Ig7NXIwzowQUK4bSU0QVaUYofpfEf5JNyrRMhKU4Rd06yu7e0uvD7c4fxIJMa-w86Gt-Ch0-49aTQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F79847315_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D9745bdae-854f-4238-8df3-b13b53695117%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261226061633713b535f5ddfe2a5%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "trulia",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.283943617408,
+   "lon": -121.982463804587,
+   "first_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 6500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia",
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1382 s wolfe rd||sunnyvale",
+   "address": "1382 S Wolfe Rd",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6350,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1550,
+   "property_type": "unknown",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "Rare Silicon Valley Rental Modern Home + Private Detached ADU | Ideal for Shared & Multi-Generational Living. \n\nBeautiful Single-Family Home with Detached ADU Flexible Living in the Heart of Silicon Valley\n\nEnjoy the best of both worlds with this beautifully updated single-family property featuring a 1,000 sq. ft. main home and a separate 525 sq. ft. detached ADU, offering approximately 1,525 sq. ft. of combined living space.\n\nDesigned for flexibility, privacy, and comfortable shared living, this unique property is ideal for extended families, multi-generational living, roommates, or professionals seeking a separate work-from-home space.\n\nPrime Silicon Valley Location\n\n* Approximately 1 mile from Apple's new campus\n* Approximately 2 miles from Google's Sunnyvale campus\n* Walking distance to Laurelwood Elementary and Peterson Middle School\n* Convenient access to restaurants, shopping, and major commute routes\n* Located within the attendance areas of Laurelwood Elementary, Peterson Middle School, and Adrian Wilcox High School (verify school assignments)\n\nMAIN HOUSE 1,000 SQ. FT.\n\nA modern, thoughtfully updated home featuring:\n\n* 2 comfortable bedrooms and a full bathroom\n* Contemporary open-concept living room and kitchen\n* Updated kitchen with a large center island, perfect for cooking and entertaining\n* Expansive dual-pane windows and sliding glass doors\n* Beautiful hardwood floors and recessed lighting\n* Wood/gas-burning fireplace\n* Central heating and air conditioning\n\nEast-west orientation, with a west-facing entrance, provides abundant natural light throughout the day.\n\nDETACHED ADU 525 SQ. FT.\n\nA valuable second living space offering privacy, independence, and exceptional flexibility.\n\nThe detached ADU features:\n\n* Spacious master bedroom with private full bathroom\n* Walk-in closet\n* Separate living room/den that can also serve as an additional bedroom\n* Additional half bathroom\n* Its own washer and dryer\n\nThe ADU creates an ideal arrangement for:\n\n* Roommates or friends sharing the property while maintaining separate living spaces\n* Parents, grandparents, or extended family members\n* Families seeking independent space for older children\n* Professionals working remotely who want a private office or separate living quarters\n\nWith its own master suite, living area, bathroom facilities, and laundry, the ADU offers a level of privacy and independence rarely found in traditional rental homes.\n\nLARGE PRIVATE BACKYARD OVER 5,000 SQ. FT.\n\nEnjoy an expansive outdoor space with:\n\n* Paved concrete areas and low-maintenance artificial lawn\n* Beautiful fruit trees and established plants\n* Plenty of room for children to play, outdoor activities, and entertaining\n* Space to relax and enjoy the outdoors\n\nMODERN AMENITIES & FEATURES\n\n* Updated kitchen with full-size cooking range and oven\n* Dishwasher and large microwave\n* Updated bathroom with body-spray shower fixtures\n* Tankless water heaters\n* Hardwood flooring and recessed lighting\n* Pre-wired for whole-room audio and high-definition video\n* Comcast Cable, Dish, and over-the-air antenna connections\n* Full-size washer and dryer\n* Separate washer and dryer in ADU\n* Extensive wall-to-wall storage in garage\n\nPARKING\n\n* One-car garage\n* Large driveway with parking for 3 4 additional vehicles\n\nA UNIQUE RENTAL OPPORTUNITY\n\nWhether you are a family looking for extra space, two households wanting to live together while maintaining privacy, or roommates seeking a more comfortable shared-living arrangement, this property offers a rare combination of flexibility, functionality, and location.\n\nOne property. Two separate living spaces. More privacy, more flexibility, and more ways to make it home.\n\nPROPERTY POLICY: Strictly no smoking, vaping, drugs, cannabis, or use of any controlled substances anywhere on the property.\n\nMinimum 1 year lease term\nGardening service included\nRenter pays for utilities.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e4f0a0044ee2d8c139929e096c1d3304-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e4f0a0044ee2d8c139929e096c1d3304-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19616001_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 6350,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1006 michelangelo dr||sunnyvale",
+   "address": "1006 Michelangelo Dr",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1560,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Newly renovated furnished single story duplex in Sunnyvale across from park, available for 3 to 9 months rental (price include all utilizes, internet and monthly cleaning). Spacious floorplan, 1560 sq ft 3 bed / 2 bath with atrium and skylight in the bathrooms. Dedicated office space in the rear family room with nice view of the garden. You will enjoy easy access to everything from this centrally located place.\n\nNeighborhood description\n- Across from Sunnyvale Community Center and Senior Center. You can walk your children across the street for dance, gymnastics and art classes or around the beautiful water fountain in the park\n- Close to major tech companies: Apple, LinkedIn, AMD, Googleplex etc\n- Walking distance to In & Out, CVS, Dollar Tree, restaurants and bank\n- A short drive to Sunnyvale downtown and many groceries options\n- EV charging across the street\n\n3 to 9 months mid-term rental",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/33a2a4f1f473451a8cccf8adaf6e0b90-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/33a2a4f1f473451a8cccf8adaf6e0b90-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/153207994_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 6000,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "610 hamilton ave||menlo park",
+   "address": "610 Hamilton Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 4700,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 910,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Open concept kitchen with good natural light , peninsula & breakfast bar, stainless steel appliances and all contemporary designer materials in neutral colors.\nBright living room with recessed lighting and crown moldings \nTwo good size bedrooms with ample closets, ceiling lightings and laminate floors. \nGarage is finished with stone floor, recessed lighting, new wide window, crown moldings and is perfect for an office, den, family room etc. \nWasher and dryer included\nLarge backyard with mature landscaping (monthly gardening included in rent).\nConveniently located close to Highway 101, Dumbarton Bridge, Meta, restaurants and parks",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/7f823725a87a5f93b4862e762256730a-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/7f823725a87a5f93b4862e762256730a-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/15569456_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 4700,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "910 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1008 henderson ave||menlo park",
+   "address": "1008 Henderson Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "94025",
+   "price": 1175,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1100,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://maps.googleapis.com/maps/api/streetview?channel=rdc-streetview&key=AIzaSyAP_xs30yS0J4xp8O1ZKUrUttIXKklrwaM&location=1008%20Henderson%20Ave%2C%20Menlo%20Park%2C%20CA%2094025&size=640x480&source=outdoor&signature=imMexwlcgbJJ1hkiVqdqu1G6k5A="
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612261400:6b0ca2745060756ffc0587e4:1/ff65b469?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTgyOTQyMDMsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjJmYzk2YzQ3MjJlNDE2MzgwNzUzMDAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzEwMDgtSGVuZGVyc29uLUF2ZV9NZW5sby1QYXJrX0NBXzk0MDI1X00yMTE5My03NDc5MT9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjI2MTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=nfj22iHf3rc7KYMzggB-LnnvMSJrNk9mWXPK9k7QRcE#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-26T14:17:17+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-26",
+     "price": 1175,
+     "source": "realtor"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1100 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
