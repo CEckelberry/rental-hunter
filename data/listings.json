@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-26T23:13:35+00:00",
+  "last_run": "2026-12-27T02:22:08+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
-   "updated": 0,
+   "raw": 31,
+   "new": 3,
+   "updated": 3,
    "delisted": 0
   },
   "active": 34
@@ -5815,7 +5815,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -5851,7 +5851,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-26T14:17:40+00:00",
+   "listed_checked_at": "2026-12-27T02:22:05+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -8153,7 +8153,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -11079,7 +11079,8 @@
    "photos": [
     "https://img.zumpercdn.com/938548620/1280x960?fit=crop&h=592&w=888",
     "https://img.zumpercdn.com/760811568/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/760811568/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/760811568/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/927594473/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/yGyv7WMJhaX9qRenII_wvQ~~/AAPDZhA~/h4-cCwYGJ6mZuy1l8NXh3Lu3osGDvaslBwudguyi4iYCfm53jXgszpPttqrgYiZC03IoN4pj3iM4V5FwVdvbeJJmmyT0j0ssaP2J6KOmWuHmWzYgNN0pLRhmCV8c4movSasjrK4GhgdtJ_FgkCAAnQt1hdmwt6vWpITjoBVPHcSzxoaSMkogJsa0FvvCLoo3DHfQzIayhS9L-MmNMXGYnHWgVZtcO6jiam_nV1Kf_MwkGfVZuU-M7kWa9jsZb6qCFwuXQaTCDfyGWoVwT7knyLZeV-yPtijxnroMDTsyxZ1ZWptA78wNnIogBllTIR5744SRilYQvqPoZgjg_M4iBkjV3bpXn6PJw2o9glZCXAaSIfbyhB6oDV-hScDZR_2ffuHIpZAW-XxiwmOAKDZX-Q~~"
@@ -11094,7 +11095,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -11231,7 +11232,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -11861,7 +11862,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -12060,7 +12061,7 @@
    "lat": 37.40861238404,
    "lon": -122.094476891545,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -13245,7 +13246,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -20469,7 +20470,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -23039,7 +23040,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T02:41:54+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -25933,7 +25934,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "",
-   "price": 6437,
+   "price": 4957,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -25956,7 +25957,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -25986,6 +25987,11 @@
     {
      "date": "2026-12-19",
      "price": 6437,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-27",
+     "price": 4957,
      "source": "zumper"
     }
    ],
@@ -39116,7 +39122,7 @@
    "unit": "",
    "city": "Los Altos",
    "zip": "",
-   "price": 4489,
+   "price": 4457,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -39139,7 +39145,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -39164,6 +39170,11 @@
     {
      "date": "2026-12-20",
      "price": 4489,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-27",
+     "price": 4457,
      "source": "zumper"
     }
    ],
@@ -44868,7 +44879,7 @@
    "lat": 37.517611433771,
    "lon": -121.996871336789,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -51027,7 +51038,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51719,7 +51730,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -53437,7 +53448,8 @@
    "available_date": "",
    "description": "3D TOURS",
    "photos": [
-    "https://img.zumpercdn.com/759541810/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/759541810/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vx2j6hcp0m7d04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45a672a0-4b1d-4f0d-9e91-57b848367e97&mid=eff99437-ba13-4c22-b320-42683c4000dc&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-18T18%3A24%3A08Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
@@ -53451,7 +53463,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -57446,13 +57458,16 @@
    "description": "Discover the best of Menlo Park, with this three bedroom house in The Willows. It'll be easy to simply show up and start living in this elegantly furnished house with its fully equipped kitchen, cozy living room, and our dedicated, on-the-ground support. (ID #SFO1553)\n\nThe advertised rate of $6,750/month is the lowest available price, based on a 10 month(s) and 24 day(s) stay with a move-in date of January 15, 2028.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this three bedroom house. Ideally located in Menlo Park, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. This house also offers in-house laundry.\n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this three bedroom house include an on-site:\n - Dryer\n - Washing machine\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire house is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground house has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.\nAlso note\n\nThe apartment's fireplace is for decorative purposes only",
    "photos": [
     "https://photos.zillowstatic.com/fp/28c244b379a38950ad541086c9192cac-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/28c244b379a38950ad541086c9192cac-p_d.jpg"
+    "https://photos.zillowstatic.com/fp/28c244b379a38950ad541086c9192cac-p_d.jpg",
+    "https://img.zumpercdn.com/730966250/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zillow": "https://www.zillow.com/homedetails/15583001_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/15583001_zpid/",
+    "zumper": "https://links.zumper.com/z/vz2o6hc90yoi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=e4be28cb-d17d-4eb7-bf60-2d9ce383a199&mid=2c3bbb3e-a94b-44ce-b99e-9ce047fbd557&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-27T00%3A27%3A39Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=404&bsft_lx=60"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "zumper"
    ],
    "alert_kinds": [
     "recommendation",
@@ -57461,7 +57476,7 @@
    "lat": 37.463727298721,
    "lon": -122.154203232093,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-21T17:15:02+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -57877,7 +57892,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -62911,9 +62926,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "3D TOURS",
    "photos": [
-    "https://img.zumpercdn.com/730965547/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/730965547/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/759541810/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vo286uc30x3r04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=548d6142-4d54-4627-8245-51cef03449b1&mid=b53405cf-a83b-4386-8182-12446d3ed2d0&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-24T00%3A14%3A29Z&T=email&C=exact-similar-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=404&bsft_lx=60"
@@ -62927,7 +62943,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -62977,7 +62993,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64834,7 +64850,7 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "3D TOURS",
    "photos": [
     "https://img.zumpercdn.com/730966357/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -64850,7 +64866,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T02:21:55+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66234,7 +66250,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -66269,6 +66285,159 @@
    ],
    "status": "filtered",
    "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:redwood city:2:3850:rose",
+   "address": "Rose Circle",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 3850,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/860312283/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v42l6acl08yi04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=7e273ac4-efff-41b9-b3ae-60ea9bebf73f&mid=080d3afd-99fc-4ced-9b79-2c875a25d3e5&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-26T23%3A37%3A33Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 3850,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2305 peachtree ln||san jose",
+   "address": "2305 Peachtree Ln",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4200,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1040,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Charming bungalow in excellent location. Walking distance to Valley Fair and Santana Row. Convenient access to 880/280/101 freeways. 2 miles to Santa Clara University. 1.5 miles to historical Municipal Rose Garden. Neighborhood is full of mature trees. Updated kitchen and bathroom. Hardwood floors throughout. Finished sunroom is currently used as a gym/workout space but can be used for storage,etc (not included in sqft).\nTandem parking available in driveway. \nNo garage access.\n\nVisit our open house! January 3rd, 1-3pm.\n\n*Renter is responsible for water/gas/electric. \n*Owner pays for weekly gardening service\n*No smoking allowed. \n*Dogs will be considered for an additional $100/month.\n\nAll applications to be submitted through Zillow.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0bc1d531f944ade94f7d0c3602fa4f34-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/0bc1d531f944ade94f7d0c3602fa4f34-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/djrIzxG56AiyTIP69RH9vw~~/AAAAARA~/7_ij_yY4AUN_KD_3I-n5wSJdlYhy8NZbjTB12fDFK75y8wL8TC5whqwHYaccPMWJeRy8lFgPk0vDugo8SbbuyGBz9a2n2K1bG-viDXDWMB5c30aSefFLJ6b6OP5K20qWXBUPTFUl0tIXWe-AmteR9g~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F19584358_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26aToken%3DatrProdV1.1798331769620.NMzUofXIMy4HH5hqU3WzCQ.yKe_faNwYh4jmlcCxPwKVA.5BLJkeU_B18EKA5cHXWjJH7gFgS18gFGAPvYo-EwXMc%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20261227-fd789b47-035e-4a1d-bbc7-4010f787ed1f%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 4200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1040 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:5000:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Rengstorff 7 Mountain View LLC",
+   "photos": [
+    "https://img.zumpercdn.com/636526114/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vp2967cr0m8204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6c0a9462-8f3c-425b-94c9-1828d538376d&mid=cee77cf4-5371-4834-9b54-f68d8aa6bf52&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2026-12-27T00%3A37%3A01Z&T=email&C=most-popular-recommendations-control-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=266&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T02:22:02+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 5000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
