@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-27T05:15:54+00:00",
+  "last_run": "2026-12-27T14:14:45+00:00",
   "last_counts": {
-   "raw": 1,
-   "new": 1,
-   "updated": 0,
-   "delisted": 1
+   "raw": 22,
+   "new": 4,
+   "updated": 1,
+   "delisted": 0
   },
   "active": 32
  },
@@ -5815,7 +5815,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8153,7 +8153,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -8944,7 +8944,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-26T20:15:38+00:00",
+   "listed_checked_at": "2026-12-27T14:14:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so no evidence. Neutral score of 5.",
@@ -11095,7 +11095,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -11557,7 +11557,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "94087",
-   "price": 6800,
+   "price": 6500,
    "beds": 4,
    "baths": 2,
    "sqft": 1723,
@@ -11588,12 +11588,17 @@
    "lat": 37.340508231653,
    "lon": -122.013345809422,
    "first_seen": "2026-12-18T05:16:31+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
      "price": 6800,
      "source": "redfin"
+    },
+    {
+     "date": "2026-12-27",
+     "price": 6500,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
@@ -13246,7 +13251,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -26147,7 +26152,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -30055,7 +30060,7 @@
    "lat": 37.418325598954,
    "lon": -122.130918470858,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -33099,7 +33104,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -50106,7 +50111,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T14:19:08+00:00",
-   "last_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51038,7 +51043,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T20:17:43+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -51730,7 +51735,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -53463,7 +53468,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-27T02:22:02+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -59132,7 +59137,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T05:18:15+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -62258,7 +62263,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -64916,7 +64921,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T02:21:55+00:00",
-   "last_seen": "2026-12-25T02:21:55+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -65936,7 +65941,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T14:17:17+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -65990,7 +65995,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T14:17:17+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -66454,6 +66459,218 @@
    "walk": {},
    "details_checked": [
     "hotpads"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1156 la rochelle ter|c|sunnyvale",
+   "address": "1156 La Rochelle Ter",
+   "unit": "C",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5295,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1923,
+   "property_type": "unknown",
+   "pets": "cats_only",
+   "available_date": "",
+   "description": "Comfortable three-story unfurnished townhouse: large bonus room on the lower level; kitchen, dining, living room, and half-bath with two decks on the main level; three bedrooms with two baths on the upper level. Newly remodeled kitchen and bathrooms. Bright kitchen with stainless steel appliances, including dishwasher. Washer/dryer in bonus room. New tiling and engineered wood flooring on the main level. Carpeting in bedrooms and bonus room. Ideal for working from home: living room and all three bedrooms are hardwired for secure internet service (renter to provide own service and equipment). Freshly repainted two-car attached garage with one onsite guest parking pass. Nice common area with clubhouse, tot lot, and swimming pool. Quiet location with very convenient access to employment areas in Sunnyvale, Mountain View, and Santa Clara. Five-minute walk to VTA Tasman Station.\n\nMonthly rent includes water and trash paid by owner through HOA dues. Renter pays electric/gas and internet/cable. Renter insurance required by HOA. No smoking or pets allowed. Applicants required to complete a credit check and submit referrals. One-year lease required with payment of first-month rent and security deposit due at execution of lease.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/07297c6d9393354203b645440dc7a563-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/07297c6d9393354203b645440dc7a563-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19494172_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T14:14:31+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 5295,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "935 kintyre way||sunnyvale",
+   "address": "935 Kintyre Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5930,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1770,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Charming 3 bedrooms, 2 bathrooms PLUS a bonus room ideal for home office. Open floor plan, spacious living room & SEPARATE family room. \nNewly remodeled. Cherrywood hardwood floor throughout the house, no carpet. Newer appliances. Freshly painted interior. \nEnjoy summer time in the inviting backyard, and orange and lemon trees.\nWalking distance to Apple Spaceship, Ranch 99 market, Raynor Park, and Kaiser Hospital, with easy access to major freeways such 280, 82 & Lawrence Exwy. \nClose to award-winning schools (Laurelwood Elementary and Basis Elementary Private School). \nLandscaping included. Nested in a quiet and friendly street. No smoking/vaping inside the house. No pets. House empty and ready to lease.\n\nCommercial, sublease, all types of sharing, child care are prohibited.\nLandscaping included. Tenants pay utilities, sewer, and garbage collection.\nNo smoking/vaping. First and last month rent due at lease signing.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0a4d3b67c89d05f16c611a43adf4daa2-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/0a4d3b67c89d05f16c611a43adf4daa2-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19617511_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T14:14:31+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 5930,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1750 jones ave||santa clara",
+   "address": "1750 Jones Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 6200,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2060,
+   "property_type": "unknown",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "A charming single family house in a peaceful neighborhood. laminated floors & double paned windows through out. Fireplace and sky light at living room. Super bright. Formal Dinning room, Kitchen and family room combo. Refrigerator, dishwasher . 5 bed 3 full upgraded bathrooms. Central HVAC system. Two cars attached garage. Washer & Dryer in the garage. Newer professional landscaped front & back yards. Convenient location. Closed Korean Town, Costco, Caltrain station, NVDIA , APPLE, KAISER\n\n12 months lease. Tenant to pay all utilities included garbage & carry on the tenant insurance during the tenancy. No smoking. No pet.\nQualified incomes & credit scores.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/c9b764dbd3e21fbf42c598f3b7963675-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/c9b764dbd3e21fbf42c598f3b7963675-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/19553984_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T14:14:31+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 6200,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "457 e evelyn ave|137|sunnyvale",
+   "address": "457 E Evelyn Ave",
+   "unit": "137",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6239,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1366,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Raw potential and refined living. The new apartment experience in Sunnyvale.\n\nNamed in honor of the makers of massive metal things that previously occupied this land, Ironworks is bringing natural materials and inspiring architecture back to the block, showing off the infinite possibility of contemporary apartment living. Supersized one, two, or three-bedroom floor plans are paired with some really great amenities like a loaded strength studio, a yoga studio, an outdoor Zen Lounge, a comfy screening room/theater, a chill rooftop deck, and an onsite pool and spa. Ironworks is just steps away from the Caltrain Station giving you almost instant access to the shopping, dining and casually strollable streets of downtown Sunnyvale and the Murphy Avenue area.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/c2d45ba27e1e9b6d9a57526117ef5fed-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/c2d45ba27e1e9b6d9a57526117ef5fed-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/b/-Cjk352"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-27T14:14:31+00:00",
+   "last_seen": "2026-12-27T14:14:31+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-27",
+     "price": 6239,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
