@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-29T14:19:59+00:00",
+  "last_run": "2026-12-29T17:16:17+00:00",
   "last_counts": {
-   "raw": 52,
-   "new": 9,
-   "updated": 8,
+   "raw": 11,
+   "new": 3,
+   "updated": 3,
    "delisted": 0
   },
   "active": 28
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -1539,7 +1539,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1831,7 +1831,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2105,7 +2105,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show cherry-toned cabinets, granite counters, tile backsplash, dishwasher, gas range, microwave and an island or peninsula open to the living area. It looks updated and spacious enough. The appliances are white, not stainless as the text claims, and the fridge looks basic.",
@@ -2248,7 +2248,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -3340,7 +3340,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3739,7 +3739,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -3873,7 +3873,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4476,7 +4476,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -5562,7 +5562,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -5696,7 +5696,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6124,7 +6124,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -7851,7 +7851,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says open kitchen with island and dining bar, stainless steel appliances, wood cabinetry, walk-in pantry and granite counters. The floor plan confirms a 14x9 kitchen with an island. No interior photos, so the condition is unseen.",
@@ -8486,7 +8486,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -8631,7 +8631,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -9910,7 +9910,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T02:33:18+00:00",
+   "listed_checked_at": "2026-12-29T17:15:52+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -21909,7 +21909,8 @@
    "available_date": "",
    "description": "$3,789 - 2br - 2-bedroom, 2-bath condominium (menlo park)",
    "photos": [
-    "https://images.craigslist.org/00O0O_7u8VAoU2SVC_0aJ077_300x300.jpg"
+    "https://images.craigslist.org/00O0O_7u8VAoU2SVC_0aJ077_300x300.jpg",
+    "https://images.craigslist.org/00m0m_8z1XkCKHGlx_09G06p_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/menlo-park-bedroom-bath-condominium/hGLNjbtvuJCsnSXp1upBeD"
@@ -21923,7 +21924,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T15:24:50+00:00",
-   "last_seen": "2026-12-01T15:24:50+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -24898,7 +24899,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-24T14:18:24+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -54309,12 +54310,12 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5000,
+   "price": 4650,
    "beds": 2,
    "baths": 2,
    "sqft": 1052,
    "property_type": "single_family",
-   "pets": "unknown",
+   "pets": "small_dogs_only",
    "available_date": "",
    "description": "Welcome to 216 Bartlett Avea rare opportunity to lease a single-family residence offering privacy, space, and unbeatable convenience in the heart of Silicon Valley. Featuring 2 bedrooms, 2 full bathrooms, a Bonus Room and 1,052 sq. ft. of bright, single-level living space, this home sits on an expansive 7,140 sq. ft. lot with an attached 1-car garage. Great for RV or Boat storage! Inside, you'll find a comfortable layout with a dedicated dining area and new floors throughout, while the generous yard offers plenty of outdoor room to relax or entertain. Located in the desirable East Murphy neighborhood just minutes from Downtown Sunnyvale, Caltrain, major tech campuses, shopping, dining, and easy access to Highways 101, 237, and Central Expressway, this home puts the very best of the South Bay right at your doorstep.\n\nThis unit/property is shown by appointment only. Unit is available for immediate occupancy. Priority is based on lease start date. Lease start date must be within 30 days of accepted application. If multiple applications received landlord reserves the right to offer all applicants a chance to changed their desired lease start date. Please call, email, or text us to schedule an appointment. $50.00 fee per application. All occupants over the age of 18 years old must submit an application. Applicants must have good credit. Gross household income requirement = 3x the monthly rent per month. All approved applicants are required to sign a lease. Sorry, no smoking allowed. Renters insurance required. The information set forth on this ad is based upon information which we consider reliable, but is not guaranteed and therefore should not be relied upon as such. All dimensions are approximate and have not been verified by the selling parties and have not been verified by Urban Homes and Properties. Applicants are responsible for verifying school enrollment. Security deposit is due upon lease signing using certified funds either on online portal, cashiers check or money order. DRE #01527725",
    "photos": [
@@ -54338,12 +54339,17 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
      "price": 5000,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 4650,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
@@ -54352,7 +54358,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -57390,7 +57397,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5430,
+   "price": 5440,
    "beds": 4,
    "baths": 3,
    "sqft": 1450,
@@ -57415,7 +57422,7 @@
    "lat": 37.476851039846,
    "lon": -122.155931077908,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-25T14:17:11+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -57425,6 +57432,11 @@
     {
      "date": "2026-12-24",
      "price": 5430,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 5440,
      "source": "zillow"
     }
    ],
@@ -57451,10 +57463,10 @@
    "listed_checked_at": "",
    "ai": {
     "kitchen": 5,
-    "kitchen_notes": "No photo or description shows the kitchen beyond 'fully equipped kitchen', so there is no evidence on quality. Neutral 5.",
+    "kitchen_notes": "No photo or description detail shows the kitchen beyond 'fully equipped kitchen' in generic Blueground copy. No evidence of finishes, counters or storage.",
     "overall_quality": 6,
-    "quality_notes": "The one living room photo shows hardwood floors, recessed lighting, a fireplace, good natural light and tidy staging. That is decent, but it is furnished corporate decor and the rest of the house is unseen.",
-    "yard": 5,
+    "quality_notes": "The living and dining room photo shows hardwood floors, recessed lighting, a fireplace, big windows and tasteful staging, so the space looks clean and bright. The furniture is Blueground's and is not part of a normal lease. Only one interior photo is visible, and the kitchen, bedrooms and baths are unseen.",
+    "yard": 0,
     "yard_type": "unknown",
     "dog_friendliness": 5,
     "pets_policy": "dogs_ok",
@@ -57466,50 +57478,48 @@
     "short_term_or_furnished_only": true,
     "available_by_feb1": "unknown",
     "on_busy_road": false,
-    "summary": "A furnished 4-bed, 3-bath Blueground corporate-rental house in Menlo Park's Belle Haven, with flexible lease terms of 1 to 12+ months. It suits someone wanting a turnkey furnished stay, but it is a poor fit for Cole and Mia if they want an unfurnished long-term lease with a clear dog policy.",
+    "summary": "A furnished four-bedroom, three-bath house in Menlo Park's Belle Haven, offered through Blueground on flexible furnished terms. It suits people who want a turnkey furnished stay, not an unfurnished 12-month lease for early February.",
     "pros": [
-     "Four bedrooms and 3 baths, so there is room for home offices",
-     "About 1450 sq ft, above the 1200 minimum",
-     "Rent of about $5,430 is well under the $7,000 budget",
-     "Hardwood floors, a fireplace and good natural light in the living room",
+     "Single-family house with 4 bedrooms and 3 baths, more than the 3 bedrooms wanted",
+     "Bright living and dining room with hardwood floors, a fireplace and recessed lights",
      "Residential street, not a cul-de-sac",
-     "Pets are allowed and the listing says dogs OK",
-     "Flexible lease lengths up to 12+ months"
+     "Pets allowed, in-house laundry and parking available",
+     "Rent around $5,440 is within the normal Menlo Park range"
     ],
     "cons": [
-     "Furnished corporate rental, not a standard unfurnished lease",
-     "Quoted price is for a May 10, 2027 move-in, not early February",
-     "Pet weight limits and breed restrictions apply but are not stated, and may add fees",
-     "Yard is not mentioned or shown",
-     "US 101 is about 0.42 miles away and Willow Road about 283 m, so some road noise is possible",
-     "The listing says 'walk up building', which is odd for a house",
-     "Photos may differ from the actual furnishings",
-     "Rail line about 600 m away"
+     "Furnished corporate lease only, which is not what they asked for",
+     "The advertised rate is tied to a May 10, 2027 move-in, so Feb 1 pricing and availability are unclear",
+     "About 0.42 mi from US 101 and about 283 m from Willow Road, so some road noise is likely",
+     "No yard is mentioned or shown",
+     "Kitchen not shown",
+     "Only 1450 sq ft for 4 bed/3 bath, so rooms may be small",
+     "Pet weight limits, breed restrictions and fees apply but are unspecified",
+     "Parking costs extra and is subject to availability",
+     "Description mentions a 'walk up building', which conflicts with a single-family house"
     ],
     "red_flags": [
-     "Pets allowed 'though weight limits and breed restrictions apply': the limit is unstated and could be under 50 lb for Willy",
-     "Rate is for a May 2027 start, so the price for Feb 1 may differ",
-     "Furnished-only corporate lease, and billed-upfront pricing may be higher if paid in installments",
-     "Listing says 'walk up building' and 'building amenities', which conflicts with a single-family house",
-     "Unclear whether you get a yard"
+     "Pet policy says weight limits and breed restrictions apply with no number given, which could exclude a 50 lb dog",
+     "Furnished Blueground lease, with flexible terms and pricing that vary by dates",
+     "Advertised price is for a May 2027 move-in, not February",
+     "Description says 'walk up building', which is inconsistent with a single-family house",
+     "Fees beyond the rent may be added, and the rate can be higher if not billed upfront"
     ],
     "scam_risk": "low",
     "questions_for_landlord": [
-     "What is the dog weight limit and are there breed restrictions? Is a ~50 lb mixed breed OK?",
-     "What are the pet deposit, pet rent and fees?",
-     "What is the total monthly cost for a Feb 1, 2027 move-in at 12 months, including all fees?",
-     "Is there a yard, and is it fenced and private?",
-     "Is an unfurnished lease possible, or can the furniture be removed?",
-     "Is the house truly a standalone single-family home, or part of a multi-unit building?",
-     "How much noise comes from US 101 and Willow Road?",
+     "What is the dog weight limit, and are there breed restrictions? Is a 50 lb mixed breed OK?",
+     "What is the rent and availability for a Feb 1, 2027 move-in, and what is the minimum term?",
+     "Can the home be leased unfurnished, or can the furniture be removed?",
+     "Is there a yard or outdoor space, and is it fenced and usable by dogs?",
+     "What are the pet deposit, pet rent and parking fees, and what other fees apply to the total monthly cost?",
      "Can we tour the home in person before signing?",
-     "Can we see photos of the kitchen and bedrooms?"
+     "What do the kitchen and bedrooms look like?",
+     "Is this a standalone house or a unit in a building, given the 'walk up building' wording?"
     ],
     "v": 3
    },
    "score": null,
    "breakdown": {},
-   "scored_price": 5430,
+   "scored_price": 5440,
    "notified": false
   },
   {
@@ -58409,7 +58419,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-27T20:16:09+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -67874,7 +67884,7 @@
    "zip": "94040",
    "price": 4500,
    "beds": 2,
-   "baths": null,
+   "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "dogs_ok",
@@ -67889,18 +67899,21 @@
     "https://photos.zillowstatic.com/fp/6132c269e477725332bfc29a51993527-rentals_large_1200_1200.webp"
    ],
    "urls": {
-    "hotpads": "https://hotpads.com/2255-showers-dr-mountain-view-ca-94040-24hf2ek/263/pad?nid=215b30df-026a-11f2-af41-6609ff6e0d05&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+    "hotpads": "https://hotpads.com/2255-showers-dr-mountain-view-ca-94040-24hf2ek/263/pad?nid=215b30df-026a-11f2-af41-6609ff6e0d05&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
+    "trulia": "https://click.prop.trulia.com/f/trulia/Hdt3h3J6fMG5CsfO8N60tA~~/AAAAARA~/jp5gb3BlzDvS4xPcz2UvkKY-EQyaCwRpoC4tS4BnWomz7t4ufGs4fnP2mqnlRiBGJPCBWj-0098MqWDEHaOWwg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%26alrt%3D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F2255-showers-dr-263-mountain-view-ca-94040-19510883%253Fnav_ids%253Dm%253A2750915993%252Cm%253A2082710314%252Cm%253A2750803212%2526alat%253D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%2526alrt%253D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798532937981"
    },
    "sources": [
-    "hotpads"
+    "hotpads",
+    "trulia"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T05:17:38+00:00",
-   "last_seen": "2026-12-28T05:17:38+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -68125,7 +68138,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -69324,7 +69337,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69440,6 +69453,164 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "458 san antonio rd||mountain view",
+   "address": "458 San Antonio Rd",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 3940,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Dean offers Studio-3 bedroom rentals starting at $3,940/month. The Dean is located at 458 San Antonio Rd, Mountain View, CA 94040. See 16 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/9b223028d483ec2901c20c6107546097-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9b223028d483ec2901c20c6107546097-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/tT5vzRVSh4dz-zM7i98-GQ~~/AAAAARA~/jp5gb3BlzDvS4xPcz2UvkKY-EQyaCwRpoC4tS4BnWomz7t4ufGs4fnP2mqnlRiBGJPCBWj-0098MqWDEHaOWwg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%26alrt%3D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-dean-458-san-antonio-rd-mountain-view-ca-94040-2750803212%253Fnav_ids%253Dm%253A2750915993%252Cm%253A2082710314%252Cm%253A2750803212%2526alat%253D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%2526alrt%253D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798532937981"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 3940,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "555 e evelyn ave||mountain view",
+   "address": "555 E Evelyn Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 4446,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The Hadley. Price range $4,446-$7,849. SPECIAL OFFER 3 Weeks Free on Select Apartments. LAUNDRY PETS ALLOWED PARKING",
+   "photos": [],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/X2zCjJUm88eOIiwGW-lFvw~~/AAAAARA~/jp5gb3BlzDvS4xPcz2UvkKY-EQyaCwRpoC4tS4BnWomz7t4ufGs4fnP2mqnlRiBGJPCBWj-0098MqWDEHaOWwg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%26alrt%3D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fbuilding%252Fthe-hadley-555-e-evelyn-ave-mountain-view-ca-94041-2750915993%253Fnav_ids%253Dm%253A2750915993%252Cm%253A2082710314%252Cm%253A2750803212%2526alat%253D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%2526alrt%253D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798532937981"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 4446,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "522 w sunnyoaks ave||campbell",
+   "address": "522 W Sunnyoaks Ave",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "95008",
+   "price": 4100,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1548,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Three story townhouse with 2 large bedrooms, one loft which can be used as a bedroom or study, 2.5 bath, patio, laundry room, walk-in closets and a one-car garage plus one reserved parking slot in the complex. Unfurnished. Upgraded with recessed lighting and well maintained. Newly installed A/C. The townhouse is located far off the road and is extremely quiet. It's 5-min drive to downtown Campbell and is also close to Los Gatos Creek Trail Park, John D. Morgan Park and freeways 17 and 85.\n\nAvailable for open house on:\n- Friday, Jan 1st, 10am to 3pm\n- Saturday, Jan 2nd, 10am to 3pm\n- Sunday, Jan 3rd, 10am to 3pm\n\nRenter pays for all utilities. Last months rent due at signing. No smoking allowed. Up to two pets permitted.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/b1f9347b77ed2d89bf6af9ad696eec51-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/b1f9347b77ed2d89bf6af9ad696eec51-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/JLIuWur3vR_rtAyLV-d9Qg~~/AAAAARA~/o7srmT2FuTQeUoRjcHm3oTIB-i56OnVLKfmycQLlOpNyWbYBL_FcPVWPZQl4euo6amm4BiUSVXdrxsEcdqjC9L0OwkUmAfZmpmM1ejU44sPt3zwgbrP2JYXFobxwW6waurbHxYEJ42wbMdtW3yfW_A~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19665827_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D388da674-6089-45e5-bb8e-fc66403bffd4%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261229163624f5551dd76ad75e2b%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.272132689948,
+   "lon": -121.959424062637,
+   "first_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T17:15:30+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 4100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
