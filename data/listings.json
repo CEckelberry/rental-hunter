@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-29T02:34:09+00:00",
+  "last_run": "2026-12-29T05:24:29+00:00",
   "last_counts": {
-   "raw": 35,
-   "new": 2,
-   "updated": 10,
-   "delisted": 3
+   "raw": 4,
+   "new": 0,
+   "updated": 3,
+   "delisted": 0
   },
   "active": 27
  },
@@ -20060,7 +20060,7 @@
    "unit": "2-ID1498",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5650,
+   "price": 5680,
    "beds": 2,
    "baths": null,
    "sqft": null,
@@ -20088,7 +20088,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-19T02:21:11+00:00",
+   "last_seen": "2026-12-29T05:24:26+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -20108,6 +20108,11 @@
     {
      "date": "2026-12-19",
      "price": 5650,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 5680,
      "source": "hotpads"
     }
    ],
@@ -26924,7 +26929,7 @@
    "unit": "2-ID1866",
    "city": "Menlo Park",
    "zip": "94025",
-   "price": 5230,
+   "price": 5240,
    "beds": 2,
    "baths": 1,
    "sqft": null,
@@ -26956,7 +26961,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T15:23:28+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2026-12-29T05:24:26+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -26977,6 +26982,11 @@
      "date": "2026-12-26",
      "price": 5230,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 5240,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -28406,15 +28416,22 @@
    "unit": "1-ID1711",
    "city": "Palo Alto",
    "zip": "94301",
-   "price": 7240,
+   "price": 7030,
    "beds": 2,
    "baths": null,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "2 beds 801 Middlefield Rd #1-ID1711 Palo Alto, CA 94301.",
-   "photos": [],
+   "description": "Show up and start living from day one in Palo Alto with this charming two bedroom Blueground apartment. You'll love coming home to this thoughtfully furnished, beautifully designed, and fully equipped Crescent Park home. (ID #SFO1711)\n\nThe advertised rate of $7,030/month is the lowest available price, based on a 4 month(s) and 4 day(s) stay with a move-in date of January 1, 2028. If you're looking for a 1-year stay, the rate is $7,210/month.\n\nRates vary depending on the duration of stay, season, and other parameters. For exact pricing and additional pricing components, please visit our website and enter your desired move-in and move-out dates. The rate is applicable when billed upfront; it can be higher if billed in multiple payments.\n\nBrokers are welcome to reach out.\n\nWere you looking for an unfurnished lease? Try Blueground instead and upgrade from unfurnished to furnished living:\n\n -Furnished at rates comparable to unfurnished\n -No setup or furniture costs - save thousands\n -Move-in ready - save time, just bring your suitcase\n\nDesigned with you in mind\n\nGorgeous furniture, fully equipped kitchen, smart TV, and a premium wireless speaker are just a few of the amenities you'll find inside this two bedroom apartment. Ideally located in Palo Alto, you'll find a lot to love outside as well. When you're ready to relax, you'll be happy to discover every Blueground bedroom comes with superior quality mattresses, fully stocked linens, and cozy towels. We handle everything so you can simply show up and start living. \n\nSleeping arrangements\n\n - King Bed, 70.8in/180cm\n - Queen Bed, 63in/160cm\n\nAmenities\n\nBuilding amenities unique to this two bedroom apartment include an on-site:\n - Dryer in building\n - Washing machine in building\n - Parking\n - Pets allowed\n\nArrival and ongoing support\n\nThe entire apartment is yours to enjoy!\nThroughout your stay, you'll have access to our Client Experience team through the Blueground App. You can schedule additional cleanings, submit maintenance requests, and view our neighborhood recommendations with just a few taps.\nWe'll share all details upon confirmation of your stay.\n\nOther things to note\n\nThis Blueground apartment has flexible lease options, allowing you to book it for one month, a year, or more.\nPets are welcome, though weight limits and breed restrictions apply and may incur fees.\nParking is offered based on availability and is subject to a fee.\nPlease keep in mind that this is a walk up building.\nWe take great pride in ensuring every photo displayed is shot in our own units with our actual furnishings. That said, we regularly refresh our decor and furniture arrangement, which may differ from what's pictured.\n\nBy submitting this inquiry, you agree to receive updates and marketing from Blueground about this and similar listings. You can unsubscribe anytime.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/81f88dca3599f09ab459d02b32cc6f55-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/81f88dca3599f09ab459d02b32cc6f55-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/18081f55bd5536aaea1bf471896652d6-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/e20b80ffb56b6452318b11ed90a9f5f6-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/dd9f7ca91ad2fc5e8a10893dab59ca01-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/a9c1dbe154dde0ef6a9f4cfc6d97344f-rentals_large_1200_1200.webp"
+   ],
    "urls": {
     "hotpads": "https://hotpads.com/801-middlefield-rd-palo-alto-ca-94301-1m7htz1/1-id1711/pad?nid=01e0a710-ef53-11f1-9402-be26acfafcb3&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
@@ -28427,11 +28444,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T20:48:57+00:00",
-   "last_seen": "2026-12-03T20:48:57+00:00",
+   "last_seen": "2026-12-29T05:24:26+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
      "price": 7240,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 7030,
      "source": "hotpads"
     }
    ],
@@ -28440,7 +28462,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -34759,7 +34783,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-22T02:21:49+00:00",
+   "last_seen": "2026-12-29T05:24:26+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
