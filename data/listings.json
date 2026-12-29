@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-29T05:24:29+00:00",
+  "last_run": "2026-12-29T14:19:59+00:00",
   "last_counts": {
-   "raw": 4,
-   "new": 0,
-   "updated": 3,
+   "raw": 52,
+   "new": 9,
+   "updated": 8,
    "delisted": 0
   },
-  "active": 27
+  "active": 28
  },
  "listings": [
   {
@@ -922,6 +922,139 @@
     "size": 3.6
    },
    "scored_price": 5900,
+   "notified": true
+  },
+  {
+   "key": "778 duncardine way||sunnyvale",
+   "address": "778 Duncardine Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 6100,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1328,
+   "property_type": "single_family",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "You and your family will instantly fall in love with this gorgeous, upgraded 4 bedroom, 2 bath single family house located in the heart of Silicon Valley near Central Expressway, Caltrain station, Google. Live and Work style. Palo Alto and Mountain View is just a few minutes away. Walk to Bishop Elementary School, Murphy Park, restaurants, shopping, neighborhood is quiet with plenty of parking space.\n\nWe updated the house with gorgeous bamboo floors throughout the entire house with new paint and finishes. The kitchen comes with nice granite counters, modern cabinets, all stainless appliances (stove, dish washer, fridge, microwave), nicely layout. The master bedroom is very comfortable with a romantic fire place and huge walking-in closet space for his/her wardrobes. The bathrooms are installed with modern sinks and new paint. This tastefully finished house also has an extra large backyard for all your weekend bbqs and get togethers, or just to relax.\n\nPlease email for scheduled appt viewing.\n\nTenant to pay for all utilities, water, and garbage",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/dfa993e42a7566efe6dd5ec7bbe46f34-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/dfa993e42a7566efe6dd5ec7bbe46f34-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/PSS6ZCjOFbm7hZ76MiSk1A~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19543418_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.345161416919,
+   "lon": -122.019594401215,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 6100,
+     "source": "zillow"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.77,
+    "freeway_name": "I 280",
+    "arterial_meters": 997,
+    "arterial_name": "East El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Duncardine Way",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "2026-12-29T14:19:51+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "The description says granite counters, modern cabinets and a full set of stainless appliances (stove, dishwasher, fridge, microwave) in a nice layout. There are no kitchen photos to confirm it, so I stopped at 7.",
+    "overall_quality": 5,
+    "quality_notes": "The text claims bamboo floors throughout, new paint and finishes, and a fireplace in the master. Both photos are the same exterior shot, which shows a tidy, older gray bungalow with a picket fence and mature trees. With no interior photos, I capped this at 5.",
+    "yard": 7,
+    "yard_type": "large_yard",
+    "dog_friendliness": 8,
+    "pets_policy": "dogs_ok",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 3-bed (described as 4-bed), 2-bath single-family bungalow in Sunnyvale, 1,328 sq ft, on a quiet residential street with a claimed extra-large backyard. It suits Cole and Mia and Willy if the interior and yard check out in person.",
+    "pros": [
+     "Dogs are listed as OK with no weight limit stated",
+     "Claimed extra-large backyard, and Murphy Park is within walking distance",
+     "Quiet 25 mph, 2-lane residential street; I-280 is 0.77 mi away and El Camino is about 1 km",
+     "Updated kitchen with granite counters and stainless appliances (per text)",
+     "Bamboo floors and new paint (per text)",
+     "Rent of $6,100 is within the normal Sunnyvale range",
+     "Walkable to a school, park, restaurants and shopping, with Caltrain nearby",
+     "Single-family house with 2 baths and 1,328 sq ft, above the 1,200 sq ft minimum"
+    ],
+    "cons": [
+     "Not a cul-de-sac",
+     "Only exterior photos, so the interior and yard can't be verified",
+     "Availability date not stated",
+     "Tenant pays all utilities, water and garbage",
+     "The home looks small from the street, and the yard size and fencing are unconfirmed",
+     "Viewings are arranged by email only"
+    ],
+    "red_flags": [
+     "Bedroom count mismatch: the description says 4 bedrooms but the listing data says 3",
+     "The listing sqft (1,328) seems small for a 4-bed, and the home looks modest from the street",
+     "Both photos are the same exterior shot, with cars parked out front, so the home may be occupied"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Is it 3 or 4 bedrooms, and what is the exact square footage?",
+     "When is it available, and can the lease start around Feb 1?",
+     "Is the backyard fully fenced, and how large is it?",
+     "Is there any dog weight limit, pet deposit or pet rent?",
+     "Can you send interior photos, or arrange an in-person viewing soon?",
+     "What is the lease term, and what do utilities typically cost?",
+     "Is there a garage or parking, and is there any laundry?"
+    ],
+    "v": 3
+   },
+   "score": 74.7,
+   "breakdown": {
+    "quiet_location": 18.9,
+    "kitchen": 8.4,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 7.0,
+    "walkability": 5.0,
+    "price": 8.2,
+    "dog_friendliness": 4.8,
+    "layout": 6.0,
+    "size": 2.4,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6100,
    "notified": true
   },
   {
@@ -1940,7 +2073,7 @@
    "lat": 37.38272098891,
    "lon": -122.019227145949,
    "first_seen": "2026-12-27T23:14:48+00:00",
-   "last_seen": "2026-12-28T17:15:18+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-27",
@@ -3015,9 +3148,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/031812b1757ad6f6ce0afad715fe32cf-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5d03089e1fcb884be97eb4b0d4e0957e-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f72b0d3b9eac97ad30fa5aa776172206-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1d615faf8c0a9054f95e5ff3b45ac70c-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/722f19ed9cbf60ecef6cfca30921acf1-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/557b0aff22ff7501a7efa8baaa0da9b7-full.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/1d615faf8c0a9054f95e5ff3b45ac70c-full.jpg"
    ],
    "urls": {
     "trulia": "https://click.alerts.trulia.com/f/trulia/W1gNJKzglWaEN95XvzFjjg~~/AAAAARA~/PyM7oa_ke8HqfmuWErReabNIS2n7TlbhpvxENL1E8UqshnZgjIXwq71Qon22OONCQUzKcNbbKzxxYjlsjHL85A~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%26alrt%3D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F1343-sarita-way-santa-clara-ca-95051-19618040%253Falat%253D0fc37de0cf06e6178e8ec4ae57df430cb8e15858fc1a4047bf529416e369c192%2526alrt%253D4c62b33cb0588796bccc7ec55432ce5a70429899af52fd8cfca019d00740d40e%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1798497277236",
@@ -3028,12 +3159,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.349227304853,
    "lon": -121.997347941779,
    "first_seen": "2026-12-28T23:16:16+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -3065,7 +3197,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-28T23:16:37+00:00",
+   "listed_checked_at": "2026-12-29T14:19:51+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -6239,7 +6371,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -6275,7 +6407,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-28T20:17:04+00:00",
+   "listed_checked_at": "2026-12-29T14:19:51+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -7683,7 +7815,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -11652,7 +11784,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -13807,7 +13939,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -22343,7 +22475,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -22460,7 +22592,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -33699,7 +33831,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -37066,7 +37198,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -37236,7 +37368,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -37300,7 +37432,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -42185,7 +42317,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-28T02:23:22+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -43255,7 +43387,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -44314,7 +44446,7 @@
    "lat": 37.391882347762,
    "lon": -122.001793794428,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-20T20:21:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -52336,7 +52468,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -54074,7 +54206,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -55814,7 +55946,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-21T17:15:02+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55916,7 +56048,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-20T14:21:24+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -55970,7 +56102,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -56536,7 +56668,7 @@
    "unit": "",
    "city": "Menlo Park",
    "zip": "",
-   "price": 4650,
+   "price": 4500,
    "beds": 2,
    "baths": 2,
    "sqft": 1000,
@@ -56561,11 +56693,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
      "price": 4650,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 4500,
      "source": "zillow"
     }
    ],
@@ -56829,7 +56966,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -57171,7 +57308,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -59650,7 +59787,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T05:18:15+00:00",
-   "last_seen": "2026-12-27T14:14:31+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -62253,7 +62390,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T14:23:33+00:00",
-   "last_seen": "2026-12-28T17:15:18+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -62783,7 +62920,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -67988,7 +68125,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -68036,12 +68173,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -68149,7 +68287,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -68880,6 +69018,424 @@
    ],
    "status": "filtered",
    "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/dTx6ZWanW7YkWRN2iXaRyp",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Check out our amazing location! 2 bed, 2.5 bath. Located in Fremont.",
+   "photos": [
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/dTx6ZWanW7YkWRN2iXaRyp"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "607 16th ave||menlo park",
+   "address": "607 16th Ave",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 7950,
+   "beds": 3,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Sublease / lease takeover available February 1, 2027 through June 30, 2027, subject to approval by the owner. This 3-bedroom, 3-bath single-family home in Menlo Park is offered at $7,950/month for the sublease/lease takeover term. There may be an opportunity to extend to an annual lease, subject to approval by the owner. Dogs and cats are allowed. Amenities include air conditioning, a patio, hardwood flooring, and a yard (shared ADU backyard). Contact: Mona Ranade.\n\nSublease / lease takeover from February 1, 2027 through June 30, 2027, subject to approval by the owner. May be able to extend to an annual lease, subject to approval by the owner. Dogs and cats allowed (pet policy negotiable).",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/df8c8759cc5975fbc9e5f32c919a93e1-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/df8c8759cc5975fbc9e5f32c919a93e1-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/jXLYqwJx_dw0JgavORsvxg~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F15579453_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 7950,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "rent $7,950 > $7,300",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "522 davenport ct||sunnyvale",
+   "address": "522 Davenport Ct",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1350,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Welcome to this charming 3 bedroom, 2 bathroom home located in desirable Sunnyvale. This house features an open floor plan with vaulted ceilings, creating a spacious and airy atmosphere. The updated Kitchen and bathrooms add a touch of modern elegance to the home. The central cooling and heating system ensures comfort year-round. Step outside to enjoy the large private yard, perfect for outdoor entertaining or simply relaxing in the sunshine. Enclosed Atrium Space included in total square footage. Additional Storage Shed/Office Space. Don't miss the opportunity to make this lovely house your new home. Call today!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/c0aad721bad1c70d0fea605c0fae9cbc-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/c0aad721bad1c70d0fea605c0fae9cbc-p_d.jpg",
+    "https://img.zumpercdn.com/943838541/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/YyFZBNiLqvgeZmlTvJfIbw~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19624483_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_",
+    "zumper": "https://links.zumper.com/z/vn2o6scv0ba204?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zillow",
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1078 fairfield ave||santa clara",
+   "address": "1078 Fairfield Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5040,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1414,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Executive Furnished 3BR/2BA Home in Prime Santa Clara Location\nApply online to Ethan Cooke; Tours confirmed by text\n\nFully furnished and beautifully remodeled 3BR/2BA home in one of Santa Clara's most desirable neighborhoods. This bright and spacious 1,414 sq ft home offers an open floor plan, hardwood floors, central A/C and heat, abundant natural light, and quality finishes throughout.\n\nLocated in a quiet, safe, primarily owner-occupied neighborhood, the home offers exceptional access to Silicon Valley's major employers. Approximately 10-15 minutes to NVIDIA, Intel, San Jose Airport, Apple and Google.\n\nThe gourmet kitchen features stainless steel appliances, a professional 6-burner gas range, ample cabinet space, and a seamless connection to the living and dining areas. The comfortable living room includes a cozy fireplace, creating an inviting space for relaxing or entertaining.\n\nThoughtfully equipped with TVs, cookware, dishes, kitchen essentials, linens, and other household necessities, this is a true turnkey home for professionals, families, and corporate relocations.\n\nFeatures:\n Fully furnished executive rental\n 3 bedrooms / 2 bathrooms\n Approximately 1,414 sq ft\n Central A/C and heat\n Hardwood floors\n Remodeled kitchen and bathrooms\n Stainless steel appliances\n Professional 6-burner gas range\n Washer and dryer\n High-speed internet\n Smart TVs\n Private driveway parking plus easy street parking\n Large sunny patio\n Landscaping included\n\nLease Terms:\n $4,940/month rent\n $400/month utilities package (electricity, gas, water, sewer and high-speed internet)\nOwner pays for garbage and landscaping\n $4,940 security deposit\n No pets\n No smoking\n\nApply online to Ethan Cooke; Tours confirmed by text\n\n$5,140/month rent\n$400/month utilities package (electricity, gas, water, sewer and high-speed internet)\nOwner pays for garbage and landscaping\n$5,140 security deposit\n12-month lease\nNo pets\nNo smoking",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/f88bebe437112f57b83fa612768aae4d-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/f88bebe437112f57b83fa612768aae4d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/3CYVEiWhmFpyiaCekdR_Lw~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19579969_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 5040,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-affordable-rental/iGmJmMiigrLr6pd33gf98G",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 2500,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "AFFORDABLE RENTAL (san jose west)",
+   "photos": [
+    "https://images.craigslist.org/00L0L_jl9cp3ZhcTw_0oM0gw_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-affordable-rental/iGmJmMiigrLr6pd33gf98G"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 2500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3725 callan blvd||south san francisco",
+   "address": "3725 Callan Blvd",
+   "unit": "",
+   "city": "South San Francisco",
+   "zip": "",
+   "price": 5500,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2030,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Orlo & Alba set life in motion. \n\nSituated within Gateway Crossing, a new enclave at the crossroads of San Jose and Santa Clara, Orlo & Alba presents studio, one, two, and three-bedroom residences that set the tone for what a living experience should offer. \n\nLocated within one of the most innovative regions in the world and pairing highly refined amenities with layered, eclectic design, Orlo & Alba truly stands at an intersection all its own. \n\nHolland Residential California DRE License # 01378119",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/794f1255c2010349ad27261d883f1903-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/0nAlEMNoD65DN4Qu3MshAQ~~/AAAAARA~/ov6S5fYiCLPWxf8LjTPpOF2IfWfzUTDm0vSPqKyDOglcUxSx-Dv_pS7Eu9SO-IRS4Ouf-1iF_Cr3yI7x-gCOklO0vdIwPhfcJnqUISP7OZc0stTzNJvNE_eqYrzTDV1wPe-wOyqrSuO3WteIauoaelQDWVvHFHL_Hgt8gD6ty0s~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsanta-clara-ca%2Forlo-%2B-alba%2FCkCPmk%2F%3Frtoken%3D498b008a-95e5-46f5-b2e7-b4cf09b8a5fb%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122912363409e6562f5fbbf6f5%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_5-_rid-premium-property_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 5500,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1060 hudson way||sunnyvale",
+   "address": "1060 Hudson Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1300,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943839156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 6995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:4913:americana apartments",
+   "address": "Americana Apartments",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4913,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIALS",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vz2u66cc0rzj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=10&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T14:19:21+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 4913,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
