@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-29T20:18:45+00:00",
+  "last_run": "2026-12-29T23:16:40+00:00",
   "last_counts": {
-   "raw": 28,
-   "new": 4,
-   "updated": 5,
+   "raw": 16,
+   "new": 7,
+   "updated": 1,
    "delisted": 0
   },
-  "active": 28
+  "active": 29
  },
  "listings": [
   {
@@ -6055,6 +6055,138 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 4850,
+   "notified": false
+  },
+  {
+   "key": "1060 hudson way||sunnyvale",
+   "address": "1060 Hudson Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 6995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1300,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943839156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/943839156/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.365139270475,
+   "lon": -122.054274434534,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 6995,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.47,
+    "freeway_name": "CA 85",
+    "arterial_meters": 849,
+    "arterial_name": "West El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Hudson Way",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photos and no description, so there is no evidence about the kitchen. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only exterior photos. The painted white brick facade, tidy landscaping and newer-looking roof are pleasant, but they say little about the interior. Capped at 5.",
+    "yard": 6,
+    "yard_type": "small_yard",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3-bed, 2-bath detached ranch-style house of about 1300 sq ft on a quiet residential street in Sunnyvale, with a front lawn, a garage and a fenced side gate. It could suit Cole and Mia on size, price and location, but the listing has no interior photos, no description and no pet policy, so the key points need confirming.",
+    "pros": [
+     "Detached single-story house with 3 beds and 2 baths, about 1300 sq ft, meeting the size target",
+     "Rent of $6,995 is within budget, though at the top of it",
+     "Residential 25 mph two-lane street, not a cul-de-sac but quiet in character",
+     "Front lawn with mature landscaping, and a side gate suggests a private back yard",
+     "Attached garage and driveway parking",
+     "Highway 85 is about 0.47 mi away, so it is not adjacent"
+    ],
+    "cons": [
+     "No interior photos, so the kitchen and condition are unknown",
+     "No description and no pet policy stated",
+     "Availability date is not given",
+     "Not a cul-de-sac",
+     "Highway 85 is under half a mile away, so some freeway noise is possible",
+     "Nearest arterial (El Camino Real) is about 850 m away, so walkability is probably modest",
+     "Rent is at the top of the budget"
+    ],
+    "red_flags": [
+     "Pet policy not stated, so dog approval and any weight limit must be confirmed",
+     "Listing is nearly empty (no description, only exterior photos), so little can be verified",
+     "Rent is at the upper end of the budget, though normal for the market"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
+     "Is the back yard fenced and private, and can the dog use it?",
+     "Can you share interior photos, especially the kitchen, and describe any recent updates?",
+     "Is the home available around Feb 1, and what lease lengths are offered?",
+     "Which utilities are included, and are there any HOA or landscaping obligations?",
+     "How much freeway noise from Highway 85 is audible at the house?",
+     "Can we schedule an in-person viewing?"
+    ],
+    "v": 3
+   },
+   "score": 57.0,
+   "breakdown": {
+    "quiet_location": 13.9,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 6.0,
+    "walkability": 5.0,
+    "price": 5.5,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.2,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6995,
    "notified": false
   },
   {
@@ -53282,7 +53414,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -53390,7 +53522,7 @@
    "lat": 37.349468634765,
    "lon": -121.964962096808,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-18T17:15:11+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -54350,7 +54482,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -57433,7 +57565,7 @@
    "lat": 37.476851039846,
    "lon": -122.155931077908,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -59004,7 +59136,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-28T17:15:18+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -66416,7 +66548,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T05:15:06+00:00",
-   "last_seen": "2026-12-26T05:15:06+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -67343,67 +67475,6 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:sunnyvale:2:4961:",
-   "address": "",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 4961,
-   "beds": 2,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Naya, Sunnyvale. SPECIALS. $4,961 Total Monthly Price.",
-   "photos": [
-    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/942369998/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vu2q61cx0v6p04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6a424fb7-17bf-4f8c-85a6-dcde45eeb5b2&mid=3d4fda6a-3cfe-4861-a01e-cd4b930e9de4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-27T18%3A06%3A11Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 4961,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-25",
-     "price": 4975,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-27",
-     "price": 4961,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -69189,7 +69260,8 @@
    "photos": [
     "https://photos.zillowstatic.com/fp/c0aad721bad1c70d0fea605c0fae9cbc-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/c0aad721bad1c70d0fea605c0fae9cbc-p_d.jpg",
-    "https://img.zumpercdn.com/943838541/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/943838541/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/943838541/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/YyFZBNiLqvgeZmlTvJfIbw~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19624483_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_",
@@ -69206,7 +69278,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69363,7 +69435,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69379,56 +69451,6 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "1060 hudson way||sunnyvale",
-   "address": "1060 Hudson Way",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "",
-   "price": 6995,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1300,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/943839156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-29",
-     "price": 6995,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -69757,9 +69779,10 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Naya, Sunnyvale. SPECIALS. Total Monthly Price",
+   "description": "Naya, Sunnyvale. SPECIALS. $4,961 Total Monthly Price.",
    "photos": [
-    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/832720596/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/942369998/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vu2562ct0duy04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=de775d3c-32e4-485e-b514-583416bdd2cb&mid=89693fb7-8a24-476b-8969-56d264e37807&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block2&bsft_ek=2026-12-29T18%3A44%3A34Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
@@ -69772,9 +69795,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-29T20:18:40+00:00",
+   "first_seen": "2026-12-19T20:15:41+00:00",
    "last_seen": "2026-12-29T20:18:40+00:00",
    "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 4961,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-25",
+     "price": 4975,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-27",
+     "price": 4961,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-29",
      "price": 4975,
@@ -69826,6 +69864,363 @@
     {
      "date": "2026-12-29",
      "price": 5100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2888 el sobrante st||santa clara",
+   "address": "2888 El Sobrante St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3850,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943903926/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/xrjm_O3h0QNnChlYya7BOQ~~/AAPDZhA~/36ZIvcWeFBQf8JhtBaO-J71m_vWLDQ0N9qyFFtEZ9faqAZA1srPvKVdazIVdu9P4mlzVl8e1DmELhB56JcZNyqn_qmFXOHhotn8iNsP9sfvykhcZOyPZhUHfL1p2UJ8PU5N_PfqHYjrBuJW8S23juMssJV4ep_B5NldWE5ulIMMwp86tsZsFhfGnoQirA-8xD3uaVxVjMV523vU2XywBdb0dPNvlVVsBtrDBsTjEWgq3wL9lUfqtRUSehuyTtUopleJqRJx7h38av-iPvmeB8-SOo2YhlGeEISiMr9fRaDEYWgA-Rkw_EVtbKP1p9HWWKLFlxW8kHQy62NYUhs-K-WAoBJWwpt6zOqXnJhwEd7H52aVF9uLw9Kno1AFN5tYo"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 3850,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "588 n baywood ave||san jose",
+   "address": "588 N Baywood Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95128",
+   "price": 6300,
+   "beds": 4,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/835637485/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/lgU5i7QiWKS3xy_-iNK9dA~~/AAPDZhA~/7EgUioqAfSwS3rNw6dxdmVMn7WSlHLFB5UPdyZLc0Rqst7KdCBJZX4aseEkJ0ZaPFps7KgdzxfnZvmKoBgJyj_emh8iFt_bThKcHs6nSQF_cjb7EG3oiIWfsUJzbf77ZgOxZqOWTNrJX0bwDD5t_k7VdXsGJSeIniUbSgtejNMPzyvYUCb9GR9r7Y6kMEwC8lZ-jm4e8xOCb8wHSObVBdjjZevdm0MW3aU2OHtNfd06LY-9RcKUDUjctlgYuTaEJ71NyyiIdHpQCm4dn8JosvQYWyDGtXKm6yWl03rz2_5etT3zxd7sx7KptM2ATyROnQkeUEzkyrjtdROnWHCLu632jgsP7EAGfwYFRr46ItGQzpUHJn4FvfTJg65bBg2em"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.327729543536,
+   "lon": -121.945105269214,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 6300,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20500 town center ln|295|cupertino",
+   "address": "20500 Town Center Ln",
+   "unit": "295",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 4000,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943830540/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/aFvHFucYZxQxFX4Emal9AQ~~/AAPDZhA~/k9Cq_H-jHbUnN_HosqxqNefqupBV9Vo0niR4m8X8-sMbMdD14S126k2SOaNuXdMBZVoVSugHbfdz35kL61UaPcmeGSp7tfQdVRxOCJEDHVUYkzU-uyGsoZ0xvCp95GxgdZJbxuaT9cvkFVrBlc4rQE2Z5E9Vgld_Mmj0Ln4_45yGxGjSRFLKF09J7ZUZDCNCYalIFvbgjNKIMG40UxmOf-roxwFCtr_KLuufVUhSoivZAuRbI0ZeNBziU7hcNz9BJUw9yPcei9C2n0ljejOIuomzDo7G_iesuKWQkUOeOp2FeieuDskJjCbsOmWapRHfy30WawYPl98ss9TyHoaaDAi6sgU-mxitKgyiYpws8PU6Cbz7YrGPx1QnZGndASvm"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 4000,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20677 celeste cir||cupertino",
+   "address": "20677 Celeste Cir",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "",
+   "price": 3650,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943966305/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/N-cRf5QvqvmPQ93O31-glg~~/AAPDZhA~/xxlE2EU7VushHrCjBlgc5Qh-U13ZGkv7pqbfbJtke0lskXYp7qGNVdXp3_XHmN5uX8FEOQnmcTn5Vj25KEu2ccG4WK8KcoHE4d3ynaXIfWKH64QwFvCVrXkkNdzE1Qa6ydQHPfNmiOnDPmZRnPX9EHbIRyF3io5ZxaL6CopS_wOe8cr8-P5PkyaTFJwog_jVtd0fzL9qm6F37SZhzLtGYkbzduxpsFEG-y09POAG4_AVFIlo4sBS0GiJwKymnMdDrK9EGmOCCLEJ1It7ap-OsRGlz8zTWi-ZzNSUCpfnwoELH5mgZZzgxCI5lnS809_fMnDTF35nK725W4jWqST9oxR8xATtNsqoA_IKo7_guOM7iyOcgNOE3ox9TuihAt6w"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 3650,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1269 poplar ave|201|sunnyvale",
+   "address": "1269 Poplar Ave",
+   "unit": "201",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 2700,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943966365/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/tcHe3EhG3D-TZ_0v2S_qoQ~~/AAPDZhA~/7byu3tLqdrp4epwgH3o8Icqj2v6IoSzwEo7cxygdIkyG4lcI3erMw5TUu1KaIVLpr65llLTxFkMstrExxotaE4b_hA58H3DtUjhdKMLsKJCyxpYXDO_k9lgTFVe19vaNjZF0pCG6Lvsx4nuywJoWPw6xMz7omkN4x6VgMoC6G-LrykvW0GYJ9S0mOO6wGUxGxjWAgerdzttdDCQ-drX9XPD45snVmQXEHQHbGxPyLSMhK1qUwkhoxENP996FeRuQMYVdvuw5p_dKZrkPtZKpwiMqec_eSbFwXeeiMJ-wut-76Yo1I_ByfexUQGzEycx2pzuc08sOIc8kLkU8IvRJksXgRhe4HJNqqATwufHppFBurCMZdsfha9-LWHpf_5q0RYhPg59DlLIz-N-T8SmE5w~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 2700,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "841 w california ave|d|sunnyvale",
+   "address": "841 W California Ave",
+   "unit": "D",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3364,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/943966397/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/-CeBdj6uYE8o5vK5d15wYQ~~/AAPDZhA~/HiSGx4_3-49YrKwHZNEQ51-TlowCeQFO6O3C7NA5f5Vjmfezsw2Szj19DKRPfqat1D96Fewlo4ngNqpL1IRmnNhGafQORK0O3Ek2_8cnypYb3kkYBsKb_MyisPQKiSLcU3yzqhfRe4mjRhPwrTRZDrEy4yD48V-K-jcMZcY3c0i3kwKbFMUg36bMGgDJJwLKDw4t6GAiDlSpzKtCCmM5KneUKOpu_9n7Gqki0Dv57fzeKl-DLMiLpyKZiE4YcQQV4BnpSv6sKf_Ed5Che_5qNYya0Fo24byV9DcmM8pZSEd9NtaNMcYevySx3XxIFsYlHvoYo_yj1-BAQWa81dB4fIcsZCWBKVqkClRWKwCs2Gob5Q194-AZv8wdFSujqCyalGkYPdMtOt2mdhNwn1ZLxA~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 3364,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "4411 millard ave||fremont",
+   "address": "4411 Millard Ave",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94538",
+   "price": 3950,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1200,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "3 Bedroom, 1.5 Bath Fremont Home with Finished Sunroom\n\nWelcome to 4411 Millard Avenue, a bright single level home in Fremont's South Sundale neighborhood with 3 bedrooms, 1.5 baths, and approximately 1,200 sq ft, including a finished bonus sunroom.\n\nUpgrades and features\n\n Finished sunroom with dual pane windows, ceiling fan, and its own backyard door, ideal for a home office, gym, or media room\n Fresh interior paint and new bedroom carpet\n Dual pane windows and beamed ceilings\n Laminate floors in the living and dining areas\n Kitchen with gas range, dishwasher, and refrigerator\n Washer and dryer included\n Fully fenced backyard with paver patio and mature citrus\n Attached one car garage plus extended driveway\n\nLocation\n Walk Score of 63\n Blacow Park about half a mile away\n Central Park and Lake Elizabeth about 1 mile away\n Grocery Outlet, Safeway, Foodmaxx, Kaiser Permanente, Palo Alto Medical Foundation, Peets, Raleys, etc\n Close to shopping and dining\n Easy access to 880, 680, Mission Boulevard, and the Fremont and Warm Springs BART stations\n\nLease details\n Available February 1, 2027\n 1 year lease\n Tenant pays all utilities and is responsible for yard maintenance\n\nTenant pays all utilities, yard maintenance, 1 year lease, pets allowed",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/560fc9989e95e3eac7b682a80ec950f8-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/560fc9989e95e3eac7b682a80ec950f8-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Nalklc59s1i1En-PSh9d2A~~/AAAAARA~/-U18x14PscPu2SBCPUlney0mPoKksMfnw3YZPXMHY7JIL8kKcNayjteYdRBZboatuMMlxtwabu4y8uPyyeKFN0Z-YgYvZdkeXp0oe1j3JK8ac9mvsFuxm2tJ-F05e-6DiAFAsXzzdCCMQngXg6fZdQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F25036751_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Dd3b058d6-24b9-48d7-a2c6-80f2b375bfa6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612292307007f02abed66a88f11%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.533422187131,
+   "lon": -121.972286993963,
+   "first_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-29T23:16:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 3950,
      "source": "zillow"
     }
    ],
