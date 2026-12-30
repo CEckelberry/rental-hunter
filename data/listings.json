@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-30T02:23:41+00:00",
+  "last_run": "2026-12-30T05:16:55+00:00",
   "last_counts": {
-   "raw": 44,
-   "new": 9,
-   "updated": 4,
+   "raw": 4,
+   "new": 0,
+   "updated": 2,
    "delisted": 0
   },
   "active": 30
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -1539,7 +1539,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1831,7 +1831,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2105,7 +2105,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show cherry-toned cabinets, granite counters, tile backsplash, dishwasher, gas range, microwave and an island or peninsula open to the living area. It looks updated and spacious enough. The appliances are white, not stainless as the text claims, and the fridge looks basic.",
@@ -2248,7 +2248,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -3340,7 +3340,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3739,7 +3739,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -3873,7 +3873,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4476,7 +4476,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -5705,7 +5705,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -5839,7 +5839,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6399,7 +6399,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -8136,7 +8136,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Description says open kitchen with island and dining bar, stainless steel appliances, wood cabinetry, walk-in pantry and granite counters. The floor plan confirms a 14x9 kitchen with an island. No interior photos, so the condition is unseen.",
@@ -8771,7 +8771,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -8916,7 +8916,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -10195,7 +10195,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-29T17:15:52+00:00",
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -34709,7 +34709,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-22T02:21:49+00:00",
+   "last_seen": "2026-12-30T05:16:12+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -34723,6 +34723,16 @@
     },
     {
      "date": "2026-12-15",
+     "price": 3690,
+     "source": "hotpads"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 3715,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
      "price": 3690,
      "source": "hotpads"
     }
@@ -42215,7 +42225,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-28T02:23:22+00:00",
+   "last_seen": "2026-12-30T05:16:12+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -52383,23 +52393,31 @@
    "address": "889 Santa Rita Avenue",
    "unit": "",
    "city": "Los Altos",
-   "zip": "",
-   "price": 3950,
+   "zip": "94022",
+   "price": 4000,
    "beds": 1,
    "baths": 1,
    "sqft": null,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "dogs_ok",
    "available_date": "",
-   "description": "",
+   "description": "This house/cottage is a 1-BR with a spare bedroom/office/living room. It can also be a wing-style 2-BR-with-no-separate-living-room (a floor plan more commonly found in NYC and Boston) where the bedrooms are separated by hallways for privacy and acoustics and the occupants share the other rooms.\n\nThe sun-drenched cottage and its (bed)rooms integrate and blend with the outside: a private, secure deck and side yard, a front patio and yard that add another 250-2000 sq ft for [work, dining, socializing.]\n\nPrivacy and security come with the North Los Altos location in an excellent residential neighborhood in North Los Altos.\n\nRent is inclusive of reasonable use of utilities: high speed Internet, electricity, gas, water, trash, sewer, etc. [Value: $600/mo; offer ending 1-31-2027.] \n\nPets welcome.\n\nIf interested, please write to me sharing information that would distinguish you from the others and show that you are serious and qualify for my response.",
    "photos": [
+    "https://photos.zillowstatic.com/fp/5924bc040b4c6a787fc37527fe37c562-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/5924bc040b4c6a787fc37527fe37c562-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/34a87a8ced05c5a27ccfddc110f66192-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/09ad5aeaf143e0a44b31ec50cb515ed3-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/0c5af3c6585c6c52d19baf306f110b9e-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/abb9bb52484c6942bf211e32894d7ea7-rentals_large_1200_1200.webp",
     "https://img.zumpercdn.com/935142241/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/TtofK1MeCikSblftcKV5Yg~~/AAPDZhA~/Ye1xFe9R6kZct_n9lt3xQsQdz3ew0PWLG7Yb2qCpZAipUiYq9raEX5FvBVCJDreoL1SzfLJ_5buJ1-Ps3hFHPbwL904RRYzdtABwTuTtjOI2o8I2yEpksiGdzJcnmG7pDeDiDcIrYPLYnq-89q7LxK_Nmqu7ViBkhXcEUJqoMpvTY6tpRDURWCQZzOynAetP9eNHJXjWvK9Exdk8VP0Tbnr54rx-EZJSrr0DQ7VExpQpdC26GPoBKdr8N6fFSsA2bPrMRIi1DMI4ZBRU4tTnHF2VWBJ4hZZwlbaMw_fVCMLLhmHQS4A6R2lQFqUDxxk3wLvovtFDANGL6lDZRsNSYqet-EociyuO4_Sop3CKIAyCDX32oZV42fE3mbVCD5Pz3N9uxDcQcMPIh4iEG6w5VQ~~"
+    "zumper": "https://clicks.zumper.com/f/a/TtofK1MeCikSblftcKV5Yg~~/AAPDZhA~/Ye1xFe9R6kZct_n9lt3xQsQdz3ew0PWLG7Yb2qCpZAipUiYq9raEX5FvBVCJDreoL1SzfLJ_5buJ1-Ps3hFHPbwL904RRYzdtABwTuTtjOI2o8I2yEpksiGdzJcnmG7pDeDiDcIrYPLYnq-89q7LxK_Nmqu7ViBkhXcEUJqoMpvTY6tpRDURWCQZzOynAetP9eNHJXjWvK9Exdk8VP0Tbnr54rx-EZJSrr0DQ7VExpQpdC26GPoBKdr8N6fFSsA2bPrMRIi1DMI4ZBRU4tTnHF2VWBJ4hZZwlbaMw_fVCMLLhmHQS4A6R2lQFqUDxxk3wLvovtFDANGL6lDZRsNSYqet-EociyuO4_Sop3CKIAyCDX32oZV42fE3mbVCD5Pz3N9uxDcQcMPIh4iEG6w5VQ~~",
+    "hotpads": "https://hotpads.com/889-santa-rita-ave-los-altos-ca-94022-1m75c95/pad?nid=c7042589-0402-11f2-bcec-9ebfc83dcd6e&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "hotpads"
    ],
    "alert_kinds": [
     "search"
@@ -52407,12 +52425,17 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T23:15:01+00:00",
-   "last_seen": "2026-12-17T23:15:01+00:00",
+   "last_seen": "2026-12-30T05:16:12+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
      "price": 3950,
      "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 4000,
+     "source": "hotpads"
     }
    ],
    "status": "filtered",
@@ -52420,7 +52443,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -66343,7 +66368,8 @@
    "description": "Woof! Bark! Meow! Pets Allowed Here! Check us out!",
    "photos": [
     "https://images.craigslist.org/00I0I_ixZ84M7tYKa_0kJ0cE_300x300.jpg",
-    "https://images.craigslist.org/00A0A_dNX5aotrilV_0kJ0cE_300x300.jpg"
+    "https://images.craigslist.org/00A0A_dNX5aotrilV_0kJ0cE_300x300.jpg",
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-woof-bark-meow-pets-allowed/i81SCLrStCibtVp9DD4Lh9"
@@ -66357,7 +66383,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-28T17:15:18+00:00",
+   "last_seen": "2026-12-30T05:16:12+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -70584,54 +70610,6 @@
     {
      "date": "2026-12-30",
      "price": 3695,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:2:3715:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 3715,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "eaves Creekside, Mountain View.",
-   "photos": [],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vr2m6zca0xok04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b58b89df-14f7-4403-abbb-1ae19603d14c&mid=86c0d043-dfc8-4be6-b2c3-edae6152dc00&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block1&bsft_ek=2026-12-29T23%3A35%3A34Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-30T02:23:04+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-30",
-     "price": 3715,
      "source": "zumper"
     }
    ],
