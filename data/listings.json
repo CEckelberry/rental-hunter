@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-30T14:19:38+00:00",
+  "last_run": "2026-12-30T17:15:12+00:00",
   "last_counts": {
-   "raw": 45,
-   "new": 5,
-   "updated": 4,
+   "raw": 4,
+   "new": 3,
+   "updated": 0,
    "delisted": 0
   },
   "active": 29
@@ -986,7 +986,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T02:23:29+00:00",
+   "listed_checked_at": "2026-12-30T17:15:00+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "The description says granite counters, modern cabinets and a full set of stainless appliances (stove, dishwasher, fridge, microwave) in a nice layout. There are no kitchen photos to confirm it, so I stopped at 7.",
@@ -3197,7 +3197,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T02:23:29+00:00",
+   "listed_checked_at": "2026-12-30T17:15:00+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -5272,7 +5272,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T02:23:29+00:00",
+   "listed_checked_at": "2026-12-30T17:15:00+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description says the kitchen was completely renovated, but none of the photos show it, so there is no visual evidence. Neutral score of 5.",
@@ -6550,7 +6550,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T02:23:29+00:00",
+   "listed_checked_at": "2026-12-30T17:15:00+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -66365,7 +66365,7 @@
    "beds": 3,
    "baths": null,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "single_family",
    "pets": "unknown",
    "available_date": "",
    "description": "$2,850 - 3br - Wonderful family home located in West San Jose (West San Jose)",
@@ -66384,7 +66384,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T23:14:39+00:00",
-   "last_seen": "2026-12-25T23:14:39+00:00",
+   "last_seen": "2026-12-30T17:14:54+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -70999,6 +70999,184 @@
    "details_checked": [
     "realtor"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1586 nilda ave||mountain view",
+   "address": "1586 Nilda Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 6850,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Step into a freshly remodeled, move-in-ready home in the heart of Mountain View's Miramonte-Springer area. Thoughtfully updated from top to bottom, this 3-bedroom, 2-bath residence blends modern comfort, low-energy living, and an unbeatable Peninsula commute.\n\nInterior & Upgrades\n Brand-new kitchen and new bathroom(s) with clean, contemporary finishes\n New flooring and new windows for bright, quiet living spaces\n Fresh interior and exterior paint\n New AC and new water heater for year-round efficiency\n\nSolar & Smart Security\n 19 solar panels designed to keep electric bills near zero (subject to utility terms and usage)\n Moen Flo Smart Water Monitor and Shutoff system\n Arlo home security system and Ring doorbell for added peace of mind\n\nLocation & Commute\n Everyday convenience: Walking distance to a supermarket and Walgreens\n Tech corridors: ~5 10 minutes by car to Google, and ~15 20 minutes to Apple, Meta, and Amazon\n\nTenant is responsible for all utilities (including water, sewer, gas, and electricity) as well as yard maintenance. Strictly no smoking.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/fe1414500c9266610386f1ab594c816f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fe1414500c9266610386f1ab594c816f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a9defe99ce95a3ac40af055483b88518-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e9135fa996113c821b15a55a6289e2c7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8917e4a47e1e7afb6a95b3fc9cf15942-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8d1d8d7174067bf23ea013372d609ea3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/476b21884a07c9e23a6371a423a41fb5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8ce8476b7583a2c3998119659a3185ae-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9d253505ecc76041c8bab398e3d54de5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/91374158757b719ee19ad8cd21074c4a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/90cf453e9d86370c4da31d29ac7d68d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fa5b63aef7bd3679f1f1a1557b527283-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1586-nilda-ave-mountain-view-ca-94040-19533209"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T17:14:54+00:00",
+   "last_seen": "2026-12-30T17:14:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 6850,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "511 johnson ave||pacifica",
+   "address": "511 Johnson Ave",
+   "unit": "",
+   "city": "Pacifica",
+   "zip": "94044",
+   "price": 4600,
+   "beds": 3,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Be the first person to live in the just remodeled 3 bedroom and 1 bath home in Pacifica Manor. New luxury vinyl plank flooring throughout. Fresh paint inside and out. New Kitchen and Bathroom. Great location. Easy access to San Francisco, highways and the airport. Pets negotiable.\n\nTenant pays utilities",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/8d9609a74fc173b0d88a8f74627b7243-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8d9609a74fc173b0d88a8f74627b7243-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9c4351676c95aa30604f358bd7e1cd6d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/41fd3693235d5a826846f3e244d8fbc1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cf04185f1ad881ef63333f2d0f46d69e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f2fa2cccc959ce099521253937b102cd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/007acf279fdc246dfe0eb210d50ba669-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6558151417b795601722aa4431a2457c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/417750989f7931fe82aea33ac77bf7da-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0721f0dbbdd45705c05cf4fccfa143c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/683a55fab5b6dbe192dd6ac7985e5980-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/356ae8c869919f5c17466a0f690adb7e-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/511-johnson-ave-pacifica-ca-94044-15475544"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": 37.647893808751,
+   "lon": -122.488809903537,
+   "first_seen": "2026-12-30T17:14:54+00:00",
+   "last_seen": "2026-12-30T17:14:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 4600,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Pacifica)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-location-to-envy-stunning-bed/dQEXcoBxJ943T7vCenaxKx",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "A location to envy! Stunning 2 bed, 2.5 bath ready for you.",
+   "photos": [
+    "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-location-to-envy-stunning-bed/dQEXcoBxJ943T7vCenaxKx"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T17:14:54+00:00",
+   "last_seen": "2026-12-30T17:14:54+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
