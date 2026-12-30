@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-30T05:16:55+00:00",
+  "last_run": "2026-12-30T14:19:38+00:00",
   "last_counts": {
-   "raw": 4,
-   "new": 0,
-   "updated": 2,
+   "raw": 45,
+   "new": 5,
+   "updated": 4,
    "delisted": 0
   },
-  "active": 30
+  "active": 29
  },
  "listings": [
   {
@@ -955,7 +955,7 @@
    "lat": 37.345161416919,
    "lon": -122.019594401215,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -3165,7 +3165,7 @@
    "lat": 37.349227304853,
    "lon": -121.997347941779,
    "first_seen": "2026-12-28T23:16:16+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -6201,138 +6201,6 @@
    "notified": false
   },
   {
-   "key": "1060 hudson way||sunnyvale",
-   "address": "1060 Hudson Way",
-   "unit": "",
-   "city": "Sunnyvale",
-   "zip": "94087",
-   "price": 6995,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1300,
-   "property_type": "single_family",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "",
-   "photos": [
-    "https://img.zumpercdn.com/943839156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/943839156/1280x960?fit=crop&h=592&w=888"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation",
-    "search"
-   ],
-   "lat": 37.365139270475,
-   "lon": -122.054274434534,
-   "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T23:16:27+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-29",
-     "price": 6995,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "very little info in the listing",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.47,
-    "freeway_name": "CA 85",
-    "arterial_meters": 849,
-    "arterial_name": "West El Camino Real",
-    "rail_meters": 800,
-    "street_name": "Hudson Way",
-    "street_class": "residential",
-    "street_lanes": "2",
-    "street_maxspeed": "25 mph",
-    "cul_de_sac": false,
-    "dead_ends": 0
-   },
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos and no description, so there is no evidence about the kitchen. Neutral 5.",
-    "overall_quality": 5,
-    "quality_notes": "Only exterior photos. The painted white brick facade, tidy landscaping and newer-looking roof are pleasant, but they say little about the interior. Capped at 5.",
-    "yard": 6,
-    "yard_type": "small_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "very_little",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": false,
-    "summary": "A single-story 3-bed, 2-bath detached ranch-style house of about 1300 sq ft on a quiet residential street in Sunnyvale, with a front lawn, a garage and a fenced side gate. It could suit Cole and Mia on size, price and location, but the listing has no interior photos, no description and no pet policy, so the key points need confirming.",
-    "pros": [
-     "Detached single-story house with 3 beds and 2 baths, about 1300 sq ft, meeting the size target",
-     "Rent of $6,995 is within budget, though at the top of it",
-     "Residential 25 mph two-lane street, not a cul-de-sac but quiet in character",
-     "Front lawn with mature landscaping, and a side gate suggests a private back yard",
-     "Attached garage and driveway parking",
-     "Highway 85 is about 0.47 mi away, so it is not adjacent"
-    ],
-    "cons": [
-     "No interior photos, so the kitchen and condition are unknown",
-     "No description and no pet policy stated",
-     "Availability date is not given",
-     "Not a cul-de-sac",
-     "Highway 85 is under half a mile away, so some freeway noise is possible",
-     "Nearest arterial (El Camino Real) is about 850 m away, so walkability is probably modest",
-     "Rent is at the top of the budget"
-    ],
-    "red_flags": [
-     "Pet policy not stated, so dog approval and any weight limit must be confirmed",
-     "Listing is nearly empty (no description, only exterior photos), so little can be verified",
-     "Rent is at the upper end of the budget, though normal for the market"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit or breed restriction for a ~50 lb mixed-breed dog? What are the pet deposit and pet rent?",
-     "Is the back yard fenced and private, and can the dog use it?",
-     "Can you share interior photos, especially the kitchen, and describe any recent updates?",
-     "Is the home available around Feb 1, and what lease lengths are offered?",
-     "Which utilities are included, and are there any HOA or landscaping obligations?",
-     "How much freeway noise from Highway 85 is audible at the house?",
-     "Can we schedule an in-person viewing?"
-    ],
-    "v": 3
-   },
-   "score": 57.0,
-   "breakdown": {
-    "quiet_location": 13.9,
-    "kitchen": 6.0,
-    "overall_quality": 6.0,
-    "home_type": 10.0,
-    "yard": 6.0,
-    "walkability": 5.0,
-    "price": 5.5,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 2.2,
-    "thin_listing_penalty": -6.0
-   },
-   "scored_price": 6995,
-   "notified": false
-  },
-  {
    "key": "230 serena way||santa clara",
    "address": "230 Serena Way",
    "unit": "",
@@ -6646,7 +6514,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8048,163 +7916,6 @@
    "notified": false
   },
   {
-   "key": "331 w evelyn ave||mountain view",
-   "address": "331 W Evelyn Ave",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "94041",
-   "price": 5600,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1704,
-   "property_type": "townhouse",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Self-guided tours are available for this home. Visit the Belong listing to schedule your tour. Booking and verification are required.\n\nCharming 3-bedroom townhouse in a fantastic location, now ready to be your home! Enjoy living where you love - walk to Downtown Mountain View, Farmer's Market, and CalTrain. Moments to remarkable restaurants and shops. Minutes to Google, Microsoft, LinkedIn, Symantec, and many other Silicon Valley companies!\n\nCome home to a bright and spacious floor plan made perfect for entertaining! A carpeted living room with instant access to the charming patio allows you to enjoy indoor and outdoor lounging. An open kitchen with an island extending to a dining bar awaits your cooking - cook up any feast with ease with your stainless steel, fine wood cabinetry with a walk-in pantry, and generous granite countertops. \n\n3 bedroom suites await, ready to give you a good night's sleep. The master bedroom showcases a walk-in closet and a 4-piece ensuite, including a sleek double vanity.\n\nYour home comes with central air conditioning, an in-unit washer and dryer, and a two-car garage. Welcome home!",
-   "photos": [
-    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ec018380d2c42695bc71c67eea662740-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5df3180e1d8c00c935440e89f9fa30c-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3ad9099aa8fc3d0a3be48c365484a29f-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/242a0fa1b4fb75ddf60119cd0b34efb1-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a45b5854c8a814dae9f253b029230863-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/711102ed4f7ede1c8db6c2067d79d7de-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d3ff058330e2700e4599a47d495c0a14-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6be5a57bc5c7e2d14176e7a7cf3b6c1d-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff8e4462b81ae81243dd31411e1284e9-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e68867c35b4608709cc3376c37772872-full.jpg"
-   ],
-   "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/vjh8VIqb1_2ewi4t7w16sA~~/AAPDZhA~/hbOowyEsSibPIkRRI4uFwKcoxzKZ0ZMRSndp9SPxArtL_lAG3KOLnIXKjEy1PzQZTmZ8tBUad9gKFIE6zAzJmayicWLOztR9QYD4tng3CWJwOvLCUv1DzIVe4mSXnYr30RFhrDzuyPwSE1TrpX3m4uxN-GFRgEIq1w8WT3p_E8vKYrYWDLdaynt1y5Hucswd8TuSIS2yTuEVwAmIR48VmsYhB40BG2Asca82qCvQ0lhHUcL7OSXgQpN8DIS-sGCXzVcXxbEKQzVoAVkkvBnMd7CSuAmHjpNOXAnLNfTJUwxYzuuePuinhjFUaHm4s1itpb8bXjAA8Z0ROvWY8Pr-sOtRJsnFJccoAVGfJu4IMeQ235mdlWMa41uYMA9cDGW7I-2ie7pKN9tlf4rT9Kur3g~~",
-    "trulia": "https://www.trulia.com/home/331-w-evelyn-ave-mountain-view-ca-94041-122064696"
-   },
-   "sources": [
-    "zumper",
-    "trulia"
-   ],
-   "alert_kinds": [
-    "search",
-    "recommendation"
-   ],
-   "lat": 37.392498659268,
-   "lon": -122.07282240127,
-   "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-23",
-     "price": 6085,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-29",
-     "price": 5600,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-30",
-     "price": 6085,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-30",
-     "price": 5600,
-     "source": "zumper"
-    }
-   ],
-   "status": "active",
-   "filter_reason": "",
-   "flags": [
-    "pet policy not stated, ask about Willy",
-    "confirm Feb 1 availability"
-   ],
-   "geo": {
-    "place_checked": true,
-    "freeway_miles": 0.24,
-    "freeway_name": "CA 85",
-    "arterial_meters": 100,
-    "arterial_name": "Central Expressway",
-    "rail_meters": 66,
-    "street_name": "West Evelyn Avenue",
-    "street_class": "secondary",
-    "street_lanes": "4",
-    "street_maxspeed": "35 mph",
-    "cul_de_sac": false
-   },
-   "walk": {},
-   "details_checked": [
-    "trulia"
-   ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
-   "ai": {
-    "kitchen": 7,
-    "kitchen_notes": "Description says open kitchen with island and dining bar, stainless steel appliances, wood cabinetry, walk-in pantry and granite counters. The floor plan confirms a 14x9 kitchen with an island. No interior photos, so the condition is unseen.",
-    "overall_quality": 6,
-    "quality_notes": "Exterior photos show a well-kept, modern stucco townhome with landscaping. The description and floor plan suggest a good layout with central AC, in-unit laundry and a 2-car garage. No interior photos, so condition and light are unverified. The living room is carpeted.",
-    "yard": 3,
-    "yard_type": "balcony",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "townhouse",
-    "is_apartment_complex": false,
-    "evidence": "text_only",
-    "dog_weight_limit_lb": null,
-    "room_or_shared": false,
-    "short_term_or_furnished_only": false,
-    "available_by_feb1": "unknown",
-    "on_busy_road": true,
-    "summary": "A 3-bed, 3-bath, 1,704 sq ft townhouse in Mountain View's Evelyn Ave area, walkable to downtown, Caltrain and the Farmer's Market. It suits a couple wanting a walkable location and a good kitchen, but the lack of a real yard, the pet policy and the nearby traffic are concerns.",
-    "pros": [
-     "Spacious 1,704 sq ft with 3 bedrooms and 3 baths, in line with the 1200+ sq ft goal",
-     "Updated-sounding kitchen with island, pantry, granite counters and stainless appliances",
-     "Very walkable to downtown Mountain View, Caltrain and the Farmer's Market",
-     "Rent of $5,600 is within budget and in the normal range for Mountain View",
-     "Central AC, in-unit washer/dryer and 2-car garage",
-     "Self-guided tours available"
-    ],
-    "cons": [
-     "No private yard, only small balconies (floor plan shows two) and a described patio that is not visible",
-     "Pet policy not stated",
-     "Not quiet: Evelyn Ave is a 4-lane secondary street, Central Expressway is about 100 m away, and CA 85 is about 0.24 mi away",
-     "Rail line only about 66 m away, so train noise is likely",
-     "No interior photos",
-     "Availability date not given",
-     "Part of a townhome community with attached units, not a single-family home"
-    ],
-    "red_flags": [
-     "Pet policy unstated, so Willy (about 50 lb) is not confirmed and a weight limit is possible",
-     "Close to freeway, expressway and rail, so noise is likely"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What are the pet deposit and rent?",
-     "Is there a real patio or yard, or only the balconies?",
-     "How much traffic and train noise is there inside the home?",
-     "What is the move-in date and is Feb 1 possible?",
-     "What is the lease length, and are there HOA rules or fees affecting tenants?",
-     "Can we see interior photos or the home before applying?"
-    ],
-    "v": 3
-   },
-   "score": 51.6,
-   "breakdown": {
-    "quiet_location": 1.4,
-    "kitchen": 8.4,
-    "overall_quality": 7.2,
-    "home_type": 6.5,
-    "yard": 3.0,
-    "walkability": 5.0,
-    "price": 9.7,
-    "dog_friendliness": 2.4,
-    "layout": 6.0,
-    "size": 4.0,
-    "thin_listing_penalty": -2.0
-   },
-   "scored_price": 5600,
-   "notified": false
-  },
-  {
    "key": "zumper:https://clicks.zumper.com/f/a/j7tzDt2rnUpQ6q2DqURFFw~~/AAPDZhA~/vTUnyvALA3W8blnYw0z0LteivBNqFC-qIhFsAGPVdSVTNHP5bHus224p5j-mK2IThIbvzklpRPzL4p2ZQPRXgpSeqt4pkdlErgcI5da-zbX_ah2D_AFKzgtPmbCorkd3IDkPkDW-c1McVIIdMf8j0zOoagDh-VRPPOyJqDVHX5QjC8MJ0iVo8588puwlbjjV-A7WhIcjFDoFq7w9JkPsbRI-ekNU5W_bzZDIpqJusyu9QNSjyW2qNwsuc8dqw2PrmgyC2AkhWGkL6cMO_tB8V4opZqlxQ04-S0YRcqACOZK27rKUwZQAwN-i45DXvyjHK5crX0ajTBxWe5aqQ-UdbS1yUDGZbVl7xFzu9DGa7TX8z5MZEiUUcNECzUUQe0F9",
    "address": "",
    "unit": "",
@@ -8697,6 +8408,171 @@
     "scam_penalty": -10.0
    },
    "scored_price": 5700,
+   "notified": false
+  },
+  {
+   "key": "331 w evelyn ave||mountain view",
+   "address": "331 W Evelyn Ave",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "94041",
+   "price": 6085,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1704,
+   "property_type": "townhouse",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Self-guided tours are available for this home. Visit the Belong listing to schedule your tour. Booking and verification are required.\n\nCharming 3-bedroom townhouse in a fantastic location, now ready to be your home! Enjoy living where you love - walk to Downtown Mountain View, Farmer's Market, and CalTrain. Moments to remarkable restaurants and shops. Minutes to Google, Microsoft, LinkedIn, Symantec, and many other Silicon Valley companies!\n\nCome home to a bright and spacious floor plan made perfect for entertaining! A carpeted living room with instant access to the charming patio allows you to enjoy indoor and outdoor lounging. An open kitchen with an island extending to a dining bar awaits your cooking - cook up any feast with ease with your stainless steel, fine wood cabinetry with a walk-in pantry, and generous granite countertops. \n\n3 bedroom suites await, ready to give you a good night's sleep. The master bedroom showcases a walk-in closet and a 4-piece ensuite, including a sleek double vanity.\n\nYour home comes with central air conditioning, an in-unit washer and dryer, and a two-car garage. Welcome home!",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aa530b3b8f2dd40149568ff950fe6a26-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ec018380d2c42695bc71c67eea662740-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5df3180e1d8c00c935440e89f9fa30c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3ad9099aa8fc3d0a3be48c365484a29f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/242a0fa1b4fb75ddf60119cd0b34efb1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a45b5854c8a814dae9f253b029230863-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/711102ed4f7ede1c8db6c2067d79d7de-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d3ff058330e2700e4599a47d495c0a14-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6be5a57bc5c7e2d14176e7a7cf3b6c1d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff8e4462b81ae81243dd31411e1284e9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e68867c35b4608709cc3376c37772872-full.jpg"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/vjh8VIqb1_2ewi4t7w16sA~~/AAPDZhA~/hbOowyEsSibPIkRRI4uFwKcoxzKZ0ZMRSndp9SPxArtL_lAG3KOLnIXKjEy1PzQZTmZ8tBUad9gKFIE6zAzJmayicWLOztR9QYD4tng3CWJwOvLCUv1DzIVe4mSXnYr30RFhrDzuyPwSE1TrpX3m4uxN-GFRgEIq1w8WT3p_E8vKYrYWDLdaynt1y5Hucswd8TuSIS2yTuEVwAmIR48VmsYhB40BG2Asca82qCvQ0lhHUcL7OSXgQpN8DIS-sGCXzVcXxbEKQzVoAVkkvBnMd7CSuAmHjpNOXAnLNfTJUwxYzuuePuinhjFUaHm4s1itpb8bXjAA8Z0ROvWY8Pr-sOtRJsnFJccoAVGfJu4IMeQ235mdlWMa41uYMA9cDGW7I-2ie7pKN9tlf4rT9Kur3g~~",
+    "trulia": "https://www.trulia.com/home/331-w-evelyn-ave-mountain-view-ca-94041-122064696"
+   },
+   "sources": [
+    "zumper",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search",
+    "recommendation"
+   ],
+   "lat": 37.392498659268,
+   "lon": -122.07282240127,
+   "first_seen": "2026-12-23T23:16:29+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 6085,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-29",
+     "price": 5600,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6085,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5600,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6085,
+     "source": "zumper"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.24,
+    "freeway_name": "CA 85",
+    "arterial_meters": 100,
+    "arterial_name": "Central Expressway",
+    "rail_meters": 66,
+    "street_name": "West Evelyn Avenue",
+    "street_class": "secondary",
+    "street_lanes": "4",
+    "street_maxspeed": "35 mph",
+    "cul_de_sac": false
+   },
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "ai": {
+    "kitchen": 7,
+    "kitchen_notes": "No interior photos, but the description is specific: open kitchen with island and dining bar, stainless appliances, fine wood cabinetry, walk-in pantry, granite counters. The floor plan shows a 14x9 kitchen with an island. Sounds good but is unverified by photos.",
+    "overall_quality": 6,
+    "quality_notes": "Only exterior photos and a floor plan, so the interior can't be judged. The facade is well kept and the text mentions central A/C, in-unit laundry and a 2-car garage, which supports a modest score. Carpeted living room is a minor negative.",
+    "yard": 3,
+    "yard_type": "balcony",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": true,
+    "summary": "A 1,704 sq ft, 3-bed, 3-bath three-story townhouse in a planned townhome community in downtown Mountain View, with a 2-car garage and walkable access to Caltrain and downtown. It suits a couple who prioritize walkability and commute over a yard and quiet, but is a poor fit for a dog who needs outdoor space.",
+    "pros": [
+     "Spacious 1,704 sq ft with 3 bedrooms and 3 baths",
+     "Walkable to downtown Mountain View, Farmer's Market and Caltrain",
+     "Described kitchen with island, granite and walk-in pantry",
+     "Central A/C, in-unit washer/dryer, 2-car garage",
+     "Rent of $6,085 is within the normal range for Mountain View",
+     "Self-guided tours available"
+    ],
+    "cons": [
+     "No private yard, only small balconies per floor plan (the text says patio, but the plan shows balconies)",
+     "About 0.24 mi from CA 85 and 100 m from Central Expressway",
+     "Rail line only about 66 m away, so train noise is likely",
+     "Street is a 4-lane secondary road, not a quiet cul-de-sac",
+     "Pet policy not stated",
+     "Part of a townhome complex with an HOA, possibly with pet rules",
+     "No interior photos",
+     "Availability date not given"
+    ],
+    "red_flags": [
+     "Pet policy not stated; HOA or landlord rules may restrict dogs or add weight limits",
+     "Noise from the adjacent rail line, Central Expressway and CA 85 is a likely issue",
+     "Listing mentions a patio, but the floor plan shows only balconies"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and are there breed or weight limits for a ~50 lb dog? What are the pet deposit and rent?",
+     "Is the move-in date flexible for early February?",
+     "How loud is the train and expressway noise inside the home, especially at night?",
+     "Is the patio a ground-level space or just the balconies? Is it usable for a dog?",
+     "Are there HOA rules affecting pets or common areas?",
+     "Can we see interior photos or a live tour of the kitchen and living areas?",
+     "What is the lease length and are utilities included?"
+    ],
+    "v": 3
+   },
+   "score": 50.1,
+   "breakdown": {
+    "quiet_location": 1.4,
+    "kitchen": 8.4,
+    "overall_quality": 7.2,
+    "home_type": 6.5,
+    "yard": 3.0,
+    "walkability": 5.0,
+    "price": 8.2,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -2.0
+   },
+   "scored_price": 6085,
    "notified": false
   },
   {
@@ -11923,6 +11799,81 @@
    "notified": false
   },
   {
+   "key": "1060 hudson way||sunnyvale",
+   "address": "1060 Hudson Way",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "94087",
+   "price": 6995,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1300,
+   "property_type": "single_family",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "DO NOT APPLY ONLINE - REQUEST MORE INFORMATION TO SCHEDULE A TOUR AND GET AN APPLICATION LINK\n\nDiscover this 3-bedroom, 2-bathroom house in Sunnyvale, CA. The updated, spacious kitchen features new appliances, including a refrigerator, stove, microwave, and dishwasher. A washer and dryer are also in place. Enjoy an attached garage, a large fenced backyard with gardening service included, plus central heating and air conditioning.\n\nMINIMUM REQUIREMENTS TO QUALIFY:\nAll persons 18 and over who will be living in the residence must apply\nApplicants must have an average credit score of 680 or better\nAt least one applicant must have a credit score\nAll applicants combined must make 2.5 times the rent gross monthly\nAll applicants must have no negative landlord verification or evictions\n\nINCOME VERIFICATION:\nMost recent paystub if paid monthly\nLast two paystubs if paid twice a month\nLast three if paid every other week\nLast five if paid weekly\nFor self-employed applicants we need the last two years of their schedule C, all pages.\n\nAs a company, we do business in accordance with the Federal Fair Housing Law and welcome Persons of all Race, Color, Religion, Sex, Handicap, Familial Status or National Origin. We also comply with State and local ordinances that may include Age, Gender Identity, Gender Expression, Genetic Information, Veteran Status, Sexual Orientation, Citizenship Status, Primary Language, or Immigration Status.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/744e034e0e5785b8c4f06a9f3f52d615-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/744e034e0e5785b8c4f06a9f3f52d615-p_d.jpg",
+    "https://img.zumpercdn.com/943839156/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/943839156/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60",
+    "zillow": "https://click.mail.zillow.com/f/a/Nuv3fi-cGJ-u4YA1vwECAA~~/AAAAARA~/DrV4NYf2VoFaUh-3SXYblWBPISFJfsnmKlFDJYwYHPGB3QuXde0xD1g6h_HoODx8AgbGUhEy8DTsW-90ObNsP-gmxDPqq4nLwy-bb942y6iRxJVgUUY7fdjheuUbNvjOh9fGV2xxXsMq5SP0Hq6jQg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19537383_zpid%2F%3Frtoken%3D45b07a35-2413-41e1-bad7-5c29fc4b9002%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dab9ba060-2290-3301-bb72-dabae61faca9%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-Ce74LdZHTtWVh8NkQDpHtT_"
+   },
+   "sources": [
+    "zumper",
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": 37.365139270475,
+   "lon": -122.054274434534,
+   "first_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "price": 6995,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.47,
+    "freeway_name": "CA 85",
+    "arterial_meters": 849,
+    "arterial_name": "West El Camino Real",
+    "rail_meters": 800,
+    "street_name": "Hudson Way",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "25 mph",
+    "cul_de_sac": false,
+    "dead_ends": 0
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": 6995,
+   "notified": false
+  },
+  {
    "key": "craigslist:https://www.craigslist.org/view/d/sunnyvale-bedrooms-full-baths/iJVKM4WTKffpBuHV9SqkuV",
    "address": "",
    "unit": "",
@@ -12069,7 +12020,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12206,7 +12157,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -14224,7 +14175,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -34123,7 +34074,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -37436,7 +37387,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T20:20:36+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -41964,7 +41915,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -44753,7 +44704,7 @@
    "lat": 37.391882347762,
    "lon": -122.001793794428,
    "first_seen": "2026-12-14T14:23:52+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -52795,7 +52746,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -54533,7 +54484,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -56279,7 +56230,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -56381,7 +56332,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -57026,7 +56977,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -57641,7 +57592,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -58340,7 +58291,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T02:20:16+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -58745,7 +58696,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -61005,7 +60956,7 @@
    "property_type": "condo",
    "pets": "dogs_ok",
    "available_date": "",
-   "description": "Fully Remolded 2bedroom 1bathroom Condo",
+   "description": "$2,000 - 2br - 1050ft 2 - Fully Remolded 2bedroom 1bathroom Condo (Menalto Ave, East Palo Alto, CA)",
    "photos": [
     "https://images.craigslist.org/00Q0Q_acIrN8i8J0t_0c707t_300x300.jpg"
    ],
@@ -61021,7 +60972,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T23:14:51+00:00",
-   "last_seen": "2026-12-24T20:17:37+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -63242,7 +63193,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Avalon Mountain View, Mountain View. SPECIALS. Call (650) 935-7255",
@@ -63261,7 +63212,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -67277,7 +67228,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -68579,7 +68530,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -69409,7 +69360,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69467,7 +69418,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69521,7 +69472,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69604,7 +69555,7 @@
    "beds": 3,
    "baths": 3,
    "sqft": 2030,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Orlo & Alba set life in motion. \n\nSituated within Gateway Crossing, a new enclave at the crossroads of San Jose and Santa Clara, Orlo & Alba presents studio, one, two, and three-bedroom residences that set the tone for what a living experience should offer. \n\nLocated within one of the most innovative regions in the world and pairing highly refined amenities with layered, eclectic design, Orlo & Alba truly stands at an intersection all its own. \n\nHolland Residential California DRE License # 01378119",
@@ -69619,12 +69570,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69633,7 +69585,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -70766,7 +70718,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-30T02:23:04+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -70781,6 +70733,271 @@
    "walk": {},
    "details_checked": [
     "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:menlo park:3:6195:",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 6195,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1000,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "This 1000 square feet Single Family home has 3 bedrooms and 2 bathrooms. It is in the Belle Haven neighborhood in Menlo Park, CA.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/65e09a33ecb4849246ce337203a80f9c-cc_ft_1536.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/IkV498uetyPFpXzC4wrgrw~~/AAAAARA~/DrV4NYf2VoFaUh-3SXYblWBPISFJfsnmKlFDJYwYHPGB3QuXde0xD1g6h_HoODx8AgbGUhEy8DTsW-90ObNsP-gmxDPqq4nLwy-bb942y6iRxJVgUUY7fdjheuUbNvjOh9fGV2xxXsMq5SP0Hq6jQg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F15569119_zpid%2F%3Frtoken%3D45b07a35-2413-41e1-bad7-5c29fc4b9002%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dab9ba060-2290-3301-bb72-dabae61faca9%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-Ce74LdZHTtWVh8NkQDpHtT_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 6195,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1000 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1650 hope dr|5-0531|santa clara",
+   "address": "1650 Hope Dr",
+   "unit": "5-0531",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4972,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1245,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Located between Silicon Valley and the Bay Area, near schools, shopping, and dining, with easy access to I-880, Rt 237, and Rt 101. Enjoy newly renovated homes, a resort-inspired pool and spa, BBQ area and fitness center.\n\nEstancia at Santa Clara Apartments is located between Silicon Valley and the Bay Area, offering the best of Northern California right at your doorstep. We are close to schools, including Don Callejon Elementary School, shopping, fine dining and recreation and provide easy access to I-880, Rt 237, Rt 101 and San Jose International Airport. Our apartments are newly renovated and can feature 9-foot ceilings, in-home washer/dryer, spacious walk-in and linen closets and private patio or balcony. Enjoy a resort-style pool and spa, BBQ/picnic area, fitness and business centers and covered parking.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/9abd857d64668dae6dadd757bf7f504b-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/9abd857d64668dae6dadd757bf7f504b-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/santa-clara-ca/estancia-at-santa-clara/5XkKvm/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 4972,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "109 george ct||campbell",
+   "address": "109 George Ct",
+   "unit": "",
+   "city": "Campbell",
+   "zip": "95008",
+   "price": 2500,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1951,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Property Id: BBYBQKYY\n\nEnjoy comfortable living in this beautiful two-story home located in the desirable Campbell community. This spacious property offers approximately 1,951 square feet of living space, featuring four bedrooms and three bathrooms.\n\nThe home offers a functional floor plan, generous living areas, comfortable bedrooms, and an attached garage. Its convenient location provides access to nearby shopping centers, restaurants, parks, schools, and major commuting routes throughout Silicon Valley.\n\nA wonderful opportunity for anyone looking for a spacious home in a convenient and established neighborhood.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/88cd72fbadbae8e479a8d92172ed9ce0-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/88cd72fbadbae8e479a8d92172ed9ce0-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/-7EhRqrzw9TgGQXVvBpSNw~~/AAAAARA~/GgUDZbfHtLrLxE5JXxAMnnp5Jdd_Ce-ng6rnnvi7F0RGxYMJeAgTzOZfAEEKYX2qhKuSO1Ifkm5jCP16yZ8KxgTO_G-9qFMUMZs24SI9VueLzr0X4InkuWufkuLM-9rLdjD6KJl757BBMqrpcCHKaw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F89474287_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D87f07197-5a61-4af2-8ef3-6a3731247d6d%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123010402970166ee4777895bc%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.284742074231,
+   "lon": -121.945014508107,
+   "first_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 2500,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Campbell)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "20677 celeste cir||cupertino, ca 95014",
+   "address": "20677 Celeste Cir",
+   "unit": "",
+   "city": "Cupertino, Ca 95014",
+   "zip": "95014",
+   "price": 3650,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1206,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://ap.rdcpix.com/af5d979cd06cfa98031fc236c3aec67fl-m1466147621od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612301400:6b0ca2745060756ffc0587e4:1/31ca3386?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTg2Mzk4NjgsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjM1MGY3NmFmMWE3NGU2OTYwZmNmNTAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzIwNjc3LUNlbGVzdGUtQ2lyX0N1cGVydGlub19DQV85NTAxNF9NMTk4MTEtMTA3NDY_Y2lkPWVtbF9fMTk0Njo2YTI1YjlhYzlmNDYxNDFjYmI4OGViMDI6cm0yMDI2MTIzMDE0MDBfQWxlcnRzX1JlbnRlcl9EYWlseV9TYXZlZFNlYXJjaF9hbGVydERhaWx5UmVudGVyTmV3TGlzdGluZ3MmZGVlcGxpbmtJZGVudGl0eUlkPTAyZmFjZGZhLTYwMDQtNGM1NC1iNmZiLTQwMTcwNGRkN2FjMyJ9&jwtS=rCRqCIlbjS467ifZu9OAN-tyXi7cjGDPzheYMN2GULw#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3650,
+     "source": "realtor"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "841 w california ave|d|sunnyvale, ca 94086",
+   "address": "841 W California Ave",
+   "unit": "D",
+   "city": "Sunnyvale, Ca 94086",
+   "zip": "94086",
+   "price": 3364,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 785,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://ap.rdcpix.com/b72ea109469bd935e6a0a114763fe3e2l-m1517853702od-r4_w560_h300.jpg"
+   ],
+   "urls": {
+    "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612301400:6b0ca2745060756ffc0587e4:1/c43d5770?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTg2Mzk4NjgsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjM1MGY3NzBmZDc5NmMxMzkwZTE4Y2UiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzg0MS1XLUNhbGlmb3JuaWEtQXZlLVVuaXQtRF9TdW5ueXZhbGVfQ0FfOTQwODZfTTE1OTA5LTIxODA3P2NpZD1lbWxfXzE5NDY6NmEyNWI5YWM5ZjQ2MTQxY2JiODhlYjAyOnJtMjAyNjEyMzAxNDAwX0FsZXJ0c19SZW50ZXJfRGFpbHlfU2F2ZWRTZWFyY2hfYWxlcnREYWlseVJlbnRlck5ld0xpc3RpbmdzJmRlZXBsaW5rSWRlbnRpdHlJZD0wMmZhY2RmYS02MDA0LTRjNTQtYjZmYi00MDE3MDRkZDdhYzMifQ&jwtS=i4NZguSXqdeiDvUuDQQAFftE2hJe6Jz6VCclLqXClMM#app"
+   },
+   "sources": [
+    "realtor"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T14:19:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3364,
+     "source": "realtor"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "785 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "realtor"
    ],
    "listed_checked_at": "",
    "ai": {},
