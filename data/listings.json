@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-30T17:15:12+00:00",
+  "last_run": "2026-12-30T20:24:01+00:00",
   "last_counts": {
-   "raw": 4,
-   "new": 3,
-   "updated": 0,
+   "raw": 24,
+   "new": 6,
+   "updated": 8,
    "delisted": 0
   },
   "active": 29
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -955,7 +955,7 @@
    "lat": 37.345161416919,
    "lon": -122.019594401215,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -1539,7 +1539,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1831,7 +1831,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2105,7 +2105,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show cherry-toned cabinets, granite counters, tile backsplash, dishwasher, gas range, microwave and an island or peninsula open to the living area. It looks updated and spacious enough. The appliances are white, not stainless as the text claims, and the fridge looks basic.",
@@ -2248,7 +2248,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -3340,7 +3340,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -3739,7 +3739,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -3873,7 +3873,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4476,7 +4476,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -5705,7 +5705,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -5839,7 +5839,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6267,7 +6267,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -8504,7 +8504,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No interior photos, but the description is specific: open kitchen with island and dining bar, stainless appliances, fine wood cabinetry, walk-in pantry, granite counters. The floor plan shows a 14x9 kitchen with an island. Sounds good but is unverified by photos.",
@@ -8647,7 +8647,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -8792,7 +8792,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -10071,7 +10071,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T05:16:14+00:00",
+   "listed_checked_at": "2026-12-30T20:23:30+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -11833,7 +11833,7 @@
    "lat": 37.365139270475,
    "lon": -122.054274434534,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -12302,7 +12302,7 @@
    "lat": 37.402563499901,
    "lon": -122.083336405831,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-25T17:14:54+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -21385,7 +21385,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5780,
+   "price": 5150,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -21409,7 +21409,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -21494,6 +21494,11 @@
     {
      "date": "2026-12-29",
      "price": 5780,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5150,
      "source": "zumper"
     }
    ],
@@ -31380,7 +31385,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -35019,7 +35024,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5350,
+   "price": 5450,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -35029,7 +35034,8 @@
    "description": "2 Beds | 2 Baths.",
    "photos": [
     "https://img.zumpercdn.com/920013882/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/850570356/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/850570356/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://img.zumpercdn.com/897843207/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/v42m6ec40nqr04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=64e223a9-68cc-4f44-a5a2-d27be6cb7fe5&mid=6e0984ef-f655-4d7b-ac2a-145c25d23c19&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block2&bsft_ek=2026-12-07T18%3A16%3A12Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=428&bsft_lx=60"
@@ -35043,7 +35049,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-27T20:16:09+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35068,6 +35074,11 @@
     {
      "date": "2026-12-27",
      "price": 5350,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5450,
      "source": "zumper"
     }
    ],
@@ -37896,7 +37907,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5730,
+   "price": 5810,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -37920,7 +37931,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -37945,6 +37956,11 @@
     {
      "date": "2026-12-29",
      "price": 5730,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5810,
      "source": "zumper"
     }
    ],
@@ -47836,7 +47852,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -54616,7 +54632,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -63133,57 +63149,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:6876:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 6876,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. Total Monthly Price $6,876",
-   "photos": [
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/942062974/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vi2b6bci055704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 6876,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:3:4775:",
    "address": "",
    "unit": "",
@@ -65274,7 +65239,7 @@
    "unit": "",
    "city": "Palo Alto",
    "zip": "",
-   "price": 6830,
+   "price": 6780,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -65297,7 +65262,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65307,6 +65272,11 @@
     {
      "date": "2026-12-25",
      "price": 6830,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6780,
      "source": "zumper"
     }
    ],
@@ -66094,7 +66064,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66121,7 +66091,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5620,
+   "price": 6880,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -66147,7 +66117,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66167,6 +66137,11 @@
     {
      "date": "2026-12-29",
      "price": 5620,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6880,
      "source": "zumper"
     }
    ],
@@ -67628,7 +67603,7 @@
    "unit": "",
    "city": "Palo Alto",
    "zip": "",
-   "price": 6900,
+   "price": 7020,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -67651,11 +67626,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-27T20:16:09+00:00",
-   "last_seen": "2026-12-27T20:16:09+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-27",
      "price": 6900,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 7020,
      "source": "zumper"
     }
    ],
@@ -68609,7 +68589,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 6680,
+   "price": 6150,
    "beds": 2,
    "baths": 2,
    "sqft": 1019,
@@ -68633,11 +68613,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T20:16:51+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
      "price": 6680,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6150,
      "source": "zumper"
     }
    ],
@@ -68660,7 +68645,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5860,
+   "price": 5850,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -68686,7 +68671,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -68706,6 +68691,11 @@
     {
      "date": "2026-12-29",
      "price": 5860,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5850,
      "source": "zumper"
     }
    ],
@@ -69360,7 +69350,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69937,7 +69927,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2026-12-29T20:18:40+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -70433,56 +70423,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:6806:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 6806,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. Total Monthly Price $6,806.",
-   "photos": [
-    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/vi2b6bci055704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=b58b89df-14f7-4403-abbb-1ae19603d14c&mid=86c0d043-dfc8-4be6-b2c3-edae6152dc00&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-29T23%3A35%3A34Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-30T02:23:04+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-30",
-     "price": 6806,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:3450:",
    "address": "",
    "unit": "",
@@ -70771,7 +70711,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-30T14:19:14+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -71035,19 +70975,31 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fa5b63aef7bd3679f1f1a1557b527283-full.jpg"
    ],
    "urls": {
-    "trulia": "https://www.trulia.com/home/1586-nilda-ave-mountain-view-ca-94040-19533209"
+    "trulia": "https://www.trulia.com/home/1586-nilda-ave-mountain-view-ca-94040-19533209",
+    "zumper": "https://links.zumper.com/z/vi2b6bci055704?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
    },
    "sources": [
-    "trulia"
+    "trulia",
+    "zumper"
    ],
    "alert_kinds": [
     "recommendation"
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2026-12-30T17:14:54+00:00",
+   "first_seen": "2026-12-24T02:23:29+00:00",
    "last_seen": "2026-12-30T17:14:54+00:00",
    "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 6876,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 6806,
+     "source": "zumper"
+    },
     {
      "date": "2026-12-30",
      "price": 6850,
@@ -71177,6 +71129,308 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-your-next-chapter-starts-now/8YqmSjkWD1D4eCre6AhriK",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3043,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Your next chapter starts now: Perfect 2 BR, 2.5 BA spaces.",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-your-next-chapter-starts-now/8YqmSjkWD1D4eCre6AhriK"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3043,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/o2tcEXUpYKbuqxp1nqbM9q",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3043,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Dream Bigger, Live Better: Move in Today!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/o2tcEXUpYKbuqxp1nqbM9q"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3043,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/san-jose-single-family-home/nqqfAhDCzq1iFh5kS7XBkQ",
+   "address": "",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "",
+   "price": 3750,
+   "beds": 3,
+   "baths": null,
+   "sqft": 1300,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Single Family Home (santa clara)",
+   "photos": [
+    "https://images.craigslist.org/00d0d_j6naQ2ks2AO_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/san-jose-single-family-home/nqqfAhDCzq1iFh5kS7XBkQ"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3750,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "588 webster st||palo alto",
+   "address": "588 Webster St",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 7340,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 975,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/856049515/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vp226nco04nd04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ce549b90-4c87-4886-b06f-7c342c41eb75&mid=4e2e9d9d-cee1-44cc-9a11-25dcc59390c8&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-30T18%3A28%3A55Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 7340,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "rent $7,340 > $7,300",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-location-to-envy-stunning-bed/3u9vLPArWR9HeVsFSzn4ad",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 3043,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "A location to envy! Stunning 2 bed, 2.5 bath ready for you.",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-location-to-envy-stunning-bed/3u9vLPArWR9HeVsFSzn4ad"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 3043,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2114 calle mesa alta||milpitas",
+   "address": "2114 Calle Mesa Alta",
+   "unit": "",
+   "city": "Milpitas",
+   "zip": "95035",
+   "price": 4560,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1528,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "The leading real estate marketplace. Search millions of for-sale and rental listings, compare Zestimate\u00ae home values and connect with local professionals.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/KZU84mm4EZMav-RCQZXDAA~~/AAAAARA~/pqLkj4j56Vu1V2wg6-6QgLbT4UdSS4IwZNKTTsbXAu2GXeSNo_h2eVAZzsNBZRaYs-oqvCr6c_0KswPFDWUmLHs_kTDE8rGhj-Z8v0JVpPRXKK8E-3Q1KGaKSMDhCTPUdQV-siOgg6UChuCQVMObhw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19483833_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D3b9d24a7-dae2-4636-83b7-d0d9a8845300%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612301910443019e43ae32887ea%26utm_medium%3Demail%26utm_content%3Dforrentaddress>"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.420217921033,
+   "lon": -121.86599761881,
+   "first_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-30T20:23:27+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "price": 4560,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Milpitas)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
