@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2026-12-31T17:17:10+00:00",
+  "last_run": "2026-12-31T20:18:33+00:00",
   "last_counts": {
-   "raw": 11,
-   "new": 1,
-   "updated": 4,
-   "delisted": 1
+   "raw": 46,
+   "new": 10,
+   "updated": 9,
+   "delisted": 0
   },
   "active": 30
  },
@@ -8883,7 +8883,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -12250,11 +12250,13 @@
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/va2h6pcc0bum04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ed5c60ac-5bb8-43f7-8927-4e4d31fad1fa&mid=2567d399-d543-490b-ad24-6760481df4da&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block2&bsft_ek=2026-12-29T13%3A07%3A11Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60",
-    "zillow": "https://click.mail.zillow.com/f/a/Nuv3fi-cGJ-u4YA1vwECAA~~/AAAAARA~/DrV4NYf2VoFaUh-3SXYblWBPISFJfsnmKlFDJYwYHPGB3QuXde0xD1g6h_HoODx8AgbGUhEy8DTsW-90ObNsP-gmxDPqq4nLwy-bb942y6iRxJVgUUY7fdjheuUbNvjOh9fGV2xxXsMq5SP0Hq6jQg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19537383_zpid%2F%3Frtoken%3D45b07a35-2413-41e1-bad7-5c29fc4b9002%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dab9ba060-2290-3301-bb72-dabae61faca9%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-Ce74LdZHTtWVh8NkQDpHtT_"
+    "zillow": "https://click.mail.zillow.com/f/a/Nuv3fi-cGJ-u4YA1vwECAA~~/AAAAARA~/DrV4NYf2VoFaUh-3SXYblWBPISFJfsnmKlFDJYwYHPGB3QuXde0xD1g6h_HoODx8AgbGUhEy8DTsW-90ObNsP-gmxDPqq4nLwy-bb942y6iRxJVgUUY7fdjheuUbNvjOh9fGV2xxXsMq5SP0Hq6jQg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19537383_zpid%2F%3Frtoken%3D45b07a35-2413-41e1-bad7-5c29fc4b9002%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3Dab9ba060-2290-3301-bb72-dabae61faca9%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-Ce74LdZHTtWVh8NkQDpHtT_",
+    "trulia": "https://www.trulia.com/home/1060-hudson-way-sunnyvale-ca-94087-19537383"
    },
    "sources": [
     "zumper",
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -12263,7 +12265,7 @@
    "lat": 37.365139270475,
    "lon": -122.054274434534,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -12587,7 +12589,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-31T17:16:55+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -14605,7 +14607,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -21860,7 +21862,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -32880,7 +32882,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-28T23:16:16+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -34623,7 +34625,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -38121,7 +38123,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -42420,7 +42422,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-31T17:16:55+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -48225,7 +48227,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "$5,341/mo, 3 bd | 2 ba | 1,430 sqft, Pets. Listing has no individual link in the email; url is the search results link.",
+   "description": "Listed in the email with 3 bd | 2 ba | 1,430 sqft | Pets. Listing-specific link not provided; URL is the search results link.",
    "photos": [],
    "urls": {
     "zillow": "https://www.zillow.com/homes/for_rent/"
@@ -48239,7 +48241,7 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -53214,7 +53216,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -54928,7 +54930,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5810,
+   "price": 5820,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -54952,7 +54954,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -54967,6 +54969,11 @@
     {
      "date": "2026-12-31",
      "price": 5810,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 5820,
      "source": "zumper"
     }
    ],
@@ -56703,7 +56710,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -59008,7 +59015,7 @@
    "lat": 37.463727298721,
    "lon": -122.154203232093,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-31T17:16:55+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -59180,7 +59187,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -62760,7 +62767,7 @@
    "unit": "P-p201",
    "city": "Milpitas",
    "zip": "",
-   "price": 4336,
+   "price": 4236,
    "beds": 3,
    "baths": 2,
    "sqft": 1303,
@@ -62784,11 +62791,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T14:23:33+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
      "price": 4336,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4236,
      "source": "zillow"
     }
    ],
@@ -63083,11 +63095,13 @@
    ],
    "urls": {
     "realtor": "https://e.e.mail.realtor.com/c2/1946:6a25b9ac9f46141cbb88eb02:rm202612231400:6b0ca2745060756ffc0587e4:1/296863b0?jwtH=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9&jwtP=eyJpYXQiOjE3OTgwMzUwMDcsImNkIjoiLmUubWFpbC5yZWFsdG9yLmNvbSIsImNlIjo4NjQwMCwidGsiOiJyZWFsdG9yIiwibXRsSUQiOiI2YjJiZDRmNmU1MzFkYzU5MmYwNjEzYzAiLCJsaW5rVXJsIjoiaHR0cHM6Ly93d3cucmVhbHRvci5jb20vcmVudGFscy9kZXRhaWxzLzk2NC1CZWxtb250LVRlci1Vbml0LTFfU3Vubnl2YWxlX0NBXzk0MDg2X00xNTgzNC02ODYxOD9jaWQ9ZW1sX18xOTQ2OjZhMjViOWFjOWY0NjE0MWNiYjg4ZWIwMjpybTIwMjYxMjIzMTQwMF9BbGVydHNfUmVudGVyX0RhaWx5X1NhdmVkU2VhcmNoX2FsZXJ0RGFpbHlSZW50ZXJOZXdMaXN0aW5ncyZkZWVwbGlua0lkZW50aXR5SWQ9MDJmYWNkZmEtNjAwNC00YzU0LWI2ZmItNDAxNzA0ZGQ3YWMzIn0&jwtS=VGC0MqhBs948C-wKNlZeoCvQSsg_ysulq9Vk2YJmsB4",
-    "zillow": "https://www.zillow.com/homedetails/19521389_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/19521389_zpid/",
+    "trulia": "https://www.trulia.com/home/964-belmont-ter-1-sunnyvale-ca-94086-19521389"
    },
    "sources": [
     "realtor",
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "search",
@@ -63096,7 +63110,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T14:23:33+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -63111,7 +63125,8 @@
    "walk": {},
    "details_checked": [
     "realtor",
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -64315,7 +64330,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -67611,7 +67626,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -69816,7 +69831,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -70268,7 +70283,7 @@
    "beds": 3,
    "baths": 3,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Avalon Silicon Valley, Sunnyvale. SPECIALS. Call (408) 585-5885",
@@ -70287,7 +70302,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T20:18:40+00:00",
-   "last_seen": "2026-12-30T02:23:04+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -71122,7 +71137,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-30T14:19:14+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -71818,18 +71833,21 @@
    "description": "The leading real estate marketplace. Search millions of for-sale and rental listings, compare Zestimate\u00ae home values and connect with local professionals.",
    "photos": [],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/KZU84mm4EZMav-RCQZXDAA~~/AAAAARA~/pqLkj4j56Vu1V2wg6-6QgLbT4UdSS4IwZNKTTsbXAu2GXeSNo_h2eVAZzsNBZRaYs-oqvCr6c_0KswPFDWUmLHs_kTDE8rGhj-Z8v0JVpPRXKK8E-3Q1KGaKSMDhCTPUdQV-siOgg6UChuCQVMObhw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19483833_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D3b9d24a7-dae2-4636-83b7-d0d9a8845300%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612301910443019e43ae32887ea%26utm_medium%3Demail%26utm_content%3Dforrentaddress>"
+    "zillow": "https://click.mail.zillow.com/f/a/KZU84mm4EZMav-RCQZXDAA~~/AAAAARA~/pqLkj4j56Vu1V2wg6-6QgLbT4UdSS4IwZNKTTsbXAu2GXeSNo_h2eVAZzsNBZRaYs-oqvCr6c_0KswPFDWUmLHs_kTDE8rGhj-Z8v0JVpPRXKK8E-3Q1KGaKSMDhCTPUdQV-siOgg6UChuCQVMObhw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19483833_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D3b9d24a7-dae2-4636-83b7-d0d9a8845300%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612301910443019e43ae32887ea%26utm_medium%3Demail%26utm_content%3Dforrentaddress>",
+    "trulia": "https://www.trulia.com/home/2114-calle-mesa-alta-milpitas-ca-95035-19483833"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.420217921033,
    "lon": -121.86599761881,
    "first_seen": "2026-12-30T20:23:27+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -71845,7 +71863,8 @@
    },
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -72495,7 +72514,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2026-12-31T17:16:55+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72531,8 +72550,10 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
-   "photos": [],
+   "description": "SPECIALS",
+   "photos": [
+    "https://img.zumpercdn.com/659844908/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vk2d6cc00itu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=309ea5e6-8d14-4214-961c-77752fe87056&mid=054fa3fc-5dbf-4d3b-9030-22a6b54c4e17&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-31T13%3A07%3A13Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
    },
@@ -72545,7 +72566,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72626,7 +72647,7 @@
    "address": "361 Pescadero Ter",
    "unit": "",
    "city": "Sunnyvale",
-   "zip": "",
+   "zip": "94086",
    "price": 4900,
    "beds": 3,
    "baths": 3,
@@ -72636,22 +72657,37 @@
    "available_date": "",
    "description": "Fully Furnished Menlo Park Home | 3 Bedrooms + Office | 2 Baths | Private Yard | Flexible 1- 6 Month Lease\n\nAvailable January 1 through June 30, 2027\n\nEnjoy turnkey living in this beautifully updated, fully furnished 1920s single-family home in Menlo Park's North Fair Oaks neighborhood. Combining period charm with modern amenities, the home features three bedrooms, two bathrooms, a versatile office or guest room, and a spacious, private fenced backyard. Ideal for temporary relocations, extended work assignments or stays between homes.\n\nHome Features\n\nFully furnished and move-in ready, including linens, cookware and kitchen essentials\n\nSpacious, fully equipped kitchen with stainless steel appliances, dishwasher and solid-wood maple cabinetry\n\nBright living room and separate dining area\n\nThree bedrooms plus a separate bonus room ideal for use as a home office or guest room\n\nLarge, private fenced backyard with a paved patio, gazebo and mature grapefruit tree\n\nCentral heating and air conditioning with Nest thermostat\n\nHardwood and tile flooring\n\nIn-home washer and dryer\n\nHigh-speed internet\n\nOff-street driveway parking\n\nLocation\n\nConveniently located near Stanford University, Stanford Health Care, Meta, and downtown Menlo Park, Palo Alto and Redwood City, with easy access to Caltrain and Highway 101.\n\nRental Terms\n\n$6,500/month for the full six-month lease; shorter leases available at adjusted rates\n\nAvailable January 1 through June 30, 2027\n\nFlexible lease terms of one to six months, with all leases ending no later than June 30, 2027\n\nSecurity deposit equal to one month's rent\n\nUtilities paid separately\n\nNo smoking or pets\n\nStandard rental screening criteria apply\n\nPlease contact us with your preferred move-in and move-out dates or to arrange a private showing.\n\nUtilities will be transferred to tenant upon move-in.\nFlexible Lease Terms",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/4cd375e46f67f4c1937dbac4b6ed4889-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4cd375e46f67f4c1937dbac4b6ed4889-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/906e17feb907f681292540ab0d937ae2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8c67fd409e0ea560875003534112767f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/19ea7073c6c449f557694ea2b5022b23-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/54d7b039c891a5c252df2a1c905f8ee3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c754139671adab60118ab2c8aeab0192-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b874ef7b67e68d7ce5caa99c2a3db8fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d2c4c8e34e0a1143112acea4b494d600-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2e6e48d702c608dfaccc6624cd7492d0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/00421c0a0c4d91c218ec478d4c327c47-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/23699feb2efc617dcb4825b5ced2136d-full.jpg",
     "https://photos.zillowstatic.com/fp/cb93b26828b3ceadc8e2e53cf8a32bbf-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/cb93b26828b3ceadc8e2e53cf8a32bbf-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/Qe_eOB7ZftYcBU-W0-JIZw~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5z9gtCRmh4Rl5BEXtEPhRQAFGjAnl5vXrmk1IMsIsO31OBoq6kKXFfY0iTlG4cFmcR8CEfn940X18gGMxKNqQmvX6uEqEtTn204dWQ8wkv-mU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15579616_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-fpjW5H8qGVhhGGjYvq3rQy_"
+    "zillow": "https://click.mail.zillow.com/f/a/Qe_eOB7ZftYcBU-W0-JIZw~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5z9gtCRmh4Rl5BEXtEPhRQAFGjAnl5vXrmk1IMsIsO31OBoq6kKXFfY0iTlG4cFmcR8CEfn940X18gGMxKNqQmvX6uEqEtTn204dWQ8wkv-mU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15579616_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-fpjW5H8qGVhhGGjYvq3rQy_",
+    "trulia": "https://www.trulia.com/home/361-pescadero-ter-sunnyvale-ca-94086-19522194"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72665,7 +72701,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -72679,7 +72716,7 @@
    "address": "1519 Nuthatch Ln",
    "unit": "",
    "city": "Sunnyvale",
-   "zip": "",
+   "zip": "94087",
    "price": 6100,
    "beds": 3,
    "baths": 2,
@@ -72690,18 +72727,21 @@
    "description": "$6,100/mo, 3 bd | 2 ba | 1,528 sqft. Other rentals you might like. Listed under Legacy Fountain Plaza apartments link.",
    "photos": [],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/b5qWDqv_TrE4lbRB74SwTQ~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5zDTLWJkxicGxsUB9xvDTYZZlDQaqdXQRyjoWIeXqYlZnMXKIRb0WAVyc_jqgF7iqkbV_3FSneMKmdePk3jvYJ-e-DSF6QSOCZXUSGkmp20Bo~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Flegacy-fountain-plaza%2F5XjSM3%2F%3Frtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_6-_rid-premium-property_"
+    "zillow": "https://click.mail.zillow.com/f/a/b5qWDqv_TrE4lbRB74SwTQ~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5zDTLWJkxicGxsUB9xvDTYZZlDQaqdXQRyjoWIeXqYlZnMXKIRb0WAVyc_jqgF7iqkbV_3FSneMKmdePk3jvYJ-e-DSF6QSOCZXUSGkmp20Bo~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Flegacy-fountain-plaza%2F5XjSM3%2F%3Frtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_6-_rid-premium-property_",
+    "trulia": "https://www.trulia.com/home/1519-nuthatch-ln-sunnyvale-ca-94087-19616997"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72715,7 +72755,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -72777,6 +72818,512 @@
    ],
    "status": "filtered",
    "filter_reason": "1105 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:6738:central park station whisman",
+   "address": "Central Park at Whisman Station",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 6738,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Total Monthly Price $6,738",
+   "photos": [
+    "https://img.zumpercdn.com/480518476/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vf2h6kcx0j5m04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=ade16675-de3e-466a-8c46-50a7ea22eef1&mid=3dfc1029-925b-4583-b2a7-61410b0dd906&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=12&bsft_bk=block2&bsft_ek=2026-12-31T17%3A15%3A12Z&T=email&C=new-this-week-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=426&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 6738,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-find-your-rhythm-our-br-25-ba/cZeTdyejZgAYtn1ffKMke2",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Find your rhythm. Our 2 BR, 2.5 BA is a game-changer.",
+   "photos": [
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-find-your-rhythm-our-br-25-ba/cZeTdyejZgAYtn1ffKMke2"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-where-style-meets-substance-br/kuaUUU2iK9SFoDGc5L1zwq",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Where style meets substance: 2 BR homes up for grabs!",
+   "photos": [
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-where-style-meets-substance-br/kuaUUU2iK9SFoDGc5L1zwq"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "99 vista montana|2-2303|san jose",
+   "address": "99 Vista Montana",
+   "unit": "2-2303",
+   "city": "San Jose",
+   "zip": "",
+   "price": 5133,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1312,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Located in North San Jose near light rail and Levi's Stadium, Vista 99 Apartments offers modern Silicon Valley living. These pet-friendly apartments boast gourmet kitchens with gas stoves, granite countertops, and in-home laundry. Standout amenities include a resort-style pool, fitness center, dog wash station, and EV charging.\n\nFind your ideal Silicon Valley retreat at Vista 99 Apartments, a GreenPoint Rated community in North San Jose. Positioned near light rail, major freeways, and minutes from Levi's Stadium, this commuter-friendly location offers convenient transit access across the Bay Area. Our pet-friendly apartment homes feature gourmet kitchens with gas stoves, stainless steel appliances, granite countertops, in-home eco-rated washers and dryers, and private balconies with rolling hill views. Exceptional resident amenities include a resort-style pool with hot tubs, an upper deck fitness room with yoga space, a dog wash station, EV charging, and a clubhouse with a game room.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/28485cb0dbde24d4b89da9909db41d77-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/28485cb0dbde24d4b89da9909db41d77-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/san-jose-ca/vista-99/65bLm8/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5133,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex (listing text)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3601 copperfield dr|206|san jose",
+   "address": "3601 Copperfield Dr",
+   "unit": "206",
+   "city": "San Jose",
+   "zip": "",
+   "price": 4135,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1366,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Location. Lifestyle. Amenities. These are a few of the things that set Rosewalk Apartments apart. We've designed our interiors to capture and reveal your unique personal style, and we've tailored our community amenities to suit your lifestyle and spark joy in everything you do. This one-of-a-kind community has it all the finishes you expect, the details you deserve, and the welcoming neighborhood you've been searching for.\nADDITIONAL FIXED CHARGES NOT INCLUDED IN TOTAL MONTHLY COST OF RENT\n\nApplication Fee: $40/online, $45/paper (fixed)\nUtilities: Variable Based on Occupancy and Community Usage\nHold Deposit: $100 (fixed & refundable)\nSecurity Deposit: $750 (on approved credit, fixed & refundable)\nPet Rent: $25-$50/month, per pet (fixed)\nPet Deposit: $500 per pet (fixed & refundable)\nLate Fee: 5% of Monthly Rent\nNSF Fee: $25 for 1st occurrence & $35 for each occurrence after\n\nOPTIONAL RENTABLE ITEM CHARGES:\n\nAdditional Carport/Garport: $70-$80/month\nAdditional Permit Decal: $60/month",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/09d39fee6448c368d0a4004cf5e7cddf-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/09d39fee6448c368d0a4004cf5e7cddf-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/apartments/san-jose-ca/rosewalk-apartment-homes/5XjPZx/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4135,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1175 osborn ave||atherton",
+   "address": "1175 Osborn Ave",
+   "unit": "",
+   "city": "Atherton",
+   "zip": "94027",
+   "price": 4500,
+   "beds": 1,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "UPDATED KITCHEN PARKING DISHWASHER PARTIALLY FURNISHED ONE BED A TV PROJECTOR",
+   "photos": [],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/1175-osborn-ave-atherton-ca-94027-15577840"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1 bd",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "115 madeline dr||aptos",
+   "address": "115 Madeline Dr",
+   "unit": "",
+   "city": "Aptos",
+   "zip": "95003",
+   "price": 4500,
+   "beds": 3,
+   "baths": 3,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "TWO-CAR GARAGE PRIVATE BACKYARD SOARING CEILINGS SPACIOUS GARAGE TWO STORY THREE BEDROOMS",
+   "photos": [],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/115-madeline-dr-aptos-ca-95003-16136028"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3770 flora vista ave (boardwalk)||santa clara",
+   "address": "3770 Flora Vista Ave (Boardwalk)",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 3791,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Price range $3,791-$4,765. INTERCOM SYS NEW KITCHEN REMODEL CORNER LOT LOCATION SPECIAL OFFER 2 Weeks Free on Select Apartments LAUNDRY PETS ALLOWED PARKING",
+   "photos": [],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/boardwalk-3770-flora-vista-ave-santa-clara-ca-95051-1001548560"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 3791,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2 cabot ave (stevens creek villas)||santa clara",
+   "address": "2 Cabot Ave (Stevens Creek Villas)",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 5150,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "trulia": "https://www.trulia.com/building/stevens-creek-villas-2-cabot-ave-santa-clara-ca-95051-1002375402"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5150,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "125 el altillo||los gatos",
+   "address": "125 El Altillo",
+   "unit": "",
+   "city": "Los Gatos",
+   "zip": "95032",
+   "price": 5200,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "SPECIAL OFFER SPECIAL 2 WEEKS FREE RENT FOR SELECTED UNITS LAUNDRY PARKING A/C AMPLE GUEST PARKING TENNIS COURT TENNIS COURTS",
+   "photos": [],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/125-el-altillo-los-gatos-ca-95032-112098962"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T20:18:24+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5200,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
