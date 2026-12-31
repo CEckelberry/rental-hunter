@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2026-12-31T05:16:26+00:00",
+  "last_run": "2026-12-31T14:20:52+00:00",
   "last_counts": {
-   "raw": 0,
-   "new": 0,
-   "updated": 0,
+   "raw": 34,
+   "new": 7,
+   "updated": 3,
    "delisted": 1
   },
   "active": 31
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -1687,7 +1687,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Described only as an 'open kitchen' that flows into the dining area and family room. No kitchen photos and no mention of appliances, counters or finishes, so only slightly above neutral for the open layout.",
@@ -1979,7 +1979,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2229,8 +2229,8 @@
      "source": "zillow"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Trulia: off market)",
    "flags": [
     "confirm Feb 1 availability"
    ],
@@ -2253,7 +2253,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show cherry-toned cabinets, granite counters, tile backsplash, dishwasher, gas range, microwave and an island or peninsula open to the living area. It looks updated and spacious enough. The appliances are white, not stainless as the text claims, and the fridge looks basic.",
@@ -2396,7 +2396,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description says the kitchen is open and flows into the dining area and family room, but there are no kitchen photos and nothing about appliances, counters or storage. Slightly above neutral for the open layout only.",
@@ -2544,7 +2544,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T23:18:28+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully remodeled open kitchen: white shaker cabinets, marble-look counters and backsplash, waterfall island with seating for 3-4, stainless range with hood, dishwasher, fridge, and a microwave drawer. Description adds a garage pantry and cabinets for extra storage.",
@@ -3640,7 +3640,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -4039,7 +4039,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -4173,7 +4173,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4776,7 +4776,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -6006,7 +6006,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -6140,7 +6140,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6568,7 +6568,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -6815,7 +6815,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -8883,7 +8883,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -8934,7 +8934,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No interior photos, but the description is specific: open kitchen with island and dining bar, stainless appliances, fine wood cabinetry, walk-in pantry, granite counters. The floor plan shows a 14x9 kitchen with an island. Sounds good but is unverified by photos.",
@@ -9077,7 +9077,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -9222,7 +9222,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -9453,7 +9453,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-08T14:19:23+00:00",
-   "last_seen": "2026-12-22T14:18:29+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -9461,7 +9461,7 @@
      "source": "craigslist"
     }
    ],
-   "status": "stale",
+   "status": "active",
    "filter_reason": "",
    "flags": [
     "pet policy not stated, ask about Willy",
@@ -9472,7 +9472,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-27T05:15:04+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -10501,7 +10501,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-30T20:23:30+00:00",
+   "listed_checked_at": "2026-12-31T14:20:29+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -12263,7 +12263,7 @@
    "lat": 37.365139270475,
    "lon": -122.054274434534,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -12450,7 +12450,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12587,7 +12587,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -14605,7 +14605,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -34623,7 +34623,7 @@
    "lat": 37.338223864825,
    "lon": -122.064397251404,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -38185,7 +38185,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -42420,7 +42420,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -47172,7 +47172,7 @@
    "lat": 37.3558759,
    "lon": -121.9345402,
    "first_seen": "2026-12-15T05:22:39+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -47204,7 +47204,7 @@
    "unit": "234",
    "city": "San Jose",
    "zip": "",
-   "price": 4732,
+   "price": 4665,
    "beds": 3,
    "baths": 2,
    "sqft": 1419,
@@ -47228,11 +47228,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T14:22:57+00:00",
-   "last_seen": "2026-12-15T14:22:57+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 4732,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4665,
      "source": "zillow"
     }
    ],
@@ -47242,7 +47247,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow"
+    "zillow",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -48212,14 +48218,14 @@
    "unit": "5217",
    "city": "San Jose",
    "zip": "95110",
-   "price": 5443,
+   "price": 5341,
    "beds": 3,
    "baths": 2,
    "sqft": 1430,
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "$5,443/mo, 3 bd | 2 ba | 1,430 sqft | Pets. No direct listing link in email; only a link to the full search results.",
+   "description": "$5,341/mo, 3 bd | 2 ba | 1,430 sqft, Pets. Listing has no individual link in the email; url is the search results link.",
    "photos": [],
    "urls": {
     "zillow": "https://www.zillow.com/homes/for_rent/"
@@ -48233,22 +48239,29 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-19T14:16:53+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 5443,
      "source": "zillow"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 5341,
+     "source": "zillow"
     }
    ],
    "status": "filtered",
-   "filter_reason": "outside search area (San Jose)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {
     "place_checked": true
    },
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -53251,7 +53264,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -54989,7 +55002,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -56740,7 +56753,7 @@
    "lat": 37.473948505002,
    "lon": -122.199882501094,
    "first_seen": "2026-12-19T14:16:53+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -59045,7 +59058,7 @@
    "lat": 37.463727298721,
    "lon": -122.154203232093,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-29T02:32:59+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -59217,7 +59230,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-30T14:19:14+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -63605,7 +63618,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -67636,7 +67649,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -69841,7 +69854,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -71144,7 +71157,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-30T14:19:14+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -72377,6 +72390,368 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "238 w california ave||sunnyvale",
+   "address": "238 W California Ave",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 1800,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1300,
+   "property_type": "condo",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,800 - 2br - 1300ft 2 - condo for rent",
+   "photos": [
+    "https://images.craigslist.org/00707_2FYLczXpKsP_09i06Y_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/sunnyvale-condo-for-rent/rKHW9XGBaaHmDUSQaB4SJ2"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 1800,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zillow:https://www.zillow.com/homedetails/15569119_zpid/",
+   "address": "",
+   "unit": "",
+   "city": "Menlo Park",
+   "zip": "",
+   "price": 6195,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "This 1000 square feet Single Family home has 3 bedrooms and 2 bathrooms. It is in the Belle Haven neighborhood in Menlo Park, CA.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/65e09a33ecb4849246ce337203a80f9c-cc_ft_1536.jpg"
+   ],
+   "urls": {
+    "zillow": "https://www.zillow.com/homedetails/15569119_zpid/"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 6195,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "104 carnelian rd||south san francisco",
+   "address": "104 Carnelian Rd",
+   "unit": "",
+   "city": "South San Francisco",
+   "zip": "",
+   "price": 5295,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1580,
+   "property_type": "unknown",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "To view a virtual tour and schedule a showing directly, please visit our website www. kennyrealty .com\n\nWelcome home to this contemporary 3 bedroom, 2.5 bathroom home at 104 Carnelian Road, set high above South San Francisco. Your front door and deck lead you into a private entry, where the open floor plan and sweeping views make a lasting first impression.\n\nThe upper level is filled with natural light, with vaulted ceilings, wood flooring, a fireplace, and French patio doors that open to a deck. The living and dining areas flow together, and the eat-in kitchen features quartz countertops, stainless steel appliances, recessed lighting, a brand new gas range, and a new slim microwave above. You'll enjoy the views from the living room, dining room, and kitchen.\n\nOn the lower level, double doors open to a large primary suite with a tray ceiling, walk-in closet, and beautiful views with plenty of privacy. The ensuite bathroom has an oversized tub, separate shower, and large vanity with double sinks. Two additional bedrooms, another bathroom, and a brand new washer and dryer complete this level. The two-car garage offers plenty of extra storage, and the full driveway provides additional parking.\n\nThe home is part of a community of 80 Cape Cod-style homes next to the Sign Hill trail. The HOA provides a gardener, and the clubhouse is available for tenants to rent. You'll be minutes from BART, SFO, Genentech, and San Francisco, with easy access to Giants and Warriors games.\n\nKey Features:\n\n- 3 bedrooms, 2.5 bathrooms\n\n- Two-level home with open concept living and dining area\n\n- Sweeping views from the living room, dining room, kitchen, and primary suite\n\n- Eat-in kitchen with quartz countertops, stainless steel appliances, new gas range, and new slim microwave\n\n- Primary suite with walk-in closet, oversized tub, separate shower, and double sinks\n\n- Vaulted ceilings, wood flooring, and fireplace on the upper level\n\n- French patio doors and deck\n\n- Two-car garage with extra storage, plus full driveway\n\n- Washer and dryer included\n\n- Gardener provided by the HOA\n\n- Community clubhouse available for tenants to rent\n\n- Next to the Sign Hill trail\n\n- Minutes from BART, SFO, Genentech, and San Francisco",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/6c0d8a3932d426fd143c0d85d941c880-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/6c0d8a3932d426fd143c0d85d941c880-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/MPp_TAmeOWtppixYxnUsuw~~/AAAAARA~/JypLCrPLJ0IQQb-E27_2cIQTnwuExkflrnOmBNpagOt3eaG1f30mmFT6iWEtOq0RLD6RQyk3tY6kzN7UJJ96UPAO_utfYE9BuuPXe7qktqf5Sa6i4d2h5DhP4gR-kMcKYdRZNtUH_CA3exkvyJ5eWXJ6CN7Kn0BjcwE0mejdAIA~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15486096_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3De818eac6-7ea0-488c-9dff-d9081a6968dc%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612311035358d9e25ea6c9c09f1%26utm_medium%3Demail%26utm_content%3Dforrentaddress-homerec_4-_rid-fpjW5H8qGVhhGGjYvq3rQy_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5295,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:5417:americana apartments",
+   "address": "Americana Apartments",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5417,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vk2d6cc00itu04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=309ea5e6-8d14-4214-961c-77752fe87056&mid=054fa3fc-5dbf-4d3b-9030-22a6b54c4e17&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2026-12-31T13%3A07%3A13Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=432&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5417,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "3737 casa verde st|2350943|san jose",
+   "address": "3737 Casa Verde St",
+   "unit": "2350943",
+   "city": "San Jose",
+   "zip": "95134",
+   "price": 4665,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1419,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Cast a spotlight on your new home at Venue and be the star of your own show at Venue Apartment Homes in San Jose, CA. Here at Venue, you can stand out from the crowd - or just mingle and blend in at one of our many social and media spaces. Network with friends at our state-of-the-art outdoor media hub or conference rooms and entertain at the beautiful pool, outdoor fireplace lounge or chic resident lounge with WiFi. For some \"me\" time, take advantage of our 24-hour athletic center. Fairfield Property Management, Inc. CA DRE #01889456",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/bb2320083b14bf44d357f9dccd71ff3d-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/bb2320083b14bf44d357f9dccd71ff3d-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/g85gtHZouanm1hqFnCtQ7w~~/AAAAARA~/OiQ715mmI5HoAsYwI79bUpAqAvjV2jXefndq9cZCu9-DgU3JKsFykEnpaphoB13-gMBp7s7NhOB-jQL8D03qbXzRzQbZdSq582g6V9ZB5jW40VuXTjgJmp1SmWbLUnt6yGsZQrZTYPjDhbfSoeZuSg~~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Fvenue-apartments%2F5j4Fm3%2F%3Fz%26rtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.412737938075,
+   "lon": -121.939250218892,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4665,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "361 pescadero ter||sunnyvale",
+   "address": "361 Pescadero Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 4900,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1354,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Fully Furnished Menlo Park Home | 3 Bedrooms + Office | 2 Baths | Private Yard | Flexible 1- 6 Month Lease\n\nAvailable January 1 through June 30, 2027\n\nEnjoy turnkey living in this beautifully updated, fully furnished 1920s single-family home in Menlo Park's North Fair Oaks neighborhood. Combining period charm with modern amenities, the home features three bedrooms, two bathrooms, a versatile office or guest room, and a spacious, private fenced backyard. Ideal for temporary relocations, extended work assignments or stays between homes.\n\nHome Features\n\nFully furnished and move-in ready, including linens, cookware and kitchen essentials\n\nSpacious, fully equipped kitchen with stainless steel appliances, dishwasher and solid-wood maple cabinetry\n\nBright living room and separate dining area\n\nThree bedrooms plus a separate bonus room ideal for use as a home office or guest room\n\nLarge, private fenced backyard with a paved patio, gazebo and mature grapefruit tree\n\nCentral heating and air conditioning with Nest thermostat\n\nHardwood and tile flooring\n\nIn-home washer and dryer\n\nHigh-speed internet\n\nOff-street driveway parking\n\nLocation\n\nConveniently located near Stanford University, Stanford Health Care, Meta, and downtown Menlo Park, Palo Alto and Redwood City, with easy access to Caltrain and Highway 101.\n\nRental Terms\n\n$6,500/month for the full six-month lease; shorter leases available at adjusted rates\n\nAvailable January 1 through June 30, 2027\n\nFlexible lease terms of one to six months, with all leases ending no later than June 30, 2027\n\nSecurity deposit equal to one month's rent\n\nUtilities paid separately\n\nNo smoking or pets\n\nStandard rental screening criteria apply\n\nPlease contact us with your preferred move-in and move-out dates or to arrange a private showing.\n\nUtilities will be transferred to tenant upon move-in.\nFlexible Lease Terms",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/cb93b26828b3ceadc8e2e53cf8a32bbf-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/cb93b26828b3ceadc8e2e53cf8a32bbf-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/Qe_eOB7ZftYcBU-W0-JIZw~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5z9gtCRmh4Rl5BEXtEPhRQAFGjAnl5vXrmk1IMsIsO31OBoq6kKXFfY0iTlG4cFmcR8CEfn940X18gGMxKNqQmvX6uEqEtTn204dWQ8wkv-mU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F15579616_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-fpjW5H8qGVhhGGjYvq3rQy_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4900,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1519 nuthatch ln||sunnyvale",
+   "address": "1519 Nuthatch Ln",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 6100,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1528,
+   "property_type": "apartment",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$6,100/mo, 3 bd | 2 ba | 1,528 sqft. Other rentals you might like. Listed under Legacy Fountain Plaza apartments link.",
+   "photos": [],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/b5qWDqv_TrE4lbRB74SwTQ~~/AAAAARA~/Qyc3l4_7cGgbiFfvWbnykNwWEBPwTw66hMMZTX3fA9S6vIk19Eocyk0WuKSlgv5zDTLWJkxicGxsUB9xvDTYZZlDQaqdXQRyjoWIeXqYlZnMXKIRb0WAVyc_jqgF7iqkbV_3FSneMKmdePk3jvYJ-e-DSF6QSOCZXUSGkmp20Bo~?target=https%3A%2F%2Fwww.zillow.com%2Fapartments%2Fsan-jose-ca%2Flegacy-fountain-plaza%2F5XjSM3%2F%3Frtoken%3De317b87e-6cea-4471-b3dc-e6958456fe75%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123114111208bc6e64a4a66cfd%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_6-_rid-premium-property_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T14:20:12+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 6100,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
