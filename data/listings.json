@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-31T20:18:33+00:00",
+  "last_run": "2026-12-31T23:15:35+00:00",
   "last_counts": {
-   "raw": 46,
-   "new": 10,
-   "updated": 9,
+   "raw": 11,
+   "new": 7,
+   "updated": 2,
    "delisted": 0
   },
-  "active": 30
+  "active": 31
  },
  "listings": [
   {
@@ -508,17 +508,17 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b791435c67897c0f11206e85c6adf1f2-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/395466dc02b41c743e2bf8b8a348bf1d-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5332a7a210e4f6662775dc0bfaf6e254-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bf79a5d480e4630cf8953e02ec0775a5-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c63cc1e974edc6a12475d593491a0fbe-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d275f1a114d7d7f26ee010e27b7a6b8d-full.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bf79a5d480e4630cf8953e02ec0775a5-full.jpg"
    ],
    "urls": {
     "trulia": "https://click.alerts.trulia.com/f/trulia/boq7xoaNYmDmMc0hHo20Gg~~/AAAAARA~/etm4ivLNtP6EWCImNa1BF833W5HZQBmdUyyq3Umtrvyo6IE82bXtLmAnAzRY4iGnVQnrDUg0hDRGCZEcww8RXA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F3478-bonita-ave-santa-clara-ca-95051-19554334%253Falat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1798676273539",
-    "zillow": "https://click.mail.zillow.com/f/a/RLumwSWE-PrytzT2s_GUiA~~/AAAAARA~/kzJ0qGTEXfjLApfgdUJXsH1kXIxAxw0xLjCEOLX6LsQBkWb4Bn6KqYK1zJGv_7lmOsOmmABTB-lYgbVdhA_1HtDRgXYFlkQ96IY-bxVjEE170g5UAyr33NvJyS62R_GL_0pFpkVCer7s5RnVYUSuXg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19554334_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Da6f587c5-c2a5-49b9-ab19-e593e7291df1%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261231001756684bbbb46b2c8f8c%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+    "zillow": "https://click.mail.zillow.com/f/a/RLumwSWE-PrytzT2s_GUiA~~/AAAAARA~/kzJ0qGTEXfjLApfgdUJXsH1kXIxAxw0xLjCEOLX6LsQBkWb4Bn6KqYK1zJGv_7lmOsOmmABTB-lYgbVdhA_1HtDRgXYFlkQ96IY-bxVjEE170g5UAyr33NvJyS62R_GL_0pFpkVCer7s5RnVYUSuXg~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19554334_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3Da6f587c5-c2a5-49b9-ab19-e593e7291df1%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20261231001756684bbbb46b2c8f8c%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "zumper": "https://clicks.zumper.com/f/a/3BuZjWSfJFgRuJ3d0AsQPQ~~/AAPDZhA~/dx1vKDjObprL7tVOh7myF7kWoIEqj_A5Oj1_IzQ4OLSkpbZ_71MpkUCV_alkJM9Lqd3-7WbipF8Ocy8YfNeohcMxNJVHDgJuXWZwCp_84cURgXUtBoRnbnTttQGLscobEtaYHEaX_0k1bAU5mfwdqJcLUTCJyIpcIG1wW3Q77yV65UGCnpB-ndFDhN0cMZOvGtyo039_upVDvRW9FX1GOSzH3RUrGT8G6wDjCld3OxAoO1t4hQ0KwfrOj0bpIQqq_yk-fgDkynVZh1DM04Mwqtxo3uESTlUBasjhmIZQHRJJr490hiBjtDxCraJsVJOpVb3wRcdUdjo5SSOXuAomNY-DoOiQ-juc-5GF5o6vG1c464oOd0ufcP8BOwePGX88"
    },
    "sources": [
     "trulia",
-    "zillow"
+    "zillow",
+    "zumper"
    ],
    "alert_kinds": [
     "search"
@@ -526,7 +526,7 @@
    "lat": 37.361319256039,
    "lon": -121.992707103909,
    "first_seen": "2026-12-31T02:23:21+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -10688,6 +10688,126 @@
    "notified": false
   },
   {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-renovated-3br-2ba-house/bEkYJ7UJaZh8ioc8vAEHiL",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 4190,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Renovated 3br/2ba house with 4 parking at Redwood City, Menlo Park",
+   "photos": [
+    "https://images.craigslist.org/00Z0Z_k6RYgjLvw9n_0x20lW_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-renovated-3br-2ba-house/bEkYJ7UJaZh8ioc8vAEHiL"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4190,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2026-12-31T23:15:32+00:00",
+   "ai": {
+    "kitchen": 6,
+    "kitchen_notes": "One photo shows a kitchen with white cabinets, a peninsula with a light countertop, a stainless/white fridge, a gas range and a pendant light. It looks clean and updated, but it is only one angle, and storage and appliance quality can't be judged. Moderately positive.",
+    "overall_quality": 6,
+    "quality_notes": "The single interior photo shows clean walls, laminate or wood-look flooring and a bright window. The listing says 'renovated' but gives no detail. Only one room is visible, so the rest of the home is unknown. Mildly positive but limited evidence.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A renovated 3-bed, 2-bath house in Redwood City (Menlo Park also mentioned) with parking for 4, shown in a single kitchen photo. It could suit Cole and Mia on size and price, but the listing is too thin to confirm the yard, pet policy or street.",
+    "pros": [
+     "3 bed / 2 bath matches the bedroom requirement with an extra bathroom",
+     "Rent of $4,190 is well under the $7,000 budget",
+     "Kitchen in the photo looks clean and updated",
+     "Described as renovated",
+     "4 parking spaces"
+    ],
+    "cons": [
+     "No pet policy stated",
+     "No yard info",
+     "No square footage, exact address or availability date",
+     "Only one photo, so the rest of the home is unseen",
+     "Street type and busyness unknown",
+     "The description is only one line"
+    ],
+    "red_flags": [
+     "Price is low for a renovated 3/2 house in Redwood City or Menlo Park, so verify the type. It could be a unit in a multi-unit building or an in-law style space despite 'single_family'.",
+     "Vague location (Redwood City, Menlo Park) with no street address",
+     "Listing appears on Craigslist only, with very thin details"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "Are dogs allowed? Is there a weight limit, and what are the pet deposit and rent?",
+     "Is there a yard, and is it fenced and private?",
+     "What is the exact address and is this a standalone house or part of a multi-unit property?",
+     "What is the square footage?",
+     "Is the street quiet, and how close is it to a freeway or busy road?",
+     "When is it available, and can you offer a 12-month lease starting around Feb 1?",
+     "Can we tour in person before any deposit?",
+     "Are utilities included, and is the laundry in-unit?"
+    ],
+    "v": 3
+   },
+   "score": 42.8,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 7.2,
+    "overall_quality": 7.2,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 4190,
+   "notified": false
+  },
+  {
    "key": "fp:palo alto:3:3109:",
    "address": "",
    "unit": "",
@@ -13422,7 +13542,7 @@
    "lat": 37.40861238404,
    "lon": -122.094476891545,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -21231,7 +21351,7 @@
    "unit": "990-9",
    "city": "",
    "zip": "",
-   "price": 3295,
+   "price": 3195,
    "beds": 2,
    "baths": 1,
    "sqft": null,
@@ -21254,11 +21374,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-01T02:39:50+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
      "price": 3295,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 3195,
      "source": "zumper"
     }
    ],
@@ -72896,7 +73021,8 @@
    "available_date": "",
    "description": "Find your rhythm. Our 2 BR, 2.5 BA is a game-changer.",
    "photos": [
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00I0I_ixZ84M7tYKa_0kJ0cE_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-find-your-rhythm-our-br-25-ba/cZeTdyejZgAYtn1ffKMke2"
@@ -72910,7 +73036,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T20:18:24+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -73330,6 +73456,337 @@
    "details_checked": [
     "trulia"
    ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "2229 3rd st||santa clara",
+   "address": "2229 3rd St",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95054",
+   "price": 5500,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Nestled in a quiet interior location within a desirable North Santa Clara community, this charming detached single-family home offers privacy, comfort, and exceptional convenience. The inviting living room features a cozy fireplace, wood-style flooring, and built-in cabinetry. The spacious eat-in kitchen boasts stainless steel appliances, abundant cabinet and countertop space, recessed lighting, and multiple windows. A convenient powder room completes the ground floor.\n\nThe spacious primary suite features a vaulted ceiling, ceiling fan, and a generous walk-in closet with built-in organizers. Its en-suite bathroom offers dual sinks, a soaking tub, and a separate glass-enclosed shower. Additional bedrooms provide flexibility for a home office or guest accommodations. The hallway bathroom features dual sinks and a separate bathing area. Additional highlights include built-in hallway storage, central A/C, in-unit laundry, dual-pane windows, and an attached side-by-side two-car garage.\n\nIdeally located near Rivermark Village, Santa Clara Square Marketplace, neighborhood parks, Northside Library, and scenic walking and biking trails. Convenient commute to major tech employers, including NVIDIA, Apple, Intel, Cisco, and Oracle, with easy access to VTA Light Rail, Highways 101 and 237, and Montague Expressway. Enjoy peaceful residential living in the heart of Silicon Valley!\n\nLease Term: 12+ months preferred.\n\nMove-In Funds: First month's rent plus a security deposit equal to one month's rent are due upon lease signing.\n\nPet Policy: No pets.\n\nPre-Screening: Zillow applications may be submitted for initial pre-screening.\n\nFormal Application: We use RentSpree for the formal application and screening process. The RentSpree screening fee is approximately $49.99 per applicant and is non-refundable. This fee is charged by RentSpree, not by the landlord.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f5f18a8404f23f31f8d9fddd9073fb18-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5f18a8404f23f31f8d9fddd9073fb18-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d072a7009de4c8fc7302c9afecbe727a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/29c6e8eddbf1d154166f806f2a9137be-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/33686402fb174e8e3a26e1e28300cdf0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b98007be6ed9183a2e69b7ce68655c99-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dfdd76a3cdd7a39055aedf7920240b79-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/974881def9858508919959a9b9ac3cbe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6bfd4ec6ce6eed388dc740cd693b6e19-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e43b3d09ca8d8d531ec6750134f2abad-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/69477eb540d61c630302cc1e31aa382b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9423c2dcde4d89ed4c2c51576064b4a8-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/OtxEDX7V-E1Utqhmnko_bw~~/AAAAARA~/uRn2_hCwYKjBBO6hvHugSYZb4BlMiScXfr53zQnRlZhJnDsnL8YDOfVlSDS9vMAbtGeSq2nOrZfoRyzOCROORw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F2229-3rd-st-santa-clara-ca-95054-54769890%253Fnav_ids%253Dm%253A1062152726%252Cm%253A1001483784%252Cm%253A2082777876%252Cm%253A1013664121%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705831093"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 5500,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1000 kiely blvd||santa clara",
+   "address": "1000 Kiely Blvd",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95051",
+   "price": 3707,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "1000 Kiely offers 2-3 bedroom rentals starting at $3,637/month. 1000 Kiely is located at 1000 Kiely Blvd, Santa Clara, CA 95051. See 3 floorplans, review amenities, and request a tour of the building today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/2848642f848c00e15556e262b562319f-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2848642f848c00e15556e262b562319f-f_b.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/K4OvUiHRqLZQonPzPuOoOw~~/AAAAARA~/uRn2_hCwYKjBBO6hvHugSYZb4BlMiScXfr53zQnRlZhJnDsnL8YDOfVlSDS9vMAbtGeSq2nOrZfoRyzOCROORw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fbuilding%252F1000-kiely-1000-kiely-blvd-santa-clara-ca-95051-1001483784%253Fnav_ids%253Dm%253A1062152726%252Cm%253A1001483784%252Cm%253A2082777876%252Cm%253A1013664121%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705831093"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 3707,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "769 easton ave||san bruno",
+   "address": "769 Easton Ave",
+   "unit": "",
+   "city": "San Bruno",
+   "zip": "94066",
+   "price": 4800,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Don't miss this 3 bedroom and 2 bathroom home in San Bruno!\nFor more information and a tour, call Omarshall, Inc. \n\n769 Easton Ave\nSan Bruno, CA 94066\n\nDon't miss this 3 bedroom and 2 bathroom home in San Bruno! Step into the living room, and dining room which features hardwood floors throughout. Next, the kitchen offers ample cabinet space along with appliances: a gas range, dishwasher and refrigerator.\n\nRounding out the home is a washer and dryer, 1 car garage and backyard. Close to YouTube and Walmart campuses, Bayhill Shopping Center, SFO, Caltrain, BART, I-280, I-380 and US-101. This is a 1-year lease.\n\nRental property owner will pay for a gardener and tenant pays all utilities. Renter's insurance required and proof of income required.\n\nRent: $4,800\nSecurity Deposit: $4,800\n\nOMarshall, Inc.\n683 Jenevein Ave\nSan Bruno, CA 94066\nDRE# 02066937\n\nDon't miss this 3 bedroom and 2 bathroom home in San Bruno!\nFor more information and a tour, call OMarshall, Inc. \n\n769 Easton Ave\nSan Bruno, CA 94066\n\nDon't miss this 3 bedroom and 2 bathroom home in San Bruno! Step into the living room, and dining room which features hardwood floors throughout. Next, the kitchen offers ample cabinet space along with appliances: a gas range, dishwasher and refrigerator.\n\nRounding out the home is a washer and dryer, 1 car garage and backyard. Close to YouTube and Walmart campuses, Bayhill Shopping Center, SFO, Caltrain, BART, I-280, I-380 and US-101. This is a 1-year lease.\n\nRental property owner will pay for a gardener and tenant pays all utilities. Renter's insurance required and proof of income required.\n\nRent: $4,800\nSecurity Deposit: $4,800\n\nOMarshall, Inc.\n683 Jenevein Ave\nSan Bruno, CA 94066\nDRE# 02066937",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/07bbda9732e45df20cc266ec90196636-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/07bbda9732e45df20cc266ec90196636-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8a7805f882f883ebd8a00424b418a545-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/482024472fc0698672369c9622a802ec-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/21659fe439ef7cd5d363a8fe3182113a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/45427ff92e107457e32dafaac90a48aa-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e0fda2f4f1d115c4eb5fe5f38fb36523-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/b77ae486f86ccc70b4ed3531af5bfd8d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3939f60855c41f1b0ed4fbae4324f3c8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6a014033dfa35f06ce3e129df624687b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0a4ade39ccc01705dec7c8a842341b6d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/637aa0434a14ea9c49ca6acc98c088a0-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/wPR3CQ3woGd3NgThoRIAMQ~~/AAAAARA~/uRn2_hCwYKjBBO6hvHugSYZb4BlMiScXfr53zQnRlZhJnDsnL8YDOfVlSDS9vMAbtGeSq2nOrZfoRyzOCROORw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F769-easton-ave-san-bruno-ca-94066-15496586%253Fnav_ids%253Dm%253A1062152726%252Cm%253A1001483784%252Cm%253A2082777876%252Cm%253A1013664121%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705831093"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4800,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "zumper:https://clicks.zumper.com/f/a/NHGksvhEHdGB5R17K4dNiA~~/AAPDZhA~/Ps1Rk88qda3ZyFYgfECNS4KzOTYkhs1v4DJSfEllrrSnoeUXxaaLAH-yt4U22sGO5P52KtDfw2eO-rkD6A2pOj7XGbYMaIIRjhFWP-Vy2pNSBsEM3RJSztURGzPZNRTOivpUbDB7WM2-4gU8TvRSttqucU9NX7EZtinil78akNiL-ZqtTZsxoSYPgbNipGCHwge8v5hmRJYigVAbDZYas6qU2yV3UBqhgTWza4Vt13nQ6DjDj_aMMTCQUvRZYPpIoTjuvnVTnPc_GpDI7y0auUBEXDyqQKMrBl0sUu6ZENWMptHvUUfF3FfeGqBfeV9zM4lfz9BzLMf2QT9UF5eIKjKTukgQh7DaWDujHgBslLP4-aYEdYLnKig6mEYoitVX3fYZo04eTWyCnMkvo04pDg~~",
+   "address": "",
+   "unit": "",
+   "city": "",
+   "zip": "",
+   "price": 3895,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Balmoral",
+   "photos": [
+    "https://img.zumpercdn.com/918603088/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/NHGksvhEHdGB5R17K4dNiA~~/AAPDZhA~/Ps1Rk88qda3ZyFYgfECNS4KzOTYkhs1v4DJSfEllrrSnoeUXxaaLAH-yt4U22sGO5P52KtDfw2eO-rkD6A2pOj7XGbYMaIIRjhFWP-Vy2pNSBsEM3RJSztURGzPZNRTOivpUbDB7WM2-4gU8TvRSttqucU9NX7EZtinil78akNiL-ZqtTZsxoSYPgbNipGCHwge8v5hmRJYigVAbDZYas6qU2yV3UBqhgTWza4Vt13nQ6DjDj_aMMTCQUvRZYPpIoTjuvnVTnPc_GpDI7y0auUBEXDyqQKMrBl0sUu6ZENWMptHvUUfF3FfeGqBfeV9zM4lfz9BzLMf2QT9UF5eIKjKTukgQh7DaWDujHgBslLP4-aYEdYLnKig6mEYoitVX3fYZo04eTWyCnMkvo04pDg~~"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 3895,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "762 los olivos dr||santa clara",
+   "address": "762 Los Olivos Dr",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "95050",
+   "price": 4595,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [
+    "https://img.zumpercdn.com/944295083/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/MNvaLjEMzYbT8InZzDbRXw~~/AAPDZhA~/dx1vKDjObprL7tVOh7myF7kWoIEqj_A5Oj1_IzQ4OLS0MKZA9r58oxCBYPc2P78aPR-kR81tMXCe64oHmMR0sA-QczwMbLK1piNYBP66A1NHdTnaY7LXa8VAqMRYgK_cf34ka9XITonmb1Oc1lz5zmvnLFijpBdTsv87fQJN0oCMmAF2Co8vkzXyG9U3J6UgNLziOdmuoM-JD9jf_T7qNjTjDAfJFlySSOZTCmix2Yi9mqaCCdXKeBnYxs97XbCbrY1lXrG6EMxelyAghR_x3es7Xz3nzr9Oos1AV-WS03hKqqer9265cs9Zun3uPD374qcXpjPUo-EflUZrynK7DtogRpqCnGwq9rOtzfj2bXNa0FzZlXrPMzFROZkYGk-9"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.340254107123,
+   "lon": -121.966151695897,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 4595,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "Santa Clara but east of cutoff",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:santa clara:2:3800:",
+   "address": "",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 3800,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Remodeled Santa Clara Home",
+   "photos": [
+    "https://img.zumpercdn.com/944332839/1280x960?fit=crop&h=592&w=888"
+   ],
+   "urls": {
+    "zumper": "https://clicks.zumper.com/f/a/2VFshCms3bWNqPT-IY4PaQ~~/AAPDZhA~/xIykauo1bAovIGczz6sAzZeVXpiGeWKs9mxv8IbIv85azJj13Fxac3G1mtz2Y48Kon9FFUODwzlaAiBFcKXIKu96z2A6FyVTbzBo1JY0LfxDizMfr_tz5dYwIBsiLNCdDGtbmKMIkn8_a8fty2cKIryfEy95VM_QvFTZ3re9G5WX1jEHRAhyEePYtf2Vxr_J3J-19QnMZetKcLukQpw6KZnF5Nsxlaq_HSu44-0pqntpJhvyCM16BECG9uZ95xr2PeL6paF9ooNFsouVw-qPN99jlwbowYGGuf8TsQ6AeYwCxTbLAK1MIFizuU0VuuUoU4i7FsZ77Ozbd17GAxfsavFUAdE_6D6BeJ8cYdJl4GBwbnywaGV48wPzTVQC5s94"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2026-12-31T23:15:14+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "price": 3800,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
