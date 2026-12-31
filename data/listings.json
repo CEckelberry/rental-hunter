@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2026-12-31T14:20:52+00:00",
+  "last_run": "2026-12-31T17:17:10+00:00",
   "last_counts": {
-   "raw": 34,
-   "new": 7,
-   "updated": 3,
+   "raw": 11,
+   "new": 1,
+   "updated": 4,
    "delisted": 1
   },
-  "active": 31
+  "active": 30
  },
  "listings": [
   {
@@ -557,7 +557,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-31T02:24:20+00:00",
+   "listed_checked_at": "2026-12-31T17:17:00+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "One photo shows part of the kitchen: white cabinets, tile counters, a white fridge and laminate floors. It looks dated and basic, not updated. The photo shows little of the appliances or counter space, so I'm rating it a middling 5.",
@@ -1946,7 +1946,7 @@
    "lat": 37.464324851603,
    "lon": -122.227324684282,
    "first_seen": "2026-12-14T23:19:46+00:00",
-   "last_seen": "2026-12-23T17:15:09+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3497,7 +3497,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-31T05:16:13+00:00",
+   "listed_checked_at": "2026-12-31T17:17:00+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -5573,7 +5573,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-31T05:16:13+00:00",
+   "listed_checked_at": "2026-12-31T17:17:00+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description says the kitchen was completely renovated, but none of the photos show it, so there is no visual evidence. Neutral score of 5.",
@@ -6828,8 +6828,8 @@
      "source": "zumper"
     }
    ],
-   "status": "active",
-   "filter_reason": "",
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
    "flags": [
     "pet policy not stated, ask about Willy",
     "confirm Feb 1 availability"
@@ -6851,7 +6851,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-31T05:16:13+00:00",
+   "listed_checked_at": "2026-12-31T17:17:00+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -12587,7 +12587,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -42420,7 +42420,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T02:27:42+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -48354,7 +48354,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -48530,56 +48530,6 @@
    ],
    "status": "filtered",
    "filter_reason": "outside search area (Fremont)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/p3EZu3cwPWmayn4R5CeGB9",
-   "address": "",
-   "unit": "",
-   "city": "Redwood City",
-   "zip": "",
-   "price": 4699,
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1105,
-   "property_type": "unknown",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Fully updated Westside 2-bed+office, 2-bath home, washer/dryer, yard!",
-   "photos": [
-    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
-   ],
-   "urls": {
-    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/p3EZu3cwPWmayn4R5CeGB9"
-   },
-   "sources": [
-    "craigslist"
-   ],
-   "alert_kinds": [
-    "search"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-15T23:20:23+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 4699,
-     "source": "craigslist"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "1105 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -59058,7 +59008,7 @@
    "lat": 37.463727298721,
    "lon": -122.154203232093,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -62373,7 +62323,7 @@
    "address": "504 Hickory Pl",
    "unit": "",
    "city": "Santa Clara",
-   "zip": "",
+   "zip": "95051",
    "price": 5395,
    "beds": 3,
    "baths": 2,
@@ -62390,11 +62340,13 @@
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/qCMD9RE5St7qeQB1tfETug~~/AAAAARA~/kzfkeUHbPJAI221EAu3E74_Nf-6HKAij23zDcc7Nd2jP8_GuxUHoWLRA2u_ZT3aTr3aFUnee9dcTLX_Q8M9rm9QO1VZSR7CNFVUzGGhRZa2TXgo1jnddE5m-VwFPtnDMfdMcFmpqM8z4u7RhkzuCzw~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19598180_zpid%2F%3Frtoken%3D81268f17-d15a-408e-88cb-4b2e5a7622b7%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026122220455626d134e4a913bf40%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-hJQVF2sE6ZhdbHaeRRp5DB_",
-    "zumper": "https://links.zumper.com/z/vj2d6zcx0eg404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=74e0af86-209e-4577-9079-f06f0d7220e9&mid=cf4c7c89-acf5-4e15-b0f9-f7578bb6bc5f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-23T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+    "zumper": "https://links.zumper.com/z/vj2d6zcx0eg404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=74e0af86-209e-4577-9079-f06f0d7220e9&mid=cf4c7c89-acf5-4e15-b0f9-f7578bb6bc5f&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-23T18%3A20%3A22Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61",
+    "trulia": "https://click.prop.trulia.com/f/trulia/MFeH4rSiu5jNPAzNx1R4cQ~~/AAAAARA~/B3-zGHa9SV6fxErLodVmRWc3Ta6Y3WCZzsxaZNewoRgz0ZVkKwiYqFpUzyd-Mz7vVWNVsXwMehpgQXsTBXFJ_Q~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F504-hickory-pl-santa-clara-ca-95051-19598180%253Fnav_ids%253Dm%253A2084303099%252Cm%253A1004522568%252Cm%253A2082744955%252Cm%253A2084325630%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705830987"
    },
    "sources": [
     "zillow",
-    "zumper"
+    "zumper",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -62403,7 +62355,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-25T20:17:38+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -62750,7 +62702,7 @@
    "unit": "1",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4677,
+   "price": 4747,
    "beds": 3,
    "baths": 2,
    "sqft": 1185,
@@ -62774,11 +62726,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-23T14:23:33+00:00",
-   "last_seen": "2026-12-23T14:23:33+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
      "price": 4677,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4747,
      "source": "zillow"
     }
    ],
@@ -64488,7 +64445,7 @@
    "unit": "18-1826",
    "city": "Santa Clara",
    "zip": "",
-   "price": 4842,
+   "price": 5262,
    "beds": 3,
    "baths": 2,
    "sqft": 1245,
@@ -64512,11 +64469,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
      "price": 4842,
+     "source": "zillow"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 5262,
      "source": "zillow"
     }
    ],
@@ -69882,7 +69844,7 @@
    "address": "1078 Fairfield Ave",
    "unit": "",
    "city": "Santa Clara",
-   "zip": "",
+   "zip": "95050",
    "price": 5040,
    "beds": 3,
    "baths": 2,
@@ -69896,10 +69858,12 @@
     "https://photos.zillowstatic.com/fp/f88bebe437112f57b83fa612768aae4d-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/3CYVEiWhmFpyiaCekdR_Lw~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19579969_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_"
+    "zillow": "https://click.mail.zillow.com/f/a/3CYVEiWhmFpyiaCekdR_Lw~~/AAAAARA~/O7Tieq97zhBb3lbXE-ImQ3b5Kl_0sp1Le4IqaunRzR5usE0GcRGGDfE2VXFFqOXh267WdhC9d4GfoOT7fTuX7S8ZxkANFSmxB6I4EjQX71Md0XfUHqT1NfaYk1gs5_zvZnRBlUiCCifZh5423JS-lA~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19579969_zpid%2F%3Frtoken%3D71edcf16-8358-4106-ad7f-eb9e667a3de6%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D0b09d37d-6dea-3cec-8fab-11a8593dfa98%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-LpS7vT4P4jKN7pwccjXyUd_",
+    "trulia": "https://click.prop.trulia.com/f/trulia/vB6A4vVOotGG563MCSuIXQ~~/AAAAARA~/B3-zGHa9SV6fxErLodVmRWc3Ta6Y3WCZzsxaZNewoRgz0ZVkKwiYqFpUzyd-Mz7vVWNVsXwMehpgQXsTBXFJ_Q~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F1078-fairfield-ave-santa-clara-ca-95050-19579969%253Fnav_ids%253Dm%253A2084303099%252Cm%253A1004522568%252Cm%253A2082744955%252Cm%253A2084325630%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705830987"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -69908,7 +69872,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-31T02:23:21+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -69922,7 +69886,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -72530,7 +72495,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72751,6 +72716,72 @@
    "walk": {},
    "details_checked": [
     "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "502 lincoln ave||redwood city",
+   "address": "502 Lincoln Ave",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "94061",
+   "price": 4711,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1105,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Tours are booked directly through Born Property Management. For more property information and pictures, please visit Born Property Management. To schedule a property tour visit born booking. All lease applications are processed through Born Property Management; Zillow applications will not be accepted. \n\nThis is a two-level contemporary-styled home (Unfurnished) has 2 Beds & 2 Baths and is a well-maintained property with over 1,500 sq ft of living space. Enjoy a large family room, open kitchen, dining room, a fenced backyard area for BBQ and a one-car attached garage. Available now!\n\nApplicants must have a Born Property Management staff member show them the property to qualify. If approved, at least one applicant must have seen the property in person before signing any lease agreement\n\nPrices, terms, offers, and availability are all subject to change without notice. See Sales Representative for details. All information deemed reliable but not guaranteed or warranted and should be independently verified\n\nAvailable for move-in immediately\nLease Term: 24 Months\nApplication Fee = $50 per adult\nNo Smoking / No Vaping \nNo Subleasing \nPets Apply Policy - See Pet Application\nTenant is responsible for all utilities: garbage, electricity, gas, water, and sewer\nForced air gas-powered electric motor heater\nTenant responsible for Communication Services\nClothes Washer/Dryer (unwarranted)\nAny wood-burning fireplace is for decorative purposes only\nRenter's insurance required naming the Owner as \"Additionally Insured.\"\n\nApplicants must have a Born Property Management staff member show them the property to qualify. If approved, at least one applicant must have seen the property in person before signing any lease agreement\n\nPrices, terms, offers, and availability are all subject to change without notice. See Sales Representative for details. All information deemed reliable but not guaranteed or warranted and should be independently verified\n\nBorn Property Management CA License: 02002900",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/95622287251d5c42d2c472954cc60da6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/95622287251d5c42d2c472954cc60da6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cb04633d3b408f33a94d8d4184546672-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8e91ad2d8bcf3e343c4474f933493fa4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/94bcf4a57a858fd91a37a7e3a5bef192-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d541433e69c5d984860bcc45fba113fb-full.jpg",
+    "https://images.craigslist.org/00m0m_2PjkzASszxp_0CI0rm_300x300.jpg"
+   ],
+   "urls": {
+    "trulia": "https://click.prop.trulia.com/f/trulia/F9zvlUReI4TXAXxI7Ky9Cg~~/AAAAARA~/B3-zGHa9SV6fxErLodVmRWc3Ta6Y3WCZzsxaZNewoRgz0ZVkKwiYqFpUzyd-Mz7vVWNVsXwMehpgQXsTBXFJ_Q~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_2%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_2%252Fwww.trulia.com%252Fhome%252F502-lincoln-ave-redwood-city-ca-94061-15565476%253Fnav_ids%253Dm%253A2084303099%252Cm%253A1004522568%252Cm%253A2082744955%252Cm%253A2084325630%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798705830987",
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-fully-updated-westside/p3EZu3cwPWmayn4R5CeGB9"
+   },
+   "sources": [
+    "trulia",
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2026-12-15T23:20:23+00:00",
+   "last_seen": "2026-12-31T17:16:55+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 4699,
+     "source": "craigslist"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 4711,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1105 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
