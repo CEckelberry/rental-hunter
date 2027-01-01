@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2027-01-01T17:14:31+00:00",
+  "last_run": "2027-01-01T20:18:43+00:00",
   "last_counts": {
-   "raw": 5,
-   "new": 0,
-   "updated": 3,
-   "delisted": 0
+   "raw": 29,
+   "new": 10,
+   "updated": 11,
+   "delisted": 1
   },
   "active": 30
  },
@@ -671,7 +671,7 @@
    "lat": 37.361319256039,
    "lon": -121.992707103909,
    "first_seen": "2026-12-31T02:23:21+00:00",
-   "last_seen": "2027-01-01T17:13:47+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -702,7 +702,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T05:17:05+00:00",
+   "listed_checked_at": "2027-01-01T20:18:31+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "One photo shows part of the kitchen: white cabinets, tile counters, a white fridge and laminate floors. It looks dated and basic, not updated. The photo shows little of the appliances or counter space, so I'm rating it a middling 5.",
@@ -2224,7 +2224,7 @@
    "lat": 37.383046139069,
    "lon": -122.051636786753,
    "first_seen": "2026-11-30T20:45:54+00:00",
-   "last_seen": "2026-12-27T17:13:09+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -2253,7 +2253,7 @@
    },
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2026-12-27T17:13:21+00:00",
+   "listed_checked_at": "2027-01-01T20:18:31+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a remodeled galley-style kitchen: white shaker cabinets, quartz counters, stainless steel appliances including a gas range and large fridge, hood, window over the sink, and light hardwood-look flooring. Looks updated and bright; storage seems decent, though the galley layout is somewhat narrow.",
@@ -2638,10 +2638,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c3071c1d7342c7b3d558de7960331180-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/80131c5cf7f696a717b750f7219e7783-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f1f5c157997d5d9a93c83d10c116328d-full.jpg",
-    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/849c7b666aa3409b69fc66b6e9f9e925-full.jpg",
-    "https://photos.zillowstatic.com/fp/3f3129e3cec7f16a7643c7c3adee212e-cc_ft_1536.jpg",
-    "https://photos.zillowstatic.com/fp/3f3129e3cec7f16a7643c7c3adee212e-p_d.jpg",
-    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/fec2dfe72ca807325ede1c06b856919a-full.jpg"
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/849c7b666aa3409b69fc66b6e9f9e925-full.jpg"
    ],
    "urls": {
     "zillow": "https://click.mail.zillow.com/f/a/WZYm4nlUbEkIj-Yal93Ypg~~/AAAAARA~/x7IryDl1hKylMCFSgQwDODZjnV7AN8LnANQFjjnkgQjBbHCHfR6PkI_-65zQ9RZk413WHaeVUfoOajfOHuisRZzo3EDdBSOYueMQQEWQrsxPRTtWEJTLA2W8ki5llpcC3MtqweE0-pymkL7zQCVVng~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19492462_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D80b12bf2-7982-4ed6-827c-06505db039f4%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A2026123023074300c3043eae993026%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
@@ -2652,12 +2649,13 @@
     "trulia"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.401347171883,
    "lon": -122.026132953806,
    "first_seen": "2026-12-30T23:17:56+00:00",
-   "last_seen": "2026-12-30T23:17:56+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-30",
@@ -3511,7 +3509,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T05:17:05+00:00",
+   "listed_checked_at": "2027-01-01T20:18:31+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -5587,7 +5585,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T05:17:05+00:00",
+   "listed_checked_at": "2027-01-01T20:18:31+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description says the kitchen was completely renovated, but none of the photos show it, so there is no visual evidence. Neutral score of 5.",
@@ -21945,7 +21943,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5780,
+   "price": 5150,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -21969,7 +21967,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -22064,6 +22062,11 @@
     {
      "date": "2026-12-31",
      "price": 5780,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 5150,
      "source": "zumper"
     }
    ],
@@ -32918,7 +32921,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-11-30T02:31:15+00:00",
-   "last_seen": "2026-12-27T20:16:09+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -35682,7 +35685,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5450,
+   "price": 5400,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -35707,7 +35710,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35737,6 +35740,11 @@
     {
      "date": "2026-12-30",
      "price": 5450,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 5400,
      "source": "zumper"
     }
    ],
@@ -38509,24 +38517,28 @@
    "address": "111 North Rengstorff Avenue",
    "unit": "",
    "city": "Mountain View",
-   "zip": "",
-   "price": 5810,
+   "zip": "94043",
+   "price": 3705,
    "beds": 2,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Madrone offers 1-2 bedroom rentals starting at $3,689/month. Madrone is located at 111 N Rengstorff Ave, Mountain View, CA 94043. See 13 floorplans, review amenities, and request a tour of the building today.",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/2a9ae0ddfc47b0d1df7cee7b5ba75fb9-f_b.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2a9ae0ddfc47b0d1df7cee7b5ba75fb9-f_b.jpg",
     "https://img.zumpercdn.com/714042295/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/758447572/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/v32j6hc90djm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/v32j6hc90djm04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=45826fa6-2071-4fe5-a986-fe0517dd488b&mid=342909ef-e9b3-4282-8d5a-89c42bde2d46&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=7&bsft_bk=block1&bsft_ek=2026-12-09T23%3A41%3A10Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "trulia": "https://www.trulia.com/building/madrone-111-n-rengstorff-ave-mountain-view-ca-94043-1001546246"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation"
@@ -38534,7 +38546,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -38565,6 +38577,11 @@
      "date": "2026-12-30",
      "price": 5810,
      "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 3705,
+     "source": "trulia"
     }
    ],
    "status": "filtered",
@@ -38572,7 +38589,9 @@
    "flags": [],
    "geo": {},
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "trulia"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
@@ -48339,7 +48358,7 @@
    "unit": "5217",
    "city": "San Jose",
    "zip": "95110",
-   "price": 5341,
+   "price": 5984,
    "beds": 3,
    "baths": 2,
    "sqft": 1430,
@@ -48355,12 +48374,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -48370,6 +48390,11 @@
     {
      "date": "2026-12-31",
      "price": 5341,
+     "source": "zillow"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 5984,
      "source": "zillow"
     }
    ],
@@ -65699,7 +65724,7 @@
    "unit": "",
    "city": "Palo Alto",
    "zip": "",
-   "price": 6780,
+   "price": 6830,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -65722,7 +65747,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T20:17:37+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65737,6 +65762,11 @@
     {
      "date": "2026-12-30",
      "price": 6780,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 6830,
      "source": "zumper"
     }
    ],
@@ -66529,7 +66559,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66556,7 +66586,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 6880,
+   "price": 6930,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -66582,7 +66612,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-30T20:23:27+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66607,6 +66637,11 @@
     {
      "date": "2026-12-30",
      "price": 6880,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 6930,
      "source": "zumper"
     }
    ],
@@ -66694,7 +66729,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5829,
+   "price": 5847,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -66717,7 +66752,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2026-12-27T20:16:09+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66727,6 +66762,11 @@
     {
      "date": "2026-12-27",
      "price": 5829,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 5847,
      "source": "zumper"
     }
    ],
@@ -67304,7 +67344,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T14:17:17+00:00",
-   "last_seen": "2026-12-27T23:14:48+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -67643,7 +67683,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5000,
+   "price": 4999,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -67668,7 +67708,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -67703,6 +67743,11 @@
     {
      "date": "2026-12-27",
      "price": 5000,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 4999,
      "source": "zumper"
     }
    ],
@@ -72803,7 +72848,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72857,7 +72902,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -73692,12 +73737,13 @@
    "price": 4595,
    "beds": 3,
    "baths": 2,
-   "sqft": null,
+   "sqft": 1231,
    "property_type": "unknown",
-   "pets": "unknown",
+   "pets": "no_pets",
    "available_date": "",
    "description": "Welcome home to this charming 3-bedroom, 2-bathroom single-family residence in the heart of Santa Clara, CA. Offering 1,231 square feet of comfortable living space, this home blends warmth & functionality in a neighborhood setting. \n\nInside, you'll find a cozy fireplace perfect for relaxing evenings, a bright kitchen equipped with a gas stove, and central heating to keep you comfortable year-round. A thoughtful combination of plush carpet and easy-to-maintain tile flooring runs throughout the home. The attached 2-car garage adds everyday convenience along with generous space for parking and extra storage.\n\nConveniently located near an elementary school, Starbucks, and Mary Gomez Park, this home puts daily essentials and outdoor recreation right around the corner.\n\n*New updated pictures coming soon*\n\n We would love to give you a tour of your future home!\n\nDRE#: 00679215",
    "photos": [
+    "https://photos.zillowstatic.com/fp/826744c06ad886fe97ca2dceaf2288af-cc_ft_1536.jpg",
     "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/0eb0cbce3552195b72e01bae81dbc78f-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0eb0cbce3552195b72e01bae81dbc78f-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dc3154f856cd161ecf1c6669dd6056fc-full.jpg",
@@ -73710,11 +73756,13 @@
    ],
    "urls": {
     "zumper": "https://clicks.zumper.com/f/a/MNvaLjEMzYbT8InZzDbRXw~~/AAPDZhA~/dx1vKDjObprL7tVOh7myF7kWoIEqj_A5Oj1_IzQ4OLS0MKZA9r58oxCBYPc2P78aPR-kR81tMXCe64oHmMR0sA-QczwMbLK1piNYBP66A1NHdTnaY7LXa8VAqMRYgK_cf34ka9XITonmb1Oc1lz5zmvnLFijpBdTsv87fQJN0oCMmAF2Co8vkzXyG9U3J6UgNLziOdmuoM-JD9jf_T7qNjTjDAfJFlySSOZTCmix2Yi9mqaCCdXKeBnYxs97XbCbrY1lXrG6EMxelyAghR_x3es7Xz3nzr9Oos1AV-WS03hKqqer9265cs9Zun3uPD374qcXpjPUo-EflUZrynK7DtogRpqCnGwq9rOtzfj2bXNa0FzZlXrPMzFROZkYGk-9",
-    "trulia": "https://click.prop.trulia.com/f/trulia/ReRV_oroM0FDVZ8XkyPxGA~~/AAAAARA~/6tCkmOMRiq0ACFXGOSPcj8JYl6S9AP2MgHBrmq8eAM19gmiqsqjqwahwbLJbimljJ6Gmwo0HJO3OuWrPxWfUVg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F762-los-olivos-dr-santa-clara-ca-95050-19599587%253Fnav_ids%253Dm%253A2084322867%252Cm%253A2084323475%252Cm%253A2084329035%252Cm%253A2084312194%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201689"
+    "trulia": "https://click.prop.trulia.com/f/trulia/ReRV_oroM0FDVZ8XkyPxGA~~/AAAAARA~/6tCkmOMRiq0ACFXGOSPcj8JYl6S9AP2MgHBrmq8eAM19gmiqsqjqwahwbLJbimljJ6Gmwo0HJO3OuWrPxWfUVg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F762-los-olivos-dr-santa-clara-ca-95050-19599587%253Fnav_ids%253Dm%253A2084322867%252Cm%253A2084323475%252Cm%253A2084329035%252Cm%253A2084312194%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201689",
+    "zillow": "https://click.mail.zillow.com/f/a/pD46yiofScHODZlPIcVnkg~~/AAAAARA~/_9LLN7XD5Y-SCgAVCHkKymPOmd-M2kc1K1k1jG9pL_NdOWYniHoEZLZtXvAT_9uMYIce-4detBii8lPv6H8SH3esACe7X8b_RzP-Ddan3uleSCr2jpxpE2NrO1eEsm5R-XNgsbjAr-CQBE7sS35rnfN8pW8ZK1YXbABAftdiPjU~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19491197_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D9ffe9936-c44b-4cf5-881d-e48622d86440%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101173717b0015e6cc5db5e14%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_3-_rid-QMsoQ6HtUjBzWnjJgJ2Pqy_"
    },
    "sources": [
     "zumper",
-    "trulia"
+    "trulia",
+    "zillow"
    ],
    "alert_kinds": [
     "search",
@@ -73723,7 +73771,7 @@
    "lat": 37.340254107123,
    "lon": -121.966151695897,
    "first_seen": "2026-12-31T23:15:14+00:00",
-   "last_seen": "2027-01-01T17:13:47+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -73732,14 +73780,15 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "Santa Clara but east of cutoff",
+   "filter_reason": "no dogs",
    "flags": [],
    "geo": {
     "place_checked": true
    },
    "walk": {},
    "details_checked": [
-    "trulia"
+    "trulia",
+    "zillow@2"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -74529,6 +74578,623 @@
    "walk": {},
    "details_checked": [
     "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "202 montebello ave|7|mountain view",
+   "address": "202 Montebello Ave",
+   "unit": "7",
+   "city": "Mountain View",
+   "zip": "94043",
+   "price": 5000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1518,
+   "property_type": "townhouse",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "*Partly furnished - images show staged furniture that are not included. Unit includes Murphy bed in 2nd bedroom, dresser in master bedroom, and outdoor hot tub. Remainder is unfurnished\n*6-month lease or can go a month or two longer\n\nRemodeled townhome end unit within a desirable and well maintained complex. Formal entry lead to an open floorplan with an oversize eat-in kitchen featuring ample Shaker style cabinets, quartz counters & stainless appliances. Large living room with vaulted ceiling with windows surround that view the private backyard. Inside new Samsung washer & dryer. Generous size primary bedroom with high ceiling & walk-in closet. Loft style 3rd bedroom ideal for home office or private library. Sunny and park-like wrap around backyard. Prime location convenient to shopping, schools, freeway access. Minutes to Google. Secured complex complete with swimming pool. Comes with one parking spot (uncovered). Plenty of street parking easily available as well. Keep cool in the summer with AC.\nIncludes private hot tub in backyard!\n\nRenter pays water, heat electricity. First and last rent and security deposit due at signing. Note that third bedroom on top floor is open-concept (no door). Tenant is responsible for maintaining hot tub chemicals, water, etc (will provide instructions and it is pretty easy) or it can be disabled. Optional playground in backyard can remain or be removed.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e2f73b61e79b5609da299c6abdb157ef-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e2f73b61e79b5609da299c6abdb157ef-p_d.jpg",
+    "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/b4c52f423abe4d9bad4db1439a22e355-full.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/tg4mSg2VKuabPu8Amxg12g~~/AAAAARA~/mBVcAJNKL4H0srv5z20Ke4mN4G-Wz0_sJaF7bSQqe8efgCyQudbLTAGpRV2ge3qIMmX9bPSO7tbuiZha7fmxhYlghSAy4BStNYgTcOhGy2GWvfY9zKv2hAKlzqCWkCt6ZBHzcXuzmrc90r0E8c8SUQ~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19512248_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D9ffe9936-c44b-4cf5-881d-e48622d86440%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101173717b0015e6cc5db5e14%26utm_medium%3Demail%26utm_content%3Dforrentaddress",
+    "trulia": "https://click.alerts.trulia.com/f/trulia/DT6CP8luE0yrauwMqFwuag~~/AAAAARA~/L86x7z8QZr44sLEHIqNWSdHlFTiYnrIgEovLqbnP7jy2hdSl_lwYHKaj39z_gXxvpGJrAak-b69aPJruVAvEaA~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_newlistingforrent_instant%7Css_only%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_newlistingforrent_instant%257Css_only%252Fwww.trulia.com%252Fhome%252F202-montebello-ave-7-mountain-view-ca-94043-19512248%253Falat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Da7ad285907ad5e1549ddd485f7087c6a1798825059534"
+   },
+   "sources": [
+    "zillow",
+    "trulia"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.404526418156,
+   "lon": -122.093832709622,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5000,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "short-term or furnished lease only",
+   "flags": [],
+   "geo": {
+    "place_checked": true,
+    "freeway_miles": 0.89,
+    "freeway_name": "US 101",
+    "arterial_meters": 250,
+    "arterial_name": "Central Expressway",
+    "rail_meters": 297,
+    "street_name": "Montebello Avenue",
+    "street_class": "residential",
+    "street_lanes": "2",
+    "street_maxspeed": "",
+    "cul_de_sac": true,
+    "dead_ends": 1
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 8,
+    "kitchen_notes": "Description says oversize eat-in kitchen with Shaker cabinets, quartz counters and stainless appliances, plus a new Samsung washer/dryer. No interior photos to confirm, so not rated at the top.",
+    "overall_quality": 6,
+    "quality_notes": "Described as a remodeled end unit with vaulted ceiling, AC, and a walk-in closet, and the complex is well maintained. Photos show only the exterior and backyard, so the interior condition is unverified. The open-concept loft 3rd bedroom has no door.",
+    "yard": 8,
+    "yard_type": "large_yard",
+    "dog_friendliness": 7,
+    "pets_policy": "dogs_ok",
+    "property_type": "townhouse",
+    "is_apartment_complex": false,
+    "evidence": "text_only",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": true,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "Remodeled 3-bed, 2-bath end-unit townhome of about 1,518 sq ft in a secured Mountain View complex on a cul-de-sac, with a private fenced wrap-around backyard and hot tub. It would suit Cole and Mia and Willy well except that the lease is only 6 months, or a month or two longer.",
+    "pros": [
+     "Dogs OK with no weight limit stated",
+     "Private fenced wrap-around backyard with patio",
+     "Remodeled eat-in kitchen with quartz counters and stainless appliances",
+     "Cul-de-sac residential street, 2 lanes",
+     "1,518 sq ft, 3 bed / 2 bath, within budget at $5,000",
+     "In-unit washer/dryer and AC",
+     "End unit with good privacy and a pool in the complex",
+     "Close to Google and shopping"
+    ],
+    "cons": [
+     "Only a 6-month lease, or maybe a month or two longer, not a 12-month lease",
+     "Partly furnished, with a Murphy bed, a dresser and a hot tub that must be maintained",
+     "3rd bedroom is a loft with no door",
+     "No interior photos, so the kitchen and finishes can't be verified",
+     "Central Expressway is about 250 m away and the rail line about 300 m, so there may be some noise",
+     "First, last and deposit due at signing, a heavy upfront cost",
+     "Uncovered parking, one spot only",
+     "Part of an HOA-style complex"
+    ],
+    "red_flags": [
+     "Lease is 6 months, with at most a month or two longer, which likely conflicts with a longer-term rental",
+     "Rail line about 300 m and Central Expressway about 250 m away, so check the noise level"
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Can the lease be extended to 12 months or more, or renewed after 6-8 months?",
+     "Is a 12-month term possible at a different rent?",
+     "What is the move-in date, and is it available Feb 1?",
+     "Is there a pet deposit or pet rent, and any breed or size limits for a ~50 lb dog?",
+     "How much noise from Central Expressway and the railway do you hear inside and in the yard?",
+     "Is the backyard fully fenced, and can the playground be removed?",
+     "What are the monthly HOA-related rules, and what are the utility costs?",
+     "Can we see the interior in person or get interior photos?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 5000,
+   "notified": false
+  },
+  {
+   "key": "1257 lakeside dr|fc00225f1|sunnyvale",
+   "address": "1257 Lakeside Dr",
+   "unit": "Fc00225f1",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5585,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1335,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Welcome home to this charming 3-bedroom, 2-bathroom single-family residence in the heart of Santa Clara, CA. Offering 1,231 square feet of comfortable living space, this home blends warmth & functionality in a neighborhood setting. \n\nInside, you'll find a cozy fireplace perfect for relaxing evenings, a bright kitchen equipped with a gas stove, and central heating to keep you comfortable year-round. A thoughtful combination of plush carpet and easy-to-maintain tile flooring runs throughout the home. The attached 2-car garage adds everyday convenience along with generous space for parking and extra storage.\n\nConveniently located near an elementary school, Starbucks, and Mary Gomez Park, this home puts daily essentials and outdoor recreation right around the corner.\n\n*New updated pictures coming soon*\n\n We would love to give you a tour of your future home!\n\nDRE#: 00679215",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0eb0cbce3552195b72e01bae81dbc78f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/0eb0cbce3552195b72e01bae81dbc78f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/HHuoiT78NT8T3Clpgd0ULQ~~/AAAAARA~/_9LLN7XD5Y-SCgAVCHkKymPOmd-M2kc1K1k1jG9pL_NdOWYniHoEZLZtXvAT_9uME8mR5jieFXRnbUywmm5Pq0BRAlGpVxgZWtOb18_Nb_cSn-_tpwW4NMlOVB3PItYG2cV31badNq88dCzQSiTa20_lHhzd0EWHVI_SlIlmsso~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19599587_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D9ffe9936-c44b-4cf5-881d-e48622d86440%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101173717b0015e6cc5db5e14%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_2-_rid-QMsoQ6HtUjBzWnjJgJ2Pqy_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5585,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4994:central park station whisman",
+   "address": "Central Park at Whisman Station",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4994,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v93o641z0usv04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=39bda59e-23d9-4eb3-b027-14a2693e0708&mid=ec56c59c-5fb1-4591-9801-4c1548ea9b24&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block2&bsft_ek=2027-01-01T18%3A10%3A57Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 4994,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "555 w middlefield rd||mountain view",
+   "address": "555 West Middlefield Rd.",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 5050,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "",
+   "photos": [],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vz3c6r1h042504?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=39bda59e-23d9-4eb3-b027-14a2693e0708&mid=ec56c59c-5fb1-4591-9801-4c1548ea9b24&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=9&bsft_bk=block2&bsft_ek=2027-01-01T18%3A10%3A57Z&T=email&C=move-in-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=451&bsft_lx=61"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5050,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-los-altos-private-secure/bzCVeiLASq9HhsTX4Ahgsv",
+   "address": "",
+   "unit": "",
+   "city": "Los Altos",
+   "zip": "",
+   "price": 4000,
+   "beds": 2,
+   "baths": null,
+   "sqft": 750,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Private, Secure Cottage/House",
+   "photos": [
+    "https://images.craigslist.org/00x0x_h0bOi1Nnwmg_0CI0pR_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-los-altos-private-secure/bzCVeiLASq9HhsTX4Ahgsv"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 4000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "750 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "687 minor ave||san jose",
+   "address": "687 Minor Ave",
+   "unit": "",
+   "city": "San Jose",
+   "zip": "95125",
+   "price": 5300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1328,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Move-in ready 3BR/2BA home across from a city park with an open floor plan, mature fruit trees, elegant wooden shutters and excellent access to Downtown San Jose.\n\nThis beautifully maintained single-family home offers the perfect blend of comfort, convenience, and lifestyle. The kitchen features granite countertops, white cabinetry, stainless steel appliances, and ample storage. Two bedrooms include custom closet storage systems for added organization. The bright open floor plan connects the updated kitchen to the living and dining areas, creating a welcoming space for family living and entertaining.\n\nThe home has been thoughtfully cared for with new HVAC and water heater installed within the last 5 years, fresh interior paint, and professional cleaning truly move-in ready. Engineered hardwood floors, dual-pane windows, energy-efficient wooden shutters, and recessed lighting add to the home's comfort and appeal.\n\nSolar Energy Savings:\nThe home is equipped with Tesla Solar. A flat $100/month solar utility fee is billed alongside rent, which on average offsets more than $100/month in PG&E electric costs delivering net monthly energy savings without the hassle of managing a solar account.\n\nOutdoor living is a standout feature, with a hardscaped backyard featuring pavers, retaining walls, and a wide variety of mature, fruit-bearing trees including grapes, oranges, lemons, apples, avocado, cherry, nectarine, mulberry, fig, pomegranate, and guava, all supported by irrigation. The inviting front yard includes a manicured lawn and flowering plants. A detached 2-car garage with extra space and a long driveway provide parking for multiple vehicles.\n\nIdeally located directly across from a city park with a kids' play area and jogging track, and just one block from an elementary school. VTA light rail is within walking distance, San Jose Diridon Station is approximately one mile away, and the home offers quick access to Downtown San Jose businesses as well as freeways 280 and 87. Situated on a quiet street in a well-established neighborhood, this home is ideal for both families and commuters seeking convenience without sacrificing space or comfort.\n\nPhotos Note: Wooden shutters for all the windows were added after taking the listing pictures.\n\nShowing & Occupancy Note: The home is currently occupied. Please do not disturb the tenants. Showings are strictly by appointment only with advance notice (grouped into scheduled viewing windows). Please message through Zillow with your desired move-in date and brief background to request a tour slot. We kindly ask that prospective tenants submit a Zillow application or complete a brief pre-screening before scheduling an in-person tour.\n\nLease Duration: 12-month lease preferred. Shorter or longer terms may be considered on a case-by-case basis.\n\nRent: $5,200 per month (final rent will be confirmed with approved application).\n\nSecurity Deposit: $5,200.\n\nIncluded in Rent (Landlord-Paid): Professional landscaping & fruit tree maintenance.\n\nTenant-Paid Utilities: Electricity & Gas (PG&E), Water, Sewer, Trash, Internet/Cable, plus $100/month flat Tesla Solar fee paid with rent.\n\nApplication/Screening Fee: $50 per adult applicant, covering credit and background checks.\n\nPets: Cats and dogs allowed, up to 2 pets. Pet rent $60 per pet/month. No pet deposit required.\n\nParking: Detached 2-car garage plus driveway parking included.\n\nMove-In Condition: The home will be professionally cleaned with good quality working appliances, and ready for move-in at the move-in date.\n\nOther Policies: Smoking is not allowed inside the home. Tenants are responsible only for routine upkeep such as removing debris and keeping the yard orderly.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/7eb980031986ab89bac22c4f234e383b-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/7eb980031986ab89bac22c4f234e383b-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/j76i7N7Q42h-FkXesI3YXQ~~/AAAAARA~/Ha6PC5xfPbztJht_m9VXYC6sK2CNLp_pPg64PZeGozd4VS3fpFu1bpKSrlf4bGvs9ueMysTnITHiAlhZ8iuFYj--RYkeBbKqGIoXt1mczEeB7YFoPldetTvcfuLjFnGi_wEhEe5n7lnwFoSMt_fGmw~~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19576796_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D745dd555-b5e7-4eb3-9e67-1bb6ba5908a5%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101193415db9a01c9efabca29%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.320272380609,
+   "lon": -121.894143934277,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5300,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (San Jose)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1821 andrea pl||santa clara",
+   "address": "1821 Andrea Pl",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 5650,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1534,
+   "property_type": "unknown",
+   "pets": "small_dogs_only",
+   "available_date": "",
+   "description": "A beautiful 3-bedroom + den, 2.5-bathroom single-family home (about 1500 sqf). It almost finished major renovations with new floors all throughout, as well as a remodeled master and second bathroom upstairs. Current home includes double pane windows, central heating/air conditioning. The home has a living room with a separate family room that both lead to the backyard. The family room has an enclosed door with potential to be used as a fourth room or office. The house has front yard and big back yard. Two cars garage. \nThe back yard deck can become a true extension of your home, a place to relax, entertain and enjoy the beauty of the outdoors.\nHome is located in a quiet neighborhood. Prime location with easy access to nearby freeways, shopping center, parks, and a library. Close to major companies like NVIDIA, Palo Alto Networks, ServiceNow, Apple, and more. \n*Rent: $5650 monthly, security deposit: $5650, 1 Year lease required, No pets/No smoking/No drugths Please. Tenant pays utilities. Landlord pays biweekly gardening service\n\n1 Year lease required, No pets/No smoking/No drugs Please Tenant pays utilities, Landlord pay biweekly gardening service",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/0d363b08755a48cb108596c9b7e32945-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/0d363b08755a48cb108596c9b7e32945-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/eEj1Kcc4CeO076T6q_Ugzw~~/AAAAARA~/mmu2kdO0xakbUvNBiU-qKrf9LjST4BD4WxBMKsSF2kf1aXBD0mQeVVZCoitOkeTW5AwIjuP-U6IoR2VwIswohXDJt63SQUmvCdXNNzojqGcrpA7uvhiyOgtOusFU69PXFn2pDDbw9rBG3UV7kINc1Q~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19555851_zpid%2F%3Frtoken%3D49875477-a986-405f-b312-461abc742a58%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101200202ceec4bbffaea311e%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-DY5w8YWG239mfXbcyZVz68_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5650,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "small dogs only (Willy is ~50 lb)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "18986 tilson ave||cupertino",
+   "address": "18986 Tilson Ave",
+   "unit": "",
+   "city": "Cupertino",
+   "zip": "95014",
+   "price": 6270,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "18986 Tilson Ave, Cupertino, CA 95014 is a 3 bed, 2 bath, 1,900 sqft Single-Family Home listed for rent on Trulia for $6,270. See 26 photos, review amenities, and request a tour of the property today.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/5c0e0582b09935334dac9401eff2151e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5c0e0582b09935334dac9401eff2151e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/853495bc98f1f188189a0292181deeaa-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/84c943fdc322e1bce495b043d64d6053-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/633543fa27e5c25aaa3d99dcb911571a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/65a083c356339e434a8563caa25aa74b-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/101ce65fca7b0758358414b65eb17e03-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/85df38a34d7f10cbe1b7ae7f3e88d3d7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e2eb9906a03a36ef991f0c5088c5dbbf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a260cbf39b20ccfbef41a9190119cfa3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fbf58a51d347b46a22bb46afd950ad11-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ff5896996f4a482df3ed3908edb43147-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/18986-tilson-ave-cupertino-ca-95014-19643625"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 6270,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "716 tamarack ave||san carlos",
+   "address": "716 Tamarack Ave",
+   "unit": "",
+   "city": "San Carlos",
+   "zip": "94070",
+   "price": 5200,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming Single-Family Home in Desirable San Carlos\n\nLocated in the sought-after Brittan Acres neighborhood, on a family friendly residential street, this charming 2-bedroom, 1-bathroom home offers approximately 1,200 square feet of comfortable living space. Featuring hardwood floors, a welcoming living area, in-home laundry, a detached garage and a spacious backyard, this home offers the perfect blend of character and convenience.\n\nEnjoy easy access to downtown San Carlos, local restaurants, shops, parks, schools and Caltrain, with convenient access to major commuter routes throughout the Peninsula.\n\nAnticipated availability: February 2027\n\nGardener included in rent.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/0b9d9e91787f6c64c245c679f72df39c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0b9d9e91787f6c64c245c679f72df39c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9149891a5d3d8243ad4bb37312655117-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f043887fddc493d3bde83e48f5503f2a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a778690cfbf538ffff723fea555e9b3a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/ac4c6ca19e7c577aa999845f06f902a3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9c624be5ca7d0b77525f937e49855da6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f900acf90ebb77362176fa4800f60070-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/26838dae96827c5aecc9e5fe6424e9d7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4cc20ce397d12a46a0d60b85ca9e46f1-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/716-tamarack-ave-san-carlos-ca-94070-15557333"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5200,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "288 civic center dr||scotts valley",
+   "address": "288 Civic Center Dr",
+   "unit": "",
+   "city": "Scotts Valley",
+   "zip": "95066",
+   "price": 4900,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 3-Bedroom Home in Desirable Scotts Valley Minutes to the Beach & Easy Access to Silicon Valley\n\nEnjoy the best of both worlds with mountain and coastal living in the heart of Scotts Valley. This spacious 3-bedroom, 2.5-bathroom home offers approximately 1,768 square feet of comfortable living space with a freshly painted interior.\n\nNestled among the beautiful redwoods of the Santa Cruz Mountains, Scotts Valley is known for its small-town charm, highly regarded schools, strong sense of community and abundance of outdoor recreation.\n\nEnjoy the convenience of nearby restaurants, coffee shops, shopping, and local farmers markets. Spend your weekends exploring scenic hiking and biking trails, walking among the redwoods at Henry Cowell Redwoods State Park or enjoying the beautiful beaches of Santa Cruz and Capitola.\n\nWith convenient access to Highway 17, this location offers an easy connection to Los Gatos, San Jose and Silicon Valley while allowing you to enjoy a more relaxed pace of life close to the coast.\n\nLocation Highlights\n\n Highly regarded Scotts Valley Unified School District\n Approximately 15 minutes to Santa Cruz beaches\n Approximately 20 minutes to Los Gatos\n Convenient access to Highway 17 and Silicon Valley\n Close to Skypark, walking trails and recreational facilities\n Nearby shopping, dining and everyday conveniences\n Easy access to beautiful redwood forests and state parks \n\nDiscover the charm of Scotts Valley and experience the perfect balance of natural beauty, convenience, and coastal living.\n\nThe tenant is responsible for all utilities. The owner pays HOA dues. Refrigerator, washer, and dryer are included. No smoking. Property is rented as a single residence, not by individual rooms. Applicants must meet income, credit, and rental history requirements in accordance with California law.",
+   "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/038a9acca2e56f089c273dde181b62a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/038a9acca2e56f089c273dde181b62a8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6dcf1b6ccbb213a4f416922ab14536df-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/49e8b960e62f10317cbc0797d749d5cf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a642e11af87ccf108fee28ea4bcd2d6d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f5b618fe1b87998109dcb1deae50fa68-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/39fd3d28d510a2058690a15f206283f5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d5202fa36fce78d5d13bcde49a853989-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/436f0efa0343b9324d37f77084904c73-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/65a3a4e29d0ba412ded74096cf240f86-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/07ebca235ddf9c990bb1c3f42ac5ccca-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cf33a825d6e85dfc748e2e108c157748-full.jpg"
+   ],
+   "urls": {
+    "trulia": "https://www.trulia.com/home/288-civic-center-dr-scotts-valley-ca-95066-16121100"
+   },
+   "sources": [
+    "trulia"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-01T20:17:54+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 4900,
+     "source": "trulia"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
