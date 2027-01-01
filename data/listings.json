@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2027-01-01T02:24:59+00:00",
+  "last_run": "2027-01-01T05:17:14+00:00",
   "last_counts": {
-   "raw": 52,
-   "new": 10,
-   "updated": 11,
-   "delisted": 2
+   "raw": 6,
+   "new": 1,
+   "updated": 2,
+   "delisted": 0
   },
   "active": 30
  },
@@ -701,7 +701,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-31T17:17:00+00:00",
+   "listed_checked_at": "2027-01-01T05:17:05+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "One photo shows part of the kitchen: white cabinets, tile counters, a white fridge and laminate floors. It looks dated and basic, not updated. The photo shows little of the appliances or counter space, so I'm rating it a middling 5.",
@@ -3510,7 +3510,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2026-12-31T17:17:00+00:00",
+   "listed_checked_at": "2027-01-01T05:17:05+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -5586,7 +5586,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2026-12-31T17:17:00+00:00",
+   "listed_checked_at": "2027-01-01T05:17:05+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description says the kitchen was completely renovated, but none of the photos show it, so there is no visual evidence. Neutral score of 5.",
@@ -8896,7 +8896,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -51146,7 +51146,7 @@
    "unit": "",
    "city": "Fremont",
    "zip": "",
-   "price": 3116,
+   "price": 2998,
    "beds": 2,
    "baths": 2.5,
    "sqft": 1004,
@@ -51169,11 +51169,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T02:22:53+00:00",
-   "last_seen": "2026-12-17T02:22:53+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
      "price": 3116,
+     "source": "craigslist"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 2998,
      "source": "craigslist"
     }
    ],
@@ -63720,61 +63725,6 @@
    "notified": false
   },
   {
-   "key": "fp:mountain view:3:4775:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4775,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Mountain View, Mountain View. SPECIALS. Call (650) 935-7255",
-   "photos": [
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32y6bce04jx04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=024d4a65-72b7-48ec-8ddc-430cb18e57a3&mid=c3e2b935-4a80-4eb5-af87-c1aba63de4d4&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=4&bsft_bk=block1&bsft_ek=2026-12-23T23%3A37%3A32Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 4778,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-24",
-     "price": 4775,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
    "key": "fp:mountain view:2:3795:",
    "address": "",
    "unit": "",
@@ -65531,7 +65481,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T17:14:39+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65591,7 +65541,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T17:14:39+00:00",
-   "last_seen": "2026-12-24T17:14:39+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -68025,7 +67975,7 @@
    "address": "1750 Jones Ave",
    "unit": "",
    "city": "Santa Clara",
-   "zip": "",
+   "zip": "95051",
    "price": 6200,
    "beds": 5,
    "baths": 3,
@@ -68035,14 +67985,28 @@
    "available_date": "",
    "description": "A charming single family house in a peaceful neighborhood. laminated floors & double paned windows through out. Fireplace and sky light at living room. Super bright. Formal Dinning room, Kitchen and family room combo. Refrigerator, dishwasher . 5 bed 3 full upgraded bathrooms. Central HVAC system. Two cars attached garage. Washer & Dryer in the garage. Newer professional landscaped front & back yards. Convenient location. Closed Korean Town, Costco, Caltrain station, NVDIA , APPLE, KAISER\n\n12 months lease. Tenant to pay all utilities included garbage & carry on the tenant insurance during the tenancy. No smoking. No pet.\nQualified incomes & credit scores.",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/c9b764dbd3e21fbf42c598f3b7963675-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c9b764dbd3e21fbf42c598f3b7963675-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/80b228e0a6653a68e2adb590efcc96d8-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e7bc3b7c36680db1e4c3020ff954add5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/001bfca4242fb01e39b9e64fec4bb666-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/37544841c3dc0a0b8f7349010b97c0f4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4558577bca161c311e625a096b5d8070-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d80fc22ec72121df74e4008dc447bbd7-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a25da68efc93c13cc1a7668c0f7f2bdf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d45be5b7760c60bd31ddb511f09f0e5c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/494cb786d79cce8b23ef0bf7243ecb0d-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d6706e00b729aa61aa7538c9bfdd45ac-full.jpg",
     "https://photos.zillowstatic.com/fp/c9b764dbd3e21fbf42c598f3b7963675-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/c9b764dbd3e21fbf42c598f3b7963675-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://www.zillow.com/homedetails/19553984_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/19553984_zpid/",
+    "trulia": "https://www.trulia.com/home/1750-jones-ave-santa-clara-ca-95051-19553984"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -68051,7 +68015,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-27T14:14:31+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
    "price_history": [
     {
      "date": "2026-12-27",
@@ -68065,7 +68029,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -73887,10 +73852,10 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Avalon Mountain View, SPECIALS, Call (650) 935-7255",
+   "description": "Avalon Mountain View, Mountain View. SPECIALS. Call (650) 935-7255",
    "photos": [
     "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -73905,9 +73870,19 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2027-01-01T02:23:36+00:00",
+   "first_seen": "2026-12-22T02:21:49+00:00",
    "last_seen": "2027-01-01T02:23:36+00:00",
    "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4778,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 4775,
+     "source": "zumper"
+    },
     {
      "date": "2027-01-01",
      "price": 4730,
@@ -73915,7 +73890,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -74381,6 +74356,63 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "1730 w el camino real|1730|mountain view",
+   "address": "1730 W El Camino Real",
+   "unit": "1730",
+   "city": "Mountain View",
+   "zip": "94040",
+   "price": 5900,
+   "beds": 2,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "## A Little Piece of Home in the Heart of Silicon Valley\n\n**Available February 1, 2027 | 2 Bedrooms | 2 Bathrooms | 1,100 sq. ft.**\n\nSome people come to Silicon Valley to change the world. Others simply want a beautiful place to come home to after trying. We've got you covered.\n\nWelcome to a thoughtfully designed, spacious apartment in the heart of Mountain View, filled with natural light, warm wooden floors, beautiful tree-lined views, and a wonderful sense of tranquility.\n\nEnjoy two comfortable bedrooms, two full bathrooms, a spacious living and dining area, a kitchen, and a private balcony perfect for morning coffee, afternoon inspiration, or evening conversations that accidentally last until midnight.\n\n A Little More Than Just an Apartment\n\nYour new home comes with an impressive collection of shared amenities.\n\n- Resort-style swimming pool and Jacuzzi\n- 24-hour fitness center\n- 24-hour rooftop lounge with barbecue facilities and beautiful mountain views\n- Library with Wi-Fi\n- Entertainment lounge with kitchen facilities\n- Outdoor gathering and relaxation areas\n- Smart building access\n- Parking\n\n The Neighborhood\n\nConveniently located near Google, Meta, Rivian, Palo Alto, and some of the world's most innovative companies.\n\nHere, you'll find engineers, entrepreneurs, scientists, dreamers, poets, comedians, and a few wonderfully eccentric individuals who are probably building something that will change your life next Tuesday.\n\nDowntown Mountain View offers charming cafes, international restaurants, outdoor dining, street performances, and desserts so ridiculously delicious that yesterday's promise to eat less becomes tomorrow's problem.\n\nCaltrain Station is approximately 1.7 miles away.\n\n Rental Details\n\n- **Available for move-in\n February 1, 2027\n- **Minimum rental period\n 3 months\n- **Long-term rental\n Welcome\n- **Lease takeover\n Available subject to management approval\n- **Private viewings\n Beginning January 18, by appointment\n\nThe apartment is currently occupied, so please arrange your visit in advance.\n\nWhether you're relocating, beginning a new career, working on your next big idea, or simply looking for a beautiful place to live, this home offers a little breathing room in a world that's always in a hurry.\n\nAnd perhaps, after all the places you've been, all the places you've lived, and all the times you've arrived without ever quite arriving home, you'll suddenly catch yourself thinking \n\n*I belong here.*\n\n**Welcome home.**",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/a649321f5a72fcf6a049abe27cd8dacf-cc_ft_1152.jpg",
+    "https://photos.zillowstatic.com/fp/a649321f5a72fcf6a049abe27cd8dacf-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/19585007523282f4ef65a74406cfbcf8-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/354e17704c25bd733d5e604e3e985d7e-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/09dfb1bf510f1d52c6819e3427e9380d-rentals_large_1200_1200.webp",
+    "https://photos.zillowstatic.com/fp/d49fce3ab7b3bdf823d4a88bc6f50b7c-rentals_large_1200_1200.webp"
+   ],
+   "urls": {
+    "hotpads": "https://hotpads.com/1730-w-el-camino-real-mountain-view-ca-94040-1n36et2/1730/pad?nid=83aaca2a-0599-11f2-8e86-42476578e73a&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch"
+   },
+   "sources": [
+    "hotpads"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-01T05:17:00+00:00",
+   "last_seen": "2027-01-01T05:17:00+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-01",
+     "price": 5900,
+     "source": "hotpads"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "hotpads"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
