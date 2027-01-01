@@ -1,10 +1,10 @@
 {
  "meta": {
-  "last_run": "2027-01-01T14:18:13+00:00",
+  "last_run": "2027-01-01T17:14:31+00:00",
   "last_counts": {
-   "raw": 35,
-   "new": 3,
-   "updated": 4,
+   "raw": 5,
+   "new": 0,
+   "updated": 3,
    "delisted": 0
   },
   "active": 30
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -557,7 +557,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an updated kitchen: granite counters, tile backsplash, stainless gas range and hood, undermount sink, and white cabinets with crown molding. Only one corner is visible, so the size and the amount of storage are unclear. The garage has washer/dryer and a utility sink.",
@@ -671,7 +671,7 @@
    "lat": 37.361319256039,
    "lon": -121.992707103909,
    "first_seen": "2026-12-31T02:23:21+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-01T17:13:47+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -2124,7 +2124,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2689,7 +2689,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully remodeled open kitchen: white shaker cabinets, marble-look counters and backsplash, waterfall island with seating for 3-4, stainless range with hood, dishwasher, fridge, and a microwave drawer. Description adds a garage pantry and cabinets for extra storage.",
@@ -3654,7 +3654,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -4053,7 +4053,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -4187,7 +4187,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4790,7 +4790,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -6020,7 +6020,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -6154,7 +6154,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6582,7 +6582,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -6865,7 +6865,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -8948,7 +8948,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No interior photos, but the description is specific: open kitchen with island and dining bar, stainless appliances, fine wood cabinetry, walk-in pantry, granite counters. The floor plan shows a 14x9 kitchen with an island. Sounds good but is unverified by photos.",
@@ -9091,7 +9091,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -9236,7 +9236,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -9486,7 +9486,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -10515,7 +10515,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T02:24:12+00:00",
+   "listed_checked_at": "2027-01-01T17:13:56+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -13887,10 +13887,21 @@
    "baths": 2,
    "sqft": 1470,
    "property_type": "single_family",
-   "pets": "unknown",
+   "pets": "no_pets",
    "available_date": "",
-   "description": "",
+   "description": "3407 Bella Vista Ave, Santa Clara, CA 95051 (Lawrence/Cabrillo)\n\nBeautifully remodeled 3-bedroom, 2-bathroom home in a desirable Santa Clara neighborhood!\n\nThis spacious home has been renovated throughout, with a modern kitchen, elegant bathrooms, a large family room, wood flooring, plush carpeting, crown molding, and new doors. The kitchen features white cabinets, granite counters, and stainless steel appliances. The bathrooms are beautifully remodeled with tile enclosures, tile flooring, granite counters, and glass shower door.\n\nThe home also offers a new high-efficiency heat pump for heating and cooling, a Ring doorbell and two Ring floodlight cameras with motion sensors and recessed lighting. Step outside to a beautifully remodeled backyard with a storage shed. The garage has a newly epoxied floor, a new washer and electric dryer, and plenty of storage cabinets.\n\nIdeally location right between Apple and Nvidia just off Lawrence Expressway between I-280 and US-101, with easy access to Central Expressway.\n\nOne-year lease required. Gardener included. No pets except required service animals.\n\nSchools: Briarwood Elementary, Cabrillo Middle, and Wilcox High School (renter to verify).\n\nCal DRE# 01998337",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f8dd0bf95aa6373f80fdfcfe459f76ee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f8dd0bf95aa6373f80fdfcfe459f76ee-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/83aca46621b93c3d1f95f51feea37862-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a066d34f72678decf6672d470a0df616-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3c3c56596f445bba01725a267df7ba48-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/55aa544f3370ea3446e28a2ab3c31f23-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f0ee78d77cb5e12e41af2dd0e33a1115-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/011c42025b067afe713072e1a2239a85-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4339fb988d28bc0900820fbd379eb035-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4a892f901ca4e1759bec0962652a6f53-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/175f0abd0e2ef3c96a4de879b18311d6-full.jpg",
     "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
     "https://img.zumpercdn.com/940274837/1280x960?fit=crop&h=592&w=888",
     "https://img.zumpercdn.com/939529444/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
@@ -13898,11 +13909,13 @@
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
-    "zillow": "https://www.zillow.com/homedetails/19554199_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/19554199_zpid/",
+    "trulia": "https://click.prop.trulia.com/f/trulia/bY6bJjwJZeL3cbSvp-U7gQ~~/AAAAARA~/6tCkmOMRiq0ACFXGOSPcj8JYl6S9AP2MgHBrmq8eAM19gmiqsqjqwahwbLJbimljJ6Gmwo0HJO3OuWrPxWfUVg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3407-bella-vista-ave-santa-clara-ca-95051-19554199%253Fnav_ids%253Dm%253A2084322867%252Cm%253A2084323475%252Cm%253A2084329035%252Cm%253A2084312194%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201689"
    },
    "sources": [
     "zumper",
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation"
@@ -13910,7 +13923,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2026-12-26T14:17:17+00:00",
+   "last_seen": "2027-01-01T17:13:47+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -13919,7 +13932,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "no dogs",
    "flags": [
     "pet policy not stated, ask about Willy"
    ],
@@ -13940,56 +13953,11 @@
    "walk": {},
    "details_checked": [
     "zillow",
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
-   "ai": {
-    "kitchen": 5,
-    "kitchen_notes": "No kitchen photos or description in the listing, so there is no evidence to rate it. Neutral 5.",
-    "overall_quality": 6,
-    "quality_notes": "Only the exterior photo is available. The stucco single-story home looks tidy, with a newer-looking composition roof, a trimmed landscaped front yard, a two-car garage, and a fenced side yard. No interior condition, finishes, or light can be judged, so the score is modest.",
-    "yard": 6,
-    "yard_type": "small_yard",
-    "dog_friendliness": 5,
-    "pets_policy": "unknown",
-    "property_type": "single_family",
-    "is_apartment_complex": false,
-    "evidence": "photos_and_text",
-    "summary": "This is a single-story detached 3bd/2ba house of about 1,470 sq ft in Santa Clara, with a landscaped front yard, a two-car garage, and a fenced side yard. It could suit Cole, Mia and Willy on size, price and layout, but the listing has no description, pet policy, or interior photos, so the kitchen, quality, and dog policy are unverified.",
-    "pros": [
-     "Detached single-family house that appears to be single-story",
-     "3bd/2ba and 1,470 sq ft meet the size requirement",
-     "$5,700/mo is well under the $7,000 budget",
-     "Fenced side/back area is visible and may be usable for Willy",
-     "Two-car garage and driveway",
-     "Appears to sit on a residential street with mature trees",
-     "Exterior looks well maintained"
-    ],
-    "cons": [
-     "No pet policy stated",
-     "No interior or kitchen photos or description",
-     "No availability date",
-     "Corner lot, so it may see more traffic than a cul-de-sac",
-     "Yard size and usability are unclear",
-     "Walk score not provided"
-    ],
-    "red_flags": [
-     "Listing has an empty description and no move-in date, so little can be verified",
-     "Pet policy is unknown; confirm dogs are allowed and ask about any weight limit before applying",
-     "Only a single exterior photo is available, and this is common on aggregator reposts, so verify the listing is real"
-    ],
-    "scam_risk": "low",
-    "questions_for_landlord": [
-     "Are dogs allowed, and is there a weight limit, breed restriction, or pet deposit/rent for a ~50 lb dog?",
-     "Is the backyard fully fenced and secure, and how large is it?",
-     "Can we see interior photos or a video, especially of the kitchen and bathrooms?",
-     "When is it available, and can it be ready for early February?",
-     "How busy is the street, and is the house on a corner?",
-     "Are any appliances included (washer/dryer, dishwasher), and what is the kitchen like?",
-     "What is the lease term, security deposit, and are utilities included?",
-     "Can we tour in person before paying any deposit?"
-    ]
-   },
+   "ai": {},
    "score": null,
    "breakdown": {},
    "scored_price": 5700,
@@ -68896,7 +68864,7 @@
    "address": "2177 Weston Pl",
    "unit": "",
    "city": "Santa Clara",
-   "zip": "",
+   "zip": "95054",
    "price": 4500,
    "beds": 3,
    "baths": 3,
@@ -68904,16 +68872,30 @@
    "property_type": "unknown",
    "pets": "no_pets",
    "available_date": "",
-   "description": "Close to hwy 280 and to hwy 85.\nClose to Loyola Corners, downtown Los Altos, grocery stores and Rancho San Antonio.\n\nLease is for 1 year, no short term rental. \nNo pets. No smoking. No sublease. Renter responsible for water, PG&E and garbage. \nOwner pays HOA dues. \n2 car detached garage for you parking. Ample parking available for guests.",
+   "description": "3 bedroom, 2 1/2 newly remodeled bathrooms home located in Santa Clara with easy access to freeways, shopping (RiverMark), Intel and Levi Stadium . Available Now.\n\nMonthly rent: $4500\nDeposit: $4500\nLease: 12 months\n\n- Kitchen: Refrigerator, disk washer and gas stove/range hood.\n- Living room has Pergo floor.\n- Recessed ceiling lighting in living room.\n- Walking distance to RiverMark. \n- Convenient access to 101, 880, 237 freeways, San Jose Airport\n- Close to Oracle/Ericsson/Intel, Levi's Stadium, Mission College and Great America.\n- Master bedroom with full bath and closet\n- Central heat and AC.\n- Large backyard .\n- 2 car attached garage.\n- New Washer/dryer INCLUDED\n- House is newly paint with carpet installed \n- Tenant screening fee $35/per person\n\nLease Terms - \nOwner pays for HOA and property tax.\nTenant pays for all utilities. \nMove-in costs: First month's rent + security deposit Proof of income and good credit score.\n\nOwner pays for HOA and property tax.\nTenant pays for all utilities. \nMove-in costs: First month's rent + security deposit Proof of income 3x and good credit score.",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/75312a044f6725a3882c06f8f2d4a038-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/75312a044f6725a3882c06f8f2d4a038-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/2bb0391e1bcda758ee403d42f1f5ce58-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/c540b962bf143de37315e998629dd12a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/aea126aa26ac6259f92866c27ea776e9-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/da5683cd319b08658f324bb1acd6dbc6-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/eceeba92517485263a72b8283226ca46-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/eae1b188302a912024843d09561fb8fe-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/5e8a009c777d2afdf6258b05892ff2af-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e8401feb1c8a66477366c7d9afcf85dd-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/35fb0ae786668225c006b4749bf373de-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f2c9ce0fea3706b8d8a7cc758b7799a6-full.jpg",
     "https://photos.zillowstatic.com/fp/ebf6863fda46070b23c045e8e4f1f646-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/ebf6863fda46070b23c045e8e4f1f646-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://click.mail.zillow.com/f/a/sjp5dI8c1E_p-ZMnpWMjXA~~/AAAAARA~/CEgH0ELnYainXCkKenx1zHKhxgXCovHi-W7UCxn_meJ5TigFeXC92Gyoo6g-l-1F4XrveBwybYKK3I7vEgSF4t1ts7BMZ_fDlpF7R90iHyJzcz1x7N9SzsH_pwUCoADvr1dgQnkBWk963OKU-EDdrTCbKIC0Do-wd2oYoSU7wQ4~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19631392_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D296a324e-5c8b-4ed6-b00b-bc061a46d705%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612281035372080ad155ea8cc08%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-GuCkbbbfuGeef8WYdhRCb4_"
+    "zillow": "https://click.mail.zillow.com/f/a/sjp5dI8c1E_p-ZMnpWMjXA~~/AAAAARA~/CEgH0ELnYainXCkKenx1zHKhxgXCovHi-W7UCxn_meJ5TigFeXC92Gyoo6g-l-1F4XrveBwybYKK3I7vEgSF4t1ts7BMZ_fDlpF7R90iHyJzcz1x7N9SzsH_pwUCoADvr1dgQnkBWk963OKU-EDdrTCbKIC0Do-wd2oYoSU7wQ4~?target=https%3A%2F%2Fwww.zillow.com%2Frouting%2Femail%2Fproperty-notifications%2Fzpid_target%2F19631392_zpid%2FX1-SS5sggbav4kyzl1000000000_b04cf_sse%2F%3Fz%26rtoken%3D296a324e-5c8b-4ed6-b00b-bc061a46d705%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instantsavedsearch-rental%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A202612281035372080ad155ea8cc08%26utm_medium%3Demail%26utm_content%3Dforrentimage-homerec_4-_rid-GuCkbbbfuGeef8WYdhRCb4_",
+    "trulia": "https://click.prop.trulia.com/f/trulia/sBUmRjJ-i_VTjfZsx2WpHw~~/AAAAARA~/6tCkmOMRiq0ACFXGOSPcj8JYl6S9AP2MgHBrmq8eAM19gmiqsqjqwahwbLJbimljJ6Gmwo0HJO3OuWrPxWfUVg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F2177-weston-pl-santa-clara-ca-95054-19490475%253Fnav_ids%253Dm%253A2084322867%252Cm%253A2084323475%252Cm%253A2084329035%252Cm%253A2084312194%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201689"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -68922,7 +68904,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-28T14:24:08+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2027-01-01T17:13:47+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
@@ -68936,7 +68918,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -69804,7 +69787,8 @@
    "available_date": "",
    "description": "Check out our amazing location! 2 bed, 2.5 bath. Located in Fremont.",
    "photos": [
-    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg",
+    "https://images.craigslist.org/00C0C_10fjskI0fb6_0iO0cC_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-check-out-our-amazing-location/dTx6ZWanW7YkWRN2iXaRyp"
@@ -69818,7 +69802,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2027-01-01T17:13:47+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -73712,23 +73696,34 @@
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "Welcome home to this charming 3-bedroom, 2-bathroom single-family residence in the heart of Santa Clara, CA. Offering 1,231 square feet of comfortable living space, this home blends warmth & functionality in a neighborhood setting. \n\nInside, you'll find a cozy fireplace perfect for relaxing evenings, a bright kitchen equipped with a gas stove, and central heating to keep you comfortable year-round. A thoughtful combination of plush carpet and easy-to-maintain tile flooring runs throughout the home. The attached 2-car garage adds everyday convenience along with generous space for parking and extra storage.\n\nConveniently located near an elementary school, Starbucks, and Mary Gomez Park, this home puts daily essentials and outdoor recreation right around the corner.\n\n*New updated pictures coming soon*\n\n We would love to give you a tour of your future home!\n\nDRE#: 00679215",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/0eb0cbce3552195b72e01bae81dbc78f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0eb0cbce3552195b72e01bae81dbc78f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/dc3154f856cd161ecf1c6669dd6056fc-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/824baee6b2041cf2b6a03b5e3e290a0f-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/012f161a2fc13a364eddddace75aac6a-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/3a514d82a77f62f01ba57fadbac0eea1-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d584655c4064748dda39de9c80dc62c5-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4af9a2433edc788a1b3ba2177eb2586a-full.jpg",
     "https://img.zumpercdn.com/944295083/1280x960?fit=crop&h=592&w=888"
    ],
    "urls": {
-    "zumper": "https://clicks.zumper.com/f/a/MNvaLjEMzYbT8InZzDbRXw~~/AAPDZhA~/dx1vKDjObprL7tVOh7myF7kWoIEqj_A5Oj1_IzQ4OLS0MKZA9r58oxCBYPc2P78aPR-kR81tMXCe64oHmMR0sA-QczwMbLK1piNYBP66A1NHdTnaY7LXa8VAqMRYgK_cf34ka9XITonmb1Oc1lz5zmvnLFijpBdTsv87fQJN0oCMmAF2Co8vkzXyG9U3J6UgNLziOdmuoM-JD9jf_T7qNjTjDAfJFlySSOZTCmix2Yi9mqaCCdXKeBnYxs97XbCbrY1lXrG6EMxelyAghR_x3es7Xz3nzr9Oos1AV-WS03hKqqer9265cs9Zun3uPD374qcXpjPUo-EflUZrynK7DtogRpqCnGwq9rOtzfj2bXNa0FzZlXrPMzFROZkYGk-9"
+    "zumper": "https://clicks.zumper.com/f/a/MNvaLjEMzYbT8InZzDbRXw~~/AAPDZhA~/dx1vKDjObprL7tVOh7myF7kWoIEqj_A5Oj1_IzQ4OLS0MKZA9r58oxCBYPc2P78aPR-kR81tMXCe64oHmMR0sA-QczwMbLK1piNYBP66A1NHdTnaY7LXa8VAqMRYgK_cf34ka9XITonmb1Oc1lz5zmvnLFijpBdTsv87fQJN0oCMmAF2Co8vkzXyG9U3J6UgNLziOdmuoM-JD9jf_T7qNjTjDAfJFlySSOZTCmix2Yi9mqaCCdXKeBnYxs97XbCbrY1lXrG6EMxelyAghR_x3es7Xz3nzr9Oos1AV-WS03hKqqer9265cs9Zun3uPD374qcXpjPUo-EflUZrynK7DtogRpqCnGwq9rOtzfj2bXNa0FzZlXrPMzFROZkYGk-9",
+    "trulia": "https://click.prop.trulia.com/f/trulia/ReRV_oroM0FDVZ8XkyPxGA~~/AAAAARA~/6tCkmOMRiq0ACFXGOSPcj8JYl6S9AP2MgHBrmq8eAM19gmiqsqjqwahwbLJbimljJ6Gmwo0HJO3OuWrPxWfUVg~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F762-los-olivos-dr-santa-clara-ca-95050-19599587%253Fnav_ids%253Dm%253A2084322867%252Cm%253A2084323475%252Cm%253A2084329035%252Cm%253A2084312194%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201689"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "trulia"
    ],
    "alert_kinds": [
-    "search"
+    "search",
+    "recommendation"
    ],
    "lat": 37.340254107123,
    "lon": -121.966151695897,
    "first_seen": "2026-12-31T23:15:14+00:00",
-   "last_seen": "2026-12-31T23:15:14+00:00",
+   "last_seen": "2027-01-01T17:13:47+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -73743,7 +73738,9 @@
     "place_checked": true
    },
    "walk": {},
-   "details_checked": [],
+   "details_checked": [
+    "trulia"
+   ],
    "listed_checked_at": "",
    "ai": {},
    "score": null,
