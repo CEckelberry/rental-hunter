@@ -1,11 +1,11 @@
 {
  "meta": {
-  "last_run": "2027-01-02T09:09:41+00:00",
+  "last_run": "2027-01-02T12:10:01+00:00",
   "last_counts": {
-   "raw": 56,
-   "new": 12,
-   "updated": 8,
-   "delisted": 1
+   "raw": 43,
+   "new": 1,
+   "updated": 5,
+   "delisted": 0
   },
   "active": 31
  },
@@ -4157,7 +4157,7 @@
    "lat": 37.475647571904,
    "lon": -122.168400544688,
    "first_seen": "2026-12-13T20:22:11+00:00",
-   "last_seen": "2027-01-01T14:17:55+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -13586,7 +13586,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -14131,10 +14131,7 @@
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4339fb988d28bc0900820fbd379eb035-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/4a892f901ca4e1759bec0962652a6f53-full.jpg",
     "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/175f0abd0e2ef3c96a4de879b18311d6-full.jpg",
-    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/940274837/1280x960?fit=crop&h=592&w=888",
-    "https://img.zumpercdn.com/939529444/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
-    "https://img.zumpercdn.com/769866280/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/940274837/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
    "urls": {
     "zumper": "https://links.zumper.com/z/vn2u6vcs0ais04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=36e5d835-582c-46d8-837c-8fb94bcbe0ff&mid=5dcb6b79-0de7-40b8-91e2-936776203a09&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block2&bsft_ek=2026-12-05T13%3A17%3A22Z&T=email&C=listing-recommendations-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=411&bsft_lx=59",
@@ -14152,7 +14149,7 @@
    "lat": 37.358316382318,
    "lon": -121.990015894711,
    "first_seen": "2026-12-05T15:16:43+00:00",
-   "last_seen": "2027-01-01T17:13:47+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -25954,7 +25951,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-29T17:15:30+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -26147,7 +26144,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -26254,7 +26251,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-02T15:22:30+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-02",
@@ -34906,39 +34903,48 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 1395,
+   "price": 1400,
    "beds": 2,
    "baths": 2,
-   "sqft": null,
-   "property_type": "unknown",
+   "sqft": 910,
+   "property_type": "duplex",
    "pets": "unknown",
    "available_date": "",
    "description": "Popular listing, 2 Beds | 2 Baths, 280 Easy St, Mountain View, $1,395",
    "photos": [
-    "https://img.zumpercdn.com/929662586/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+    "https://img.zumpercdn.com/929662586/1280x960?w=756&h=396&fit=crop&crop=edges&q=50",
+    "https://images.craigslist.org/00505_cI6Gq3LFSFu_09G05r_300x300.jpg"
    ],
    "urls": {
-    "zumper": "https://links.zumper.com/z/vq2w6dcz0dp804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59"
+    "zumper": "https://links.zumper.com/z/vq2w6dcz0dp804?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=6ef31e1f-d85a-420f-83e4-7d8e945fcf18&mid=df831911-e844-4da1-b72f-7474760f7e67&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=3&bsft_bk=block1&bsft_ek=2026-12-06T23%3A38%3A22Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=406&bsft_lx=59",
+    "craigslist": "https://www.craigslist.org/view/d/mountain-view-spacious-2b-1b-back-unit/7yzhvG8cXW7JfisYd4Sgbr"
    },
    "sources": [
-    "zumper"
+    "zumper",
+    "craigslist"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T01:34:37+00:00",
-   "last_seen": "2026-12-28T02:23:22+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
      "price": 1395,
      "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 1400,
+     "source": "craigslist"
     }
    ],
    "status": "filtered",
-   "filter_reason": "2 bd, no office/den",
+   "filter_reason": "910 sq ft < 1200",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -38489,7 +38495,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-09T23:17:35+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -43459,7 +43465,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-13T14:20:07+00:00",
-   "last_seen": "2026-12-29T14:19:21+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -45124,7 +45130,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2027-01-02T09:08:07+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -48626,7 +48632,7 @@
    "lat": 37.341234814767,
    "lon": -121.899526588412,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -48747,7 +48753,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-15T20:21:57+00:00",
-   "last_seen": "2027-01-01T14:17:55+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -54520,7 +54526,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T14:20:04+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -58430,7 +58436,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-19T20:15:41+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-19",
@@ -59545,7 +59551,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T14:21:24+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -60119,7 +60125,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-20T20:21:08+00:00",
-   "last_seen": "2026-12-29T23:16:27+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-20",
@@ -61160,7 +61166,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -61194,7 +61200,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": 1238,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "small_dogs_only",
    "available_date": "",
    "description": "Welcome to Your Next Home in the Heart of Silicon Valley!\n\nThis beautifully maintained residence offers modern comfort and sustainable living in one of the Bay Area's most sought-after locations.\n\nStandout Feature Extra Bonus Room!\n- 4th Room for Office or Play: In addition to 3 spacious bedrooms, this home includes a valuable BONUS ROOM perfect as a dedicated home office for remote work professionals OR as a fun, separate playroom for kids. This versatile space gives families the flexibility they need, whether you're working from home, need a space for the children to play and learn, or want a quiet retreat. The possibilities are endless home gym, guest room, or creative studio!\n\nPrime Location:\n- Tech Hub Convenience: Situated at the intersection of Highway 101 and Lawrence Expressway, with major tech campuses just minutes away Google, Apple, and Nvidia are all nearby, making your commute a breeze\n- Walkable Neighborhood: Enjoy the convenience of walking to nearby grocery stores and exploring excellent local restaurants\n- Everything You Need Nearby: Multiple supermarkets, shopping centers, and amenities within just a few miles\n- Community Atmosphere: Located in a friendly, welcoming neighborhood perfect for families and professionals alike\n\nAdditional Home Features:\n- 3 Bedrooms + 2 Full Bathrooms: Generous living space for the whole family\n- BRAND NEW ROOF Just Installed Summer 2025! Complete peace of mind with a freshly installed roof no repairs or concerns for decades to come. This major upgrade saves you thousands and provides worry-free protection!\n- Energy-Efficient Solar Roof System: Newly installed solar panels dramatically reduce your energy costs eco-friendly and budget-smart! Enjoy the benefits immediately!\n- Quality Throughout: The kitchen features stylish tile flooring that's easy to maintain, while elegant hardwood floors grace the living areas, adding warmth and character\n- Pet-Friendly: We welcome your furry family members! Up to 2 pets are allowed\n\nThis turnkey home features major upgrades completed THIS YEAR move in and enjoy without worrying about costly roof replacements!\n\nReady to make this your home? Contact us today to schedule a viewing!\n\nTenant cover water, garbage, gas and electricity. No smoking is allowed. Up to two pets total allowed. \n\n12 month lease term, then month to month. \n\nGardening cost is paid by owner.",
@@ -61215,7 +61221,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T14:21:14+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -61479,7 +61485,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-21T17:15:02+00:00",
-   "last_seen": "2026-12-28T14:24:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -62730,7 +62736,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-22T23:15:46+00:00",
-   "last_seen": "2026-12-31T17:16:55+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -72980,7 +72986,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -74074,7 +74080,7 @@
    "lat": 37.340254107123,
    "lon": -121.966151695897,
    "first_seen": "2026-12-31T23:15:14+00:00",
-   "last_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -74139,66 +74145,6 @@
    ],
    "status": "filtered",
    "filter_reason": "2 bd, no office/den",
-   "flags": [],
-   "geo": {},
-   "walk": {},
-   "details_checked": [],
-   "listed_checked_at": "",
-   "ai": {},
-   "score": null,
-   "breakdown": {},
-   "scored_price": null,
-   "notified": false
-  },
-  {
-   "key": "fp:mountain view:3:4730:",
-   "address": "",
-   "unit": "",
-   "city": "Mountain View",
-   "zip": "",
-   "price": 4730,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "property_type": "apartment",
-   "pets": "unknown",
-   "available_date": "",
-   "description": "Avalon Mountain View, Mountain View. SPECIALS. Call (650) 935-7255",
-   "photos": [
-    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
-   ],
-   "urls": {
-    "zumper": "https://links.zumper.com/z/v32y6bce04jx04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=4d2a3fe6-48c8-41f9-93c2-bc2463e90dd6&mid=ba97d01b-64bc-4b1a-a65e-cafe9b2ddbbb&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=1&bsft_bk=block1&bsft_ek=2026-12-31T23%3A46%3A57Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
-   },
-   "sources": [
-    "zumper"
-   ],
-   "alert_kinds": [
-    "recommendation"
-   ],
-   "lat": null,
-   "lon": null,
-   "first_seen": "2026-12-22T02:21:49+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 4778,
-     "source": "zumper"
-    },
-    {
-     "date": "2026-12-24",
-     "price": 4775,
-     "source": "zumper"
-    },
-    {
-     "date": "2027-01-01",
-     "price": 4730,
-     "source": "zumper"
-    }
-   ],
-   "status": "filtered",
-   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -74407,7 +74353,7 @@
    "lat": 37.338133930451,
    "lon": -121.933634883937,
    "first_seen": "2027-01-01T02:23:36+00:00",
-   "last_seen": "2027-01-01T23:15:56+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2027-01-01",
@@ -74722,12 +74668,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2027-01-01T14:17:54+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2027-01-01",
@@ -75257,12 +75204,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2027-01-01T20:17:54+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2027-01-01",
@@ -75547,12 +75495,13 @@
     "zillow"
    ],
    "alert_kinds": [
-    "recommendation"
+    "recommendation",
+    "search"
    ],
    "lat": null,
    "lon": null,
    "first_seen": "2027-01-02T09:08:08+00:00",
-   "last_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
    "price_history": [
     {
      "date": "2027-01-02",
@@ -75585,7 +75534,7 @@
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
    "description": "Avalon Mountain View, Mountain View. Specials. Call (650) 935-7255",
@@ -75603,9 +75552,24 @@
    ],
    "lat": null,
    "lon": null,
-   "first_seen": "2027-01-02T09:08:08+00:00",
+   "first_seen": "2026-12-22T02:21:49+00:00",
    "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4778,
+     "source": "zumper"
+    },
+    {
+     "date": "2026-12-24",
+     "price": 4775,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-01",
+     "price": 4730,
+     "source": "zumper"
+    },
     {
      "date": "2027-01-02",
      "price": 4725,
@@ -75613,7 +75577,7 @@
     }
    ],
    "status": "filtered",
-   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "filter_reason": "apartment complex",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -76075,6 +76039,60 @@
    "score": null,
    "breakdown": {},
    "scored_price": 1425,
+   "notified": false
+  },
+  {
+   "key": "2915 millar ave||santa clara",
+   "address": "2915 Millar Ave",
+   "unit": "",
+   "city": "Santa Clara",
+   "zip": "",
+   "price": 4750,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1237,
+   "property_type": "apartment",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "\"Goldilocks and the 3 Bears\" have moved out, and now this Santa Clara home is available!\"\nWonderful Single-Family Single Story Home Nestled in a great Santa Clara neighborhood community! (SAFE & CLEAN)\n\n A BEAUTIFUL SANTA CLARA RETREAT & PRIME LOCATION!\n2915 Millar Ave, Santa Clara, CA 95051\n\nWELCOME HOME TO COMFORT, STYLE & SANTA CLARA LIVING!\nNestled in a desirable Santa Clara neighborhood, this beautifully maintained single-story 3-bedroom, 2-bathroom home offers approximately 1,237 sq. ft. of comfortable living space on a generous 5,500 sq. ft. lot.\nWith a spacious kitchen, living areas, private backyard, and this home is ideal for comfortable living and entertaining.\n\nFEATURES YOU'LL LOVE\n \t3 Bedrooms | 2 Full Bathrooms\n \tApproximately 1,237 Sq. Ft.\n \tLarge Kitchen with tile counters, breakfast bar, breakfast nook, pantry, double oven, refrigerator, dishwasher, microwave, and disposal\n \tSpacious Family Room with brick, wood-burning fireplace\n \tFormal Dining Room\n \tPrimary Bedroom\n \tBeautiful Hardwood Floors \n \tFenced Backyard & Patio\n \tAttached 2-Car Garage with interior access and garage-door opener\n \tWasher & Dryer Included\n \tCentral Air Conditioning & Heating\n \tAutomatic front and backyard sprinklers\n\nPRIME SANTA CLARA LOCATION\nEnjoy convenient access to parks, shopping, restaurants, grocery stores, schools, and major transportation routes.\n\nNearby Top Rated Schools include:\nSanta Clara Unified Schools\n \tBowers Elementary School\n \tJuan Cabrillo Middle School\n \tAdrian Wilcox High School\nProspective tenants should confirm school attendance boundaries and independently verify with Santa Clara Unified School District. \nConvenient Commute to Silicon Valley's Golden Triangle\nEnjoy convenient access to NVIDIA, Intel, Applied Materials, and AMD, with connections to US-101, Highway 237, and I-880. For time outdoors, Bowers Park and Machado Park offer playgrounds and picnic areas, while Warburton Park & Aquatic Center features basketball courts and seasonal swimming.\nRelax and entertain guests in the spacious backyard, or unwind in your private patio and pergola. With its single-story design, spacious kitchen, generous lot, and excellent location, 2915 Millar Ave offers the space, comfort, and lifestyle you've been looking for.\nRENTAL DETAILS\nMonthly Rent: $4,750\nSecurity Deposit: 4,750\n3 Bedrooms | 2 Full Bathrooms\n1,237 Sq. Ft. | 7,038 Sq. Ft. Lot\n2-Car Attached Garage\nWasher & Dryer Included\n\nLEASE TERMS\n1 Year Lease. Tenant pays water, gas, electricity, and garbage.\nNO Smoking. NO Pets.\nTenant must maintain Renters Insurance and provide proof of coverage.\nOwner provides bi-weekly gardening service.\nINTERESTED?\nSerious and qualified applicants are encouraged to inquire early.\nFor showings and pre-screening, please contact Harvey Young, Property Manager.\nApplicants selected to proceed will complete the applicable screening process, including credit and reference verification. Any applicable screening fees will be disclosed in advance.\nCome see why 2915 Millar Ave could be your next home!",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/b5b96d744bdd9e20d82c2fda23669f5f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/b5b96d744bdd9e20d82c2fda23669f5f-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/yGPeIkFcHUEPnsIewcIiVg~~/AAAAARA~/HIc7H_F-wI5BB8OYGcwPs1UESXBscOfFYNeQLUgKSuBGW2eH5-CME7xhLR-GPF5bt0TxqX-e76sfLsM2ExovviHYqyGxdB4Tk4RF7Epw6j12MskbGo2Ntx5K5z40gSXYHCe8VwT896A1bg2s4d-eRg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F19555571_zpid%2F%3Frtoken%3D9aaa982a-21d9-4193-9f11-3542afaf77ae%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-homerecs-email-rental%26utm_source%3Demail%26utm_term%3D3a8310b5-3f3d-31fc-babc-eb515210b7df%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-D2ExfiKGosVASBAQKERsBa_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation",
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T12:09:58+00:00",
+   "last_seen": "2027-01-02T12:09:58+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 4750,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
    "notified": false
   }
  ]
