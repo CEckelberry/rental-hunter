@@ -1,13 +1,13 @@
 {
  "meta": {
-  "last_run": "2027-01-01T23:16:02+00:00",
+  "last_run": "2027-01-02T09:09:41+00:00",
   "last_counts": {
-   "raw": 6,
-   "new": 1,
-   "updated": 2,
-   "delisted": 0
+   "raw": 56,
+   "new": 12,
+   "updated": 8,
+   "delisted": 1
   },
-  "active": 30
+  "active": 31
  },
  "listings": [
   {
@@ -109,7 +109,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Photos show a clean, functional kitchen with a glass cooktop, wall oven, over-the-range microwave, dishwasher, bottom-freezer fridge, brick backsplash, and hardwood floors. The look is dated: laminate counters, louvered cabinets, fluorescent box light, and mismatched white appliances. Counter space looks modest. It is serviceable, not updated.",
@@ -525,7 +525,7 @@
    "lat": 37.357648543435,
    "lon": -121.992589399971,
    "first_seen": "2026-12-01T20:47:48+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -557,7 +557,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photo shows an updated kitchen: granite counters, tile backsplash, stainless gas range and hood, undermount sink, and white cabinets with crown molding. Only one corner is visible, so the size and the amount of storage are unclear. The garage has washer/dryer and a utility sink.",
@@ -671,7 +671,7 @@
    "lat": 37.361319256039,
    "lon": -121.992707103909,
    "first_seen": "2026-12-31T02:23:21+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -702,7 +702,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T20:18:31+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "One photo shows part of the kitchen: white cabinets, tile counters, a white fridge and laminate floors. It looks dated and basic, not updated. The photo shows little of the appliances or counter space, so I'm rating it a middling 5.",
@@ -2124,7 +2124,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a white-cabinet kitchen with a quartz-looking peninsula counter, stainless fridge, dishwasher and microwave hood. The description says it is fully remodeled and extra-large with an eat-in area, stone counters, an undermount sink and plenty of cabinets. Photos show only part of the kitchen, but the evidence is strong.",
@@ -2687,7 +2687,7 @@
     "zillow@2",
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 9,
     "kitchen_notes": "Photos show a fully remodeled open kitchen: white shaker cabinets, marble-look counters and backsplash, waterfall island with seating for 3-4, stainless range with hood, dishwasher, fridge, and a microwave drawer. Description adds a garage pantry and cabinets for extra storage.",
@@ -3509,7 +3509,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T20:18:31+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a U-shaped kitchen with granite counters and backsplash, maple cabinets, stainless fridge and dishwasher, electric range, recessed lighting, hardwood floors and a breakfast bar. The kitchen is decent and fairly updated, though the cabinets look a bit dated and a bit cluttered. Ample cabinet storage.",
@@ -3652,7 +3652,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "Description says modern cabinets with tiled counters, microwave rangehood and dishwasher. Photos show only a glimpse through a doorway: older oak-toned cabinets, tile counters, a white fridge and a stainless dishwasher. It looks functional but dated, and the size is unclear.",
@@ -4051,7 +4051,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "The description says the kitchen cabinets were repainted and the microwave replaced, and that the appliances are in good shape. There are no kitchen photos and no mention of counters, size or layout, so this is only a modest bump above 5.",
@@ -4185,7 +4185,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "Description calls it a large eat-in kitchen that is bright and clean, with abundant cabinetry and storage. No kitchen photos and no mention of appliances or counters, so it is not shown to be updated; rated modestly above neutral.",
@@ -4788,7 +4788,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photo shows a modern kitchen with dark espresso cabinets, white quartz counters, stainless appliances, gas cooktop, wall oven and microwave, and a pantry closet with shelving. Plenty of storage and counter space, though it looks builder-grade rather than high-end.",
@@ -5585,7 +5585,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T20:18:31+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "The description says the kitchen was completely renovated, but none of the photos show it, so there is no visual evidence. Neutral score of 5.",
@@ -5691,7 +5691,7 @@
    "lat": 37.354999002795,
    "lon": -122.055222403471,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2026-12-28T20:16:51+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -6018,7 +6018,7 @@
     "trulia",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a renovated kitchen with white shaker cabinets, quartz-style counters, stainless undermount sink with pull-down faucet, pendant light, gas range and a white LG fridge. The peninsula is open to the dining/living area. Appliances are basic and mismatched (black range, white fridge), and there is no dishwasher in the photos, but it's clean and updated.",
@@ -6152,7 +6152,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "No kitchen photo. The text calls it a bright, clean, large eat-in kitchen with abundant cabinetry and storage, but gives no detail on appliances or counters, so only modestly above neutral.",
@@ -6580,7 +6580,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photos or description, so no evidence either way; neutral 5.",
@@ -6827,7 +6827,7 @@
    "lat": 37.415964934599,
    "lon": -122.088067084746,
    "first_seen": "2026-12-11T23:19:11+00:00",
-   "last_seen": "2027-01-01T14:17:55+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -6863,7 +6863,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 8,
     "kitchen_notes": "Photos show a large kitchen with maple cabinets, granite counters, stainless appliances (LG fridge, gas cooktop, microwave), a peninsula with a sink, a big pantry cabinet and plenty of storage. It is clean and functional, though the style is dated 2010 builder-grade rather than newly remodeled.",
@@ -7462,6 +7462,119 @@
     "thin_listing_penalty": -6.0
    },
    "scored_price": 5250,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/palo-alto-charming-4br-2ba-home-in/2HRWqVYPYjFBqJgPbAkaPu",
+   "address": "",
+   "unit": "",
+   "city": "Palo Alto",
+   "zip": "",
+   "price": 6000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1800,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Charming 4BR/2BA Home in Midtown Palo Alto",
+   "photos": [
+    "https://images.craigslist.org/00p0p_2ZcsaXPgHFe_0CI0t2_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/palo-alto-charming-4br-2ba-home-in/2HRWqVYPYjFBqJgPbAkaPu"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 6000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "active",
+   "filter_reason": "",
+   "flags": [
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence. Neutral 5.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo: a single-story ranch with an attached garage, a tidy front yard and a wide driveway. It looks reasonably maintained, but the exterior says little about the interior, so capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A 4BR/2BA, 1,800 sq ft single-story house in Midtown Palo Alto at $6,000/mo, shown with one exterior photo and a one-line description. It could suit Cole, Mia and Willy on size, price and location, but almost nothing is confirmed about the interior, yard or pet policy.",
+    "pros": [
+     "4 bedrooms and 2 baths at about 1,800 sq ft, well above their minimum",
+     "$6,000 is under their $7,000 cap and normal for a 4BR in Palo Alto",
+     "Single-family home in Midtown, a neighborhood that is usually residential and walkable",
+     "Front yard and landscaping visible, and the home appears to sit on a residential street",
+     "Attached garage and driveway parking"
+    ],
+    "cons": [
+     "Pet policy not stated, so it is unclear whether Willy is welcome",
+     "No interior photos, so kitchen and overall condition are unknown",
+     "Backyard not shown, so it is unclear whether there is a usable fenced yard",
+     "Availability date not given",
+     "Very thin description, with no street name or cross streets"
+    ],
+    "red_flags": [
+     "Thin Craigslist listing with one photo, no street address and no pet policy. This is not a scam sign by itself, but verify the owner and the home before paying anything."
+    ],
+    "scam_risk": "low",
+    "questions_for_landlord": [
+     "Are dogs allowed, and is there a weight or breed limit for a ~50 lb dog? What are the pet deposit and pet rent?",
+     "Is the backyard fenced and private, and can we see it?",
+     "Can you share interior photos, especially the kitchen, and the appliances that are included?",
+     "What is the exact address or cross streets, and is the street quiet and free of through traffic?",
+     "When is the unit available, and can the lease start around Feb 1? What is the lease term?",
+     "What utilities are included, and what are the deposit and application requirements?",
+     "Can we tour in person before applying?"
+    ],
+    "v": 3
+   },
+   "score": 53.9,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 8.5,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 4.0,
+    "thin_listing_penalty": -6.0
+   },
+   "scored_price": 6000,
    "notified": false
   },
   {
@@ -8895,7 +9008,7 @@
    "lat": 37.392498659268,
    "lon": -122.07282240127,
    "first_seen": "2026-12-23T23:16:29+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-23",
@@ -8946,7 +9059,7 @@
    "details_checked": [
     "trulia"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "No interior photos, but the description is specific: open kitchen with island and dining bar, stainless appliances, fine wood cabinetry, walk-in pantry, granite counters. The floor plan shows a 14x9 kitchen with an island. Sounds good but is unverified by photos.",
@@ -9089,7 +9202,7 @@
     "zillow",
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No kitchen photo or description, so there is no evidence either way. Neutral 5.",
@@ -9234,7 +9347,7 @@
    "details_checked": [
     "realtor"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 7,
     "kitchen_notes": "Photos show a updated-looking kitchen: white cabinetry, dark stone-look counters, double sink, wall oven, glass cooktop, stainless dishwasher, large side-by-side fridge, and a breakfast bar peninsula. It is a bit compact and U-shaped with dated fluorescent lighting, so good but not high-end.",
@@ -9484,7 +9597,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photo or text shows the kitchen, so there is no evidence to rate it. Neutral score.",
@@ -10513,7 +10626,7 @@
    "details_checked": [
     "zillow@2"
    ],
-   "listed_checked_at": "2027-01-01T17:13:56+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 5,
     "kitchen_notes": "No photos or description of the kitchen. The listing text is generic Zillow boilerplate, so there is no evidence either way.",
@@ -10749,7 +10862,7 @@
    "geo": {},
    "walk": {},
    "details_checked": [],
-   "listed_checked_at": "2027-01-01T14:18:11+00:00",
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
    "ai": {
     "kitchen": 6,
     "kitchen_notes": "One photo shows a kitchen with white cabinets, a peninsula with a light countertop, a stainless/white fridge, a gas range and a pendant light. It looks clean and updated, but it is only one angle, and storage and appliance quality can't be judged. Moderately positive.",
@@ -11519,6 +11632,124 @@
     "scam_penalty": -10.0
    },
    "scored_price": 900,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-this-single-story-house-in/nsNETYbLQsRgTGT23oaSLc",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1500,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "This single-story house in Redwood City has three bedrooms and one bat",
+   "photos": [
+    "https://images.craigslist.org/00V0V_fB9KQcszVwi_0co09i_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-this-single-story-house-in/nsNETYbLQsRgTGT23oaSLc"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 1500,
+     "source": "craigslist"
+    }
+   ],
+   "status": "delisted",
+   "filter_reason": "no longer listed (Craigslist: page removed)",
+   "flags": [
+    "sq ft not listed",
+    "pet policy not stated, ask about Willy",
+    "no street address, quiet-street check skipped",
+    "price unusually low for a 3-bed, verify",
+    "very little info in the listing",
+    "confirm Feb 1 availability"
+   ],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "2027-01-02T09:08:43+00:00",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description of the kitchen, so no evidence either way.",
+    "overall_quality": 5,
+    "quality_notes": "Only one exterior photo: a neat single-story home with a paver walkway, landscaping and a nice wood door. The facade says little about the interior, so capped at 5.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A single-story 3-bedroom house in Redwood City listed on Craigslist for $1,500/mo, with one exterior photo and a truncated one-line description. The price is far below market, so it only suits Cole and Mia if it can be verified as legitimate.",
+    "pros": [
+     "Single-story single-family house with 3 bedrooms",
+     "Attractive, well-kept front exterior with landscaping",
+     "Front yard area visible; may have more outdoor space",
+     "Redwood City is in the target area"
+    ],
+    "cons": [
+     "Only one exterior photo and a cut-off description",
+     "No info on pets, sqft, kitchen, interior, yard, or availability",
+     "No street address, so the road and walkability can't be checked",
+     "No bathroom count stated (description cuts off at 'one bat')"
+    ],
+    "red_flags": [
+     "Rent of $1,500 is about 65% below the normal $4,500-$7,000 range for a 3-bed house in Redwood City, a classic too-good-to-be-true scam pattern",
+     "Listed on Craigslist with no street address, sqft, or pet policy",
+     "Description is truncated and very generic, which could mean copied text",
+     "Photo may be copied from a real sale or rental listing; reverse image search it"
+    ],
+    "scam_risk": "medium",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour in person before any payment?",
+     "Is the $1,500 rent correct? Is it the whole house or a room/in-law unit?",
+     "Are dogs allowed, and is there a weight limit for a ~50 lb dog? What is the pet deposit or rent?",
+     "Is there a fenced yard?",
+     "What is the square footage, and how many bathrooms?",
+     "Is it available around Feb 1, and what is the lease term?",
+     "Who owns the property, and can you verify ownership?",
+     "What is the condition of the kitchen, and can we see interior photos?"
+    ],
+    "v": 3
+   },
+   "score": 40.4,
+   "breakdown": {
+    "quiet_location": 7.0,
+    "kitchen": 6.0,
+    "overall_quality": 6.0,
+    "home_type": 10.0,
+    "yard": 5.0,
+    "walkability": 5.0,
+    "price": 7.0,
+    "dog_friendliness": 2.4,
+    "layout": 6.0,
+    "size": 2.0,
+    "thin_listing_penalty": -6.0,
+    "scam_penalty": -10.0
+   },
+   "scored_price": 1500,
    "notified": false
   },
   {
@@ -12397,7 +12628,7 @@
    "lat": 37.365139270475,
    "lon": -122.054274434534,
    "first_seen": "2026-12-29T14:19:21+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-29",
@@ -12584,7 +12815,7 @@
    "lat": 37.395391955007,
    "lon": -122.079398327201,
    "first_seen": "2026-11-29T23:22:40+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -12721,7 +12952,7 @@
    "lat": 37.45683660229,
    "lon": -122.187245200761,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-31T20:18:24+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -13355,7 +13586,7 @@
    "lat": 37.365589171356,
    "lon": -122.100832876667,
    "first_seen": "2026-12-08T23:16:05+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -14707,7 +14938,7 @@
    "lat": 37.395069863125,
    "lon": -122.085006837271,
    "first_seen": "2026-11-30T00:31:45+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -21827,14 +22058,14 @@
    "unit": "",
    "city": "Palo Alto",
    "zip": "",
-   "price": 8200,
+   "price": 4510,
    "beds": 3,
    "baths": 2,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "715 Everett Avenue, Palo Alto",
    "photos": [
     "https://img.zumpercdn.com/899392580/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -21850,7 +22081,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2026-12-05T02:29:59+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -21861,10 +22092,15 @@
      "date": "2026-12-05",
      "price": 8200,
      "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 4510,
+     "source": "zumper"
     }
    ],
    "status": "filtered",
-   "filter_reason": "rent $8,200 > $7,300",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
    "flags": [],
    "geo": {},
    "walk": {},
@@ -21943,7 +22179,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 5150,
+   "price": 5780,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -21967,7 +22203,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-01T02:39:50+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -22067,6 +22303,11 @@
     {
      "date": "2027-01-01",
      "price": 5150,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 5780,
      "source": "zumper"
     }
    ],
@@ -31470,7 +31711,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-05T02:29:59+00:00",
-   "last_seen": "2026-12-24T02:23:29+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -35309,7 +35550,7 @@
    "property_type": "apartment",
    "pets": "unknown",
    "available_date": "",
-   "description": "Central Park at Whisman Station, Mountain View. Total monthly price.",
+   "description": "$3,690/mo Total price 2 beds 938 Clark Ave #33 Mountain View, CA 94040",
    "photos": [],
    "urls": {
     "hotpads": "https://hotpads.com/938-clark-ave-mountain-view-ca-94040-sngsv1/33/pad?nid=3985782d-f1e1-11f1-9eb3-8e1ef3c6a408&ref=savedSearch&utm_campaign=savedsearch&utm_medium=email&utm_source=savedsearch",
@@ -35326,7 +35567,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T02:24:31+00:00",
-   "last_seen": "2026-12-30T05:16:12+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35685,7 +35926,7 @@
    "unit": "",
    "city": "Sunnyvale",
    "zip": "",
-   "price": 5400,
+   "price": 6670,
    "beds": 2,
    "baths": 2,
    "sqft": null,
@@ -35710,7 +35951,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-07T20:18:23+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -35745,6 +35986,11 @@
     {
      "date": "2027-01-01",
      "price": 5400,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 6670,
      "source": "zumper"
     }
    ],
@@ -40854,7 +41100,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-12T02:27:33+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -44878,7 +45124,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-14T02:29:54+00:00",
-   "last_seen": "2027-01-01T14:17:55+00:00",
+   "last_seen": "2027-01-02T09:08:07+00:00",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -47312,7 +47558,7 @@
    "lat": 37.3558759,
    "lon": -121.9345402,
    "first_seen": "2026-12-15T05:22:39+00:00",
-   "last_seen": "2026-12-31T14:20:12+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-15",
@@ -52942,7 +53188,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-17T23:15:01+00:00",
-   "last_seen": "2026-12-30T05:16:12+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -53312,7 +53558,7 @@
    "lat": 37.382410098827,
    "lon": -122.012770436708,
    "first_seen": "2026-12-03T02:42:15+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-03",
@@ -55061,7 +55307,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-18T20:16:14+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-18",
@@ -59543,7 +59789,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-10T02:30:06+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-10",
@@ -64362,7 +64608,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -64412,7 +64658,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65139,24 +65385,38 @@
    "address": "3430 Tracy Dr",
    "unit": "",
    "city": "Santa Clara",
-   "zip": "",
+   "zip": "95051",
    "price": 5100,
    "beds": 3,
    "baths": 2,
    "sqft": null,
-   "property_type": "unknown",
+   "property_type": "single_family",
    "pets": "no_pets",
    "available_date": "",
    "description": "3430 Tracy Drive, Coming soon: 3 bedrooms, 2 baths, single family home in the Cupertino School District and close to Apple Campus. This home features a Living room complete with fireplace and wood floors. The remodeled kitchen includes; Granite counter tops, a glass electric cook top, a dishwasher and refrigerator. The kitchen connects to a well lit dining nook. Bedroom suite includes shower stall. There is washer* and dryer* located in the 2-Car Garage. Private fenced yard with storage shed, Close to Parks, shopping and easy high way access. * As-is appliance \nCross Street: Pruneridge Ave\n\nTerms: Year Lease, Rent: $5100, Deposit is equal to one months rent, No Smoking, No Pets, Available February 1, 2027 (PTO)",
    "photos": [
+    "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f37d59307b0162171981083147532ad4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f37d59307b0162171981083147532ad4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/bf53ea4819b6b65a341cbf270d94831c-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8cd3df086e4b71c6163d6134aafbeb21-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/6c3f980801a32001b1dfd411ae078cd2-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/26d985498db28e8b8218c64e273fadc3-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/cb15e9302468b1dfb342ef51cdd085bf-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7f24d344c557a33489eaadae7525fe69-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/7e6d0a40f6cb7853f07e0cf1c30bbc01-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d30951a4ccffb42f1a6062ec932f645e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/be7c57044cbcd99b578dcb7bbb560ba0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/79df0b6ef9763246504a79a8607b8835-full.jpg",
     "https://photos.zillowstatic.com/fp/f37d59307b0162171981083147532ad4-cc_ft_1536.jpg",
     "https://photos.zillowstatic.com/fp/f37d59307b0162171981083147532ad4-p_d.jpg"
    ],
    "urls": {
-    "zillow": "https://www.zillow.com/homedetails/19601391_zpid/"
+    "zillow": "https://www.zillow.com/homedetails/19601391_zpid/",
+    "trulia": "https://click.prop.trulia.com/f/trulia/JB1jv6NO4lgHVkH8n7TvPA~~/AAAAARA~/SPNw_DEk8R8csahPQzBdHPMnR6rdwcEjgqOCwUXaXbeIMPPL-IBkTNojfQrdyA0dN3PWv5HhOnlUbmaEji3Dbw~~?target=https%3A%2F%2Fwww.trulia.com%2Fhandshake%2F%3Falat%3D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%26alrt%3Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%26ecampaign%3Deml%7Cfrb%7Ccon_day_recrentprops_bk_emv2%7Cgroup_1%26return%3Dhttps%253A%252F%252Fwww.trulia.com%252Femail%252Feml%257Cfrb%257Ccon_day_recrentprops_bk_emv2%257Cgroup_1%252Fwww.trulia.com%252Fhome%252F3430-tracy-dr-santa-clara-ca-95051-19601391%253Fnav_ids%253Dm%253A2722476063%252Cm%253A1063165769%2526alat%253D7eb4055a8dc2e909082503ed2c8fc403e0f968194046cb8a977fd418bb822ef4%2526alrt%253Db2edbfa29901b2e20415bd5a8d3656d2a701664e92fa1dabbe68538c9740640c%2526guid%253Df7523b4ba985633942d5aa97e7adeed31798792201839"
    },
    "sources": [
-    "zillow"
+    "zillow",
+    "trulia"
    ],
    "alert_kinds": [
     "recommendation",
@@ -65165,7 +65425,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T14:18:24+00:00",
-   "last_seen": "2026-12-26T02:21:33+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -65179,7 +65439,8 @@
    "geo": {},
    "walk": {},
    "details_checked": [
-    "zillow@2"
+    "zillow@2",
+    "trulia"
    ],
    "listed_checked_at": "",
    "ai": {},
@@ -66122,14 +66383,14 @@
    "unit": "",
    "city": "East Palo Alto",
    "zip": "",
-   "price": 3495,
+   "price": 3395,
    "beds": 2,
    "baths": 1,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "",
+   "description": "2249 Capitol Avenue, East Palo Alto",
    "photos": [
     "https://img.zumpercdn.com/766593273/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -66145,11 +66406,16 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T02:21:55+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
      "price": 3495,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 3395,
      "source": "zumper"
     }
    ],
@@ -66172,14 +66438,14 @@
    "unit": "",
    "city": "Los Altos",
    "zip": "",
-   "price": 4237,
+   "price": 4227,
    "beds": 2,
    "baths": 1,
    "sqft": null,
    "property_type": "unknown",
    "pets": "unknown",
    "available_date": "",
-   "description": "Brookside Oaks, 3D TOURS, Call (408) 317-1685",
+   "description": "Brookside Oaks, Los Altos. 3D tour. Call (408) 317-1685",
    "photos": [
     "https://img.zumpercdn.com/932198590/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
    ],
@@ -66195,7 +66461,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T02:21:55+00:00",
-   "last_seen": "2027-01-01T02:23:36+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -66210,6 +66476,11 @@
     {
      "date": "2027-01-01",
      "price": 4237,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 4227,
      "source": "zumper"
     }
    ],
@@ -66772,7 +67043,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-25T20:17:38+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-25",
@@ -67364,7 +67635,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T14:17:17+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -67559,7 +67830,8 @@
    "available_date": "",
    "description": "Dream Bigger, Live Better: Move in Today!",
    "photos": [
-    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg",
+    "https://images.craigslist.org/00G0G_1WPjILFr6NB_0iA0co_300x300.jpg"
    ],
    "urls": {
     "craigslist": "https://www.craigslist.org/view/d/fremont-dream-bigger-live-better-move/3u9vLPArWR9HeVsFSzn4ad"
@@ -67573,7 +67845,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-26T20:15:37+00:00",
-   "last_seen": "2026-12-26T20:15:37+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-26",
@@ -67703,7 +67975,7 @@
    "unit": "",
    "city": "Mountain View",
    "zip": "",
-   "price": 4999,
+   "price": 5000,
    "beds": 3,
    "baths": 2,
    "sqft": null,
@@ -67728,7 +68000,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-24T02:23:29+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -67768,6 +68040,11 @@
     {
      "date": "2027-01-01",
      "price": 4999,
+     "source": "zumper"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 5000,
      "source": "zumper"
     }
    ],
@@ -68539,7 +68816,7 @@
    "unit": "",
    "city": "Newark",
    "zip": "94560",
-   "price": 4950,
+   "price": 4900,
    "beds": 3,
    "baths": 2,
    "sqft": 1450,
@@ -68563,11 +68840,16 @@
    "lat": 37.531218829519,
    "lon": -122.03234127761,
    "first_seen": "2026-12-28T02:23:22+00:00",
-   "last_seen": "2026-12-28T02:23:22+00:00",
+   "last_seen": "2027-01-02T09:08:07+00:00",
    "price_history": [
     {
      "date": "2026-12-28",
      "price": 4950,
+     "source": "zillow"
+    },
+    {
+     "date": "2027-01-02",
+     "price": 4900,
      "source": "zillow"
     }
    ],
@@ -72750,7 +73032,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T14:17:55+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72869,7 +73151,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -72923,7 +73205,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2026-12-31T14:20:12+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -73792,7 +74074,7 @@
    "lat": 37.340254107123,
    "lon": -121.966151695897,
    "first_seen": "2026-12-31T23:15:14+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2026-12-31",
@@ -74497,7 +74779,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2027-01-01T14:17:54+00:00",
-   "last_seen": "2027-01-01T14:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2027-01-01",
@@ -74706,7 +74988,7 @@
    "beds": 3,
    "baths": 3,
    "sqft": 1335,
-   "property_type": "unknown",
+   "property_type": "apartment",
    "pets": "no_pets",
    "available_date": "",
    "description": "Welcome home to this charming 3-bedroom, 2-bathroom single-family residence in the heart of Santa Clara, CA. Offering 1,231 square feet of comfortable living space, this home blends warmth & functionality in a neighborhood setting. \n\nInside, you'll find a cozy fireplace perfect for relaxing evenings, a bright kitchen equipped with a gas stove, and central heating to keep you comfortable year-round. A thoughtful combination of plush carpet and easy-to-maintain tile flooring runs throughout the home. The attached 2-car garage adds everyday convenience along with generous space for parking and extra storage.\n\nConveniently located near an elementary school, Starbucks, and Mary Gomez Park, this home puts daily essentials and outdoor recreation right around the corner.\n\n*New updated pictures coming soon*\n\n We would love to give you a tour of your future home!\n\nDRE#: 00679215",
@@ -74726,7 +75008,7 @@
    "lat": null,
    "lon": null,
    "first_seen": "2027-01-01T20:17:54+00:00",
-   "last_seen": "2027-01-01T20:17:54+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
    "price_history": [
     {
      "date": "2027-01-01",
@@ -75238,6 +75520,561 @@
    "score": null,
    "breakdown": {},
    "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "426 timor ter||sunnyvale",
+   "address": "426 Timor Ter",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 5295,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1615,
+   "property_type": "unknown",
+   "pets": "no_pets",
+   "available_date": "",
+   "description": "Bright & Modern 3-Bedroom Townhome | Park Views | Prime Silicon Valley Location\nEnjoy modern living, beautiful park views, and exceptional convenience in the desirable Parkside Villa community!\n\nThis bright and spacious 1615 square-foot, 3-bedroom, 2.5-bathroom townhome offers an open-concept layout, high ceilings, and contemporary finishes, creating an inviting space for comfortable everyday living and entertaining.\n\nHome Highlights:\n *Spacious Open Floor Plan: Seamless flow between the modern kitchen, dining area, and generous living room.\n* Modern Kitchen: Granite countertops and stainless-steel appliances, perfect for everyday cooking and entertaining.\n* Comfortable Bedrooms: Three spacious bedrooms, including a primary suite with a walk-in closet.\n*Quality Finishes: Beautiful hardwood floors in the main living areas and plush carpeting in all bedrooms.\n* Beautiful Park Views: Enjoy relaxing views of Seven Seas Park and its open green spaces.\n* Everyday Comfort: In-unit washer and dryer, central heating, and air\nconditioning.\n *Generous Parking & Storage: Three-car garage with ample additional storage space.\n\n~Exceptional Location & Convenience~\nIdeally situated in the heart of Silicon Valley, this home offers easy access to work, recreation, shopping, and dining.\n* 5-minute walk to Grocery Outlet, local cafes, VTA Light Rail, and nearby shuttle stops.\n* Easy access to Highways 101 and 237 and Central Expressway providing convenient connections to major Silicon Valley employers.\n*Walking distance to Seven Seas Park, featuring tennis court, playgrounds, a dog park, and expansive green spaces.\n*Close to shopping, restaurants, and everyday essentials.\n\nYour Ideal Silicon Valley Home\nWhether you're looking for a convenient commute, a comfortable work-from-home environment, or easy access to outdoor recreation, this beautifully maintained townhome offers the perfect balance of modern comfort, convenience, and lifestyle.\n\nSchedule a tour today and discover everything this wonderful home has to offer\n\nAll applicants are required to submit their rental applications through RentSpree for final screening and review.\n\nRenter is responsible for gas, electric, water, garbage, internet and cable charages. No smoking allowed.",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/e514ca8bcc86ad5533aa0e4fe2cd46ec-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/e514ca8bcc86ad5533aa0e4fe2cd46ec-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/NDBX2iAUeRG_QVsWIdQelQ~~/AAAAARA~/3niSz2lp665NHQBCsn8-y0ekgJCzsyx7yB2YP-X7Mw1sE7n4_ihIPRnVpwfb8yFClJd8rNH3W0gIGUGoPh6LpbKBjVBaHGQ85C3H_KuNyYUsqFQDzlvzn3qRjzzBFDv2mCAmmaE5bCK3sFf8JPwDSg~~?target=https%3A%2F%2Fwww.zillow.com%2Fhomedetails%2F69301195_zpid%2F%3Frtoken%3Df7816b55-2f57-4af1-93e8-c9e1f87baf8c%257EX1-ZU18vrze2ljnv9l_4ixyh%26utm_campaign%3Demo-instant_home_recs_email_rent%26utm_source%3Demail%26utm_term%3Durn%3Amsg%3A20270101232701bd459c78b5aa63e3%26utm_medium%3Demail%26utm_content%3Dforrentaddress-_rid-fA65rtkfSFfaXVH7krfswo_"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 5295,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "no dogs",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:3:4725:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4725,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Avalon Mountain View, Mountain View. Specials. Call (650) 935-7255",
+   "photos": [
+    "https://img.zumpercdn.com/487529688/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vl3d6n160n6104?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a12ccf08-9b17-4ed2-98df-a735cff87646&mid=8f292b96-5b3b-47e4-90e7-48c6cfebdfab&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=2&bsft_bk=block1&bsft_ek=2027-01-01T23%3A48%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 4725,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "pet policy unverified (only seen in a portal recommendation email, which ignores your dogs filter)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:3760:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 3760,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "eaves Creekside, Mountain View. Specials. Call (408) 663-2740",
+   "photos": [
+    "https://img.zumpercdn.com/487529764/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vc3q6s1c0jpj04?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a12ccf08-9b17-4ed2-98df-a735cff87646&mid=8f292b96-5b3b-47e4-90e7-48c6cfebdfab&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=5&bsft_bk=block1&bsft_ek=2027-01-01T23%3A48%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 3760,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:sunnyvale:2:3969:",
+   "address": "",
+   "unit": "",
+   "city": "Sunnyvale",
+   "zip": "",
+   "price": 3969,
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Magnolia Square, Sunnyvale. 3D tour. Specials. Call (562) 330-2464",
+   "photos": [
+    "https://img.zumpercdn.com/932200647/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/v53z6r1d0ot404?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a12ccf08-9b17-4ed2-98df-a735cff87646&mid=8f292b96-5b3b-47e4-90e7-48c6cfebdfab&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=6&bsft_bk=block1&bsft_ek=2027-01-01T23%3A48%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 3969,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "fp:mountain view:2:4457:",
+   "address": "",
+   "unit": "",
+   "city": "Mountain View",
+   "zip": "",
+   "price": 4457,
+   "beds": 2,
+   "baths": 2,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Regency at Mountain View, Mountain View. 3D tour. Call (650) 600-0259",
+   "photos": [
+    "https://img.zumpercdn.com/932202238/1280x960?w=756&h=396&fit=crop&crop=edges&q=50"
+   ],
+   "urls": {
+    "zumper": "https://links.zumper.com/z/vv3b6t1q0pm304?uid=6152a50e-ab4e-4c83-af44-4562ba149def&txnid=a12ccf08-9b17-4ed2-98df-a735cff87646&mid=8f292b96-5b3b-47e4-90e7-48c6cfebdfab&bsft_aaid=aa62ecf7-2655-4bf0-bcce-26e6dd5fb92e&bsft_pp=8&bsft_bk=block1&bsft_ek=2027-01-01T23%3A48%3A00Z&T=email&C=urgency-prompt-v3&gallery&utm_content=view_listing&lctg=6152a50e-ab4e-4c83-af44-4562ba149def&utm_source=v3-email-template&bsft_mime_type=html&bsft_tv=427&bsft_lx=60"
+   },
+   "sources": [
+    "zumper"
+   ],
+   "alert_kinds": [
+    "recommendation"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 4457,
+     "source": "zumper"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "2 bd, no office/den",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "855 veterans blvd|520|redwood city",
+   "address": "855 Veterans Blvd",
+   "unit": "520",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 6377,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1422,
+   "property_type": "apartment",
+   "pets": "dogs_ok",
+   "available_date": "",
+   "description": "Experience vibrant living at ENCORE an intimate pet-friendly enclave of apartments for rent in Redwood City, CA. Offering a great design, modern features, and curated amenities like an exterior courtyard, bike storage spaces, and a direct link to the Bay Trail complete the synergy of life, culture, and nature in Silicon Valley. Visit us today! Legacy Partners, INC., CA DRE #01201696",
+   "photos": [
+    "https://photos.zillowstatic.com/fp/fe1d9f43697087c73336a8cf81eedbfd-cc_ft_384.webp",
+    "https://photos.zillowstatic.com/fp/fe1d9f43697087c73336a8cf81eedbfd-p_d.jpg"
+   ],
+   "urls": {
+    "zillow": "https://click.mail.zillow.com/f/a/rx3nzioSyPdONBcqEWQ6bA~~/AAAAARA~/gNFgmSb6s5SqhrWuaaCY2B3hC1yT8CU3MDcc-WFMJANrV9lud9TvO8tEVJhesp62cZUnkPfvd_YO0FKA1bAbBxBdkAP4NngsC8HXj0e0H4So0Y5yajJISa-qZ0ZdVmLKZkoAyOs9DVrCR0Fp9wfhsg~~?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fapartments%2Fredwood-city-ca%2Fencore%2FCkBDPv%2F%3FaToken%3DatrProdV1.1798850449410.x4szVposJbJlNVL1dyP5sA.dVArHxS7Q2SUUQ0aiV0cBw.TE24UgrhfCq4lOiF6ubnHPrJmti-eCW5X3Ootyp-jOk%26utm_campaign%3Demo-instantsearchdigest-rental%26utm_source%3Demail%26utm_term%3Durn%3Acmp%3A20270102-128f9ddd-63dd-4f4c-8df5-811cd1123dea%26utm_medium%3Demail%26utm_content%3Dforrentaddress"
+   },
+   "sources": [
+    "zillow"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 6377,
+     "source": "zillow"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "apartment complex",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [
+    "zillow@2"
+   ],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/fremont-what-great-place-to-live-bd-25/8YqmSjkWD1D4eCre6AhriK",
+   "address": "",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "",
+   "price": 2998,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1004,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "What a great place to live! 2 bd, 2.5 ba, 1004 sq ft. Come home today!",
+   "photos": [
+    "https://images.craigslist.org/00h0h_lIaEETDRMqb_0kt0co_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/fremont-what-great-place-to-live-bd-25/8YqmSjkWD1D4eCre6AhriK"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 2998,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "1004 sq ft < 1200",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "34114 chamberlain ter||fremont",
+   "address": "34114 Chamberlain Ter",
+   "unit": "",
+   "city": "Fremont",
+   "zip": "94555",
+   "price": 1730,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "34114 Chamberlain Ter, Fremont, CA",
+   "photos": [
+    "https://images.craigslist.org/00t0t_6dfWu0Z9xK0_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/union-city-chamberlain-ter-fremont-ca/qSDtUzrCBMETq4LurzfdiY"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.576964361682,
+   "lon": -122.038286806973,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 1730,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Fremont)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/saratoga-family-3bed-vineyard-ln/azo51awokC3zgyD338mqZt",
+   "address": "Vineyard Ln",
+   "unit": "",
+   "city": "Saratoga",
+   "zip": "95070",
+   "price": 2000,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "unknown",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "Family 3bed Vineyard Ln Saratoga home",
+   "photos": [
+    "https://images.craigslist.org/00o0o_lwD3wAOohP5_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/saratoga-family-3bed-vineyard-ln/azo51awokC3zgyD338mqZt"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": 37.2790184,
+   "lon": -122.0071326,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 2000,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "outside search area (Saratoga)",
+   "flags": [],
+   "geo": {
+    "place_checked": true
+   },
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {},
+   "score": null,
+   "breakdown": {},
+   "scored_price": null,
+   "notified": false
+  },
+  {
+   "key": "craigslist:https://www.craigslist.org/view/d/redwood-city-this-single-story-house-in/mbN1GopM5XKzRW3PT47qLh",
+   "address": "",
+   "unit": "",
+   "city": "Redwood City",
+   "zip": "",
+   "price": 1425,
+   "beds": 3,
+   "baths": null,
+   "sqft": null,
+   "property_type": "single_family",
+   "pets": "unknown",
+   "available_date": "",
+   "description": "$1,425 - 3br - This single-story house in Redwood City For Rent!!",
+   "photos": [
+    "https://images.craigslist.org/00U0U_djNWSaP3OgP_09G07g_300x300.jpg"
+   ],
+   "urls": {
+    "craigslist": "https://www.craigslist.org/view/d/redwood-city-this-single-story-house-in/mbN1GopM5XKzRW3PT47qLh"
+   },
+   "sources": [
+    "craigslist"
+   ],
+   "alert_kinds": [
+    "search"
+   ],
+   "lat": null,
+   "lon": null,
+   "first_seen": "2027-01-02T09:08:08+00:00",
+   "last_seen": "2027-01-02T09:08:08+00:00",
+   "price_history": [
+    {
+     "date": "2027-01-02",
+     "price": 1425,
+     "source": "craigslist"
+    }
+   ],
+   "status": "filtered",
+   "filter_reason": "likely scam (Claude: high risk)",
+   "flags": [],
+   "geo": {},
+   "walk": {},
+   "details_checked": [],
+   "listed_checked_at": "",
+   "ai": {
+    "kitchen": 5,
+    "kitchen_notes": "No kitchen photo or description, so neutral 5.",
+    "overall_quality": 6,
+    "quality_notes": "The one photo is a bright bedroom with hardwood floors, big windows with blinds, and a ceiling fan. It looks clean and well kept, but one room says little about the rest of the home.",
+    "yard": 5,
+    "yard_type": "unknown",
+    "dog_friendliness": 5,
+    "pets_policy": "unknown",
+    "property_type": "single_family",
+    "is_apartment_complex": false,
+    "evidence": "very_little",
+    "dog_weight_limit_lb": null,
+    "room_or_shared": false,
+    "short_term_or_furnished_only": false,
+    "available_by_feb1": "unknown",
+    "on_busy_road": false,
+    "summary": "A Craigslist listing for a single-story 3-bedroom house in Redwood City, with one bedroom photo and a one-line description. The price is far too low for the market, so it only suits Cole and Mia if it is verified as real.",
+    "pros": [
+     "Listed as a single-story single-family 3-bedroom, which matches what they want",
+     "The bedroom photo shows good light and nice hardwood floors",
+     "Redwood City is a target area"
+    ],
+    "cons": [
+     "No street address, square footage, bath count or availability date",
+     "Nothing on the kitchen, yard, pet policy or street",
+     "Only one interior photo and a one-line description"
+    ],
+    "red_flags": [
+     "Rent of $1,425 is about 70% below the $4,500-$7,000 norm for a 3-bed house in Redwood City, a classic bait price",
+     "No street address given, only the city",
+     "Generic one-line description on Craigslist with no property details",
+     "It could be a room or shared unit mislabeled as a whole house, or a copied listing"
+    ],
+    "scam_risk": "high",
+    "questions_for_landlord": [
+     "What is the exact address, and can we tour it in person before any payment?",
+     "Is the $1,425 rent for the whole house, or is this a room or shared unit?",
+     "Are you the owner or a property manager, and can you show proof of ownership?",
+     "Are dogs allowed, with any weight limit, and what is the pet deposit? Willy is about 50 lb.",
+     "What is the square footage, and is there a fenced yard?",
+     "Can you send photos of the kitchen, bathroom and yard?",
+     "Is it available around Feb 1, and what is the lease length?"
+    ],
+    "v": 3
+   },
+   "score": null,
+   "breakdown": {},
+   "scored_price": 1425,
    "notified": false
   }
  ]
